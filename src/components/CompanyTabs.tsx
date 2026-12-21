@@ -58,7 +58,7 @@ export function CompanyTabs({
               role="tab"
               aria-selected={selected}
               onClick={() => setActive(tab.id)}
-              className={`min-h-[44px] px-4 rounded-md text-sm font-medium transition-colors ${
+              className={`min-h-[44px] px-4 rounded-full text-sm font-medium transition-colors ${
                 selected
                   ? "banner-gradient text-white shadow-oneui"
                   : "bg-white dark:bg-surface border border-slate-200/80 dark:border-line text-ink-2 hover:border-oneui hover:text-oneui-text"
@@ -75,7 +75,7 @@ export function CompanyTabs({
       </div>
 
       <div role="tabpanel" hidden={active !== "find"}>
-        <section className="bg-surface rounded-lg border border-slate-200/80 dark:border-line shadow-sm p-6 sm:p-8">
+        <section className="bg-surface rounded-2xl border border-slate-200/80 dark:border-line shadow-sm p-6 sm:p-8">
           <ContentBlocks blocks={findId} />
         </section>
       </div>

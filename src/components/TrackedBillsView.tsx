@@ -124,7 +124,7 @@ export function TrackedBillsView({
         <button
           type="button"
           onClick={() => setShowAddForm((prev) => !prev)}
-          className="min-h-[42px] px-5 py-2 rounded-md bg-oneui hover:bg-oneui-dark text-white text-sm font-medium inline-flex items-center justify-center gap-2 transition-colors whitespace-nowrap shrink-0"
+          className="min-h-[42px] px-5 py-2 rounded-full bg-oneui hover:bg-oneui-dark text-white text-sm font-medium inline-flex items-center justify-center gap-2 transition-colors whitespace-nowrap shrink-0"
         >
           {showAddForm ? (
             <X className="w-4 h-4" />
@@ -140,7 +140,7 @@ export function TrackedBillsView({
         aria-label="Monthly billing summary"
         className="grid grid-cols-2 gap-4"
       >
-        <div className="bg-surface rounded-lg border border-slate-200/80 dark:border-line shadow-sm p-5 space-y-1">
+        <div className="bg-surface rounded-2xl border border-slate-200/80 dark:border-line shadow-sm p-5 space-y-1">
           <div className="text-xs font-medium text-ink-2">Tracked Accounts</div>
           <div className="text-2xl font-semibold font-mono-tabular text-oneui-text">
             {summary.totalTracked}
@@ -150,7 +150,7 @@ export function TrackedBillsView({
           </div>
         </div>
 
-        <div className="bg-surface rounded-lg border border-slate-200/80 dark:border-line shadow-sm p-5 space-y-1">
+        <div className="bg-surface rounded-2xl border border-slate-200/80 dark:border-line shadow-sm p-5 space-y-1">
           <div className="text-xs font-medium text-ink-2">Total Amount</div>
           <div className="text-2xl font-semibold font-mono-tabular text-ink">
             {formatPKR(summary.totalAmount)}
@@ -165,7 +165,7 @@ export function TrackedBillsView({
       {showAddForm && (
         <section
           aria-label="Add a new tracked bill"
-          className="bg-surface rounded-lg border border-oneui/40 shadow-oneui p-6 space-y-5"
+          className="bg-surface rounded-3xl border border-oneui/40 shadow-oneui p-6 space-y-5"
         >
           <div className="flex items-center justify-between gap-4">
             <h2 className="text-lg font-semibold tracking-[-0.01em]">
@@ -191,7 +191,7 @@ export function TrackedBillsView({
                 value={nickname}
                 onChange={(e) => setNickname(e.target.value)}
                 placeholder="e.g. Parents House LESCO"
-                className="input-gradient w-full min-h-[48px] px-4 rounded-lg text-sm focus:outline-none"
+                className="input-gradient w-full min-h-[48px] px-4 rounded-2xl text-sm focus:outline-none"
               />
             </div>
 
@@ -209,7 +209,7 @@ export function TrackedBillsView({
                   setProviderId(e.target.value);
                   setFormError(null);
                 }}
-                className="w-full min-h-[48px] px-4 rounded-lg bg-surface-2 border border-line text-sm focus:outline-none focus:border-oneui"
+                className="w-full min-h-[48px] px-4 rounded-2xl bg-surface-2 border border-line text-sm focus:outline-none focus:border-oneui"
               >
                 {PROVIDERS.map((p) => (
                   <option key={p.id} value={p.id}>
@@ -246,7 +246,7 @@ export function TrackedBillsView({
                     ? `${selectedProvider.expectedDigits[0]} digits`
                     : "Your consumer / account number"
                 }
-                className="input-gradient w-full min-h-[48px] px-4 rounded-lg font-mono-tabular text-lg font-medium focus:outline-none"
+                className="input-gradient w-full min-h-[48px] px-4 rounded-2xl font-mono-tabular text-lg font-medium focus:outline-none"
               />
             </div>
 
@@ -267,7 +267,7 @@ export function TrackedBillsView({
                   if (formError) setFormError(null);
                 }}
                 placeholder="From your latest bill"
-                className="input-gradient w-full min-h-[48px] px-4 rounded-lg font-mono-tabular text-sm focus:outline-none"
+                className="input-gradient w-full min-h-[48px] px-4 rounded-2xl font-mono-tabular text-sm focus:outline-none"
               />
             </div>
 
@@ -286,7 +286,7 @@ export function TrackedBillsView({
                   setDueDateInput(e.target.value);
                   if (formError) setFormError(null);
                 }}
-                className="input-gradient w-full min-h-[48px] px-4 rounded-lg text-sm focus:outline-none"
+                className="input-gradient w-full min-h-[48px] px-4 rounded-2xl text-sm focus:outline-none"
               />
             </div>
 
@@ -304,13 +304,13 @@ export function TrackedBillsView({
               <button
                 type="button"
                 onClick={() => setShowAddForm(false)}
-                className="min-h-[40px] px-5 rounded-md bg-surface-2 text-sm font-semibold"
+                className="min-h-[40px] px-5 rounded-full bg-surface-2 text-sm font-semibold"
               >
                 Cancel
               </button>
               <button
                 type="submit"
-                className="min-h-[42px] px-5 rounded-md bg-oneui hover:bg-oneui-dark text-white text-sm font-medium"
+                className="min-h-[42px] px-5 rounded-full bg-oneui hover:bg-oneui-dark text-white text-sm font-medium"
               >
                 Save Account
               </button>
@@ -320,12 +320,12 @@ export function TrackedBillsView({
       )}
 
       {/* Filter & Search Toolbar + Bill List */}
-      <section className="bg-surface rounded-lg border border-slate-200/80 dark:border-line shadow-sm p-5 sm:p-6 space-y-5">
+      <section className="bg-surface rounded-2xl border border-slate-200/80 dark:border-line shadow-sm p-5 sm:p-6 space-y-5">
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
           <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
             {/* Tracked-bills search — same search-bar pill as the home
                 checker. */}
-            <div className="search-bar flex w-full items-center gap-2 rounded-md px-3.5 sm:w-56">
+            <div className="search-bar flex w-full items-center gap-2 rounded-full px-3.5 sm:w-56">
               <label htmlFor="tracked-search" className="sr-only">
                 Search tracked bills
               </label>
@@ -358,7 +358,7 @@ export function TrackedBillsView({
             <button
               type="button"
 
-              className="min-h-[40px] px-5 rounded-md bg-surface-2 text-sm font-semibold text-oneui-text"
+              className="min-h-[40px] px-5 rounded-full bg-surface-2 text-sm font-semibold text-oneui-text"
             >
               Show All Bills
             </button>
@@ -416,7 +416,7 @@ export function TrackedBillsView({
                       onOpenInChecker(bill.providerId, bill.referenceNumber)
                     }
                     aria-label={`View duplicate bill for ${bill.nickname}`}
-                    className="min-h-[36px] px-3.5 rounded-md bg-surface-2 hover:bg-surface-3 text-xs font-medium inline-flex items-center gap-1.5 transition-colors whitespace-nowrap shrink-0"
+                    className="min-h-[36px] px-3.5 rounded-full bg-surface-2 hover:bg-surface-3 text-xs font-medium inline-flex items-center gap-1.5 transition-colors whitespace-nowrap shrink-0"
                   >
                     <ExternalLink className="w-3.5 h-3.5" />
                     <span>View Bill</span>
@@ -426,7 +426,7 @@ export function TrackedBillsView({
                     type="button"
                     onClick={() => onDeleteBill(bill.id)}
                     aria-label={`Remove ${bill.nickname}`}
-                    className="min-h-[40px] min-w-[40px] inline-flex items-center justify-center rounded-md bg-surface-2 text-ink-2 hover:text-oneui-red-text hover:bg-oneui-red-soft transition-colors"
+                    className="min-h-[40px] min-w-[40px] inline-flex items-center justify-center rounded-full bg-surface-2 text-ink-2 hover:text-oneui-red-text hover:bg-oneui-red-soft transition-colors"
                   >
                     <Trash2 className="w-4 h-4" />
                   </button>

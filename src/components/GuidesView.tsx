@@ -42,7 +42,7 @@ export function GuidesView() {
       {/* Reference Number Visual Locator Guide */}
       <section
         aria-label="How to find your reference number"
-        className="bg-surface rounded-lg border border-slate-200/80 dark:border-line shadow-sm p-6 sm:p-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center"
+        className="bg-surface rounded-2xl border border-slate-200/80 dark:border-line shadow-sm p-6 sm:p-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center"
       >
         <div className="lg:col-span-6 space-y-4">
           <div className="inline-flex items-center gap-2 text-xs font-semibold text-oneui-text">
@@ -66,7 +66,7 @@ export function GuidesView() {
         <div className="lg:col-span-6">
           <div
             aria-label="Sample bill layout showing reference number location"
-            className="rounded-lg border border-line bg-surface-2 p-5 space-y-4"
+            className="rounded-2xl border border-line bg-surface-2 p-5 space-y-4"
           >
             <div className="flex items-center justify-between border-b border-line pb-3">
               <div>
@@ -86,7 +86,7 @@ export function GuidesView() {
             </div>
 
             <div className="grid grid-cols-1 gap-3">
-              <div className="p-3 rounded-lg border-2 border-oneui bg-oneui-soft">
+              <div className="p-3 rounded-xl border-2 border-oneui bg-oneui-soft">
                 <div className="text-[11px] font-medium text-oneui-text">
                   1. REFERENCE NO (14 DIGITS)
                 </div>
@@ -109,7 +109,7 @@ export function GuidesView() {
       {/* Interactive FAQs */}
       <section
         aria-label="Frequently asked questions"
-        className="bg-surface rounded-lg border border-slate-200/80 dark:border-line shadow-sm p-6 space-y-4"
+        className="bg-surface rounded-2xl border border-slate-200/80 dark:border-line shadow-sm p-6 space-y-4"
       >
         <h2 className="text-xl font-semibold tracking-[-0.01em]">
           Frequently Asked Questions
@@ -128,7 +128,7 @@ export function GuidesView() {
                   <span>{item.q}</span>
                   <span
                     aria-hidden="true"
-                    className="w-8 h-8 shrink-0 rounded-md bg-[#166534] text-white inline-flex items-center justify-center"
+                    className="w-8 h-8 shrink-0 rounded-full bg-[#166534] text-white inline-flex items-center justify-center"
                   >
                     <Plus
                       className={`w-4 h-4 transition-transform ${
@@ -159,7 +159,7 @@ export function GuidesView() {
       </section>
 
       {/* Official Helplines & SMS Codes Directory */}
-      <section className="bg-surface rounded-lg border border-slate-200/80 dark:border-line shadow-sm p-6 space-y-5">
+      <section className="bg-surface rounded-2xl border border-slate-200/80 dark:border-line shadow-sm p-6 space-y-5">
         <h2 className="text-xl font-semibold tracking-[-0.01em]">
           Official Helplines &amp; SMS Codes
         </h2>
@@ -168,7 +168,7 @@ export function GuidesView() {
           {visibleProviders.map((provider) => (
             <div
               key={provider.id}
-              className="p-4 rounded-lg border border-line bg-surface-2/50 flex items-start justify-between gap-4"
+              className="p-4 rounded-2xl border border-line bg-surface-2/50 flex items-start justify-between gap-4"
             >
               <div className="flex items-start gap-3 min-w-0">
                 <CategoryIcon category={provider.category} size="sm" />
@@ -204,7 +204,7 @@ export function GuidesView() {
                 type="button"
                 onClick={() => handleCopy(provider.id, provider.helpline)}
                 aria-label={`Copy ${provider.name} helpline`}
-                className="min-h-[40px] min-w-[40px] inline-flex items-center justify-center rounded-md bg-surface border border-line text-ink-2 hover:text-oneui-text shrink-0"
+                className="min-h-[40px] min-w-[40px] inline-flex items-center justify-center rounded-full bg-surface border border-line text-ink-2 hover:text-oneui-text shrink-0"
               >
                 {copiedId === provider.id ? (
                   <Check className="w-4 h-4 text-oneui-green-text" />

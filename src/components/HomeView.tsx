@@ -40,6 +40,7 @@ import {
   type SavedRef,
 } from "../utils/billStorage";
 import { CompanyIdentityCard, ProviderLogo } from "./ProviderIdentity";
+import { TelecomCompanies } from "./TelecomCompanies";
 // HubSearch is lazy: its code (and the search index it loads on first
 // use) stays out of the client main chunk. The Suspense fallback mirrors
 // the search bar, so the prerendered home page still shows it.
@@ -77,6 +78,7 @@ const GUIDE_CARDS: Array<{
   path: string;
   pill: string;
   pillClass: string;
+  cover: string;
   title: string;
   excerpt: string;
 }> = [
@@ -84,6 +86,7 @@ const GUIDE_CARDS: Array<{
     path: "/guides/protected-vs-unprotected-electricity-slabs/",
     pill: "Slabs",
     pillClass: "bg-oneui-green-soft text-oneui-green-text",
+    cover: "/guides/slabs.svg",
     title: "Protected vs Unprotected Electricity Slabs",
     excerpt:
       "Protected or unprotected? The 200-unit rule, the 6-month test and the 200-vs-201 unit bill jump — worked out from the Feb 2026 NEPRA tariff.",
@@ -92,6 +95,7 @@ const GUIDE_CARDS: Array<{
     path: "/guides/electricity-bill-taxes-fca-qta-explained/",
     pill: "Taxes & FCA",
     pillClass: "bg-oneui-amber-soft text-oneui-amber-text",
+    cover: "/guides/taxes-fca-qta.svg",
     title: "Electricity Bill Taxes, FCA & QTA Explained",
     excerpt:
       "Every line on your electricity bill explained: FPA/FCA, QTA, FC surcharge, fixed charge, 18% GST and income tax — plus the PTV fee, removed in July 2025.",
@@ -100,6 +104,7 @@ const GUIDE_CARDS: Array<{
     path: "/guides/find-reference-number-consumer-id/",
     pill: "Reference No.",
     pillClass: "bg-oneui-sky-soft text-oneui-sky-text",
+    cover: "/guides/find-reference-number.svg",
     title: "Find Your Reference Number & Consumer ID",
     excerpt:
       "Where the 14-digit reference number, the 10-digit consumer ID and K-Electric's 13-digit account number sit on your bill — and what to do if the bill is lost.",
@@ -108,6 +113,7 @@ const GUIDE_CARDS: Array<{
     path: "/guides/wapda-peak-hours-schedule/",
     pill: "Peak Hours",
     pillClass: "bg-oneui-violet-soft text-oneui-violet-text",
+    cover: "/guides/peak-hours.svg",
     title: "WAPDA Peak Hours Schedule 2026",
     excerpt:
       "Seasonal time-of-use peak hours for all DISCOs and K-Electric: Dec–Feb 5–9 PM, Mar–May and Sep–Nov 6–10 PM, Jun–Aug 7–11 PM, plus who actually pays them.",
@@ -116,6 +122,7 @@ const GUIDE_CARDS: Array<{
     path: "/guides/new-electricity-connection-enc-guide/",
     pill: "New Connection",
     pillClass: "bg-oneui-teal-soft text-oneui-teal-text",
+    cover: "/guides/new-connection.svg",
     title: "New Electricity Connection (ENC) Guide",
     excerpt:
       "Apply for a new electricity connection online on PITC's ENC portal: which portal for your DISCO, the documents, the demand notice and the timelines.",
@@ -124,6 +131,7 @@ const GUIDE_CARDS: Array<{
     path: "/guides/utility-helplines-complaint-numbers/",
     pill: "Helplines",
     pillClass: "bg-oneui-red-soft text-oneui-red-text",
+    cover: "/guides/helplines.svg",
     title: "Utility Helplines & Complaint Numbers",
     excerpt:
       "Every utility complaint number in one place: electricity 118, all 11 DISCO lines, gas 1199, PTCL 1218, WASA 1334, NEPRA and the Wafaqi Mohtasib.",
@@ -307,12 +315,26 @@ const FAQ_ITEMS: Array<{ q: string; body: ReactNode }> = [
   ...GUIDES,
 ];
 
-/** Section heading: solid slate H2, no eyebrow tag. */
-function SectionHead({ title, intro }: { eyebrow?: string; title: ReactNode; intro?: string }) {
+/** Centred section heading: pill eyebrow, H2 with a teal accent word,
+ * short intro. */
+function SectionHead({
+  eyebrow,
+  title,
+  intro,
+}: {
+  eyebrow: string;
+  title: ReactNode;
+  intro?: string;
+}) {
   return (
-    <div className="space-y-2 max-w-2xl">
-      <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-[#0F172A]">{title}</h2>
-      {intro && <p className="text-[15px] text-[#475569] leading-relaxed">{intro}</p>}
+    <div className="space-y-3 text-center max-w-2xl mx-auto">
+      <p className="banner-eyebrow inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-bold uppercase tracking-[0.14em]">
+        {eyebrow}
+      </p>
+      <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-ink">
+        {title}
+      </h2>
+      {intro && <p className="text-[15px] text-ink-2 leading-relaxed">{intro}</p>}
     </div>
   );
 }
@@ -435,7 +457,7 @@ function SavedRefsBar({
   return (
     <section
       aria-label="Saved reference numbers"
-      className="bg-surface rounded-lg border border-slate-200/80 dark:border-line shadow-sm p-5 sm:p-6 space-y-4"
+      className="bg-surface rounded-2xl border border-slate-200/80 dark:border-line shadow-sm p-5 sm:p-6 space-y-4"
     >
       <div>
         <h2 className="text-lg font-semibold tracking-[-0.01em] text-ink">
@@ -454,7 +476,7 @@ function SavedRefsBar({
           id="saved-ref-provider"
           value={providerId}
           onChange={(e) => setProviderId(e.target.value)}
-          className="min-h-[48px] px-3 rounded-lg bg-surface-2 border border-line text-sm font-medium text-ink focus:outline-none focus:border-oneui"
+          className="min-h-[48px] px-3 rounded-2xl bg-surface-2 border border-line text-sm font-medium text-ink focus:outline-none focus:border-oneui"
         >
           {PROVIDERS.map((p) => (
             <option key={p.id} value={p.id}>
@@ -466,7 +488,7 @@ function SavedRefsBar({
           Reference number (14 digits)
         </label>
         {/* Saved-ref number — same search-bar pill as the home checker. */}
-        <div className="search-bar flex min-w-0 flex-1 items-center rounded-md px-4">
+        <div className="search-bar flex min-w-0 flex-1 items-center rounded-full px-4">
           <input
             id="saved-ref-number"
             type="text"
@@ -487,7 +509,7 @@ function SavedRefsBar({
           id="saved-ref-label"
           value={label}
           onChange={(e) => setLabel(e.target.value)}
-          className="min-h-[48px] px-3 rounded-lg bg-surface-2 border border-line text-sm font-medium text-ink focus:outline-none focus:border-oneui"
+          className="min-h-[48px] px-3 rounded-2xl bg-surface-2 border border-line text-sm font-medium text-ink focus:outline-none focus:border-oneui"
         >
           {REF_LABELS.map((l) => (
             <option key={l} value={l}>
@@ -497,7 +519,7 @@ function SavedRefsBar({
         </select>
         <button
           type="submit"
-          className="btn-gradient min-h-[42px] px-5 rounded-md text-sm font-medium self-center inline-flex items-center justify-center gap-2 whitespace-nowrap"
+          className="btn-gradient min-h-[42px] px-5 rounded-full text-sm font-medium self-center inline-flex items-center justify-center gap-2 whitespace-nowrap"
         >
           Save number
         </button>
@@ -505,7 +527,7 @@ function SavedRefsBar({
       {error && (
         <p
           role="alert"
-          className="flex items-center gap-2 bg-oneui-red-soft text-oneui-red-text font-semibold text-sm px-4 py-2 rounded-lg"
+          className="flex items-center gap-2 bg-oneui-red-soft text-oneui-red-text font-semibold text-sm px-4 py-2 rounded-[14px]"
         >
           <AlertTriangle className="w-4 h-4 shrink-0" />
           <span>{error}</span>
@@ -518,7 +540,7 @@ function SavedRefsBar({
             return (
               <span
                 key={`${chip.providerId}-${chip.referenceNumber}`}
-                className="inline-flex items-center gap-1.5 rounded-md border border-line bg-surface-2 pl-3 pr-1.5 py-1.5 text-xs"
+                className="inline-flex items-center gap-1.5 rounded-full border border-line bg-surface-2 pl-3 pr-1.5 py-1.5 text-xs"
               >
                 <button
                   type="button"
@@ -539,7 +561,7 @@ function SavedRefsBar({
                     type="button"
                     onClick={() => removeSaved(chip)}
                     aria-label={`Remove saved number ${chip.label}`}
-                    className="w-6 h-6 inline-flex items-center justify-center rounded-md text-ink-3 hover:text-oneui-red-text hover:bg-oneui-red-soft text-sm leading-none"
+                    className="w-6 h-6 inline-flex items-center justify-center rounded-full text-ink-3 hover:text-oneui-red-text hover:bg-oneui-red-soft text-sm leading-none"
                   >
                     ×
                   </button>
@@ -806,6 +828,7 @@ export function HomeView({
     PORTAL_FILTERS.find((f) => f.key === providerTab)?.label ?? "All Portals";
 
   const providerById = (id: string) => PROVIDERS.find((p) => p.id === id);
+  const [telecomOpen, setTelecomOpen] = useState(false);
 
   // Saved bills from before the site became electricity-only may name a
   // company that no longer exists — never render those cards.
@@ -883,7 +906,7 @@ export function HomeView({
     : "--:--";
 
   return (
-    <div className="space-y-10 sm:space-y-14">
+    <div className="space-y-20 sm:space-y-24">
       {/* 1. Hero — premium rebuild (user 2026-12-15): 3-second clarity,
           benefit H1, concise sub, ONE high-contrast primary CTA
           (Check bill), subordinate secondary link, honest trust strip
@@ -892,11 +915,12 @@ export function HomeView({
           diagram (concept 1, pakportalonline-hero-premium-v2). No images and
           fixed-height visual = zero CLS. Search logic unchanged:
           company select + reference input + handleLookupSubmit. */}
-      <section id="bill-checker" className="relative scroll-mt-20 overflow-hidden rounded-lg border border-[#E2E8F0] bg-white">
-        <div className="relative p-5 sm:p-8">
+      <section id="bill-checker" className="hero-premium relative scroll-mt-20 overflow-hidden rounded-[32px] border border-line">
+        <div className="relative grid items-center gap-8 p-5 sm:p-10 lg:grid-cols-[1.08fr_0.92fr] lg:gap-4 lg:p-12">
           <div className="min-w-0">
-            <h1 className="text-[28px] font-bold leading-[1.12] tracking-[-0.025em] text-ink sm:text-4xl">
-              Check your duplicate electricity bill in seconds.
+            <h1 className="text-[32px] font-extrabold leading-[1.06] tracking-[-0.025em] text-ink sm:text-5xl">
+              Check your duplicate electricity bill{" "}
+              <span className="text-[#0e6b34] dark:text-[#4ade80]">in seconds.</span>
             </h1>
             <p className="mt-4 max-w-[46ch] text-base leading-relaxed text-ink-2 sm:text-[17px]">
               Pick your company, type the 14-digit reference number, and
@@ -911,7 +935,7 @@ export function HomeView({
             </p>
 
             <form onSubmit={handleLookupSubmit} className="mt-5 sm:mt-6">
-              <div className="flex flex-col gap-2 rounded-lg bg-white p-2 border border-[#E2E8F0] sm:flex-row sm:items-center">
+              <div className="hero-search flex flex-col gap-2 rounded-[26px] bg-white p-2 shadow-[0_18px_40px_rgba(13,12,34,0.14)] ring-1 ring-black/5 dark:bg-surface-2 dark:ring-white/10 sm:flex-row sm:items-center sm:rounded-full">
                 <label className="sr-only" htmlFor="home-company-select">
                   Electricity company
                 </label>
@@ -922,7 +946,7 @@ export function HomeView({
                     setLookupProviderId(e.target.value);
                     setLookupError(null);
                   }}
-                  className="min-h-[48px] shrink-0 cursor-pointer rounded-md bg-[#F8FAFC] border border-[#E2E8F0] py-3 pl-4 pr-9 text-[15px] font-bold text-ink focus:outline-none focus-visible:ring-2 focus-visible:ring-[#15803d]/50 dark:bg-white/10"
+                  className="hero-company-select min-h-[48px] shrink-0 cursor-pointer rounded-full bg-[#f3f4f2] py-3 pl-4 pr-9 text-[15px] font-bold text-ink focus:outline-none focus-visible:ring-2 focus-visible:ring-[#15803d]/50 dark:bg-white/10"
                 >
                   {FETCH_PROVIDERS.map((p) => (
                     <option key={p.id} value={p.id}>
@@ -951,7 +975,7 @@ export function HomeView({
                       type="button"
                       onClick={handleClearLookupRef}
                       aria-label="Clear reference number"
-                      className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-[#e7f6ec] text-[#166534] transition-colors hover:bg-[#d3efdd] dark:bg-white/10 dark:text-[#4ade80]"
+                      className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#e7f6ec] text-[#166534] transition-colors hover:bg-[#d3efdd] dark:bg-white/10 dark:text-[#4ade80]"
                     >
                       <X className="h-4 w-4" aria-hidden="true" />
                     </button>
@@ -959,7 +983,7 @@ export function HomeView({
                 </div>
                 <button
                   type="submit"
-                  className="min-h-[52px] w-full shrink-0 rounded-md bg-[#059669] hover:bg-[#047857] px-8 text-base font-semibold text-white inline-flex items-center justify-center gap-2 transition-transform active:scale-[0.97] sm:w-auto"
+                  className="hero-cta min-h-[52px] w-full shrink-0 rounded-full px-8 text-base font-extrabold text-white inline-flex items-center justify-center gap-2 transition-transform active:scale-[0.97] sm:w-auto"
                 >
                   <span>Check bill</span>
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -968,7 +992,7 @@ export function HomeView({
               {lookupError ? (
                 <p
                   role="alert"
-                  className="mt-3 flex items-center gap-2 rounded-lg bg-oneui-red-soft px-4 py-2 text-sm font-semibold text-oneui-red-text"
+                  className="mt-3 flex items-center gap-2 rounded-[14px] bg-oneui-red-soft px-4 py-2 text-sm font-semibold text-oneui-red-text"
                 >
                   <AlertTriangle className="h-4 w-4 shrink-0" aria-hidden="true" />
                   <span>{lookupError}</span>
@@ -987,7 +1011,7 @@ export function HomeView({
             </form>
 
             {/* Trust strip — honest, verifiable facts only. */}
-            <ul className="mt-5 flex flex-wrap gap-x-7 gap-y-3 border-t border-[#E2E8F0] pt-4" aria-label="Why PakPortalOnline">
+            <ul className="mt-7 flex flex-wrap gap-x-7 gap-y-3 border-t border-line pt-5" aria-label="Why PakPortalOnline">
               {[
                 ["11", "DISCOs checked direct"],
                 ["5", "Government portals"],
@@ -1002,6 +1026,52 @@ export function HomeView({
                 </li>
               ))}
             </ul>
+          </div>
+
+          {/* Purposeful visual: CSS-only 3D bill stack + usage diagram.
+              Decorative (aria-hidden); amounts are a labelled sample.
+              Fixed height reserves space — zero layout shift. */}
+          <div aria-hidden="true" className="hero3d-scene">
+            <div className="hero3d-ring" />
+            <div className="hero3d-floor" />
+            <div className="hero3d-stack">
+              <div className="hero3d-bill hero3d-back">
+                <p className="hero3d-prov">SNGPL · Gas</p>
+                <p className="hero3d-amt">Rs 3,240</p>
+                <p className="hero3d-due">Due 28 Dec</p>
+              </div>
+              <div className="hero3d-bill hero3d-mid">
+                <p className="hero3d-prov">WASA · Water</p>
+                <p className="hero3d-amt">Rs 1,180</p>
+                <p className="hero3d-due">Due 02 Jan</p>
+              </div>
+              <div className="hero3d-bill hero3d-front">
+                <p className="hero3d-prov">
+                  {lookupProvider.name} · Electricity
+                  <span className="hero3d-sample">Sample</span>
+                </p>
+                <p className="hero3d-amt">Rs 8,450</p>
+                <p className="hero3d-due">Units used · last 8 months</p>
+                <div className="hero3d-bars">
+                  {[38, 52, 46, 64, 58, 76, 92, 70].map((h, i) => (
+                    <i
+                      key={i}
+                      className={i === 6 ? "hero3d-bar-gold" : undefined}
+                      style={{ height: `${h}%` }}
+                    />
+                  ))}
+                </div>
+                <span className="hero3d-stamp">PAID</span>
+              </div>
+            </div>
+            <div className="hero3d-chip hero3d-chip-a">
+              <small>See</small>
+              <b>Amount + due date</b>
+            </div>
+            <div className="hero3d-chip hero3d-chip-b">
+              <small>Then</small>
+              <b>Print &amp; PDF</b>
+            </div>
           </div>
         </div>
       </section>
@@ -1044,14 +1114,14 @@ export function HomeView({
             onChange={(e) => setProviderQuery(e.target.value)}
             placeholder="Search portals — LESCO, gas, water, Jazz…"
             autoComplete="off"
-            className="w-full min-h-[52px] pl-12 pr-12 rounded-lg bg-white border border-line text-[15px] font-medium text-ink placeholder:text-ink-3 shadow-oneui focus:outline-none focus:border-oneui"
+            className="w-full min-h-[52px] pl-12 pr-12 rounded-2xl bg-white border border-line text-[15px] font-medium text-ink placeholder:text-ink-3 shadow-oneui focus:outline-none focus:border-oneui"
           />
           {providerQuery && (
             <button
               type="button"
               onClick={() => setProviderQuery("")}
               aria-label="Clear portal search"
-              className="absolute right-2 top-1/2 -translate-y-1/2 w-9 h-9 inline-flex items-center justify-center rounded-md text-ink-3 hover:text-ink hover:bg-surface-3 transition-colors"
+              className="absolute right-2 top-1/2 -translate-y-1/2 w-9 h-9 inline-flex items-center justify-center rounded-full text-ink-3 hover:text-ink hover:bg-surface-3 transition-colors"
             >
               <X className="w-5 h-5" aria-hidden="true" />
             </button>
@@ -1061,7 +1131,7 @@ export function HomeView({
         <div
           role="tablist"
           aria-label="Filter portals"
-          className="flex gap-1 overflow-x-auto rounded-lg bg-[#F1F5F9] border border-line p-1 mb-3 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+          className="flex gap-1 overflow-x-auto rounded-xl bg-[#F1F5F9] border border-line p-1 mb-3 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
         >
           {PORTAL_FILTERS.map((tab) => {
             const active = tab.key === providerTab;
@@ -1095,7 +1165,7 @@ export function HomeView({
             ))}
           </div>
         ) : (
-          <div className="bg-white rounded-lg border border-line shadow-oneui p-8 text-center space-y-3">
+          <div className="bg-white rounded-3xl border border-line shadow-oneui p-8 text-center space-y-3">
             <p className="text-base font-semibold text-ink">
               No portals match
               {providerQuery.trim()
@@ -1113,10 +1183,143 @@ export function HomeView({
                 setProviderQuery("");
                 setProviderTab("all");
               }}
-              className="min-h-[40px] px-5 rounded-md bg-oneui text-white text-sm font-medium inline-flex items-center justify-center hover:bg-oneui-dark transition-colors"
+              className="min-h-[40px] px-5 rounded-full bg-oneui text-white text-sm font-medium inline-flex items-center justify-center hover:bg-oneui-dark transition-colors"
             >
               Show all portals
             </button>
+          </div>
+        )}
+
+        {/* Telecommunications Companies — L6 Sky Blue Tower light tab (user
+            2026-12-16), full width below the DISCO grid, no company
+            names on the tab; opens the existing telecom/internet hub. */}
+        <button
+          type="button"
+          onClick={() => setTelecomOpen((v) => !v)}
+          aria-expanded={telecomOpen}
+          aria-label="Telecommunications Companies — mobile, internet and fibre bills"
+          className="group relative mt-10 flex h-[172px] w-full items-center gap-3 overflow-hidden rounded-[22px] border border-[#bae6fd] p-4 text-left text-[#082f49] shadow-[0_16px_36px_rgba(2,132,199,0.14)] transition-transform hover:-translate-y-0.5 sm:gap-5 sm:p-6"
+          style={{
+            background:
+              "linear-gradient(180deg, #e0f2fe, #f0f9ff 65%, #ffffff)",
+          }}
+        >
+          <svg
+            className="absolute inset-0 h-full w-full"
+            viewBox="0 0 500 148"
+            preserveAspectRatio="xMaxYMid slice"
+            aria-hidden="true"
+          >
+            <defs>
+              <filter id="telecom-glow">
+                <feGaussianBlur stdDeviation="3" result="b" />
+                <feMerge>
+                  <feMergeNode in="b" />
+                  <feMergeNode in="SourceGraphic" />
+                </feMerge>
+              </filter>
+            </defs>
+            <g fill="#ffffff" opacity=".9"><ellipse cx="300" cy="24" rx="34" ry="10"/><ellipse cx="322" cy="18" rx="22" ry="9"/><ellipse cx="452" cy="34" rx="30" ry="9"/><ellipse cx="472" cy="28" rx="18" ry="8"/></g>
+            <g fill="#7dd3fc">
+              <circle cx="90" cy="18" r="1.4" />
+              <circle cx="210" cy="11" r="1.2" />
+              <circle cx="310" cy="20" r="1.5" />
+              <circle cx="470" cy="14" r="1.2" />
+            </g>
+            <g className="telecom-trail-glow" fill="none" strokeLinecap="round" filter="url(#telecom-glow)">
+              <path d="M-10 124 C150 46,300 154,510 50" stroke="#0284c7" strokeWidth="2.4" opacity=".8" />
+              <path d="M-10 140 C180 84,340 164,510 86" stroke="#38bdf8" strokeWidth="2" opacity=".75" />
+              <path d="M-10 106 C140 24,300 128,510 28" stroke="#f5c542" strokeWidth="1.6" opacity=".55" />
+            </g>
+            {/* Signal packets gliding along the fibre trails (refined
+                glare demo 2026-12-16); hidden under reduced motion. */}
+            <circle className="telecom-pulse" r="3" fill="#0369a1" color="#0369a1">
+              <animateMotion dur="7.6s" repeatCount="indefinite" path="M-10 124 C150 46,300 154,510 50" />
+              <animate attributeName="opacity" values="0;.85;.85;0" keyTimes="0;.14;.86;1" dur="7.6s" repeatCount="indefinite" />
+            </circle>
+            <circle className="telecom-pulse" r="2.4" fill="#0284c7" color="#0284c7">
+              <animateMotion dur="7.6s" begin="2.4s" repeatCount="indefinite" path="M-10 140 C180 84,340 164,510 86" />
+              <animate attributeName="opacity" begin="2.4s" values="0;.85;.85;0" keyTimes="0;.14;.86;1" dur="7.6s" repeatCount="indefinite" />
+            </circle>
+            <circle className="telecom-pulse" r="2.5" fill="#d99a06" color="#d99a06">
+              <animateMotion dur="6.4s" begin="1.6s" repeatCount="indefinite" path="M-10 106 C140 24,300 128,510 28" />
+              <animate attributeName="opacity" begin="1.6s" values="0;.85;.85;0" keyTimes="0;.14;.86;1" dur="6.4s" repeatCount="indefinite" />
+            </circle>
+            <circle className="telecom-pulse" r="2.2" fill="#0369a1" color="#0369a1">
+              <animateMotion dur="7.6s" begin="4.6s" repeatCount="indefinite" path="M-10 124 C150 46,300 154,510 50" />
+              <animate attributeName="opacity" begin="4.6s" values="0;.85;.85;0" keyTimes="0;.14;.86;1" dur="7.6s" repeatCount="indefinite" />
+            </circle>
+            <g fill="#cdeafb">
+              <rect x="272" y="96" width="36" height="52" />
+              <rect x="314" y="108" width="26" height="40" />
+              <rect x="446" y="84" width="40" height="64" />
+              <rect x="0" y="126" width="500" height="22" />
+            </g>
+            <g fill="#ffffff" opacity=".85">
+              <rect x="282" y="106" width="5" height="6" />
+              <rect x="294" y="120" width="5" height="6" />
+              <rect x="456" y="96" width="5" height="6" />
+              <rect x="470" y="112" width="5" height="6" />
+              <rect x="456" y="124" width="5" height="6" />
+            </g>
+            <g fill="#fde68a">
+              <rect x="322" y="118" width="4" height="5" />
+              <rect x="282" y="134" width="4" height="5" />
+            </g>
+            <g fill="none" stroke="#075985" strokeWidth="3.2" strokeLinecap="round">
+              <path d="M392 148 L412 54 L432 148 M398 118 H426 M403 90 H421 M407 66 H417 M398 118 L421 90 M426 118 L403 90" />
+            </g>
+            <circle className="telecom-beacon" cx="412" cy="49" r="5.5" fill="#f59e0b" filter="url(#telecom-glow)" />
+            <g fill="none" strokeLinecap="round" filter="url(#telecom-glow)">
+              <path className="telecom-arc" d="M392 34a28 28 0 0 1 40 0" stroke="#0284c7" strokeWidth="1.6" />
+              <path className="telecom-arc telecom-arc-2" d="M380 20a45 45 0 0 1 64 0" stroke="#38bdf8" strokeWidth="1.6" />
+              <path className="telecom-arc telecom-arc-3" d="M368 6a62 62 0 0 1 88 0" stroke="#d99a06" strokeWidth="1.6" />
+            </g>
+          </svg>
+          <span
+            className="absolute inset-0"
+            style={{
+              background:
+                "linear-gradient(90deg, rgba(240,249,255,.9), rgba(240,249,255,.45) 52%, transparent 76%)",
+            }}
+            aria-hidden="true"
+          />
+          {/* Refined signal glare sweeping through the tab (8s cycle,
+              soft band + mint echo; off under reduced motion). */}
+          <span className="telecom-glare" aria-hidden="true" />
+          <span className="telecom-glare telecom-glare-second" aria-hidden="true" />
+          <span className="relative z-[3] grid h-[52px] w-[52px] flex-none place-items-center rounded-[16px] border border-[#bae6fd] bg-white/80 shadow-[0_4px_12px_rgba(2,132,199,0.12)] sm:h-[60px] sm:w-[60px] sm:rounded-[19px]">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#0284c7" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
+              <path d="M12 21 8 8h8l-4 13M9.4 14h5.2M10.4 10.5h3.2" />
+              <path d="M5.5 5.5a9 9 0 0 1 13 0" />
+            </svg>
+          </span>
+          <span className="relative z-[3] min-w-0 ">
+            <span className="mb-1 block whitespace-nowrap text-[9px] sm:text-[10px] font-extrabold uppercase tracking-[0.18em] text-[#0284c7]">
+              Check bill · Free
+            </span>
+            <span className="block max-w-[148px] sm:max-w-none text-[14px] sm:text-[23px] font-bold leading-[1.12] tracking-[-0.02em]">
+              Telecommunications Companies
+            </span>
+            <span className="mt-2.5 flex flex-nowrap gap-1.5">
+              {["Mobile", "Internet", "Fibre"].map((chip) => (
+                <span
+                  key={chip}
+                  className="rounded-full bg-white/75 px-2.5 py-1.5 text-[10px] sm:px-3 sm:text-[10.5px] font-bold text-[#075985]"
+                >
+                  {chip}
+                </span>
+              ))}
+            </span>
+          </span>
+          <span className="relative z-[3] ml-auto flex-none rounded-full bg-[#0284c7] whitespace-nowrap px-2.5 py-2 text-[11px] sm:text-[12.5px] font-extrabold text-white shadow-[0_8px_18px_rgba(2,132,199,0.35)] transition-transform group-hover:translate-x-0.5 sm:px-[17px] sm:py-[11px]">
+            {telecomOpen ? "Close ↑" : "View companies ↓"}
+          </span>
+        </button>
+        {telecomOpen && (
+          <div className="mt-4 rounded-[22px] border border-line bg-surface p-4 sm:p-5">
+            <TelecomCompanies />
+            <a href={toHref("/internet-bills/")} className="mt-4 inline-flex text-[13px] font-bold text-teal-700 dark:text-teal-300">Open Telecommunications Companies hub →</a>
           </div>
         )}
       </section>
@@ -1128,7 +1331,7 @@ export function HomeView({
           eyebrow="All Your Bills"
           title={
             <>
-              Every Bill, One Place
+              Every Bill, <span className="text-teal-600 dark:text-teal-400">One Place</span>
             </>
           }
           intro="Electricity, gas, water, internet and civic services — each hub explains who supplies it, what it costs and where to check it."
@@ -1138,7 +1341,7 @@ export function HomeView({
             <a
               key={hub.href}
               href={toHref(hub.href)}
-              className="disco-card group bg-surface rounded-lg border border-slate-200/80 dark:border-line shadow-sm p-5 space-y-1.5 text-left"
+              className="disco-card group bg-surface rounded-[22px] border border-slate-200/80 dark:border-line shadow-sm p-5 space-y-1.5 text-left"
             >
               <h3 className="text-base font-semibold text-ink group-hover:text-oneui-text transition-colors">
                 {hub.title}
@@ -1152,7 +1355,7 @@ export function HomeView({
           ))}
           <a
             href={toHref("/help-center/")}
-            className="disco-card group bg-surface rounded-lg border border-slate-200/80 dark:border-line shadow-sm p-5 space-y-1.5 text-left"
+            className="disco-card group bg-surface rounded-[22px] border border-slate-200/80 dark:border-line shadow-sm p-5 space-y-1.5 text-left"
           >
             <h3 className="text-base font-semibold text-ink group-hover:text-oneui-text transition-colors">
               Help Center
@@ -1178,9 +1381,9 @@ export function HomeView({
           title={
             <>
               Government &amp; Citizen Services,{" "}
-              
+              <span className="text-teal-600 dark:text-teal-400">
                 All of Pakistan
-              
+              </span>
             </>
           }
           intro="Federal and provincial services in one place — land record, licences, results, jobs and welfare. Every page links to the department's own official portal; PakPortalOnline runs none of these services."
@@ -1188,7 +1391,7 @@ export function HomeView({
         <Suspense
           fallback={
             <div className="space-y-3">
-              <div className="search-bar flex min-w-0 items-center gap-1 rounded-md py-1.5 pl-6 pr-1.5">
+              <div className="search-bar flex min-w-0 items-center gap-1 rounded-full py-1.5 pl-6 pr-1.5">
                 <input
                   type="search"
                   disabled
@@ -1217,11 +1420,25 @@ export function HomeView({
             <a
               key={portal.href}
               href={toHref(portal.href)}
-              className="group relative flex flex-col rounded-lg border border-[#E2E8F0] bg-white p-5 text-left hover:border-[#059669] transition-colors"
+              className="portal-card portal-4c disco-card group relative flex flex-col overflow-hidden text-left"
             >
-              <span className="relative flex flex-1 flex-col">
+              {/* 4C Vertical Index Rail (user 2026-12-15): rotated
+                  index rail, centred emblem watermark, ruled stats,
+                  underlined CTA. Hover: lift, gold border, rail
+                  turns gold. */}
+              <span className="portal-4c-rail" aria-hidden="true">
+                <span>{String(i + 1).padStart(2, "0")} — {portal.eyebrow}</span>
+              </span>
+              <img
+                src={publicAsset(portal.emblem)}
+                alt=""
+                aria-hidden="true"
+                loading="lazy"
+                className="portal-4c-wm"
+              />
+              <span className="portal-4c-body relative z-[2] flex flex-1 flex-col">
                 <span className="flex min-w-0 items-center gap-2.5">
-                  <span className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-md border border-[#E2E8F0] bg-white p-2">
+                  <span className="medallion inline-flex h-11 w-11 shrink-0 items-center justify-center p-2">
                     <img
                       src={publicAsset(portal.emblem)}
                       alt={`${portal.title} government emblem`}
@@ -1229,30 +1446,30 @@ export function HomeView({
                       className="h-full w-full object-contain"
                     />
                   </span>
-                  <h3 className="min-w-0 text-[20px] font-bold leading-tight tracking-tight text-[#0F172A]">
+                  <h3 className="font-display min-w-0 text-[24px] font-extrabold leading-tight tracking-tight text-[#0b2e1f] dark:text-[#e6f4e8]">
                     {portal.title}
                   </h3>
                 </span>
-                <span className="my-3 block h-px bg-[#E2E8F0]" aria-hidden="true" />
-                <p className="flex-1 text-[14px] leading-relaxed line-clamp-3 text-[#475569]">
+                <span className="portal-4c-rule" aria-hidden="true" />
+                <p className="flex-1 text-[14px] leading-relaxed line-clamp-3 text-[#3d4a41] dark:text-ink-2">
                   {portal.text}
                 </p>
-                <span className="mt-3 grid grid-cols-3 border-y border-[#E2E8F0] py-2">
-                  <span className="min-w-0">
-                    <b className="block text-[17px] font-bold text-[#0F172A] tabular-nums">{portal.count}</b>
-                    <span className="block text-[11px] text-[#475569]">Services</span>
+                <span className="portal-4c-stats mt-3 grid grid-cols-3">
+                  <span className="portal-4c-stat min-w-0">
+                    <b>{portal.count}</b>
+                    <span>Services</span>
                   </span>
-                  <span className="min-w-0">
-                    <b className="block text-[17px] font-bold text-[#0F172A] tabular-nums">{portal.categories}</b>
-                    <span className="block text-[11px] text-[#475569]">Groups</span>
+                  <span className="portal-4c-stat min-w-0">
+                    <b>{portal.categories}</b>
+                    <span>Groups</span>
                   </span>
-                  <span className="min-w-0">
-                    <b className="block text-[17px] font-bold text-[#0F172A]">Free</b>
-                    <span className="block text-[11px] text-[#475569]">No login</span>
+                  <span className="portal-4c-stat min-w-0">
+                    <b>Free</b>
+                    <span>No login</span>
                   </span>
                 </span>
-                <span className="mt-3 inline-flex items-center gap-1.5 text-[14px] font-semibold text-[#059669]">
-                  Open portal
+                <span className="portal-4c-cta mt-3 inline-flex items-center gap-1.5 text-[14px] font-extrabold text-[#0b2e1f] dark:text-[#e6f4e8]">
+                  <u>Open portal</u>
                   <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
                 </span>
               </span>
@@ -1260,7 +1477,7 @@ export function HomeView({
           ))}
           <a
             href={toHref("/disclaimer/")}
-            className="disco-card group bg-surface rounded-lg border border-slate-200/80 dark:border-line shadow-sm p-6 space-y-2 text-left"
+            className="disco-card group bg-surface rounded-[22px] border border-slate-200/80 dark:border-line shadow-sm p-6 space-y-2 text-left"
           >
             <h3 className="text-[17px] font-semibold text-ink group-hover:text-oneui-text transition-colors">
               Independent directory
@@ -1283,7 +1500,7 @@ export function HomeView({
       {(recentRefs.length > 0 || visibleTrackedBills.length > 0) && (
         <section
           aria-label="Auto-saved bill references"
-          className="bg-surface rounded-lg border border-slate-200/80 dark:border-line shadow-sm p-5 sm:p-6 space-y-4"
+          className="bg-surface rounded-2xl border border-slate-200/80 dark:border-line shadow-sm p-5 sm:p-6 space-y-4"
         >
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
             <div>
@@ -1298,7 +1515,7 @@ export function HomeView({
             <button
               type="button"
               onClick={() => onNavigateTab("status")}
-              className="min-h-[36px] px-3.5 rounded-md bg-oneui-soft text-oneui-text text-xs font-medium inline-flex items-center gap-1.5 self-start sm:self-auto whitespace-nowrap shrink-0"
+              className="min-h-[36px] px-3.5 rounded-full bg-oneui-soft text-oneui-text text-xs font-medium inline-flex items-center gap-1.5 self-start sm:self-auto whitespace-nowrap shrink-0"
             >
               <span>Manage All ({visibleTrackedBills.length})</span>
               <ArrowRight className="w-3.5 h-3.5" />
@@ -1313,7 +1530,7 @@ export function HomeView({
                 onClick={() =>
                   onOpenProvider(bill.providerId, bill.referenceNumber)
                 }
-                className="p-4 rounded-lg bg-surface-2 border border-line hover:border-oneui text-left transition-colors space-y-2"
+                className="p-4 rounded-2xl bg-surface-2 border border-line hover:border-oneui text-left transition-colors space-y-2"
               >
                 <div className="flex items-center justify-between gap-2">
                   <span className="inline-flex items-center gap-2 min-w-0">
@@ -1356,12 +1573,12 @@ export function HomeView({
           eyebrow="Estimate"
           title={
             <>
-              Electricity Bill &amp; Slab Estimator
+              Electricity Bill &amp; <span className="text-teal-600 dark:text-teal-400">Slab Estimator</span>
             </>
           }
           intro="Type your units — or two meter readings — and see what the month should cost: energy, fixed charge, adjustments and taxes, line by line, on the current NEPRA tariff. The total updates as you type."
         />
-        <div className="bg-surface rounded-lg border border-slate-200/80 dark:border-line shadow-sm p-6 sm:p-8">
+        <div className="bg-surface rounded-2xl border border-slate-200/80 dark:border-line shadow-sm p-6 sm:p-8">
           <EstimatorPanel idPrefix="estimator" />
         </div>
       </section>
@@ -1372,15 +1589,15 @@ export function HomeView({
           eyebrow="Daily Info"
           title={
             <>
-              Electricity Peak Hours Schedule
+              Electricity Peak Hours <span className="text-oneui-text">Schedule</span>
             </>
           }
           intro="On time-of-use meters, units consumed during peak hours are billed at a higher rate. This block checks the clock for you — Pakistan time, updated live."
         />
-        <div className="bg-surface rounded-lg border border-slate-200/80 dark:border-line shadow-sm p-6 sm:p-8 space-y-6">
+        <div className="bg-surface rounded-2xl border border-slate-200/80 dark:border-line shadow-sm p-6 sm:p-8 space-y-6">
           <div
             role="status"
-            className="flex items-center gap-3 bg-surface-2 rounded-lg border border-line px-4 py-3"
+            className="flex items-center gap-3 bg-surface-2 rounded-2xl border border-line px-4 py-3"
           >
             <span
               aria-hidden="true"
@@ -1413,17 +1630,17 @@ export function HomeView({
               return (
                 <div
                   key={period.label}
-                  className="bg-surface-2 rounded-lg border border-line p-5 space-y-2"
+                  className="bg-surface-2 rounded-2xl border border-line p-5 space-y-2"
                 >
                   <div className="flex items-center gap-3 flex-wrap">
-                    <span className="w-11 h-11 rounded-lg bg-oneui-amber-soft text-oneui-amber-text inline-flex items-center justify-center">
+                    <span className="w-11 h-11 rounded-[12px] bg-oneui-amber-soft text-oneui-amber-text inline-flex items-center justify-center">
                       <Clock className="w-5 h-5" aria-hidden="true" />
                     </span>
                     <span className="text-base font-medium text-ink">
                       {period.label}
                     </span>
                     {current && (
-                      <span className="ml-auto text-xs font-medium text-oneui-text bg-oneui-soft rounded-md px-3 py-1">
+                      <span className="ml-auto text-xs font-medium text-oneui-text bg-oneui-soft rounded-full px-3 py-1">
                         Current season
                       </span>
                     )}
@@ -1485,12 +1702,15 @@ export function HomeView({
 
       {/* 9. Helpline shortcuts */}
       <section aria-label="Helpline shortcuts">
-        <div className="rounded-lg border border-[#E2E8F0] bg-white p-6 sm:p-8 flex flex-col justify-between gap-6">
+        <div className="glow-card rounded-3xl border border-teal-300/20 p-6 sm:p-8 flex flex-col justify-between gap-6 text-center">
           <div className="space-y-2">
-            <h2 className="text-2xl font-semibold tracking-[-0.01em] text-[#0F172A]">
+            <div className="text-xs font-semibold uppercase tracking-wider text-teal-300">
+              Electricity Help
+            </div>
+            <h2 className="text-2xl font-semibold tracking-[-0.01em] text-white">
               Helplines &amp; Reference Guides
             </h2>
-            <p className="text-sm text-[#475569]">
+            <p className="text-sm text-slate-300">
               Need help finding your 14-digit reference number, SMS alert code,
               or official complaint helpline?
             </p>
@@ -1498,7 +1718,7 @@ export function HomeView({
           <button
             type="button"
             onClick={() => onNavigateTab("help")}
-            className="w-full min-h-[42px] px-5 py-2 rounded-md border border-[#E2E8F0] bg-white text-[#059669] hover:border-[#059669] font-medium text-sm inline-flex items-center justify-center gap-2 transition-colors"
+            className="w-full min-h-[42px] px-5 py-2 rounded-full border border-teal-300/50 bg-transparent text-teal-200 hover:bg-teal-400/10 font-medium text-sm inline-flex items-center justify-center gap-2 transition-colors"
           >
             <Headphones className="w-4 h-4" aria-hidden="true" />
             <span>View Help Center &amp; Helplines</span>
@@ -1512,7 +1732,7 @@ export function HomeView({
           eyebrow="Bill Guides"
           title={
             <>
-              Latest Bill Guides
+              Latest <span className="text-oneui-text">Bill Guides</span>
             </>
           }
           intro="Six plain-language guides to reading your bill, staying protected and dealing with the companies."
@@ -1522,11 +1742,19 @@ export function HomeView({
             <a
               key={card.path}
               href={toHref(card.path)}
-              className="disco-card group bg-surface rounded-lg border border-slate-200/80 dark:border-line shadow-sm overflow-hidden flex flex-col text-left"
+              className="disco-card group bg-surface rounded-2xl border border-slate-200/80 dark:border-line shadow-sm overflow-hidden flex flex-col text-left"
             >
+              <img
+                src={publicAsset(card.cover)}
+                alt={card.title}
+                width={800}
+                height={450}
+                loading="lazy"
+                className="h-36 sm:h-40 w-full object-cover shrink-0"
+              />
               <div className="p-5 space-y-2.5 flex flex-col flex-1">
                 <span
-                  className={`self-start inline-flex items-center px-2 py-0.5 rounded-md text-[11px] font-semibold ${card.pillClass}`}
+                  className={`self-start inline-flex items-center px-2.5 py-1 rounded-full text-[11px] font-semibold uppercase tracking-[0.08em] ${card.pillClass}`}
                 >
                   {card.pill}
                 </span>
@@ -1546,7 +1774,7 @@ export function HomeView({
                   3 Dec 2026 · PakPortalOnline
                 </span>
                 <span className="inline-flex items-center gap-1 text-xs font-medium text-oneui-text">
-                  Read guide
+                  Read the guide
                   <ArrowRight
                     className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5"
                     aria-hidden="true"

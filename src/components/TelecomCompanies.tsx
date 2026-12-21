@@ -34,17 +34,17 @@ export function TelecomCompanies() {
                   key={provider.id}
                   href={toHref(provider.route)}
                   aria-label={`${provider.name} bill — check online`}
-                  className="group relative flex min-h-[104px] items-center gap-3.5 overflow-hidden rounded-lg border border-white/10 p-4 text-white shadow-[0_14px_30px_rgba(0,0,0,0.35)] transition-transform hover:-translate-y-0.5"
+                  className="group relative flex min-h-[104px] items-center gap-3.5 overflow-hidden rounded-[20px] border border-white/10 p-4 text-white shadow-[0_14px_30px_rgba(0,0,0,0.35)] transition-transform hover:-translate-y-0.5"
                   style={{
                     background: `radial-gradient(90% 190% at 100% -20%, ${identity.brandColor}55 0%, transparent 55%), linear-gradient(115deg, #020d07, #07281c 58%, #04101f)`,
                   }}
                 >
                   <span
-                    className="pointer-events-none absolute -right-8 -top-10 h-28 w-28 rounded-md opacity-25 blur-2xl"
+                    className="pointer-events-none absolute -right-8 -top-10 h-28 w-28 rounded-full opacity-25 blur-2xl"
                     style={{ background: identity.brandColor }}
                     aria-hidden="true"
                   />
-                  <span className="relative grid h-[54px] w-[54px] flex-none place-items-center overflow-hidden rounded-lg bg-white shadow-[0_8px_20px_rgba(0,0,0,0.35)] ring-1 ring-[#f5c542]/50">
+                  <span className="relative grid h-[54px] w-[54px] flex-none place-items-center overflow-hidden rounded-[16px] bg-white shadow-[0_8px_20px_rgba(0,0,0,0.35)] ring-1 ring-[#f5c542]/50">
                     {identity.logoImage ? (
                       <img
                         src={publicAsset(identity.logoImage)}
@@ -69,7 +69,7 @@ export function TelecomCompanies() {
                       Helpline {provider.helpline}
                     </span>
                   </span>
-                  <span className="relative ml-auto flex-none rounded-md bg-gradient-to-r from-[#ffe27a] via-[#f5c542] to-[#e8a812] px-3 py-2 text-[12px] font-extrabold text-[#231a00] shadow-[0_8px_20px_rgba(232,168,18,0.35)] transition-transform group-hover:translate-x-0.5">
+                  <span className="relative ml-auto flex-none rounded-full bg-gradient-to-r from-[#ffe27a] via-[#f5c542] to-[#e8a812] px-3 py-2 text-[12px] font-extrabold text-[#231a00] shadow-[0_8px_20px_rgba(232,168,18,0.35)] transition-transform group-hover:translate-x-0.5">
                     Check bill →
                   </span>
                 </a>

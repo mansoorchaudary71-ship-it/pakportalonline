@@ -150,7 +150,7 @@ function PredictorInner({
             type="button"
             onClick={handleAdd}
             data-testid={`${idPrefix}-log-add`}
-            className="btn-gradient min-h-[52px] px-5 rounded-md text-sm font-medium inline-flex items-center justify-center gap-2"
+            className="btn-gradient min-h-[52px] px-5 rounded-full text-sm font-medium inline-flex items-center justify-center gap-2"
           >
             <Plus className="w-4 h-4" aria-hidden="true" />
             <span>Add reading</span>
@@ -159,7 +159,7 @@ function PredictorInner({
         {addError && (
           <p
             role="alert"
-            className="flex items-center gap-2 bg-oneui-red-soft text-oneui-red-text font-semibold text-sm px-4 py-2 rounded-lg"
+            className="flex items-center gap-2 bg-oneui-red-soft text-oneui-red-text font-semibold text-sm px-4 py-2 rounded-[14px]"
           >
             <AlertTriangle className="w-4 h-4 shrink-0" />
             <span>{addError}</span>
@@ -174,7 +174,7 @@ function PredictorInner({
         {loaded && readings.length > 0 && (
           <ul
             data-testid={`${idPrefix}-readings-log`}
-            className="divide-y divide-line rounded-lg border border-line bg-surface-2 overflow-hidden"
+            className="divide-y divide-line rounded-2xl border border-line bg-surface-2 overflow-hidden"
           >
             {[...readings].reverse().map((r) => (
               <li
@@ -214,7 +214,7 @@ function PredictorInner({
       <div
         aria-live="polite"
         data-testid={`${idPrefix}-predictor-panel`}
-        className="bg-surface-2 rounded-lg border border-line p-6 space-y-4"
+        className="bg-surface-2 rounded-2xl border border-line p-6 space-y-4"
       >
         <div className="flex items-baseline justify-between gap-3 flex-wrap">
           <div className="text-base font-medium text-ink">
@@ -315,7 +315,7 @@ function PredictorInner({
             forecast.result.dailyBudget !== null ? (
               <p
                 role="alert"
-                className="flex items-start gap-2 bg-oneui-amber-soft text-oneui-amber-text font-semibold text-sm px-4 py-3 rounded-lg"
+                className="flex items-start gap-2 bg-oneui-amber-soft text-oneui-amber-text font-semibold text-sm px-4 py-3 rounded-2xl"
               >
                 <AlertTriangle className="w-4 h-4 shrink-0 mt-0.5" />
                 <span>
@@ -326,7 +326,7 @@ function PredictorInner({
                 </span>
               </p>
             ) : (
-              <p className="flex items-start gap-2 bg-oneui-green-soft text-oneui-green-text font-semibold text-sm px-4 py-3 rounded-lg">
+              <p className="flex items-start gap-2 bg-oneui-green-soft text-oneui-green-text font-semibold text-sm px-4 py-3 rounded-2xl">
                 <CheckCircle2 className="w-4 h-4 shrink-0 mt-0.5" />
                 <span>
                   Your pace stays under your {targetUnits}-unit target. Keep
@@ -337,7 +337,7 @@ function PredictorInner({
             {forecast.result.cliffProtected200 !== null && (
               <p
                 role="alert"
-                className="flex items-start gap-2 bg-oneui-amber-soft text-oneui-amber-text font-semibold text-sm px-4 py-3 rounded-lg"
+                className="flex items-start gap-2 bg-oneui-amber-soft text-oneui-amber-text font-semibold text-sm px-4 py-3 rounded-2xl"
               >
                 <AlertTriangle className="w-4 h-4 shrink-0 mt-0.5" />
                 <span>

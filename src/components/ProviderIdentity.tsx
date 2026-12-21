@@ -6,6 +6,7 @@ import {
   providerInitials,
 } from "../utils/providers";
 import { publicAsset } from "../router/router";
+import { DISCO_LANDMARKS } from "./DiscoLandmarks";
 
 /** Append a two-digit hex alpha to a 6-digit hex color (e.g. '#0373FC' + '14'). */
 function withAlpha(hex: string, alpha: string): string {
@@ -60,7 +61,7 @@ export function ProviderLogo({
           height: size,
           ...(elevated ? { boxShadow: BADGE_ELEVATION_SHADOW } : {}),
         }}
-        className={`inline-flex shrink-0 items-center justify-center rounded-md bg-white border border-[#E2E8F0] ${className}`}
+        className={`inline-flex shrink-0 items-center justify-center rounded-full bg-white shadow-sm ring-1 ring-line ${className}`}
       >
         <img
           src={publicAsset(identity.logoImage)}
@@ -84,7 +85,7 @@ export function ProviderLogo({
         backgroundColor: identity.brandColor,
         ...(elevated ? { boxShadow: BADGE_ELEVATION_SHADOW } : {}),
       }}
-      className={`inline-flex shrink-0 items-center justify-center rounded-md bg-[#F8FAFC] border border-[#E2E8F0] text-[#0F172A] font-bold ${className}`}
+      className={`inline-flex shrink-0 items-center justify-center rounded-full text-white font-semibold shadow-sm ${className}`}
     >
       <span style={{ fontSize: Math.max(10, Math.round(size * 0.32)) }}>
         {providerInitials(provider)}
@@ -112,27 +113,97 @@ export function CompanyIdentityCard({
   onOpen,
 }: CompanyIdentityCardProps) {
   const identity = getProviderIdentity(provider);
+  const landmark = DISCO_LANDMARKS[provider.id];
   const caption =
-    provider.id === "tesco" ? "Tribal Districts, Khyber Pakhtunkhwa" : identity.scopeLabel ?? provider.region;
-  const monogram = provider.name.replace(/[^A-Za-z]/g, "").slice(0, 6).toUpperCase() || providerInitials(provider);
+    provider.id === "tesco" ? "Tribal Districts" : identity.scopeLabel;
+  const gradient =
+    landmark?.gradient ??
+    `linear-gradient(100deg, ${identity.brandColor}, ${withAlpha(identity.brandColor, "b3")} 55%, #e8a33d)`;
+
   return (
     <button
       type="button"
       onClick={() => onOpen(provider.id)}
       aria-label={`Check ${provider.name} bill${caption ? ` — ${caption}` : ""}`}
-      className="group flex w-full items-center gap-3.5 rounded-lg border border-[#E2E8F0] bg-white p-4 text-left transition-colors hover:border-[#059669] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#059669] focus-visible:ring-offset-2 sm:p-5"
+      className="group disco-card relative flex h-[122px] w-full items-center overflow-hidden rounded-[20px] px-4 sm:px-5 text-left text-white shadow-[0_14px_30px_rgba(16,45,28,0.18)] transition-transform duration-200 hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-oneui focus-visible:ring-offset-2"
+      style={{ background: gradient }}
     >
-      <span aria-hidden="true" className="inline-flex h-12 min-w-12 shrink-0 items-center justify-center rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-1.5 text-[11px] font-extrabold tracking-wide text-[#0F172A]">
-        {monogram}
+      {/* Left scrim so name/city stay legible over the landmark */}
+      <span
+        aria-hidden="true"
+        className="absolute inset-0"
+        style={{
+          background:
+            "linear-gradient(90deg, rgba(6,30,18,0.55), rgba(6,30,18,0.08) 55%, transparent)",
+        }}
+      />
+      {/* Dusk sun */}
+      <span
+        aria-hidden="true"
+        className="absolute right-[54px] top-[14px] h-[34px] w-[34px] rounded-full"
+        style={{
+          background: "radial-gradient(circle,#ffe9a8,#f6b73c)",
+          boxShadow: "0 0 34px 12px rgba(246,183,60,0.45)",
+        }}
+      />
+      {landmark ? (
+        <span
+          aria-hidden="true"
+          className="absolute bottom-0 right-0 h-[122px] w-[196px] sm:w-[220px]"
+          dangerouslySetInnerHTML={{ __html: landmark.svg }}
+        />
+      ) : (
+        /* Generic dusk skyline for non-electricity providers */
+        <svg
+          aria-hidden="true"
+          viewBox="0 0 320 122"
+          className="absolute bottom-0 right-0 h-[122px] w-[196px] sm:w-[220px]"
+        >
+          <g fill="#0e2418" opacity="0.85">
+            <path d="M120 122V78h26v44zM152 122V58h30v64zM188 122V84h24v38zM218 122V46h32v76zM256 122V70h28v52zM288 122V90h32v32z" />
+            <path d="M164 58l3-14 3 14zM231 46l3-16 3 16z" />
+          </g>
+          <g fill="#ffe9a8">
+            <rect x="160" y="70" width="5" height="7" />
+            <rect x="170" y="84" width="5" height="7" />
+            <rect x="228" y="60" width="5" height="7" />
+            <rect x="238" y="76" width="5" height="7" />
+            <rect x="266" y="84" width="5" height="7" />
+          </g>
+        </svg>
+      )}
+      <ProviderLogo
+        provider={provider}
+        size={54}
+        alt={`${provider.name} logo`}
+        elevated
+        className="relative z-[2] ring-[3px] ring-[rgba(245,197,66,0.9)]"
+      />
+      <span className="relative z-[2] ml-3.5 min-w-0">
+        <span className="block truncate font-display text-[20px] font-extrabold leading-tight tracking-[0.01em] [text-shadow:0_2px_8px_rgba(0,0,0,0.35)]">
+          {provider.name}
+        </span>
+        {caption && (
+          <span className="mt-0.5 block truncate text-[13px] opacity-95">
+            {caption}
+          </span>
+        )}
+        <span className="mt-2 inline-flex items-center gap-1 rounded-full bg-white px-3 py-1.5 text-[12.5px] font-extrabold text-[#0b3d20] shadow-[0_8px_18px_rgba(0,0,0,0.22)]">
+          Check bill
+          <ArrowRight
+            className="h-3.5 w-3.5 transition-transform duration-200 group-hover:translate-x-0.5"
+            aria-hidden="true"
+          />
+        </span>
       </span>
-      <span className="min-w-0 flex-1">
-        <span className="block truncate text-[17px] font-bold leading-tight text-[#0F172A]">{provider.name}</span>
-        {caption && <span className="mt-0.5 block truncate text-[13px] text-[#475569]">{caption}</span>}
-      </span>
-      <span className="ml-auto inline-flex shrink-0 items-center gap-1 text-[13px] font-semibold text-[#059669]">
-        Check bill
-        <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
-      </span>
+      {landmark && (
+        <span
+          aria-hidden="true"
+          className="absolute bottom-[7px] right-2.5 z-[3] max-w-[46%] truncate rounded-full bg-[rgba(8,28,16,0.55)] px-2 py-[3px] text-[9.5px] font-bold uppercase tracking-[0.06em] text-[#ffe9a8]"
+        >
+          {landmark.caption}
+        </span>
+      )}
     </button>
   );
 }
@@ -146,7 +217,10 @@ export function ProviderHeroBanner({ provider }: { provider: ProviderInfo }) {
 
   return (
     <section
-      className="overflow-hidden rounded-lg border border-[#E2E8F0] bg-white no-print"
+      className="overflow-hidden rounded-3xl border border-line shadow-oneui no-print"
+      style={{
+        background: `linear-gradient(135deg, ${withAlpha(identity.brandColor, "1f")}, ${withAlpha(identity.brandColor, "08")})`,
+      }}
     >
       <div className="flex flex-col items-center gap-4 p-6 sm:p-8 text-center">
         <ProviderLogo
@@ -157,7 +231,7 @@ export function ProviderHeroBanner({ provider }: { provider: ProviderInfo }) {
         <div className="space-y-2">
           {identity.scopeLabel && (
             <span
-              className="inline-flex rounded-md px-3 py-1 text-xs font-semibold"
+              className="inline-flex rounded-full px-3 py-1 text-xs font-semibold"
               style={{
                 backgroundColor: withAlpha(identity.brandColor, "14"),
                 color: identity.brandColor,

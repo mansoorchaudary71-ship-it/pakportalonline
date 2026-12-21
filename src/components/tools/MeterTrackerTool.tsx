@@ -179,7 +179,7 @@ export function MeterTrackerTool() {
         intro="Read your meter today with this meter reading tracker and know where the month is heading: your pace so far, the units you are on track to finish with, and roughly what the bill will say — the bill predictor updates as you add readings, while there is still time to change it."
       />
 
-      <div className="bg-surface rounded-lg border border-slate-200/80 dark:border-line shadow-sm p-6 sm:p-8">
+      <div className="bg-surface rounded-2xl border border-slate-200/80 dark:border-line shadow-sm p-6 sm:p-8">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
           <form onSubmit={handleSubmit} noValidate className="space-y-4">
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -248,7 +248,7 @@ export function MeterTrackerTool() {
                 id="tracker-target"
                 value={targetUnits}
                 onChange={(e) => setTargetUnits(Number(e.target.value))}
-                className="w-full min-h-[52px] px-4 rounded-lg bg-surface-2 border border-line text-sm font-semibold focus:outline-none focus:border-oneui"
+                className="w-full min-h-[52px] px-4 rounded-2xl bg-surface-2 border border-line text-sm font-semibold focus:outline-none focus:border-oneui"
               >
                 <option value={200}>200 units — protected limit</option>
                 <option value={300}>300 units</option>
@@ -263,7 +263,7 @@ export function MeterTrackerTool() {
             {error && (
               <p
                 role="alert"
-                className="flex items-center gap-2 bg-oneui-red-soft text-oneui-red-text font-semibold text-sm px-4 py-2 rounded-lg"
+                className="flex items-center gap-2 bg-oneui-red-soft text-oneui-red-text font-semibold text-sm px-4 py-2 rounded-[14px]"
               >
                 <AlertTriangle className="w-4 h-4 shrink-0" />
                 <span>{error}</span>
@@ -272,7 +272,7 @@ export function MeterTrackerTool() {
             <div className="flex flex-wrap items-center gap-3 pt-1">
               <button
                 type="submit"
-                className="btn-gradient min-h-[42px] px-5 rounded-md text-sm font-medium inline-flex items-center gap-2"
+                className="btn-gradient min-h-[42px] px-5 rounded-full text-sm font-medium inline-flex items-center gap-2"
               >
                 <Gauge className="w-4 h-4" aria-hidden="true" />
                 <span>Forecast my bill</span>
@@ -280,7 +280,7 @@ export function MeterTrackerTool() {
               <button
                 type="button"
                 onClick={handleReset}
-                className="min-h-[42px] px-5 rounded-md bg-surface-2 border border-line text-sm font-medium text-ink-2 hover:text-ink transition-colors"
+                className="min-h-[42px] px-5 rounded-full bg-surface-2 border border-line text-sm font-medium text-ink-2 hover:text-ink transition-colors"
               >
                 Reset
               </button>
@@ -294,7 +294,7 @@ export function MeterTrackerTool() {
 
           <div
             aria-live="polite"
-            className="bg-surface-2 rounded-lg border border-line p-6 space-y-4"
+            className="bg-surface-2 rounded-2xl border border-line p-6 space-y-4"
           >
             {!result ? (
               <>
@@ -360,7 +360,7 @@ export function MeterTrackerTool() {
                 {result.overTarget && result.dailyBudget !== null && (
                   <p
                     role="alert"
-                    className="flex items-start gap-2 bg-oneui-amber-soft text-oneui-amber-text font-semibold text-sm px-4 py-3 rounded-lg"
+                    className="flex items-start gap-2 bg-oneui-amber-soft text-oneui-amber-text font-semibold text-sm px-4 py-3 rounded-2xl"
                   >
                     <AlertTriangle className="w-4 h-4 shrink-0 mt-0.5" />
                     <span>
@@ -372,7 +372,7 @@ export function MeterTrackerTool() {
                   </p>
                 )}
                 {!result.overTarget && (
-                  <p className="flex items-start gap-2 bg-oneui-green-soft text-oneui-green-text font-semibold text-sm px-4 py-3 rounded-lg">
+                  <p className="flex items-start gap-2 bg-oneui-green-soft text-oneui-green-text font-semibold text-sm px-4 py-3 rounded-2xl">
                     <CheckCircle2 className="w-4 h-4 shrink-0 mt-0.5" />
                     <span>
                       Your pace stays under your {targetUnits}-unit target.
@@ -383,7 +383,7 @@ export function MeterTrackerTool() {
                 {result.cliffProtected200 !== null && (
                   <p
                     role="alert"
-                    className="flex items-start gap-2 bg-oneui-amber-soft text-oneui-amber-text font-semibold text-sm px-4 py-3 rounded-lg"
+                    className="flex items-start gap-2 bg-oneui-amber-soft text-oneui-amber-text font-semibold text-sm px-4 py-3 rounded-2xl"
                   >
                     <AlertTriangle className="w-4 h-4 shrink-0 mt-0.5" />
                     <span>

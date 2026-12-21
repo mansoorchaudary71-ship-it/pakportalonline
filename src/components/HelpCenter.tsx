@@ -229,10 +229,10 @@ export function HelpCenter() {
 
       <section
         aria-label="Search helplines"
-        className="bg-surface rounded-lg border border-slate-200/80 dark:border-line shadow-sm p-6 sm:p-8 space-y-4"
+        className="bg-surface rounded-2xl border border-slate-200/80 dark:border-line shadow-sm p-6 sm:p-8 space-y-4"
       >
         {/* Helpline search — same search-bar pill as the home checker. */}
-        <div className="search-bar flex items-center gap-2.5 rounded-md px-4">
+        <div className="search-bar flex items-center gap-2.5 rounded-full px-4">
           <Search
             className="h-5 w-5 shrink-0 text-teal-600 dark:text-teal-400"
             aria-hidden="true"
@@ -278,7 +278,7 @@ export function HelpCenter() {
         >
           {filtered.length} of {rows.length} helplines shown
         </p>
-        <div className="overflow-x-auto rounded-lg border border-line">
+        <div className="overflow-x-auto rounded-2xl border border-line">
           <table className="w-full text-left text-sm">
             <thead>
               <tr className="bg-surface-2">
@@ -347,7 +347,7 @@ export function HelpCenter() {
 
       <section
         aria-label="Emergency numbers"
-        className="rounded-lg border border-amber-300 bg-amber-50 dark:bg-amber-950/40 dark:border-amber-800 p-4 text-sm leading-relaxed text-amber-900 dark:text-amber-100"
+        className="rounded-2xl border border-amber-300 bg-amber-50 dark:bg-amber-950/40 dark:border-amber-800 p-4 text-sm leading-relaxed text-amber-900 dark:text-amber-100"
       >
         <strong>Emergencies are different numbers.</strong> For an electric
         shock, a fire, fallen wires or a sparking pole, call Rescue 1122 —

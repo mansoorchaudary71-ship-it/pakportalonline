@@ -15,15 +15,19 @@ import { AlertTriangle, BookOpen, ChevronDown, Info } from "lucide-react";
 import { toHref } from "../../router/router";
 
 export function ToolHead({
-    title,
+  eyebrow,
+  title,
   intro,
 }: {
-  eyebrow?: string;
+  eyebrow: string;
   title: ReactNode;
   intro: string;
 }) {
   return (
     <div className="space-y-3">
+      <p className="text-xs font-semibold uppercase tracking-widest text-oneui-text">
+        {eyebrow}
+      </p>
       <h1 className="text-2xl sm:text-3xl font-semibold text-ink leading-[1.45]">
         {title}
       </h1>
@@ -46,7 +50,7 @@ export function ToolFaq({
   return (
     <section aria-label="Frequently asked questions" className="space-y-4">
       <h2 className="text-lg font-semibold text-ink">{heading}</h2>
-      <div className="divide-y divide-line rounded-lg border border-slate-200/80 dark:border-line bg-surface overflow-hidden">
+      <div className="divide-y divide-line rounded-2xl border border-slate-200/80 dark:border-line bg-surface overflow-hidden">
         {items.map((item, i) => {
           const isOpen = open === i;
           return (
@@ -88,7 +92,7 @@ export function GuideLink({
   return (
     <a
       href={toHref(href)}
-      className="flex items-start gap-3 rounded-lg border border-slate-200/80 dark:border-line bg-surface p-5 hover:border-oneui transition-colors"
+      className="flex items-start gap-3 rounded-2xl border border-slate-200/80 dark:border-line bg-surface p-5 hover:border-oneui transition-colors"
     >
       <BookOpen className="w-5 h-5 shrink-0 mt-0.5 text-oneui-text" aria-hidden="true" />
       <span>
@@ -103,7 +107,7 @@ export function GuideLink({
 
 export function ManualNotice({ text }: { text: string }) {
   return (
-    <p className="flex items-start gap-2 rounded-lg border border-line bg-surface-2 px-4 py-3 text-sm text-ink-2 leading-relaxed">
+    <p className="flex items-start gap-2 rounded-2xl border border-line bg-surface-2 px-4 py-3 text-sm text-ink-2 leading-relaxed">
       <Info className="w-4 h-4 shrink-0 mt-0.5 text-oneui-text" aria-hidden="true" />
       <span>{text}</span>
     </p>
@@ -114,7 +118,7 @@ export function WarningCallout({ text }: { text: string }) {
   return (
     <p
       role="alert"
-      className="flex items-start gap-2 bg-oneui-amber-soft text-oneui-amber-text font-semibold text-sm px-4 py-3 rounded-lg"
+      className="flex items-start gap-2 bg-oneui-amber-soft text-oneui-amber-text font-semibold text-sm px-4 py-3 rounded-2xl"
     >
       <AlertTriangle className="w-4 h-4 shrink-0 mt-0.5" aria-hidden="true" />
       <span>{text}</span>
@@ -124,7 +128,7 @@ export function WarningCallout({ text }: { text: string }) {
 
 export function OkCallout({ text }: { text: string }) {
   return (
-    <p className="flex items-start gap-2 bg-oneui-green-soft text-oneui-green-text font-semibold text-sm px-4 py-3 rounded-lg">
+    <p className="flex items-start gap-2 bg-oneui-green-soft text-oneui-green-text font-semibold text-sm px-4 py-3 rounded-2xl">
       <Info className="w-4 h-4 shrink-0 mt-0.5" aria-hidden="true" />
       <span>{text}</span>
     </p>
@@ -134,7 +138,7 @@ export function OkCallout({ text }: { text: string }) {
 /** Shared input styling for tool forms. Uses .input-gradient (same white
  * surface + sky→teal hairline + teal focus glow as the search bar). */
 export const inputClass =
-  "input-gradient w-full min-h-[52px] px-4 rounded-lg font-mono-tabular text-base font-semibold focus:outline-none";
+  "input-gradient w-full min-h-[52px] px-4 rounded-2xl font-mono-tabular text-base font-semibold focus:outline-none";
 
 /** Shared label styling for tool forms. */
 export const labelClass = "block text-sm font-medium";

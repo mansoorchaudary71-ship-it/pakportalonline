@@ -46,7 +46,7 @@ const H1_CLASS =
 function ModeBadge({ mode }: { mode: "A" | "B" }) {
   return (
     <span
-      className={`inline-flex shrink-0 items-center rounded-md px-2.5 py-0.5 text-[11px] font-bold whitespace-nowrap ${
+      className={`inline-flex shrink-0 items-center rounded-full px-2.5 py-0.5 text-[11px] font-bold whitespace-nowrap ${
         mode === "A" ? "bbb-badge-gold" : "bbb-chip-light"
       }`}
     >
@@ -176,7 +176,7 @@ function InstitutionCard({ card, index = 0 }: { card: HubCard; index?: number })
             {categoryLabel(card.category)}
           </span>
           {card.isNew ? (
-            <span className="inline-flex shrink-0 items-center rounded-md bg-oneui-amber-soft px-2 py-0.5 text-[11px] font-bold text-oneui-amber-text">
+            <span className="inline-flex shrink-0 items-center rounded-full bg-oneui-amber-soft px-2 py-0.5 text-[11px] font-bold text-oneui-amber-text">
               New
             </span>
           ) : null}
@@ -296,7 +296,7 @@ export function PortalPage(): ReactElement {
       {/* Header — HeroShowcase gradient panel with the portal's
           original emblem on a white badge (the art is dark green, so
           never a dark-green chip) and the name in bold display type. */}
-      <section className="bbb-panel overflow-hidden rounded-lg">
+      <section className="bbb-panel overflow-hidden rounded-[28px]">
         <div className="bbb-header flex items-center gap-4 sm:gap-5 px-6 py-5 sm:px-8">
           <span className="medallion inline-flex h-24 w-24 sm:h-28 sm:w-28 shrink-0 items-center justify-center p-3">
             <img
@@ -323,7 +323,7 @@ export function PortalPage(): ReactElement {
               portal.photo.variant === "inset"
                 ? "space-y-2 sm:float-right sm:ml-6 sm:mb-4 sm:w-2/5 mt-4"
                 : portal.photo.variant === "card"
-                  ? "space-y-2 rounded-lg border border-line bg-surface-2 p-3 shadow-sm mt-4"
+                  ? "space-y-2 rounded-3xl border border-line bg-surface-2 p-3 shadow-sm mt-4"
                   : "space-y-2 mt-4"
             }
           >
@@ -335,8 +335,8 @@ export function PortalPage(): ReactElement {
               loading="lazy"
               className={
                 portal.photo.variant === "card"
-                  ? "w-full rounded-lg border border-line bg-white object-cover"
-                  : "w-full rounded-lg border border-line bg-white"
+                  ? "w-full rounded-2xl border border-line bg-white object-cover"
+                  : "w-full rounded-2xl border border-line bg-white"
               }
             />
             {portal.photo.caption && (
@@ -381,7 +381,7 @@ export function PortalPage(): ReactElement {
       </section>
 
       {/* Live search (this portal) */}
-      <div className="search-bar flex min-w-0 items-center gap-1 rounded-md py-1.5 pl-6 pr-1.5">
+      <div className="search-bar flex min-w-0 items-center gap-1 rounded-full py-1.5 pl-6 pr-1.5">
         <label className="sr-only" htmlFor="portal-search">
           Search {portal.short} institutions
         </label>
@@ -398,7 +398,7 @@ export function PortalPage(): ReactElement {
             type="button"
             onClick={() => setQuery("")}
             aria-label="Clear search"
-            className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-teal-50 dark:bg-teal-500/15 text-teal-700 dark:text-teal-300 shadow-sm ring-1 ring-teal-100 dark:ring-teal-500/30 transition-colors hover:bg-teal-100 dark:hover:bg-teal-500/25"
+            className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-teal-50 dark:bg-teal-500/15 text-teal-700 dark:text-teal-300 shadow-sm ring-1 ring-teal-100 dark:ring-teal-500/30 transition-colors hover:bg-teal-100 dark:hover:bg-teal-500/25"
           >
             <X className="h-4 w-4" aria-hidden="true" />
           </button>
@@ -524,7 +524,7 @@ export function PortalPage(): ReactElement {
           )}
         </>
       ) : (
-        <div className="rounded-lg border border-line bg-surface p-6 text-center space-y-2">
+        <div className="rounded-2xl border border-line bg-surface p-6 text-center space-y-2">
           <p className="text-[15px] font-medium text-ink">
             No institutions match that search in {portal.short}.
           </p>
@@ -538,7 +538,7 @@ export function PortalPage(): ReactElement {
               setQuery("");
               setTab("all");
             }}
-            className="btn-soft min-h-[44px] px-6 rounded-md text-sm inline-flex items-center justify-center"
+            className="btn-soft min-h-[44px] px-6 rounded-full text-sm inline-flex items-center justify-center"
           >
             Show all {portal.short} institutions
           </button>

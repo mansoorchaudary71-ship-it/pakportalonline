@@ -31,7 +31,7 @@ export function CallIcon({ className = "h-[22px] w-[22px]" }: { className?: stri
 }
 
 const DISC =
-  "flex h-12 w-12 items-center justify-center rounded-md text-white shadow-md ring-1 ring-black/10 transition-transform hover:scale-105 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-emerald-500/40";
+  "flex h-12 w-12 items-center justify-center rounded-full text-white shadow-md ring-1 ring-black/10 transition-transform hover:scale-105 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-emerald-500/40";
 
 /** Single circular icon button for a contact href (mailto / wa.me / tel). */
 export function ContactIconButton({

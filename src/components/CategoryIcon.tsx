@@ -49,7 +49,7 @@ const CATEGORY_STYLES: Record<ProviderCategory, { bg: string; text: string }> =
 export function CategoryIcon({ category, size = "md" }: CategoryIconProps) {
   const style = CATEGORY_STYLES[category];
   const boxClass =
-    size === "sm" ? "w-9 h-9 rounded-lg" : "w-[38px] h-[38px] rounded-lg";
+    size === "sm" ? "w-9 h-9 rounded-xl" : "w-[38px] h-[38px] rounded-[12px]";
   const iconClass = size === "sm" ? "w-4 h-4" : "w-5 h-5";
 
   return (

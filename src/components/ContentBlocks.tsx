@@ -22,7 +22,7 @@ function CtaLink({ href, label }: { href: string; label: string }) {
   return (
     <a
       href={internal ? toHref(href) : href}
-      className="btn-gradient inline-flex min-h-[40px] items-center justify-center gap-2 rounded-md px-5 py-2 text-sm font-medium text-white shadow-oneui transition-all hover:brightness-[1.06] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-oneui"
+      className="btn-gradient inline-flex min-h-[40px] items-center justify-center gap-2 rounded-full px-5 py-2 text-sm font-medium text-white shadow-oneui transition-all hover:brightness-[1.06] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-oneui"
     >
       {label}
     </a>
@@ -32,7 +32,7 @@ function CtaLink({ href, label }: { href: string; label: string }) {
 /**
  * Shared FAQ accordion — used by every DISCO page (plain-text answers) and
  * by the home page FAQ section (rich ReactNode answers). One component, one
- * look: white rounded-lg cards, teal "+" that rotates into an "×".
+ * look: white rounded-2xl cards, teal "+" that rotates into an "×".
  * Answers render in a div (not a <p>) so multi-block bodies — paragraphs,
  * lists — are valid HTML; plain-text answers render identically.
  */
@@ -53,7 +53,7 @@ export function FaqAccordion({
         return (
           <div
             key={i}
-            className="rounded-lg border border-line bg-white dark:bg-surface overflow-hidden"
+            className="rounded-2xl border border-line bg-white dark:bg-surface overflow-hidden"
           >
             <button
               type="button"
@@ -70,7 +70,7 @@ export function FaqAccordion({
               </span>
               <span
                 aria-hidden="true"
-                className={`inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-md border text-xl leading-none text-teal-600 dark:text-teal-400 transition-all duration-300 ${
+                className={`inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full border text-xl leading-none text-teal-600 dark:text-teal-400 transition-all duration-300 ${
                   isOpen
                     ? "rotate-45 border-teal-600 bg-[#E0F2FE] dark:bg-white/10"
                     : "border-line bg-surface"
@@ -248,7 +248,7 @@ export function ContentBlocks({ blocks }: { blocks: ContentBlock[] }) {
             );
           case "table":
             return (
-              <div key={i} className="overflow-x-auto rounded-lg border border-line">
+              <div key={i} className="overflow-x-auto rounded-2xl border border-line">
                 <table className="w-full text-left text-sm">
                   <thead>
                     <tr className="bg-slate-50 dark:bg-surface-2">
@@ -289,7 +289,7 @@ export function ContentBlocks({ blocks }: { blocks: ContentBlock[] }) {
                 key={i}
                 dir={block.lang === "ur" ? "rtl" : undefined}
                 lang={block.lang}
-                className={`flex gap-3 rounded-lg border p-4 text-sm leading-relaxed ${
+                className={`flex gap-3 rounded-2xl border p-4 text-sm leading-relaxed ${
                   block.tone === "warning"
                     ? "border-amber-300 bg-amber-50 text-amber-900 dark:bg-amber-950/40 dark:text-amber-100 dark:border-amber-800"
                     : "border-line bg-surface text-ink-2"
@@ -341,7 +341,7 @@ export function ContentBlocks({ blocks }: { blocks: ContentBlock[] }) {
                             })}
                         className="inline-flex items-center gap-1.5 font-medium text-oneui-text hover:underline"
                       >
-                        {item.href.startsWith("mailto:") ? <span className="flex h-8 w-8 items-center justify-center rounded-md bg-[#0d0c22] text-white"><EmailIcon className="h-[18px] w-[18px]" /></span> : item.href.includes("wa.me") ? <span className="flex h-8 w-8 items-center justify-center rounded-md bg-[#128c4a] text-white"><WhatsAppIcon className="h-[18px] w-[18px]" /></span> : null}
+                        {item.href.startsWith("mailto:") ? <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#0d0c22] text-white"><EmailIcon className="h-[18px] w-[18px]" /></span> : item.href.includes("wa.me") ? <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#128c4a] text-white"><WhatsAppIcon className="h-[18px] w-[18px]" /></span> : null}
                         {block.lang === "ur" ? (
                           <>
                             <UrduInline text={item.label} /> ←
@@ -359,7 +359,7 @@ export function ContentBlocks({ blocks }: { blocks: ContentBlock[] }) {
             return (
               <div
                 key={i}
-                className="rounded-lg border border-slate-200/80 dark:border-line bg-surface p-6 text-center space-y-2"
+                className="rounded-2xl border border-slate-200/80 dark:border-line bg-surface p-6 text-center space-y-2"
               >
                 {block.lang === "ur" ? (
                   <>
@@ -390,7 +390,7 @@ export function ContentBlocks({ blocks }: { blocks: ContentBlock[] }) {
                   variant === "inset"
                     ? "space-y-2 sm:float-right sm:ml-6 sm:mb-4 sm:w-2/5"
                     : variant === "card"
-                      ? "space-y-2 rounded-lg border border-line bg-surface-2 p-3 shadow-sm"
+                      ? "space-y-2 rounded-3xl border border-line bg-surface-2 p-3 shadow-sm"
                       : "space-y-2"
                 }
               >
@@ -402,8 +402,8 @@ export function ContentBlocks({ blocks }: { blocks: ContentBlock[] }) {
                   loading="lazy"
                   className={
                     variant === "card"
-                      ? "w-full rounded-lg border border-line bg-white object-cover"
-                      : "w-full rounded-lg border border-line bg-white"
+                      ? "w-full rounded-2xl border border-line bg-white object-cover"
+                      : "w-full rounded-2xl border border-line bg-white"
                   }
                 />
                 {block.caption && (
@@ -447,7 +447,7 @@ export function ContentBlocks({ blocks }: { blocks: ContentBlock[] }) {
                 <div
                   role="img"
                   aria-label={block.alt}
-                  className="overflow-hidden rounded-lg border border-slate-200/80 dark:border-line bg-surface shadow-sm [&>svg]:block [&>svg]:h-auto [&>svg]:w-full"
+                  className="overflow-hidden rounded-2xl border border-slate-200/80 dark:border-line bg-surface shadow-sm [&>svg]:block [&>svg]:h-auto [&>svg]:w-full"
                   style={{ aspectRatio: `${block.width} / ${block.height}` }}
                   dangerouslySetInnerHTML={{ __html: block.svg }}
                 />
