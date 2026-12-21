@@ -1,0 +1,1278 @@
+@import "tailwindcss";
+/* Light mode only: the dark variant is bound to a class that is never
+ * applied, so any leftover `dark:` utility anywhere in the app can
+ * never activate (including under an OS dark preference). */
+@custom-variant dark (&:where(.pakportal-light-only, .pakportal-light-only *));
+
+/*
+ * PakPortalOnline design tokens — light mode only.
+ *
+ * Canvas #F8FAFC with a warm #FAF9F6 wash at the top of the page,
+ * white cards (#FFFFFF) on a #E2E8F0 border, emerald #059669 as the
+ * primary, slate #0F172A ink. There are no dark tokens: the site is
+ * light-only by design.
+ *
+ * Typography: Plus Jakarta Sans for headings, Inter for body/UI,
+ * JetBrains Mono (tabular) for reference numbers, amounts and data,
+ * Noto Nastaliq Urdu for Urdu.
+ */
+@layer base {
+  :root {
+    color-scheme: light;
+    --bg: #f8fafc;
+    --canvas-warm: #faf9f6;
+    --surface: #ffffff;
+    --surface-2: #ffffff;
+    --surface-3: #f1f5f9;
+    --ink: #0f172a;
+    --ink-2: #334155;
+    --ink-3: #64748b;
+    --line: #e2e8f0;
+    --green: #059669;
+    --green-dark: #047857;
+    --green-soft: #ecfdf5;
+    --blue: #059669;
+    --blue-dark: #047857;
+    --blue-soft: #ecfdf5;
+    --sky: #0284c7;
+    --sky-soft: #e0f2fe;
+    --teal: #0f766e;
+    --teal-soft: #ccfbf1;
+    --navy: #0f172a;
+    --navy-soft: #e2e8f0;
+    --amber: #d97706;
+    --amber-soft: #fef3c7;
+    --orange: #ea580c;
+    --orange-soft: #ffedd5;
+    --red: #dc2626;
+    --red-soft: #fee2e2;
+    --violet: #7c3aed;
+    --violet-soft: #ede9fe;
+    --pink: #db2777;
+    --pink-soft: #fce7f3;
+    /* Darker text variants of the accent hues — the bright hues above are
+       for fills and large graphics only; small text in them fails WCAG AA
+       (green #2fb457 is 2.7:1, amber #f59e0b is 2.2:1). These pass 4.5:1
+       on white / on their *-soft backgrounds. */
+    --green-text: #047857;
+    --amber-text: #92400e;
+    --sky-text: #0369a1;
+    --teal-text: #0f766e;
+    --red-text: #b91c1c;
+    --violet-text: #6d28d9;
+    --orange-text: #c2410c;
+    --pink-text: #be185d;
+    --navy-text: #0f172a;
+    --gradient: linear-gradient(90deg, #059669, #0f766e, #0f172a);
+    --shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+    --shadow-lg: 0 16px 40px -16px rgba(15, 23, 42, 0.16);
+  }
+
+
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background:
+      linear-gradient(180deg, var(--canvas-warm) 0, var(--bg) 320px)
+      var(--bg);
+    color: var(--ink);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  :focus-visible {
+    /* --green-dark (#259a45, 3.66:1 on white) — the bright --blue green
+       is 2.7:1, just below the 3:1 WCAG 2.2 focus-indicator minimum. */
+    outline: 3px solid var(--green-dark);
+    outline-offset: 2px;
+    border-radius: 8px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation: none !important;
+      transition: none !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+/* Token utilities: `inline` so the var() resolves at runtime and the
+ * .dark overrides above apply. Radii follow the ePay look:
+ * inputs 12px, cards 12px, buttons fully rounded. */
+@theme inline {
+  --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-heading: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+  --font-urdu: 'Noto Nastaliq Urdu', serif;
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-surface-3: var(--surface-3);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-ink-3: var(--ink-3);
+  --color-line: var(--line);
+  --color-oneui: var(--blue);
+  --color-oneui-dark: var(--blue-dark);
+  --color-oneui-soft: var(--blue-soft);
+  --color-oneui-green: var(--green);
+  --color-oneui-green-soft: var(--green-soft);
+  --color-oneui-amber: var(--amber);
+  --color-oneui-amber-soft: var(--amber-soft);
+  --color-oneui-red: var(--red);
+  --color-oneui-red-soft: var(--red-soft);
+  --color-oneui-violet: var(--violet);
+  --color-oneui-violet-soft: var(--violet-soft);
+  --color-oneui-teal: var(--teal);
+  --color-oneui-teal-soft: var(--teal-soft);
+  --color-oneui-pink: var(--pink);
+  --color-oneui-pink-soft: var(--pink-soft);
+  --color-oneui-orange: var(--orange);
+  --color-oneui-orange-soft: var(--orange-soft);
+  --color-oneui-sky: var(--sky);
+  --color-oneui-sky-soft: var(--sky-soft);
+  --color-oneui-navy: var(--navy);
+  --color-oneui-navy-soft: var(--navy-soft);
+  /* Text-safe variants of the accent hues (see the --*-text vars above). */
+  --color-oneui-text: var(--green-text);
+  --color-oneui-green-text: var(--green-text);
+  --color-oneui-amber-text: var(--amber-text);
+  --color-oneui-sky-text: var(--sky-text);
+  --color-oneui-teal-text: var(--teal-text);
+  --color-oneui-red-text: var(--red-text);
+  --color-oneui-violet-text: var(--violet-text);
+  --color-oneui-orange-text: var(--orange-text);
+  --color-oneui-pink-text: var(--pink-text);
+  --color-oneui-navy-text: var(--navy-text);
+  --shadow-oneui: var(--shadow);
+  --shadow-oneui-lg: var(--shadow-lg);
+  --radius-2xl: 12px;
+  --radius-3xl: 12px;
+}
+
+/* Reference numbers, amounts and data in JetBrains Mono with tabular
+ * figures and 0.04em tracking, so 0/O and 1/I never get confused. */
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.04em;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Urdu line under the hero. Nastaliq needs a tall line box or the
+ * ligatures clip vertically. */
+.urdu {
+  font-family: var(--font-urdu);
+  line-height: 2.1;
+}
+
+/* Self-hosted fonts (public/fonts/). Inter and JetBrains Mono are
+ * variable fonts: one file per family covers all weights the site uses.
+ * Plus Jakarta Sans is a variable font too — Google serves one latin
+ * file for the whole 200–800 axis, so one 27 KB file covers 600/700/800. */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url('/fonts/inter-latin.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500 600;
+  font-display: swap;
+  src: url('/fonts/jetbrains-mono-latin.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('/fonts/plus-jakarta-sans-latin.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Noto Nastaliq Urdu';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/noto-nastaliq-urdu-400-arabic.woff2') format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF;
+}
+
+/* Noto Nastaliq Urdu is the site's Urdu face (it was the fallback).
+ * Jameel Noori Nastaleeq was dropped 2026-12-07: its 6.9 MB file was
+ * 87% of the home page's payload, and subsetting cannot shrink it —
+ * Nastaliq's ligature closure pulls in ~19,000 of its 19,658 glyphs
+ * (a 5.36 MB subset). A no-closure subset is 13 KB but renders
+ * disconnected, broken letters — verified by screenshot 2026-12-07.
+ * Noto renders the same hero line correctly at 159 KB and was already
+ * self-hosted. The old jameel-noori-nastaleeq.woff is now unreferenced;
+ * delete it from public/fonts/ to drop 6.9 MB of dead weight. */
+
+/* Urdu (RTL) content blocks: Nastaliq face at weight 400 (the face
+ * ships one weight — the global h2/h3 600 would synthesize a fake
+ * bold), tall line box so tall glyphs never clip. */
+.urdu-heading {
+  font-family: var(--font-urdu);
+  font-weight: 400;
+  line-height: 2;
+}
+
+/* Ordered markers sit on the right in RTL, so the padding goes right;
+ * markers render in the mono face (Nastaliq digits would look wrong). */
+.urdu-list {
+  font-family: var(--font-urdu);
+  line-height: 2.1;
+  padding-right: 1.5rem;
+  padding-left: 0;
+}
+.urdu-list li::marker {
+  font-family: var(--font-mono);
+}
+
+/* Latin/digit runs inside RTL Urdu text (reference numbers, URLs,
+ * helplines, IDs): isolated left-to-right in the mono face so they
+ * read exactly as printed on the bill. */
+.urdu-ltr {
+  font-family: var(--font-mono);
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+/* Signature banner gradient (HeroShowcase): sky -> teal on the same
+ * 135deg diagonal as the pile-of-bills banner. Used for primary CTA
+ * buttons and for active pill/tab fills — the banner's teal-blue is
+ * the dominant accent; green stays the secondary brand accent. */
+.btn-gradient {
+  background-image: linear-gradient(90deg, #059669, #0f766e, #0f172a);
+  color: #fff;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    filter 0.25s ease;
+  will-change: transform;
+}
+.btn-gradient svg {
+  transition: transform 0.25s ease;
+}
+@media (hover: hover) {
+  .btn-gradient:hover {
+    transform: scale(1.03);
+    filter: brightness(1.08);
+    box-shadow: 0 14px 28px -10px rgba(5, 150, 105, 0.45);
+  }
+  .btn-gradient:hover svg {
+    transform: translate(2px, -2px);
+  }
+}
+.btn-gradient:active {
+  transform: scale(0.99);
+}
+.btn-gradient:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.45);
+}
+@media (prefers-reduced-motion: reduce) {
+  .btn-gradient,
+  .btn-gradient svg {
+    transition: none;
+  }
+  .btn-gradient:hover,
+  .btn-gradient:active,
+  .btn-gradient:hover svg {
+    transform: none;
+  }
+}
+
+/* Shared banner-gradient fill for active pills and tabs (category
+ * filter, CompanyTabs). Same sky -> teal diagonal as .btn-gradient. */
+.banner-gradient {
+  background-image: linear-gradient(90deg, #059669, #0f766e, #0f172a);
+}
+
+/* Portal cards (Pakistan + 4 provinces) — D-soft design chosen by
+ * user 2026-12-15 (mockup variant-d-soft): modern app-card structure
+ * with soft gradient header wash, gold-ring medallion emblem, arrow
+ * disc, stats row, white body, rounded-28, soft layered shadows,
+ * soft pill button. Uniform across all 5 portals; institution cards
+ * and hub/institution headers harmonised to the same system. */
+.portal-card {
+  background: #ffffff;
+  border: 1px solid rgba(5, 150, 105, 0.14);
+  border-radius: 28px;
+  box-shadow: 0 18px 38px -18px rgba(15, 23, 42, 0.35), 0 3px 10px rgba(15, 23, 42, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+@media (hover: hover) {
+  .portal-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(5, 150, 105, 0.28);
+    box-shadow: 0 2px 4px rgba(15, 23, 42, 0.06), 0 20px 38px -18px rgba(15, 23, 42, 0.42), 0 32px 56px -32px rgba(15, 23, 42, 0.3);
+  }
+}
+.portal-card:focus-visible { outline: 3px solid rgba(5, 150, 105, 0.55); outline-offset: 3px; }
+.portal-card-header {
+  position: relative;
+  background: #ffffff;
+  color: #0f172a;
+}
+.dark .portal-card-header {
+  background: #14231a;
+  color: #e6f4e8;
+}
+/* D-soft diagonal sheen over header wash; content sits above it. */
+.portal-card-header::after, .bbb-header::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(115deg, rgba(5, 150, 105, 0.07) 0 2px, transparent 2px 9px, rgba(5, 150, 105, 0.1) 9px 11px, transparent 11px 18px);
+  pointer-events: none;
+}
+.portal-card-header > *, .bbb-header > * { position: relative; z-index: 1; }
+.dark .portal-card-header::after, .dark .bbb-header::after {
+  background: repeating-linear-gradient(115deg, rgba(255, 255, 255, 0.045) 0 2px, transparent 2px 9px, rgba(5, 150, 105, 0.07) 9px 11px, transparent 11px 18px);
+}
+/* Gold-ring medallion for emblems/icons (D-soft). */
+.medallion {
+  border-radius: 9999px;
+  background: #ffffff;
+  border: 2px solid #059669;
+  box-shadow: 0 0 0 4px rgba(5, 150, 105, 0.22), 0 8px 18px rgba(15, 23, 42, 0.2);
+}
+.medallion-sm {
+  border-radius: 9999px;
+  background: #ffffff;
+  border: 1.5px solid #059669;
+  box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.2), 0 6px 14px rgba(15, 23, 42, 0.16);
+}
+/* Soft cream/gold arrow disc (D-soft). */
+.arrow-disc {
+  border-radius: 9999px;
+  background: rgba(5, 150, 105, 0.09);
+  border: 1px solid transparent;
+  color: #047857;
+  box-shadow: none;
+  transition: transform 0.25s ease, background 0.25s ease;
+}
+.group:hover .arrow-disc { transform: translateX(2px); background: rgba(5, 150, 105, 0.16); }
+.dark .arrow-disc { background: rgba(74, 222, 128, 0.14); color: #86efac; }
+.eyebrow-gold {
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  white-space: nowrap;
+  text-transform: uppercase;
+  color: #8a6d14;
+}
+.dark .eyebrow-gold { color: #e3c96b; }
+/* Portal card stats row (real counts from hub data). */
+.portal-stat {
+  min-width: 0;
+  overflow: hidden;
+  background: rgba(5, 150, 105, 0.05);
+  border: 1px solid transparent;
+  border-radius: 16px;
+}
+.dark .portal-stat {
+  background: rgba(74, 222, 128, 0.08);
+}
+.portal-stat b { display: block; font-size: 19px; line-height: 1.15; color: #0f172a; }
+.dark .portal-stat b { color: #e6f4e8; }
+.portal-stat span {
+  display: block;
+  font-size: 8.6px;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+  text-transform: uppercase;
+  color: #7c8a7f;
+}
+.dark .portal-stat span { color: #a9bfae; }
+.dark .portal-card {
+  background: linear-gradient(180deg, #16281c 0%, #14231a 100%);
+  border-color: rgba(5, 150, 105, 0.35);
+}
+.portal-card-badge {
+  background: rgba(5, 150, 105, 0.2);
+  border: 1px solid rgba(5, 150, 105, 0.3);
+  color: #6b5200;
+  letter-spacing: 0.01em;
+}
+.dark .portal-card-badge {
+  background: rgba(5, 150, 105, 0.24);
+  color: #f3dfa7;
+}
+.portal-card-cta {
+  background: rgba(5, 150, 105, 0.09);
+  color: #047857;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font-weight: 700;
+  transition: background 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+.group:hover .portal-card-cta {
+  background: rgba(5, 150, 105, 0.16);
+  transform: scale(1.02);
+}
+.dark .portal-card-cta { background: rgba(74, 222, 128, 0.14); color: #86efac; }
+.dark .group:hover .portal-card-cta { background: rgba(74, 222, 128, 0.22); }
+@media (prefers-reduced-motion: reduce) {
+  .portal-card, .portal-card-cta { transition: none; }
+  .portal-card:hover, .group:hover .portal-card-cta { transform: none; }
+}
+
+/* Frosted glass (Ronin-style transparency, measured from ronin.pk
+ * 2026-12-05: Ronin's header is roughly rgba(255,255,255,0.10-0.25)
+ * with a ~16-24px blur, and its dropdown panel roughly
+ * rgba(255,255,255,0.25-0.40) with the same blur — the page shows
+ * through clearly but blurred. Ours sits at the TOP of those ranges
+ * because Ronin's header text is WHITE over dark photography while
+ * ours is DARK ink over a light site: the extra tint is what keeps
+ * dark text readable over the site's one dark section (the glowing
+ * Helplines card) as it passes under the sticky bar. The dropdown
+ * panel sits a touch higher still (0.55): Ronin's opens over hero
+ * photography, ours opens over the text-heavy bill checker, and at
+ * 0.40 the checker's own headings bled through and collided with the
+ * menu items — at 0.55 the colours still showed through softly
+ * blurred, but the user reported the background items still mixing
+ * with the menu, so the panel went to 0.75 (2026-12-05): mostly
+ * opaque, only a faint frosted hint of the page behind. A desktop
+ * screenshot check the same evening showed the checker's teal edge
+ * and intro sentence STILL showing through at 0.75 ("Peak Hours"
+ * least readable), so the panel is now SOLID white (2026-12-05):
+ * no mixing at all. The backdrop blur is dropped with it (dead
+ * code over an opaque background). The header bar keeps its glass
+ * (0.35) — the Ronin look stays on the header. Content
+ * cards stay solid — glass there would cost readability for nothing. */
+.glass-bar {
+  background: rgba(255, 255, 255, 0.35);
+  -webkit-backdrop-filter: blur(20px) saturate(1.5);
+  backdrop-filter: blur(20px) saturate(1.5);
+}
+.dark .glass-bar {
+  background: rgba(15, 23, 42, 0.45);
+}
+.glass-panel {
+  background: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  box-shadow: 0 18px 40px -12px rgba(15, 23, 42, 0.28);
+}
+.dark .glass-panel {
+  background: #0f172a;
+  border-color: rgba(255, 255, 255, 0.12);
+  box-shadow: 0 18px 40px -12px rgba(0, 0, 0, 0.5);
+}
+
+/* Glowing dark card (Helplines & Reference Guides): the Ronin-style
+ * backdrop — a dark navy base with a teal/sky glow blooming from the
+ * top and a diagonal shine sweep, dark fading to light. Text on it
+ * must be light. The ::before shine paints under the content (it is
+ * the first child), so the text and button stay crisp above it. */
+.glow-card {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(120% 100% at 50% 0%, rgba(45, 212, 191, 0.38), rgba(45, 212, 191, 0) 55%),
+    radial-gradient(80% 70% at 85% 100%, rgba(2, 132, 199, 0.32), rgba(2, 132, 199, 0) 60%),
+    linear-gradient(160deg, #0a1a2e 0%, #0f172a 55%, #0b2231 100%);
+  box-shadow: 0 18px 50px -12px rgba(13, 148, 136, 0.45);
+}
+.glow-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(115deg, transparent 32%, rgba(255, 255, 255, 0.12) 46%, rgba(255, 255, 255, 0.03) 58%, transparent 72%);
+  pointer-events: none;
+}
+
+/* Banner pill badge (HeroShowcase): frosted white pill, slate text.
+ * The hairline ring keeps it legible on the plain #F8FAFC canvas,
+ * where the banner's own gradient backdrop is absent. */
+.banner-eyebrow {
+  background: rgba(255, 255, 255, 0.8);
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
+  box-shadow:
+    inset 0 0 0 1px rgba(15, 23, 42, 0.08),
+    0 1px 2px rgba(15, 23, 42, 0.05);
+  color: #334155;
+}
+.dark .banner-eyebrow {
+  background: rgba(255, 255, 255, 0.06);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+  color: #b9bdc6;
+}
+
+/* Headings and UI labels: Plus Jakarta Sans, bold, tight tracking.
+ * Unlayered, so this wins over the font-weight / leading / tracking
+ * utilities on h1-h3. Urdu headings are unaffected: .urdu-heading
+ * (a class) sets its own Nastaliq face and line box. */
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: -0.02em;
+}
+
+/* Provider / hub / guide card hover: a precise 200ms lift with a
+ * -4px rise, an emerald-tinted border and a soft ambient shadow —
+ * no tilt, no scale, so the card feels architectural, not playful.
+ * Hover-capable pointers only for the lift; the press state is
+ * tactile on touch too (a shallow dip while held). No layout shift
+ * at rest. */
+@media (hover: hover) {
+  .disco-card {
+    transition:
+      transform 0.2s cubic-bezier(0.22, 1, 0.36, 1),
+      box-shadow 0.2s ease,
+      border-color 0.2s ease;
+    will-change: transform;
+  }
+  .disco-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(13, 148, 136, 0.55);
+    box-shadow:
+      0 16px 32px -16px rgba(15, 23, 42, 0.18),
+      0 4px 12px -6px rgba(15, 23, 42, 0.1);
+  }
+  .dark .disco-card:hover {
+    box-shadow:
+      0 16px 32px -16px rgba(13, 148, 136, 0.3),
+      0 4px 12px -6px rgba(0, 0, 0, 0.55);
+  }
+}
+.disco-card:active {
+  transform: translateY(-1px) scale(0.98);
+  transition-duration: 0.08s;
+}
+
+/* Ambient radial glow behind the hero focal area: the banner's sky
+ * and teal washes fading to transparent — depth without clutter. */
+.hero-glow {
+  background:
+    radial-gradient(640px 320px at 18% 0%, rgba(2, 132, 199, 0.15), transparent 65%),
+    radial-gradient(560px 300px at 85% 10%, rgba(13, 148, 136, 0.16), transparent 65%);
+}
+
+/* Gradient text accent (used sparingly, e.g. hero slide words):
+ * the banner's sky -> teal diagonal. */
+.text-gradient {
+  background-image: linear-gradient(135deg, #0284c7, #0d9488);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Checker card top accent bar: the banner's sky -> teal. */
+.checker-bar {
+  position: relative;
+  overflow: hidden;
+}
+.checker-bar::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 5px;
+  background: linear-gradient(90deg, #0284c7, #0d9488);
+}
+
+/* Search bar — Dribbble-style UX (user 2026-12-15): large pill,
+ * light grey/soft wash, no border, placeholder left, segment label
+ * inside right, circular accent search button at the right end
+ * (site green, white magnifier). */
+.search-bar {
+  background: #f3f4f2;
+  border: 1.5px solid transparent;
+  box-shadow: none;
+  transition: background 0.2s ease, box-shadow 0.2s ease;
+}
+.search-bar:hover { background: #eef1ee; }
+.search-bar:focus-within {
+  background: #ffffff;
+  border-color: rgba(5, 150, 105, 0.25);
+  box-shadow: 0 0 0 4px rgba(5, 150, 105, 0.10);
+}
+.dark .search-bar { background: rgba(255, 255, 255, 0.07); }
+.dark .search-bar:hover { background: rgba(255, 255, 255, 0.10); }
+.dark .search-bar:focus-within {
+  background: rgba(255, 255, 255, 0.10);
+  border-color: rgba(134, 239, 172, 0.35);
+  box-shadow: 0 0 0 4px rgba(134, 239, 172, 0.12);
+}
+/* Circular accent button inside the pill's right end. */
+.search-bar-btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 48px; height: 48px; flex: none; border-radius: 9999px;
+  background: #15803d; color: #ffffff; cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+.search-bar-btn:hover { background: #166534; transform: scale(1.04); }
+.search-bar-btn:active { transform: scale(0.97); }
+.search-bar-btn:focus-visible { outline: 3px solid rgba(21, 128, 61, 0.4); outline-offset: 2px; }
+/* Segment/dropdown label inside the pill, before the round button. */
+.search-bar-seg {
+  flex: none; max-width: 8.5rem; appearance: none; -webkit-appearance: none;
+  background: transparent; border: 0; cursor: pointer;
+  font: inherit; font-size: 15px; font-weight: 600; color: #334155;
+  padding: 0.5rem 1.1rem 0.5rem 0.25rem;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23334155' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat; background-position: right center;
+}
+.search-bar-seg:focus-visible { outline: 3px solid rgba(21, 128, 61, 0.4); outline-offset: 2px; border-radius: 9999px; }
+.dark .search-bar-seg { color: #e2e8f0; }
+span.search-bar-seg { background-image: none; padding-right: 0.25rem; }
+@media (prefers-reduced-motion: reduce) {
+  .search-bar, .search-bar-btn { transition: none; }
+  .search-bar-btn:hover, .search-bar-btn:active { transform: none; }
+}
+
+/* Shared gradient-border field for labeled form inputs (NOT a pill —
+ * those keep their rounded-2xl shape). Same white surface + sky→teal
+ * hairline + teal focus glow as .search-bar, so no input on the site
+ * still looks like the old flat-grey style. Applied via ToolShell's
+ * inputClass and directly on the Saved Bills form fields. */
+.input-gradient {
+  background:
+    linear-gradient(#ffffff, #ffffff) padding-box,
+    linear-gradient(135deg, #0284c7 0%, #0d9488 100%) border-box;
+  border: 1.5px solid transparent;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.06);
+}
+.input-gradient:focus {
+  outline: none;
+  box-shadow:
+    0 0 0 4px rgba(13, 148, 136, 0.15),
+    0 8px 24px rgba(2, 132, 199, 0.14);
+}
+.dark .input-gradient {
+  background:
+    linear-gradient(rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.05)) padding-box,
+    linear-gradient(135deg, #0284c7 0%, #0d9488 100%) border-box;
+}
+
+/* Live-chip pulsing dot — transform/opacity only, so the animation stays
+ * on the compositor (the old box-shadow pulse forced a paint every
+ * frame, which Lighthouse flagged as a non-composited animation). The
+ * ring inherits the dot's background colour (red in peak hours, green
+ * otherwise) and scales/fades out from the dot's own box. */
+@keyframes oneui-pulse-ring {
+  0% {
+    transform: scale(1);
+    opacity: 0.7;
+  }
+  70% {
+    transform: scale(2.4);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(2.4);
+    opacity: 0;
+  }
+}
+.live-dot {
+  position: relative;
+}
+.live-dot::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 9999px;
+  background-color: inherit;
+  animation: oneui-pulse-ring 2s ease-out infinite;
+}
+
+/* Urdu headline under "Check your bill": fades + rises in on load over a
+ * static brand gradient. The old infinite background-position shimmer
+ * was a non-composited animation (forced a paint every frame), so it was
+ * removed — the gradient still paints, and reduced-motion users get the
+ * static line. The entrance is transform/opacity only (composited). */
+@keyframes urdu-headline-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.urdu-headline {
+  background: linear-gradient(90deg, #059669, #0f766e, #0f172a, #059669);
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: urdu-headline-in 0.7s ease-out both;
+}
+
+/* Hero carousel title: the ONE explicit 700 exception to the airy-type
+ * 600 base rule (owner brief). Unlayered class, so it beats the unlayered
+ * h1-h3 base rule on specificity. */
+.hero-slide-title {
+  font-size: clamp(1.25rem, 2.5vw, 1.65rem);
+  font-weight: 700;
+  line-height: 1.45;
+  letter-spacing: -0.01em;
+  color: #ffffff;
+}
+
+/* Hero track peek: on desktop the next slide's edge peeks in at the
+ * right of the card (mobile: flush, no peek). Read by the inline track
+ * transform in HomeView via var(--hero-peek). */
+.hero-track {
+  --hero-peek: 0px;
+}
+@media (min-width: 640px) {
+  .hero-track {
+    --hero-peek: 48px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-track {
+    transition: none !important;
+  }
+}
+
+/* A4 print: the fallback print path (and a parent Ctrl+P) prints the
+   summary sheet on A4 with exact colours. */
+@page {
+  size: A4;
+  margin: 8mm;
+}
+
+/* Clean print styles for duplicate bill sheet */
+@media print {
+  header,
+  nav,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+  .print-sheet {
+    border: 1px solid #d1d5db !important;
+    box-shadow: none !important;
+  }
+  /* The full bill is an iframe: in a parent-window print it cannot
+     paginate, so it would print clipped to its box. Never print it from
+     the parent — the Print button prints the iframe's own document
+     (correct A4 pagination), and a parent Ctrl+P prints the summary
+     sheet only, complete, instead of a half bill. */
+  .full-bill-wrap {
+    display: none !important;
+  }
+}
+
+/* D-soft system across hub + institution pages (user 2026-12-15):
+ * same gradient header wash + sheen as portal cards, gold-ring
+ * medallions, white body, rounded panels, soft layered shadows.
+ * Primary CTAs keep .btn-gradient with its hover zoom. */
+.bbb-panel {
+  background: #ffffff;
+  border: 1px solid rgba(5, 150, 105, 0.14);
+  box-shadow: 0 18px 38px -20px rgba(15, 23, 42, 0.35), 0 3px 10px rgba(15, 23, 42, 0.08);
+}
+.dark .bbb-panel {
+  background: #14231a;
+  border-color: rgba(5, 150, 105, 0.28);
+}
+.bbb-header {
+  position: relative;
+  background: #ffffff;
+  color: #0f172a;
+}
+.dark .bbb-header {
+  background: #14231a;
+  color: #e6f4e8;
+}
+.bbb-badge-gold {
+  background: rgba(5, 150, 105, 0.2);
+  border: 1px solid rgba(5, 150, 105, 0.3);
+  color: #6b5200;
+  letter-spacing: 0.01em;
+}
+.dark .bbb-badge-gold {
+  background: rgba(5, 150, 105, 0.24);
+  color: #f3dfa7;
+}
+.bbb-chip-light {
+  background: rgba(5, 150, 105, 0.08);
+  color: #047857;
+  border: 1px solid transparent;
+  border-radius: 999px;
+}
+.dark .bbb-chip-light {
+  background: rgba(74, 222, 128, 0.14);
+  color: #86efac;
+  border-color: transparent;
+}
+.bbb-h2 {
+  border-bottom: 3px solid rgba(5, 150, 105, 0.55);
+  padding-bottom: 0.35rem;
+  display: inline-block;
+}
+.bbb-tab {
+  background: rgba(5, 150, 105, 0.08);
+  color: #047857;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  padding: 11px 18px;
+  font-size: 14.5px;
+  font-weight: 700;
+  transition: background 0.25s ease, transform 0.25s ease;
+}
+@media (hover: hover) {
+  .bbb-tab:hover { background: rgba(5, 150, 105, 0.14); transform: scale(1.03); }
+}
+.dark .bbb-tab { background: rgba(74, 222, 128, 0.12); color: #86efac; }
+.dark .bbb-tab:hover { background: rgba(74, 222, 128, 0.2); }
+.bbb-tab-active {
+  background: rgba(5, 150, 105, 0.2);
+  color: #0f172a;
+}
+.dark .bbb-tab-active {
+  background: rgba(74, 222, 128, 0.26);
+  color: #e6f4e8;
+}
+/* Golden bar below logo + name zone (user 2026-12-15): replaced
+ * the diagonal hatch band/border with an elegant gold bar. The
+ * diagonal lines stay in the header background (sheen ::after). */
+.hatch-band {
+  display: block;
+  height: 4px;
+  flex: none;
+  background: linear-gradient(90deg, #a9821d 0%, #e6c65c 28%, #059669 52%, #f0d98a 76%, #b08a1e 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 248, 220, 0.75), inset 0 -1px 0 rgba(107, 82, 0, 0.35), 0 1px 3px rgba(5, 150, 105, 0.35);
+}
+.dark .hatch-band {
+  background: linear-gradient(90deg, #8a6a17 0%, #d4af37 28%, #b08a1e 52%, #e6c65c 76%, #96741a 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 248, 220, 0.45), inset 0 -1px 0 rgba(0, 0, 0, 0.4), 0 1px 3px rgba(5, 150, 105, 0.25);
+}
+/* V1 ultra-soft green primary CTA (portal/institution pages). */
+.btn-soft {
+  background: rgba(5, 150, 105, 0.14);
+  color: #0f172a;
+  border: 1px solid transparent;
+  font-weight: 700;
+  transition: background 0.25s ease, transform 0.25s ease;
+}
+.btn-soft svg { transition: transform 0.25s ease; }
+@media (hover: hover) {
+  .btn-soft:hover { background: rgba(5, 150, 105, 0.2); transform: scale(1.03); }
+  .btn-soft:hover svg { transform: translate(2px, -2px); }
+}
+.btn-soft:active { transform: scale(0.99); }
+.dark .btn-soft { background: rgba(74, 222, 128, 0.18); color: #e6f4e8; }
+.dark .btn-soft:hover { background: rgba(74, 222, 128, 0.26); }
+@media (prefers-reduced-motion: reduce) {
+  .bbb-tab, .btn-soft, .btn-soft svg { transition: none; }
+  .bbb-tab:hover, .btn-soft:hover, .btn-soft:active, .btn-soft:hover svg { transform: none; }
+}
+.inst-card {
+  background: #ffffff;
+  border: 1px solid rgba(5, 150, 105, 0.14);
+  border-radius: 28px;
+  box-shadow: 0 18px 38px -18px rgba(15, 23, 42, 0.35), 0 3px 10px rgba(15, 23, 42, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+@media (hover: hover) {
+  .inst-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(5, 150, 105, 0.28);
+    box-shadow: 0 2px 4px rgba(15, 23, 42, 0.06), 0 20px 38px -18px rgba(15, 23, 42, 0.42), 0 32px 56px -32px rgba(15, 23, 42, 0.3);
+  }
+}
+.inst-card:focus-visible { outline: 3px solid rgba(5, 150, 105, 0.55); outline-offset: 3px; }
+.dark .inst-card {
+  background: #14231a;
+  border-color: rgba(5, 150, 105, 0.28);
+}
+.inst-card-open {
+  background: rgba(5, 150, 105, 0.09);
+  color: #047857;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  padding: 0.65rem 1.2rem;
+  font-size: 14.5px;
+  font-weight: 700;
+  transition: transform 0.25s ease, background 0.25s ease, box-shadow 0.25s ease;
+}
+@media (hover: hover) {
+  .group:hover .inst-card-open {
+    transform: scale(1.05);
+    background: rgba(5, 150, 105, 0.16);
+  }
+  .dark .group:hover .inst-card-open { background: rgba(74, 222, 128, 0.22); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .inst-card, .inst-card-open { transition: none; }
+  .inst-card:hover, .group:hover .inst-card-open { transform: none; }
+}
+
+.dark .inst-card-open { background: rgba(74, 222, 128, 0.14); color: #86efac; }
+
+/* Dribbble clarity pass (user 2026-12-15): clean, professional,
+ * premium — generous whitespace, clear hierarchy, less visual noise.
+ * Plus Jakarta Sans headings / Inter body (see --font-sans/--font-display). */
+body { line-height: 1.6; letter-spacing: -0.011em; }
+h1, h2, h3, h4 { letter-spacing: -0.022em; line-height: 1.15; text-wrap: balance; }
+p { text-wrap: pretty; }
+main section { scroll-margin-top: 96px; }
+/* Quieter cards/panels: hairline border, one soft shadow layer */
+.portal-card, .inst-card, .bbb-panel {
+  border-color: rgba(15, 23, 42, 0.07);
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 12px 32px -16px rgba(15, 23, 42, 0.16);
+}
+@media (hover: hover) {
+  .portal-card:hover, .inst-card:hover {
+    box-shadow: 0 2px 4px rgba(15, 23, 42, 0.05), 0 20px 40px -20px rgba(15, 23, 42, 0.24);
+  }
+}
+.dark .portal-card, .dark .inst-card, .dark .bbb-panel {
+  border-color: rgba(255, 255, 255, 0.08);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 12px 32px -16px rgba(0, 0, 0, 0.5);
+}
+/* Clean header/nav + tidy footer — Dribbble header UX: clean white,
+   hairline, soft pills (2026-12-15) */
+.glass-bar {
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(14px) saturate(1.4);
+  border-bottom: 1px solid rgba(15, 23, 42, 0.06);
+  box-shadow: none;
+}
+.dark .glass-bar { background: rgba(10, 14, 11, 0.86); border-bottom-color: rgba(255, 255, 255, 0.07); }
+footer { line-height: 1.65; }
+footer a { text-decoration: none; }
+footer a:hover { text-decoration: underline; text-underline-offset: 3px; }
+/* Consistent section rhythm + calmer dividers */
+.bbb-h2 { border-bottom-width: 2px; }
+hr { border-color: rgba(15, 23, 42, 0.07); }
+.dark hr { border-color: rgba(255, 255, 255, 0.08); }
+::selection { background: rgba(5, 150, 105, 0.16); }
+
+/* Cookie consent banner (Dribbble-style bottom card, 2026-12-15):
+ * white card, hairline border, soft shadow, emerald/slate
+ * accents, emerald Accept pill + soft Decline pill. */
+.cookie-consent {
+  position: fixed;
+  left: 0; right: 0; bottom: 0;
+  z-index: 60;
+  display: flex;
+  justify-content: center;
+  padding: 14px 14px calc(14px + env(safe-area-inset-bottom));
+  pointer-events: none;
+  font-family: var(--font-sans);
+}
+.cookie-consent-card {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  max-width: 760px;
+  background: #ffffff;
+  border: 1px solid rgba(5, 150, 105, 0.12);
+  border-top: 3px solid #059669;
+  border-radius: 24px;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.06), 0 24px 48px -20px rgba(15, 23, 42, 0.35);
+  padding: 16px 18px;
+  animation: cookie-consent-in 0.35s ease both;
+}
+@keyframes cookie-consent-in {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.cookie-consent-icon {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px; height: 42px;
+  border-radius: 999px;
+  background: rgba(5, 150, 105, 0.08);
+  color: #047857;
+}
+.cookie-consent-text { flex: 1 1 auto; min-width: 0; }
+.cookie-consent-title {
+  font-size: 15px; font-weight: 700; color: #0d0c22;
+  letter-spacing: -0.01em; line-height: 1.3;
+}
+.cookie-consent-body {
+  font-size: 13.5px; line-height: 1.55; color: #3d3d4e; margin-top: 2px;
+}
+.cookie-consent-body a {
+  color: #047857; font-weight: 600;
+  text-decoration: underline; text-underline-offset: 3px;
+}
+.cookie-consent-actions {
+  flex: none; display: flex; gap: 8px; align-items: center;
+}
+.cookie-consent-accept, .cookie-consent-decline {
+  min-height: 44px;
+  padding: 0.6rem 1.35rem;
+  border-radius: 999px;
+  font-size: 14.5px; font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+.cookie-consent-accept {
+  background: #047857; color: #ffffff; border: 1px solid #047857;
+}
+.cookie-consent-decline {
+  background: rgba(5, 150, 105, 0.08); color: #047857;
+  border: 1px solid transparent;
+}
+@media (hover: hover) {
+  .cookie-consent-accept:hover { background: #047857; transform: scale(1.03); }
+  .cookie-consent-decline:hover { background: rgba(5, 150, 105, 0.16); transform: scale(1.03); }
+}
+.cookie-consent-accept:active, .cookie-consent-decline:active { transform: scale(0.98); }
+.dark .cookie-consent-card {
+  background: #14231a;
+  border-color: rgba(5, 150, 105, 0.3);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.4), 0 24px 48px -20px rgba(0,0,0,0.7);
+}
+.dark .cookie-consent-title { color: #f5f6f8; }
+.dark .cookie-consent-body { color: #b9bdc6; }
+.dark .cookie-consent-body a { color: #86efac; }
+.dark .cookie-consent-icon { background: rgba(74, 222, 128, 0.14); color: #86efac; }
+.dark .cookie-consent-accept { background: #2aa248; border-color: #2aa248; color: #ffffff; }
+.dark .cookie-consent-decline { background: rgba(74, 222, 128, 0.14); color: #86efac; }
+@media (max-width: 560px) {
+  .cookie-consent-card { flex-wrap: wrap; padding: 14px 16px; border-radius: 20px; }
+  .cookie-consent-actions { width: 100%; }
+  .cookie-consent-accept, .cookie-consent-decline { flex: 1 1 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cookie-consent-card { animation: none; }
+  .cookie-consent-accept, .cookie-consent-decline { transition: none; }
+}
+
+/* ===== Premium hero (user 2026-12-15) =====
+   Concept 1 "3D Bill Stack" from pakportalonline-hero-premium-v2, rebuilt as
+   pure CSS: no images, fixed-height scene, transform-only float —
+   zero CLS. Deep green / muted gold on a light wash; dark variant
+   keeps the same geometry on a deep-green stage. */
+.hero-premium {
+  background:
+    radial-gradient(600px 340px at 88% 0%, rgba(212, 160, 23, 0.16), transparent 60%),
+    radial-gradient(560px 380px at 4% 100%, rgba(5, 150, 105, 0.12), transparent 60%),
+    linear-gradient(160deg, #ffffff, #f4f8f2);
+  box-shadow: 0 24px 48px -24px rgba(13, 12, 34, 0.18);
+}
+.dark .hero-premium {
+  background:
+    radial-gradient(560px 320px at 88% 0%, rgba(242, 201, 76, 0.20), transparent 60%),
+    radial-gradient(560px 380px at 4% 100%, rgba(34, 197, 94, 0.22), transparent 60%),
+    linear-gradient(155deg, #0b3d20, #062b16 65%, #041f10);
+}
+.hero-cta {
+  background: linear-gradient(90deg, #059669, #0f766e, #0f172a);
+  box-shadow: 0 12px 26px rgba(5, 150, 105, 0.40), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+}
+@media (hover: hover) {
+  .hero-cta:hover { filter: brightness(1.1); }
+}
+.hero-cta:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(21, 128, 61, 0.45), 0 12px 26px rgba(5, 150, 105, 0.40);
+}
+.hero-company-select {
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23334155' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+}
+.dark .hero-company-select {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23e2e8f0' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+}
+.hero-company-select option { color: #0f172a; }
+
+/* 3D scene — fixed height reserves the space before paint. */
+.hero3d-scene {
+  position: relative;
+  height: 300px;
+  perspective: 1100px;
+}
+@media (min-width: 1024px) {
+  .hero3d-scene { height: 430px; }
+}
+.hero3d-ring {
+  position: absolute; right: -40px; top: 6px;
+  width: 360px; height: 360px; border-radius: 50%;
+  border: 2px dashed rgba(212, 160, 23, 0.55);
+  transform: rotateX(62deg);
+}
+.hero3d-floor {
+  position: absolute; right: 16px; bottom: 8px;
+  width: 280px; height: 52px; border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(5, 150, 105, 0.30), transparent);
+  filter: blur(6px);
+}
+.hero3d-stack {
+  position: absolute; inset: 0;
+  transform-style: preserve-3d;
+  transform: rotateY(-22deg) rotateX(9deg) scale(0.72);
+  transform-origin: center top;
+}
+@media (min-width: 640px) {
+  .hero3d-stack { transform: rotateY(-22deg) rotateX(9deg) scale(0.88); }
+}
+@media (min-width: 1024px) {
+  .hero3d-stack { transform: rotateY(-24deg) rotateX(10deg); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .hero3d-stack { animation: hero3d-float 7s ease-in-out infinite; }
+}
+@keyframes hero3d-float {
+  0%, 100% { translate: 0 0; }
+  50% { translate: 0 -8px; }
+}
+.hero3d-bill {
+  position: absolute; width: 252px;
+  border-radius: 18px; padding: 18px 20px;
+  background: #ffffff; border: 1px solid #e7e7e9; color: #0d0c22;
+  box-shadow: 0 34px 60px rgba(13, 12, 34, 0.20), 0 6px 14px rgba(13, 12, 34, 0.10);
+}
+.hero3d-back  { left: 50%; top: 0;    transform: translateX(-38%) translateZ(-90px) rotate(4deg); opacity: 0.94; }
+.hero3d-mid   { left: 50%; top: 82px; transform: translateX(-52%) translateZ(-45px) rotate(-2deg); }
+.hero3d-front { left: 50%; top: 166px; transform: translateX(-66%) translateZ(30px); }
+.hero3d-prov {
+  display: flex; align-items: center; gap: 8px;
+  font-size: 11px; font-weight: 800; letter-spacing: 0.08em;
+  text-transform: uppercase; color: #6e6d7a;
+}
+.hero3d-sample {
+  border: 1px solid rgba(212, 160, 23, 0.6); color: #92600a;
+  border-radius: 9999px; padding: 1px 7px;
+  font-size: 9px; letter-spacing: 0.1em;
+}
+.hero3d-amt { font-size: 30px; font-weight: 850; letter-spacing: -0.02em; margin: 4px 0 2px; }
+.hero3d-due { font-size: 12px; font-weight: 600; color: #6e6d7a; }
+.hero3d-bars { display: flex; align-items: flex-end; gap: 5px; height: 44px; margin-top: 12px; }
+.hero3d-bars i {
+  flex: 1; border-radius: 4px 4px 2px 2px;
+  background: linear-gradient(180deg, #22c55e, #15803d);
+}
+.hero3d-bars i.hero3d-bar-gold { background: linear-gradient(180deg, #f2c94c, #d4a017); }
+.hero3d-stamp {
+  position: absolute; right: 14px; top: 46px;
+  border: 2px solid #047857; color: #047857;
+  font-size: 12px; font-weight: 900; letter-spacing: 0.14em;
+  padding: 4px 10px; border-radius: 7px;
+  transform: rotate(-6deg); background: rgba(255, 255, 255, 0.78);
+}
+.hero3d-chip {
+  position: absolute; z-index: 4;
+  background: #ffffff; border: 1px solid #e7e7e9; color: #0d0c22;
+  border-radius: 14px; padding: 10px 14px;
+  box-shadow: 0 20px 40px rgba(13, 12, 34, 0.16);
+  font-size: 12px; font-weight: 700; line-height: 1.3;
+}
+.hero3d-chip b { display: block; font-size: 14.5px; }
+.hero3d-chip small { color: #6e6d7a; font-weight: 600; }
+.hero3d-chip-a { left: 0; top: 56px; }
+.hero3d-chip-b { right: 0; bottom: 30px; }
+@media (max-width: 639px) {
+  .hero3d-chip-a { top: 18px; }
+  .hero3d-chip-b { bottom: 6px; }
+  .hero3d-ring { width: 280px; height: 280px; right: -60px; }
+}
+
+/* Portal cards 4C Vertical Index Rail (user 2026-12-15): rotated
+ * index rail down left edge, centred emblem watermark, ruled stats,
+ * underlined CTA. All 5 portal cards uniform. */
+.portal-4c { background: #ffffff; border: 1px solid #dce6dc; border-radius: 22px; box-shadow: 0 18px 38px -18px rgba(15,23,42,.22); }
+.portal-4c-body { padding: 18px 20px 18px 62px; }
+.portal-4c-rail { position: absolute; left: 0; top: 0; bottom: 0; width: 44px; background: linear-gradient(180deg,#0b3d27,#14663a); display: flex; align-items: center; justify-content: center; transition: background .3s ease; z-index: 1; }
+.portal-4c-rail span { transform: rotate(-90deg); white-space: nowrap; color: #f3d27a; font-weight: 800; letter-spacing: .24em; font-size: 11px; text-transform: uppercase; transition: color .3s ease; }
+.portal-4c-wm { position: absolute; left: 58%; top: 44%; transform: translate(-50%,-50%); width: 150px; max-width: 70%; opacity: .06; pointer-events: none; }
+.portal-4c-rule { width: 40px; height: 4px; background: #059669; border-radius: 3px; margin: 9px 0; }
+.portal-4c-stats { border-top: 1px solid #e6e2d2; border-bottom: 1px solid #e6e2d2; padding: 8px 0; }
+.portal-4c-stat b { display: block; font-size: 19px; line-height: 1.1; font-weight: 800; color: #0b3d27; }
+.portal-4c-stat span { display: block; font-size: 9px; font-weight: 700; letter-spacing: .02em; white-space: normal; line-height: 1.15; padding-right: 4px; text-transform: uppercase; color: #7a8a7f; margin-top: 2px; }
+.portal-4c-cta u { text-decoration-color: #059669; text-decoration-thickness: 3px; text-underline-offset: 6px; }
+@media (hover: hover) {
+  .portal-4c:hover { transform: translateY(-8px); border-color: #059669; box-shadow: 0 36px 56px -20px rgba(15,23,42,.4); }
+  .portal-4c:hover .portal-4c-rail { background: linear-gradient(180deg,#059669,#34d399); }
+  .portal-4c:hover .portal-4c-rail span { color: #231a02; }
+}
+.dark .portal-4c { background: linear-gradient(180deg,#16281c,#12241a); border-color: rgba(201,162,39,.35); }
+.dark .portal-4c-wm { opacity: .09; filter: invert(1); }
+.dark .portal-4c-stats { border-color: rgba(231,198,90,.28); }
+.dark .portal-4c-stat b { color: #f3d27a; }
+.dark .portal-4c-stat span { color: #a9bfae; }
+@media (prefers-reduced-motion: reduce) { .portal-4c:hover { transform: none; } }
+
+/* 4C replicated on institution cards inside the 5 portals. */
+.inst-4c { border-radius: 22px; }
+.inst-4c-rail { position: absolute; left: 0; top: 0; bottom: 0; width: 34px; background: linear-gradient(180deg,#0b3d27,#14663a); display: flex; align-items: center; justify-content: center; transition: background .3s ease; z-index: 1; overflow: hidden; }
+.inst-4c-rail span { transform: rotate(-90deg); white-space: nowrap; color: #f3d27a; font-weight: 800; letter-spacing: .22em; font-size: 10px; text-transform: uppercase; transition: color .3s ease; }
+.inst-4c-wm { position: absolute; right: -18px; top: 42%; width: 110px; height: 110px; opacity: .05; color: #0b3d27; pointer-events: none; }
+.inst-4c-rule { margin: 0 0 2px; width: 34px; }
+@media (hover: hover) {
+  .inst-4c:hover { border-color: #059669; }
+  .inst-4c:hover .inst-4c-rail { background: linear-gradient(180deg,#059669,#34d399); }
+  .inst-4c:hover .inst-4c-rail span { color: #231a02; }
+}
+.dark .inst-4c-wm { color: #f3d27a; opacity: .07; }
+@media (prefers-reduced-motion: reduce) { .inst-4c-rail { transition: none; } }
+
+/* Telecommunications Companies tab — refined signal glare (user 2026-12-16).
+   Slow soft sweep + packets on trails + radiating arcs; transform/opacity
+   only, zero layout shift. Reduced motion = clean static M1 tab. */
+.telecom-glare { position: absolute; top: -50%; bottom: -50%; left: 0; width: 48%; z-index: 2; pointer-events: none; opacity: 0;
+  background: linear-gradient(100deg, transparent 0%, rgba(34,211,238,.06) 30%, rgba(255,255,255,.5) 50%, rgba(245,197,66,.14) 62%, transparent 100%);
+  filter: blur(16px); transform: translateX(-150%) skewX(-10deg);
+  animation: telecom-glare-sweep 8s cubic-bezier(.4,0,.2,1) infinite; }
+.telecom-glare-second { width: 24%; animation-delay: 1.1s;
+  background: linear-gradient(100deg, transparent, rgba(46,230,168,.16) 50%, transparent); }
+@keyframes telecom-glare-sweep {
+  0% { transform: translateX(-155%) skewX(-10deg); opacity: 0; }
+  12% { opacity: 1; }
+  52% { transform: translateX(330%) skewX(-10deg); opacity: 1; }
+  62%, 100% { transform: translateX(355%) skewX(-10deg); opacity: 0; } }
+.telecom-pulse { opacity: .82; filter: drop-shadow(0 0 9px currentColor); }
+.telecom-arc { opacity: 0; transform-box: fill-box; transform-origin: 50% 100%;
+  animation: telecom-arc-out 5.4s cubic-bezier(.25,.6,.35,1) infinite; }
+.telecom-arc-2 { animation-delay: 1.8s; }
+.telecom-arc-3 { animation-delay: 3.6s; }
+@keyframes telecom-arc-out {
+  0% { opacity: 0; transform: scale(.6); }
+  28% { opacity: .5; }
+  72% { opacity: .22; }
+  100% { opacity: 0; transform: scale(1.22); } }
+.telecom-beacon { animation: telecom-beacon-breathe 3.4s ease-in-out infinite; }
+@keyframes telecom-beacon-breathe { 0%, 100% { opacity: .45; } 50% { opacity: .9; } }
+.telecom-trail-glow { animation: telecom-trail-breathe 8s ease-in-out infinite; }
+@keyframes telecom-trail-breathe { 0%, 100% { opacity: .72; } 42% { opacity: .95; } }
+@media (prefers-reduced-motion: reduce) {
+  .telecom-glare, .telecom-arc, .telecom-beacon, .telecom-trail-glow { animation: none !important; }
+  .telecom-glare, .telecom-pulse { display: none; }
+  .telecom-arc { opacity: .5; transform: none; }
+}
