@@ -187,7 +187,7 @@ export function PortalHandoff({ providerId }: { providerId: string }) {
       : "text";
 
   return (
-    <div className="rounded-2xl border border-slate-200/80 dark:border-line bg-surface p-6 space-y-4 text-left">
+    <div className="rounded-lg border border-slate-200/80 dark:border-line bg-surface p-6 space-y-4 text-left">
       <div className="space-y-1.5">
         <h2 className="text-lg font-semibold text-ink">
           {hasPortal
@@ -213,7 +213,7 @@ export function PortalHandoff({ providerId }: { providerId: string }) {
           : ["Enter your ID", "Save it", "One tap next month"]
         ).map((label, i, arr) => (
           <li key={label} className="flex items-center gap-1.5">
-            <span className="inline-flex h-5 w-5 items-center justify-center rounded-full bg-[#E0F2FE] text-teal-700 dark:bg-white/10 dark:text-teal-300 text-[11px] font-bold">
+            <span className="inline-flex h-5 w-5 items-center justify-center rounded-md bg-[#E0F2FE] text-teal-700 dark:bg-white/10 dark:text-teal-300 text-[11px] font-bold">
               {i + 1}
             </span>
             <span className="text-xs font-medium text-ink-2">{label}</span>
@@ -237,7 +237,7 @@ export function PortalHandoff({ providerId }: { providerId: string }) {
           {/* ID input — same search-bar pill as the home checker
               (gradient border + teal focus glow, no magnifier: this is
               an ID field, not a search). */}
-          <div className="search-bar flex items-center rounded-full px-[18px]">
+          <div className="search-bar flex items-center rounded-md px-[18px]">
             <input
               id={`handoff-${provider.id}`}
               type="text"
@@ -274,7 +274,7 @@ export function PortalHandoff({ providerId }: { providerId: string }) {
             >
               {secondary.label}
             </label>
-            <div className="search-bar flex items-center rounded-full px-[18px]">
+            <div className="search-bar flex items-center rounded-md px-[18px]">
               <input
                 id={`handoff-${provider.id}-2`}
                 type={secondary.kind === "date" ? "date" : "text"}
@@ -303,7 +303,7 @@ export function PortalHandoff({ providerId }: { providerId: string }) {
         {error ? (
           <p
             role="alert"
-            className="flex items-center gap-2 bg-oneui-red-soft text-oneui-red-text font-semibold text-sm px-4 py-2 rounded-[14px]"
+            className="flex items-center gap-2 bg-oneui-red-soft text-oneui-red-text font-semibold text-sm px-4 py-2 rounded-lg"
           >
             <AlertTriangle className="w-4 h-4 shrink-0" aria-hidden="true" />
             <span>{error}</span>
@@ -319,7 +319,7 @@ export function PortalHandoff({ providerId }: { providerId: string }) {
               {saved.map((r) => (
                 <span
                   key={r.referenceNumber}
-                  className="inline-flex items-center gap-1.5 rounded-full border border-line bg-surface-2 pl-3 pr-1.5 py-1"
+                  className="inline-flex items-center gap-1.5 rounded-md border border-line bg-surface-2 pl-3 pr-1.5 py-1"
                 >
                   <button
                     type="button"
@@ -339,7 +339,7 @@ export function PortalHandoff({ providerId }: { providerId: string }) {
                     type="button"
                     onClick={() => removeSaved(r.referenceNumber)}
                     aria-label={`Remove saved ID ${r.label}`}
-                    className="inline-flex items-center justify-center w-5 h-5 rounded-full text-ink-3 hover:text-oneui-red-text hover:bg-oneui-red-soft"
+                    className="inline-flex items-center justify-center w-5 h-5 rounded-md text-ink-3 hover:text-oneui-red-text hover:bg-oneui-red-soft"
                   >
                     <X className="w-3.5 h-3.5" aria-hidden="true" />
                   </button>
@@ -374,7 +374,7 @@ export function PortalHandoff({ providerId }: { providerId: string }) {
             >
               Nickname for this ID
             </label>
-            <div className="search-bar flex items-center rounded-full px-[18px]">
+            <div className="search-bar flex items-center rounded-md px-[18px]">
               <input
                 id={`handoff-${provider.id}-nick`}
                 type="text"
@@ -390,7 +390,7 @@ export function PortalHandoff({ providerId }: { providerId: string }) {
         <div className="pt-1">
           <button
             type="submit"
-            className="btn-gradient min-h-[48px] w-full px-6 rounded-full text-sm font-medium text-center inline-flex items-center justify-center gap-2 transition-all active:scale-[0.97]"
+            className="btn-gradient min-h-[48px] w-full px-6 rounded-md text-sm font-medium text-center inline-flex items-center justify-center gap-2 transition-all active:scale-[0.97]"
           >
             {hasPortal ? (
               <>
@@ -429,7 +429,7 @@ export function PortalHandoff({ providerId }: { providerId: string }) {
       {toast ? (
         <div
           role="status"
-          className="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 flex items-center gap-2 rounded-full bg-ink px-5 py-3 text-sm font-medium text-white shadow-lg"
+          className="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 flex items-center gap-2 rounded-md bg-ink px-5 py-3 text-sm font-medium text-white shadow-lg"
         >
           <Check className="w-4 h-4 shrink-0 text-[#7AC142]" aria-hidden="true" />
           <span>{toast}</span>

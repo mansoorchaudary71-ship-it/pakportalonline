@@ -47,7 +47,7 @@ function DropdownItem({ provider }: { provider: ProviderInfo }) {
   return (
     <a
       href={toHref(provider.route)}
-      className="flex items-center gap-2.5 rounded-xl px-2.5 py-2 text-left transition-colors hover:bg-[rgba(5,150,105,0.18)] focus-visible:bg-[rgba(5,150,105,0.18)] dark:hover:bg-emerald-400/25 dark:focus-visible:bg-emerald-400/25"
+      className="flex items-center gap-2.5 rounded-lg px-2.5 py-2 text-left transition-colors hover:bg-[rgba(5,150,105,0.18)] focus-visible:bg-[rgba(5,150,105,0.18)] dark:hover:bg-emerald-400/25 dark:focus-visible:bg-emerald-400/25"
     >
       <ProviderLogo provider={provider} size={28} />
       <span className="min-w-0">
@@ -109,13 +109,13 @@ function NavDropdown({
             requestAnimationFrame(() => rootRef.current?.querySelector<HTMLElement>("[data-dropdown-panel] a")?.focus());
           }
         }}
-        className={`inline-flex min-h-[38px] items-center gap-1 whitespace-nowrap rounded-full px-3 py-1.5 text-[13.5px] font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-600 ${open ? "bg-[rgba(5,150,105,0.22)] text-[#0f172a] dark:bg-emerald-400/25 dark:text-white" : "text-ink-2 hover:bg-[rgba(5,150,105,0.18)] hover:text-[#0f172a] dark:hover:bg-emerald-400/25 dark:hover:text-white"}`}
+        className={`inline-flex min-h-[38px] items-center gap-1 whitespace-nowrap rounded-md px-3 py-1.5 text-[13.5px] font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-600 ${open ? "bg-[rgba(5,150,105,0.22)] text-[#0f172a] dark:bg-emerald-400/25 dark:text-white" : "text-ink-2 hover:bg-[rgba(5,150,105,0.18)] hover:text-[#0f172a] dark:hover:bg-emerald-400/25 dark:hover:text-white"}`}
       >
         {label}
         <ChevronDown className={`h-3.5 w-3.5 transition-transform duration-200 ${open ? "rotate-180" : ""}`} aria-hidden="true" />
       </button>
       <div data-dropdown-panel className={`absolute left-1/2 top-full z-50 ${wide ? "w-[340px]" : "w-72"} -translate-x-1/2 pt-2 transition-all duration-150 ${open ? "visible opacity-100" : "invisible opacity-0"}`}>
-        <div className="max-h-[70vh] overflow-y-auto rounded-2xl border border-[#e7e7e9] bg-white p-2 shadow-[0_24px_48px_-20px_rgba(13,12,34,0.25)] dark:border-white/10 dark:bg-[#101511]">
+        <div className="max-h-[70vh] overflow-y-auto rounded-lg border border-[#e7e7e9] bg-white p-2 shadow-[0_24px_48px_-20px_rgba(13,12,34,0.25)] dark:border-white/10 dark:bg-[#101511]">
           {children}
         </div>
       </div>
@@ -127,7 +127,7 @@ function NavLink({ href, label }: { href: string; label: string }) {
   return (
     <a
       href={toHref(href)}
-      className="inline-flex min-h-[38px] items-center whitespace-nowrap rounded-full px-3 py-1.5 text-[13.5px] font-medium text-ink-2 transition-colors hover:bg-[rgba(5,150,105,0.18)] hover:text-[#0f172a] dark:hover:bg-emerald-400/25 dark:hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-600"
+      className="inline-flex min-h-[38px] items-center whitespace-nowrap rounded-md px-3 py-1.5 text-[13.5px] font-medium text-ink-2 transition-colors hover:bg-[rgba(5,150,105,0.18)] hover:text-[#0f172a] dark:hover:bg-emerald-400/25 dark:hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-600"
     >
       {label}
     </a>
@@ -211,7 +211,7 @@ export function SiteHeader({
                 closeAll();
                 onOpenProvider(p.id);
               }}
-              className="flex w-full items-center gap-3 rounded-xl px-3 py-2.5 text-left transition-colors hover:bg-[rgba(5,150,105,0.18)] focus-visible:bg-[rgba(5,150,105,0.18)] dark:hover:bg-emerald-400/25 dark:focus-visible:bg-emerald-400/25"
+              className="flex w-full items-center gap-3 rounded-lg px-3 py-2.5 text-left transition-colors hover:bg-[rgba(5,150,105,0.18)] focus-visible:bg-[rgba(5,150,105,0.18)] dark:hover:bg-emerald-400/25 dark:focus-visible:bg-emerald-400/25"
             >
               <ProviderLogo provider={p} size={32} />
               <span className="min-w-0">
@@ -237,7 +237,7 @@ export function SiteHeader({
           <button
             type="button"
             onClick={() => onNavigateTab("home")}
-            className="flex shrink-0 items-center gap-[11px] max-[379px]:gap-2 rounded-[13px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-oneui"
+            className="flex shrink-0 items-center gap-[11px] max-[379px]:gap-2 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-oneui"
             aria-label="PakPortalOnline — home"
           >
             <LogoLockup
@@ -285,8 +285,8 @@ export function SiteHeader({
                       aria-current={selected ? "page" : undefined}
                       className={
                         selected
-                          ? "rounded-full bg-[#059669] px-3.5 py-2 text-[13px] font-semibold text-white opacity-100 shadow-sm transition hover:bg-[#047857] hover:opacity-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#059669]"
-                          : "rounded-full bg-[rgba(5,150,105,0.12)] px-3.5 py-2 text-[13px] font-semibold text-[#047857] opacity-100 transition hover:bg-[rgba(5,150,105,0.34)] hover:text-[#0f172a] focus-visible:bg-[rgba(5,150,105,0.34)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-600 dark:bg-white/15 dark:text-emerald-200 dark:hover:bg-emerald-400/40 dark:hover:text-white"
+                          ? "rounded-md bg-[#059669] px-3.5 py-2 text-[13px] font-semibold text-white opacity-100 shadow-sm transition hover:bg-[#047857] hover:opacity-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#059669]"
+                          : "rounded-md bg-[rgba(5,150,105,0.12)] px-3.5 py-2 text-[13px] font-semibold text-[#047857] opacity-100 transition hover:bg-[rgba(5,150,105,0.34)] hover:text-[#0f172a] focus-visible:bg-[rgba(5,150,105,0.34)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-600 dark:bg-white/15 dark:text-emerald-200 dark:hover:bg-emerald-400/40 dark:hover:text-white"
                       }
                     >
                       {tab.label}
@@ -306,7 +306,7 @@ export function SiteHeader({
               type="button"
               onClick={() => setSearchOpen(true)}
               aria-label="Search provider or city"
-              className="inline-flex min-h-[44px] min-w-[44px] items-center gap-2 rounded-full border border-slate-200/80 bg-white/70 backdrop-blur px-2 md:px-2.5 text-sm text-ink-3 shadow-sm transition-colors hover:border-slate-300 hover:text-ink dark:bg-white/10 sm:px-3"
+              className="inline-flex min-h-[44px] min-w-[44px] items-center gap-2 rounded-md border border-slate-200/80 bg-white/70 backdrop-blur px-2 md:px-2.5 text-sm text-ink-3 shadow-sm transition-colors hover:border-slate-300 hover:text-ink dark:bg-white/10 sm:px-3"
             >
               <Search className="h-4 w-4" aria-hidden="true" />
               <span className="hidden text-[13px] 2xl:inline">
@@ -318,7 +318,7 @@ export function SiteHeader({
               onClick={() => setDrawerOpen(true)}
               aria-label="Open menu"
               aria-expanded={drawerOpen}
-              className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-full border border-line bg-white/70 backdrop-blur px-2 text-ink-2 transition-colors hover:border-surface-3 hover:text-ink dark:bg-white/10 xl:hidden"
+              className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-md border border-line bg-white/70 backdrop-blur px-2 text-ink-2 transition-colors hover:border-surface-3 hover:text-ink dark:bg-white/10 xl:hidden"
             >
               <Menu className="h-5 w-5" aria-hidden="true" />
             </button>
@@ -340,9 +340,9 @@ export function SiteHeader({
             onClick={() => setSearchOpen(false)}
             className="absolute inset-0 bg-slate-900/40"
           />
-          <div className="glass-panel relative w-full max-w-[520px] overflow-hidden rounded-3xl">
+          <div className="glass-panel relative w-full max-w-[520px] overflow-hidden rounded-lg">
             {/* Search row — same search-bar pill as the home checker. */}
-            <div className="search-bar mx-3 mt-3 flex items-center gap-2.5 rounded-full px-4 py-2">
+            <div className="search-bar mx-3 mt-3 flex items-center gap-2.5 rounded-md px-4 py-2">
               <Search className="h-5 w-5 shrink-0 text-teal-600 dark:text-teal-400" aria-hidden="true" />
               <input
                 ref={searchInputRef}
@@ -357,7 +357,7 @@ export function SiteHeader({
                 type="button"
                 onClick={() => setSearchOpen(false)}
                 aria-label="Close search"
-                className="rounded-full p-1 text-ink-3 transition-colors hover:bg-[rgba(5,150,105,0.18)] focus-visible:bg-[rgba(5,150,105,0.18)] dark:hover:bg-emerald-400/25 dark:focus-visible:bg-emerald-400/25 hover:text-ink"
+                className="rounded-md p-1 text-ink-3 transition-colors hover:bg-[rgba(5,150,105,0.18)] focus-visible:bg-[rgba(5,150,105,0.18)] dark:hover:bg-emerald-400/25 dark:focus-visible:bg-emerald-400/25 hover:text-ink"
               >
                 <X className="h-5 w-5" aria-hidden="true" />
               </button>
@@ -392,7 +392,7 @@ export function SiteHeader({
               type="button"
               onClick={() => setDrawerOpen(false)}
               aria-label="Close menu"
-              className="rounded-full p-2 text-ink-2 transition-colors hover:bg-[rgba(5,150,105,0.18)] focus-visible:bg-[rgba(5,150,105,0.18)] dark:hover:bg-emerald-400/25 dark:focus-visible:bg-emerald-400/25"
+              className="rounded-md p-2 text-ink-2 transition-colors hover:bg-[rgba(5,150,105,0.18)] focus-visible:bg-[rgba(5,150,105,0.18)] dark:hover:bg-emerald-400/25 dark:focus-visible:bg-emerald-400/25"
             >
               <X className="h-5 w-5" aria-hidden="true" />
             </button>
@@ -404,7 +404,7 @@ export function SiteHeader({
                 closeAll();
                 onNavigateTab("home");
               }}
-              className="btn-gradient mt-1 flex w-full min-h-[44px] items-center justify-center gap-2 rounded-full px-4 text-sm font-semibold text-white transition-all active:scale-[0.97]"
+              className="btn-gradient mt-1 flex w-full min-h-[44px] items-center justify-center gap-2 rounded-md px-4 text-sm font-semibold text-white transition-all active:scale-[0.97]"
             >
               Check your bill
             </button>
@@ -414,7 +414,7 @@ export function SiteHeader({
                 closeAll();
                 setSearchOpen(true);
               }}
-              className="mt-3 flex w-full items-center gap-2 rounded-full border border-white/60 bg-white/60 dark:border-white/10 dark:bg-white/5 px-3.5 py-2.5 text-sm text-ink-3"
+              className="mt-3 flex w-full items-center gap-2 rounded-md border border-white/60 bg-white/60 dark:border-white/10 dark:bg-white/5 px-3.5 py-2.5 text-sm text-ink-3"
             >
               <Search className="h-4 w-4" aria-hidden="true" />
               Search provider or city...
@@ -489,7 +489,7 @@ export function SiteHeader({
                     const selected = currentPath.startsWith(tab.match);
                     return (
                       <a key={tab.href} href={toHref(tab.href)} onClick={() => setDrawerOpen(false)} aria-current={selected ? "page" : undefined}
-                        className={selected ? "rounded-full bg-[#059669] px-3.5 py-2 text-[13px] font-semibold text-white opacity-100" : "rounded-full bg-[rgba(5,150,105,0.12)] px-3.5 py-2 text-[13px] font-semibold text-[#047857] opacity-100 transition hover:bg-[rgba(5,150,105,0.34)] hover:text-[#0f172a] dark:bg-white/15 dark:text-emerald-200 dark:hover:bg-emerald-400/40 dark:hover:text-white"}>
+                        className={selected ? "rounded-md bg-[#059669] px-3.5 py-2 text-[13px] font-semibold text-white opacity-100" : "rounded-md bg-[rgba(5,150,105,0.12)] px-3.5 py-2 text-[13px] font-semibold text-[#047857] opacity-100 transition hover:bg-[rgba(5,150,105,0.34)] hover:text-[#0f172a] dark:bg-white/15 dark:text-emerald-200 dark:hover:bg-emerald-400/40 dark:hover:text-white"}>
                         {tab.label}
                       </a>
                     );

@@ -93,10 +93,10 @@ export function SiteFooter({
   return (
     <>
       {/* Emerald-to-slate hairline above the light footer. */}
-      <div aria-hidden="true" className="banner-gradient mt-16 h-1 w-full no-print" />
+      
       <footer className="no-print border-t border-line bg-white py-8 text-sm text-ink-2">
         <div className="mx-auto max-w-[1060px] px-[18px]">
-          <div className="mb-8 rounded-[14px] border border-line bg-[#FAF9F6] px-[18px] py-4 leading-relaxed">
+          <div className="mb-8 rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] px-[18px] py-4 leading-relaxed">
             PakPortalOnline.com is an independent citizen utility and
             public-services directory. We are not affiliated with,
             endorsed by, or operated by the Government of Pakistan or any
@@ -107,8 +107,7 @@ export function SiteFooter({
             <div className="max-w-sm space-y-2.5">
               <LogoLockup iconClassName="h-10 w-10" />
               <p className="leading-relaxed">
-                Check duplicate bills for every Pakistani utility — free, no
-                sign-up, from the official portal.
+                PakPortalOnline — Independent utility bill &amp; citizen portal directory for Pakistan.
               </p>
               <div className="pt-1">
                 <ContactIconButtons
@@ -174,8 +173,7 @@ export function SiteFooter({
 
           <div className="mt-8 flex flex-col items-center justify-between gap-1 border-t border-line pt-5 text-[13px] text-ink-3 sm:flex-row">
             <p>
-              &copy; 2026 PakPortalOnline — made for everyone waiting on a
-              paper bill.
+              &copy; 2026 PakPortalOnline — Independent utility bill &amp; citizen portal directory for Pakistan.
             </p>
             <p>Independent citizen utility directory.</p>
           </div>

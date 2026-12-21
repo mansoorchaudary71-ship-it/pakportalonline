@@ -75,7 +75,7 @@ export function InfoPage(): ReactElement {
           checkLabel={checkLabel}
         />
         {shareable ? (
-          <section className="flex flex-wrap items-center gap-3 rounded-2xl border border-slate-200/80 dark:border-line bg-surface shadow-sm p-4">
+          <section className="flex flex-wrap items-center gap-3 rounded-lg border border-slate-200/80 dark:border-line bg-surface shadow-sm p-4">
             <p className="text-sm text-ink-2">
               Know someone who needs this check? Share this page:
             </p>
@@ -83,7 +83,7 @@ export function InfoPage(): ReactElement {
           </section>
         ) : null}
         {article.length > 0 ? (
-          <section className="bg-surface rounded-2xl border border-slate-200/80 dark:border-line shadow-sm p-6 sm:p-8">
+          <section className="bg-surface rounded-lg border border-slate-200/80 dark:border-line shadow-sm p-6 sm:p-8">
             <ContentBlocks blocks={article} />
           </section>
         ) : null}
@@ -118,7 +118,7 @@ export function InfoPage(): ReactElement {
         <h1 className={H1_CLASS}>{h1}</h1>
       </section>
       {content.length > 0 ? (
-        <section className="bg-surface rounded-2xl border border-slate-200/80 dark:border-line shadow-sm p-6 sm:p-8">
+        <section className="bg-surface rounded-lg border border-slate-200/80 dark:border-line shadow-sm p-6 sm:p-8">
           <ContentBlocks blocks={content} />
         </section>
       ) : null}

@@ -71,7 +71,7 @@ export function ProviderBadge({
   const provider = PROVIDERS.find((p) => p.id === providerId);
   const identity = provider ? getProviderIdentity(provider) : null;
   const dims =
-    size === "lg" ? "w-16 h-16 rounded-2xl" : "w-14 h-14 rounded-2xl";
+    size === "lg" ? "w-16 h-16 rounded-lg" : "w-14 h-14 rounded-lg";
 
   // Real logo when one is seeded for this company (white tile, contained).
   if (identity?.logoImage && !logoFailed) {

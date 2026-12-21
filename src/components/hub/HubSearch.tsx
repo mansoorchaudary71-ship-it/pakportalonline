@@ -72,7 +72,7 @@ export function HubSearch(): ReactElement {
     <div className="space-y-3">
       {/* Search bar — Dribbble-style pill: soft wash, segment
           selector inside right, circular green search button. */}
-      <div className="search-bar flex min-w-0 items-center gap-1 rounded-full py-1.5 pl-6 pr-1.5">
+      <div className="search-bar flex min-w-0 items-center gap-1 rounded-md py-1.5 pl-6 pr-1.5">
         <label className="sr-only" htmlFor="hub-search">
           Search all government services
         </label>
@@ -94,7 +94,7 @@ export function HubSearch(): ReactElement {
             type="button"
             onClick={() => setQuery("")}
             aria-label="Clear search"
-            className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-teal-50 dark:bg-teal-500/15 text-teal-700 dark:text-teal-300 shadow-sm ring-1 ring-teal-100 dark:ring-teal-500/30 transition-colors hover:bg-teal-100 dark:hover:bg-teal-500/25"
+            className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-teal-50 dark:bg-teal-500/15 text-teal-700 dark:text-teal-300 shadow-sm ring-1 ring-teal-100 dark:ring-teal-500/30 transition-colors hover:bg-teal-100 dark:hover:bg-teal-500/25"
           >
             <X className="h-4 w-4" aria-hidden="true" />
           </button>
@@ -186,7 +186,7 @@ export function HubSearch(): ReactElement {
             <li key={r.path}>
               <a
                 href={toHref(r.path)}
-                className="disco-card flex items-center gap-3 rounded-2xl border border-slate-200/80 dark:border-line bg-surface shadow-sm px-4 py-3 text-left"
+                className="disco-card flex items-center gap-3 rounded-lg border border-slate-200/80 dark:border-line bg-surface shadow-sm px-4 py-3 text-left"
               >
                 <span className="min-w-0 flex-1">
                   <span className="block truncate text-sm font-semibold text-ink">
@@ -196,11 +196,11 @@ export function HubSearch(): ReactElement {
                     {r.dept}
                   </span>
                 </span>
-                <span className="shrink-0 inline-flex items-center rounded-full bg-oneui-sky-soft px-2.5 py-0.5 text-[11px] font-semibold text-oneui-sky-text">
+                <span className="shrink-0 inline-flex items-center rounded-md bg-oneui-sky-soft px-2.5 py-0.5 text-[11px] font-semibold text-oneui-sky-text">
                   {PORTAL_SHORT[r.portal] ?? r.portal}
                 </span>
                 <span
-                  className={`shrink-0 hidden sm:inline-flex items-center rounded-full px-2.5 py-0.5 text-[11px] font-bold ${
+                  className={`shrink-0 hidden sm:inline-flex items-center rounded-md px-2.5 py-0.5 text-[11px] font-bold ${
                     r.mode === "A"
                       ? "bg-oneui-green-soft text-oneui-green-text"
                       : "bg-oneui-teal-soft text-oneui-teal-text"

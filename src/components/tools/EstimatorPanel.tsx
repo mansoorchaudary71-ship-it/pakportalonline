@@ -32,23 +32,13 @@ import {
 import { inputClass, labelClass } from "./ToolShell";
 
 /** Slab bands drawn on the bar, on a 0–750 unit scale. */
-const SLAB_SEGMENTS: Array<{
-  from: number;
-  to: number;
-  label: string;
-  color: string;
-}> = [
-  { from: 0, to: 50, label: "Lifeline to 50", color: "#BBF7D0" },
-  { from: 50, to: 100, label: "51–100", color: "#86EFAC" },
-  { from: 100, to: 200, label: "Protected 101–200", color: "#4ADE80" },
+const SLAB_SEGMENTS: Array<{ from: number; to: number; label: string; color: string }> = [
+  { from: 0, to: 100, label: "0–100", color: "#A7F3D0" },
+  { from: 100, to: 200, label: "101–200", color: "#6EE7B7" },
   { from: 200, to: 300, label: "201–300", color: "#FDE68A" },
-  { from: 300, to: 400, label: "301–400", color: "#FCD34D" },
-  { from: 400, to: 500, label: "401–500", color: "#FDBA74" },
-  { from: 500, to: 600, label: "501–600", color: "#FCA5A5" },
-  { from: 600, to: 700, label: "601–700", color: "#F87171" },
-  { from: 700, to: 750, label: "Above 700", color: "#EF4444" },
+  { from: 300, to: 400, label: ">300", color: "#FCA5A5" },
 ];
-const BAR_MAX = 750;
+const BAR_MAX = 400;
 const CLIFF_UNITS = 200;
 
 const TYPE_OPTIONS = [
@@ -259,7 +249,7 @@ export function EstimatorPanel({ idPrefix }: { idPrefix: string }) {
                   Units used:{" "}
                   <span
                     data-testid={`${idPrefix}-derived-units`}
-                    className="font-mono-tabular font-semibold text-ink"
+                    className="tabular-nums font-semibold text-ink"
                   >
                     {derivedUnits ?? 0} units
                   </span>{" "}
@@ -330,7 +320,7 @@ export function EstimatorPanel({ idPrefix }: { idPrefix: string }) {
           </div>
 
           {/* Fine-tune: FPA / QTA / duty / filer, behind a disclosure. */}
-          <div className="rounded-2xl border border-line bg-surface-2">
+          <div className="border-y border-[#E2E8F0]">
             <button
               type="button"
               aria-expanded={fineTuneOpen}
@@ -376,7 +366,7 @@ export function EstimatorPanel({ idPrefix }: { idPrefix: string }) {
                       step={0.0001}
                       value={fpa}
                       onChange={(e) => setFpa(e.target.value)}
-                      className="input-gradient w-full min-h-[48px] px-3 rounded-xl font-mono-tabular text-sm font-semibold focus:outline-none"
+                      className="input-gradient w-full min-h-[48px] px-3 rounded-lg tabular-nums text-sm font-semibold focus:outline-none"
                     />
                   </div>
                   <div className="space-y-1.5">
@@ -395,7 +385,7 @@ export function EstimatorPanel({ idPrefix }: { idPrefix: string }) {
                       step={0.0001}
                       value={qta}
                       onChange={(e) => setQta(e.target.value)}
-                      className="input-gradient w-full min-h-[48px] px-3 rounded-xl font-mono-tabular text-sm font-semibold focus:outline-none"
+                      className="input-gradient w-full min-h-[48px] px-3 rounded-lg tabular-nums text-sm font-semibold focus:outline-none"
                     />
                   </div>
                   <div className="space-y-1.5">
@@ -415,7 +405,7 @@ export function EstimatorPanel({ idPrefix }: { idPrefix: string }) {
                       step={0.1}
                       value={dutyPct}
                       onChange={(e) => setDutyPct(e.target.value)}
-                      className="input-gradient w-full min-h-[48px] px-3 rounded-xl font-mono-tabular text-sm font-semibold focus:outline-none"
+                      className="input-gradient w-full min-h-[48px] px-3 rounded-lg tabular-nums text-sm font-semibold focus:outline-none"
                     />
                   </div>
                 </div>
@@ -444,7 +434,7 @@ export function EstimatorPanel({ idPrefix }: { idPrefix: string }) {
           <button
             type="button"
             onClick={handleReset}
-            className="min-h-[40px] px-5 rounded-full bg-surface-2 border border-line text-sm font-medium text-ink-2 hover:text-ink transition-colors"
+            className="min-h-[40px] px-5 rounded-md bg-surface-2 border border-line text-sm font-medium text-ink-2 hover:text-ink transition-colors"
           >
             Reset to November 2026 defaults
           </button>
@@ -452,7 +442,7 @@ export function EstimatorPanel({ idPrefix }: { idPrefix: string }) {
 
         <div
           aria-live="polite"
-          className="bg-surface-2 rounded-2xl border border-line p-6 space-y-4"
+          className="bg-white rounded-lg border border-[#E2E8F0] p-5 sm:p-6 space-y-4"
         >
           <div>
             <div className="text-base font-medium text-ink">
@@ -464,27 +454,27 @@ export function EstimatorPanel({ idPrefix }: { idPrefix: string }) {
           </div>
           <div
             data-testid={`${idPrefix}-total`}
-            className="text-3xl font-semibold font-mono-tabular text-oneui-text"
+            className="text-3xl font-semibold tabular-nums text-[#059669]"
           >
             {formatPKR(estimate.totalEstimatedBill)}
           </div>
           <div className="text-sm text-ink-2">
             About{" "}
-            <span className="font-mono-tabular font-semibold text-ink">
+            <span className="tabular-nums font-semibold text-ink">
               Rs {estimate.effectiveRatePerUnit}
             </span>{" "}
             per unit
           </div>
-          <dl className="divide-y divide-line text-sm">
+          <dl className="divide-y divide-[#E2E8F0] text-sm">
             <div className="py-2.5 flex items-center justify-between gap-4">
               <dt className="text-ink-2">Energy cost</dt>
-              <dd className="font-mono-tabular font-semibold text-ink">
+              <dd className="tabular-nums font-semibold text-ink">
                 {formatPKR(estimate.energyCost)}
               </dd>
             </div>
             <div className="py-2.5 flex items-center justify-between gap-4">
               <dt className="text-ink-2">Fixed charge</dt>
-              <dd className="font-mono-tabular font-semibold text-ink">
+              <dd className="tabular-nums font-semibold text-ink">
                 {estimate.fixedCharges > 0
                   ? formatPKR(estimate.fixedCharges)
                   : "Rs 0 — no fixed charge"}
@@ -493,7 +483,7 @@ export function EstimatorPanel({ idPrefix }: { idPrefix: string }) {
             {estimate.fpaAmount > 0 && (
               <div className="py-2.5 flex items-center justify-between gap-4">
                 <dt className="text-ink-2">Fuel adjustment (FPA)</dt>
-                <dd className="font-mono-tabular font-semibold text-ink">
+                <dd className="tabular-nums font-semibold text-ink">
                   {formatPKR(estimate.fpaAmount)}
                 </dd>
               </div>
@@ -501,7 +491,7 @@ export function EstimatorPanel({ idPrefix }: { idPrefix: string }) {
             {estimate.qtaAmount > 0 && (
               <div className="py-2.5 flex items-center justify-between gap-4">
                 <dt className="text-ink-2">Quarterly adjustment (QTA)</dt>
-                <dd className="font-mono-tabular font-semibold text-ink">
+                <dd className="tabular-nums font-semibold text-ink">
                   {formatPKR(estimate.qtaAmount)}
                 </dd>
               </div>
@@ -509,7 +499,7 @@ export function EstimatorPanel({ idPrefix }: { idPrefix: string }) {
             {estimate.fcSurcharge > 0 && (
               <div className="py-2.5 flex items-center justify-between gap-4">
                 <dt className="text-ink-2">FC surcharge</dt>
-                <dd className="font-mono-tabular font-semibold text-ink">
+                <dd className="tabular-nums font-semibold text-ink">
                   {formatPKR(estimate.fcSurcharge)}
                 </dd>
               </div>
@@ -517,7 +507,7 @@ export function EstimatorPanel({ idPrefix }: { idPrefix: string }) {
             {estimate.electricityDuty > 0 && (
               <div className="py-2.5 flex items-center justify-between gap-4">
                 <dt className="text-ink-2">Electricity duty</dt>
-                <dd className="font-mono-tabular font-semibold text-ink">
+                <dd className="tabular-nums font-semibold text-ink">
                   {formatPKR(estimate.electricityDuty)}
                 </dd>
               </div>
@@ -525,7 +515,7 @@ export function EstimatorPanel({ idPrefix }: { idPrefix: string }) {
             {estimate.gstAmount > 0 && (
               <div className="py-2.5 flex items-center justify-between gap-4">
                 <dt className="text-ink-2">GST (18%)</dt>
-                <dd className="font-mono-tabular font-semibold text-ink">
+                <dd className="tabular-nums font-semibold text-ink">
                   {formatPKR(estimate.gstAmount)}
                 </dd>
               </div>
@@ -533,7 +523,7 @@ export function EstimatorPanel({ idPrefix }: { idPrefix: string }) {
             {estimate.incomeTax > 0 && (
               <div className="py-2.5 flex items-center justify-between gap-4">
                 <dt className="text-ink-2">Income tax (7.5%, non-filer)</dt>
-                <dd className="font-mono-tabular font-semibold text-ink">
+                <dd className="tabular-nums font-semibold text-ink">
                   {formatPKR(estimate.incomeTax)}
                 </dd>
               </div>
@@ -550,7 +540,7 @@ export function EstimatorPanel({ idPrefix }: { idPrefix: string }) {
               href="https://www.nepra.org.pk"
               target="_blank"
               rel="noopener noreferrer"
-              className="font-medium text-oneui-text hover:underline"
+              className="font-medium text-[#059669] hover:underline"
             >
               NEPRA
             </a>
@@ -575,7 +565,7 @@ export function EstimatorPanel({ idPrefix }: { idPrefix: string }) {
         <div className="relative pt-7">
           <div
             aria-hidden="true"
-            className="absolute top-0 whitespace-nowrap rounded-md bg-ink text-white dark:bg-white dark:text-black px-2 py-0.5 text-xs font-mono-tabular font-semibold"
+            className="absolute top-0 whitespace-nowrap rounded-md bg-ink text-white dark:bg-white dark:text-black px-2 py-0.5 text-xs tabular-nums font-semibold"
             style={{
               left: `${markerPct}%`,
               transform: `translateX(${markerPct > 85 ? "-100%" : markerPct < 8 ? "0%" : "-50%"})`,
@@ -607,17 +597,13 @@ export function EstimatorPanel({ idPrefix }: { idPrefix: string }) {
               style={{ left: `${(CLIFF_UNITS / BAR_MAX) * 100}%` }}
             />
           </div>
-          <div className="mt-1.5 flex justify-between text-[11px] font-mono-tabular text-ink-3">
-            <span>0</span>
-            <span>100</span>
-            <span className="font-semibold text-oneui-amber-text">200 — cliff</span>
-            <span>400</span>
-            <span>700+</span>
+          <div className="mt-1.5 grid grid-cols-4 text-center text-[11px] font-medium tabular-nums text-[#475569]">
+            {SLAB_SEGMENTS.map((seg) => (<span key={seg.label} className="min-w-0 truncate px-0.5">{seg.label}</span>))}
           </div>
         </div>
         <p
           data-testid={`${idPrefix}-cliff`}
-          className={`text-sm leading-relaxed px-4 py-3 rounded-2xl ${
+          className={`text-sm leading-relaxed px-4 py-3 rounded-lg border border-[#E2E8F0] bg-white ${
             unitsNumber > CLIFF_UNITS
               ? "bg-oneui-amber-soft text-oneui-amber-text font-semibold"
               : "bg-oneui-green-soft text-oneui-green-text font-semibold"

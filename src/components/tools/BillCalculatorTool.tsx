@@ -65,7 +65,7 @@ export function BillCalculatorTool() {
         intro="Type your units — or two meter readings — and see what the month's electricity bill should cost: energy, fixed charge, adjustments and taxes, line by line, on the current NEPRA tariff. The calculator total updates as you type."
       />
 
-      <div className="bg-surface rounded-2xl border border-slate-200/80 dark:border-line shadow-sm p-6 sm:p-8">
+      <div className="bg-surface rounded-lg border border-slate-200/80 dark:border-line shadow-sm p-6 sm:p-8">
         <EstimatorPanel idPrefix="calc" />
       </div>
 

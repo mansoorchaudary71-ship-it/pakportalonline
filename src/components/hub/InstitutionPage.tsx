@@ -74,7 +74,7 @@ const DiagramFigure = lazy(() =>
         <figure className="space-y-2">
           <div
             {...(d.alt ? { role: "img", "aria-label": d.alt } : {})}
-            className="overflow-hidden rounded-2xl border border-slate-200/80 dark:border-line bg-surface shadow-sm [&>svg]:block [&>svg]:h-auto [&>svg]:w-full"
+            className="overflow-hidden rounded-lg border border-slate-200/80 dark:border-line bg-surface shadow-sm [&>svg]:block [&>svg]:h-auto [&>svg]:w-full"
             dangerouslySetInnerHTML={{ __html: d.svg }}
           />
           <figcaption className="text-center text-xs leading-relaxed text-ink-3">
@@ -112,14 +112,14 @@ export function InstitutionPage(): ReactElement {
   return (
     <div className="space-y-8">
       {/* Header: H1 + badges + owning department */}
-      <section className="bbb-panel overflow-hidden rounded-[28px]">
+      <section className="bbb-panel overflow-hidden rounded-lg">
         <div className="bbb-header px-6 py-5 sm:px-8 space-y-3">
           <h1 className="text-2xl sm:text-3xl font-extrabold tracking-[-0.01em] text-[#0b3d1e] dark:text-[#e6f4e8]">
             {inst.h1 ?? inst.name}
           </h1>
           <div className="flex flex-wrap items-center gap-2">
             <span
-              className={`inline-flex items-center rounded-full px-3 py-1 text-xs font-bold ${
+              className={`inline-flex items-center rounded-md px-3 py-1 text-xs font-bold ${
                 inst.mode === "A" ? "bbb-badge-gold" : "bbb-chip-light"
               }`}
             >
@@ -130,7 +130,7 @@ export function InstitutionPage(): ReactElement {
                 {categoryLabel(inst.category)}
               </span>
             )}
-            <span className="inline-flex items-center rounded-full bg-white/50 dark:bg-white/10 border border-[#0b3d1e]/15 dark:border-white/20 px-3 py-1 text-xs font-medium text-[#14532d] dark:text-[#d9efdd]">
+            <span className="inline-flex items-center rounded-md bg-white/50 dark:bg-white/10 border border-[#0b3d1e]/15 dark:border-white/20 px-3 py-1 text-xs font-medium text-[#14532d] dark:text-[#d9efdd]">
               {inst.dept}
             </span>
           </div>
@@ -145,7 +145,7 @@ export function InstitutionPage(): ReactElement {
       {inst.quickFacts && inst.quickFacts.length > 0 && (
         <section
           aria-label="Quick facts"
-          className="bbb-panel rounded-2xl p-6"
+          className="bbb-panel rounded-lg p-6"
         >
           <dl className="grid gap-x-8 gap-y-3 sm:grid-cols-2">
             {inst.quickFacts.map((f) => (
@@ -166,7 +166,7 @@ export function InstitutionPage(): ReactElement {
       {isAppOnly ? (
         <section
           aria-label="Get the official app"
-          className="bbb-panel rounded-2xl p-6 text-center space-y-2"
+          className="bbb-panel rounded-lg p-6 text-center space-y-2"
         >
           <h2 className="text-lg font-semibold text-ink">
             Get the official {inst.shortName} app
@@ -180,7 +180,7 @@ export function InstitutionPage(): ReactElement {
       ) : inst.ctaInternal ? (
         <section
           aria-label="Next step on PakPortalOnline"
-          className="bbb-panel rounded-2xl p-6 text-center space-y-2"
+          className="bbb-panel rounded-lg p-6 text-center space-y-2"
         >
           {!inst.ctaLabel && (
             <h2 className="text-lg font-semibold text-ink">Next step</h2>
@@ -192,7 +192,7 @@ export function InstitutionPage(): ReactElement {
           <div className="pt-2">
             <a
               href={inst.ctaInternal.href}
-              className="btn-soft inline-flex min-h-[52px] items-center justify-center gap-2 rounded-full px-7 py-2 text-[15px]"
+              className="btn-soft inline-flex min-h-[52px] items-center justify-center gap-2 rounded-md px-7 py-2 text-[15px]"
             >
               <span>{inst.ctaLabel ?? inst.ctaInternal.label}</span>
               <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
@@ -202,7 +202,7 @@ export function InstitutionPage(): ReactElement {
       ) : inst.officialUrl ? (
         <section
           aria-label="Official portal"
-          className="bbb-panel rounded-2xl p-6 text-center space-y-2"
+          className="bbb-panel rounded-lg p-6 text-center space-y-2"
         >
           {!inst.ctaLabel && (
             <h2 className="text-lg font-semibold text-ink">
@@ -216,7 +216,7 @@ export function InstitutionPage(): ReactElement {
               href={inst.officialUrl}
               target="_blank"
               rel="nofollow noopener noreferrer"
-              className="btn-soft inline-flex min-h-[52px] items-center justify-center gap-2 rounded-full px-7 py-2 text-[15px]"
+              className="btn-soft inline-flex min-h-[52px] items-center justify-center gap-2 rounded-md px-7 py-2 text-[15px]"
             >
               <span>
                 {inst.ctaLabel ??
@@ -243,7 +243,7 @@ export function InstitutionPage(): ReactElement {
 
       {/* Verified article body */}
       {content.length > 0 && (
-        <section className="bbb-panel rounded-2xl p-6 sm:p-8">
+        <section className="bbb-panel rounded-lg p-6 sm:p-8">
           <ContentBlocks blocks={content} />
         </section>
       )}
@@ -270,7 +270,7 @@ export function InstitutionPage(): ReactElement {
 
       {/* After-FAQ blocks (long-form guides: related programmes) */}
       {inst.afterFaq && inst.afterFaq.length > 0 && (
-        <section className="bbb-panel rounded-2xl p-6 sm:p-8">
+        <section className="bbb-panel rounded-lg p-6 sm:p-8">
           <ContentBlocks blocks={inst.afterFaq} />
         </section>
       )}
@@ -292,7 +292,7 @@ export function InstitutionPage(): ReactElement {
                 <li key={e.path}>
                   <a
                     href={e.path}
-                    className="bbb-panel flex min-h-[52px] items-center justify-between gap-3 rounded-2xl px-5 py-3 text-[15px] font-medium text-ink hover:underline"
+                    className="bbb-panel flex min-h-[52px] items-center justify-between gap-3 rounded-lg px-5 py-3 text-[15px] font-medium text-ink hover:underline"
                   >
                     <span>{e.name}</span>
                     <ArrowUpRight

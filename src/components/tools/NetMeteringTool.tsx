@@ -133,7 +133,7 @@ export function NetMeteringTool() {
         intro="Work out what a month of rooftop solar is worth: units imported from the grid, units exported to it, and the monthly credit or payable balance — under the net billing rules for new connections, or the old net metering terms for existing agreements."
       />
 
-      <div className="bg-surface rounded-2xl border border-slate-200/80 dark:border-line shadow-sm p-6 sm:p-8">
+      <div className="bg-surface rounded-lg border border-slate-200/80 dark:border-line shadow-sm p-6 sm:p-8">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
           <div className="space-y-4">
             <div className="space-y-1.5">
@@ -143,7 +143,7 @@ export function NetMeteringTool() {
               <div
                 role="group"
                 aria-labelledby="net-mode-label"
-                className="inline-flex flex-wrap gap-1 rounded-xl bg-[#F1F5F9] dark:bg-white/5 border border-line p-1"
+                className="inline-flex flex-wrap gap-1 rounded-lg bg-[#F1F5F9] dark:bg-white/5 border border-line p-1"
               >
                 {(
                   [
@@ -219,7 +219,7 @@ export function NetMeteringTool() {
               <div
                 role="group"
                 aria-labelledby="net-type-label"
-                className="inline-flex flex-wrap gap-1 rounded-xl bg-[#F1F5F9] dark:bg-white/5 border border-line p-1"
+                className="inline-flex flex-wrap gap-1 rounded-lg bg-[#F1F5F9] dark:bg-white/5 border border-line p-1"
               >
                 {(
                   [
@@ -304,7 +304,7 @@ export function NetMeteringTool() {
             <button
               type="button"
               onClick={handleReset}
-              className="min-h-[40px] px-5 rounded-full bg-surface-2 border border-line text-sm font-medium text-ink-2 hover:text-ink transition-colors"
+              className="min-h-[40px] px-5 rounded-md bg-surface-2 border border-line text-sm font-medium text-ink-2 hover:text-ink transition-colors"
             >
               Reset to defaults
             </button>
@@ -312,7 +312,7 @@ export function NetMeteringTool() {
 
           <div
             aria-live="polite"
-            className="bg-surface-2 rounded-2xl border border-line p-6 space-y-4"
+            className="bg-surface-2 rounded-lg border border-line p-6 space-y-4"
           >
             {mode === "new" ? (
               <>

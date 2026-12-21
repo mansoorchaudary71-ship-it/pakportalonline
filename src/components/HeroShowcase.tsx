@@ -173,7 +173,7 @@ export function HeroShowcase() {
   return (
     <section
       aria-label="PakPortalOnline — all Pakistani utilities in one place"
-      className="rounded-[28px]"
+      className="rounded-lg"
       style={{
         background:
           "linear-gradient(135deg, #FFFFFF 0%, #E0F2FE 45%, #0D9488 100%)",
@@ -184,7 +184,7 @@ export function HeroShowcase() {
       <div className="grid grid-cols-1 lg:grid-cols-2 items-center gap-2 lg:gap-6 px-6 py-8 sm:px-10 sm:py-10">
         {/* Left: copy */}
         <div className="text-left">
-          <span className="inline-flex items-center rounded-full bg-white/80 px-3 py-1 text-xs font-medium text-slate-700 backdrop-blur-sm">
+          <span className="inline-flex items-center rounded-md bg-white/80 px-3 py-1 text-xs font-medium text-slate-700 backdrop-blur-sm">
             All Pakistani Utilities in One Place
           </span>
           <p className="mt-3 text-lg font-medium text-slate-600 sm:text-xl">
@@ -201,7 +201,7 @@ export function HeroShowcase() {
             ].map((pill) => (
               <span
                 key={pill}
-                className="rounded-full border border-slate-400/40 bg-white/40 px-3 py-1 text-xs text-slate-800 backdrop-blur-[2px]"
+                className="rounded-md border border-slate-400/40 bg-white/40 px-3 py-1 text-xs text-slate-800 backdrop-blur-[2px]"
               >
                 {pill}
               </span>
@@ -215,7 +215,7 @@ export function HeroShowcase() {
                 .getElementById("providers")
                 ?.scrollIntoView({ behavior: "smooth" });
             }}
-            className="mt-6 inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full bg-slate-900 px-6 text-sm font-semibold text-white shadow-sm transition-all hover:bg-emerald-700 active:scale-[0.97]"
+            className="mt-6 inline-flex min-h-[44px] items-center justify-center gap-2 rounded-md bg-slate-900 px-6 text-sm font-semibold text-white shadow-sm transition-all hover:bg-emerald-700 active:scale-[0.97]"
           >
             Select Utility Below
             <span aria-hidden="true">↓</span>

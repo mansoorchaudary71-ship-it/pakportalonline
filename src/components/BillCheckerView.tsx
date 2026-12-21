@@ -823,7 +823,7 @@ export function BillCheckerView({
           {/* Reference Lookup Form */}
           <section
             aria-label="Enter reference number"
-            className="checker-bar bg-surface rounded-2xl border border-slate-200/80 dark:border-line shadow-sm p-6 space-y-4 no-print"
+            className="checker-bar bg-surface rounded-lg border border-slate-200/80 dark:border-line shadow-sm p-6 space-y-4 no-print"
           >
             <div>
               <h2 className="text-xl font-semibold tracking-[-0.01em]">
@@ -848,7 +848,7 @@ export function BillCheckerView({
                 >
                   <span
                     aria-current={step.state === "active" ? "step" : undefined}
-                    className={`inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-[11px] font-bold ${
+                    className={`inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md text-[11px] font-bold ${
                       step.state === "done"
                         ? "bg-teal-600 text-white"
                         : step.state === "active"
@@ -889,7 +889,7 @@ export function BillCheckerView({
                     key={saved.id}
                     type="button"
                     onClick={() => handleFillSavedRef(saved.referenceNumber)}
-                    className="min-h-[36px] px-3 rounded-xl bg-surface-2 border border-line hover:border-oneui text-xs font-medium inline-flex items-center gap-1.5"
+                    className="min-h-[36px] px-3 rounded-lg bg-surface-2 border border-line hover:border-oneui text-xs font-medium inline-flex items-center gap-1.5"
                   >
                     <span>{saved.nickname}</span>
                     <span className="font-mono-tabular text-ink-3">
@@ -914,7 +914,7 @@ export function BillCheckerView({
                 {/* Reference input — same search-bar pill as the home
                     checker: white pill, sky→teal gradient border, teal
                     magnifier. The 6-char captcha input below stays as is. */}
-                <div className="search-bar flex items-center gap-2.5 rounded-full px-4 py-1.5 transition-shadow">
+                <div className="search-bar flex items-center gap-2.5 rounded-md px-4 py-1.5 transition-shadow">
                   <Search
                     className="h-5 w-5 shrink-0 text-teal-600 dark:text-teal-400"
                     aria-hidden="true"
@@ -991,7 +991,7 @@ export function BillCheckerView({
                     {providerSavedRefs.map((saved) => (
                       <span
                         key={`${saved.providerId}-${saved.referenceNumber}`}
-                        className="inline-flex items-center gap-1 min-h-[36px] pl-3 pr-1 rounded-xl bg-surface-2 border border-line text-xs font-medium"
+                        className="inline-flex items-center gap-1 min-h-[36px] pl-3 pr-1 rounded-lg bg-surface-2 border border-line text-xs font-medium"
                       >
                         <button
                           type="button"
@@ -1019,7 +1019,7 @@ export function BillCheckerView({
                 {/* Last fetched bill for this number: view it again
                     without typing the security code, or check live. */}
                 {cachedMatch && (
-                  <div className="rounded-2xl border border-teal-200 bg-teal-50 dark:bg-teal-950/30 dark:border-teal-900 p-4 space-y-2.5">
+                  <div className="rounded-lg border border-teal-200 bg-teal-50 dark:bg-teal-950/30 dark:border-teal-900 p-4 space-y-2.5">
                     <p className="text-sm text-ink">
                       You last checked this bill on{" "}
                       <span className="font-semibold">
@@ -1031,14 +1031,14 @@ export function BillCheckerView({
                       <button
                         type="button"
                         onClick={() => handleViewCachedBill(cachedMatch)}
-                        className="min-h-[38px] px-4 py-1.5 rounded-full bg-teal-600 text-white hover:bg-teal-700 text-sm font-medium inline-flex items-center gap-2 transition-colors"
+                        className="min-h-[38px] px-4 py-1.5 rounded-md bg-teal-600 text-white hover:bg-teal-700 text-sm font-medium inline-flex items-center gap-2 transition-colors"
                       >
                         View last fetched bill
                       </button>
                       <button
                         type="button"
                         onClick={handleCheckSubmit}
-                        className="min-h-[38px] px-4 py-1.5 rounded-full bg-surface-2 border border-line hover:bg-surface-3 text-sm font-medium inline-flex items-center gap-2 transition-colors"
+                        className="min-h-[38px] px-4 py-1.5 rounded-md bg-surface-2 border border-line hover:bg-surface-3 text-sm font-medium inline-flex items-center gap-2 transition-colors"
                       >
                         Check for a new bill
                       </button>
@@ -1076,11 +1076,11 @@ export function BillCheckerView({
                         <img
                           src={captchaImage}
                           alt="Security code image from the official electricity portal"
-                          className="h-[60px] w-[200px] rounded-xl border border-line bg-white"
+                          className="h-[60px] w-[200px] rounded-lg border border-line bg-white"
                         />
                       ) : (
                         <div
-                          className="h-[60px] w-[200px] rounded-xl border border-line bg-surface-2 grid place-items-center"
+                          className="h-[60px] w-[200px] rounded-lg border border-line bg-surface-2 grid place-items-center"
                           aria-hidden="true"
                         >
                           <span className="text-xs font-normal text-ink-3">
@@ -1092,7 +1092,7 @@ export function BillCheckerView({
                         type="button"
                         onClick={handleRefreshCaptcha}
                         disabled={busy}
-                        className="min-h-[38px] px-3 rounded-xl bg-surface-2 border border-line hover:border-oneui text-xs font-medium text-ink-2 inline-flex items-center gap-1.5 disabled:opacity-60 transition-colors"
+                        className="min-h-[38px] px-3 rounded-lg bg-surface-2 border border-line hover:border-oneui text-xs font-medium text-ink-2 inline-flex items-center gap-1.5 disabled:opacity-60 transition-colors"
                       >
                         <RefreshCw className="w-4 h-4" aria-hidden="true" />
                         <span>New code</span>
@@ -1120,7 +1120,7 @@ export function BillCheckerView({
                           if (captchaError) setCaptchaError(null);
                         }}
                         placeholder="6 characters"
-                        className="w-full min-h-[52px] px-4 rounded-2xl bg-surface-2 border border-slate-300 dark:border-line font-mono-tabular text-base font-medium text-ink focus:outline-none focus:border-oneui"
+                        className="w-full min-h-[52px] px-4 rounded-lg bg-surface-2 border border-slate-300 dark:border-line font-mono-tabular text-base font-medium text-ink focus:outline-none focus:border-oneui"
                       />
                       {captchaError && (
                         <p
@@ -1140,7 +1140,7 @@ export function BillCheckerView({
                 <button
                   type="submit"
                   disabled={busy}
-                  className={`flex-1 min-h-[44px] px-5 py-2 rounded-full disabled:opacity-60 text-white font-medium text-sm inline-flex items-center justify-center gap-2 transition-colors whitespace-nowrap ${
+                  className={`flex-1 min-h-[44px] px-5 py-2 rounded-md disabled:opacity-60 text-white font-medium text-sm inline-flex items-center justify-center gap-2 transition-colors whitespace-nowrap ${
                     showCaptcha
                       ? "bg-[#10B981] hover:bg-[#0B9E77]"
                       : "btn-gradient"
@@ -1164,7 +1164,7 @@ export function BillCheckerView({
                     setErrorMsg(null);
                   }}
                   aria-label="Clear reference number input"
-                  className="min-h-[44px] min-w-[44px] inline-flex items-center justify-center rounded-2xl bg-surface-2 text-ink-2 hover:bg-surface-3 transition-colors"
+                  className="min-h-[44px] min-w-[44px] inline-flex items-center justify-center rounded-lg bg-surface-2 text-ink-2 hover:bg-surface-3 transition-colors"
                 >
                   <RotateCcw className="w-4 h-4" />
                 </button>
@@ -1176,7 +1176,7 @@ export function BillCheckerView({
             {notFound && (
               <div
                 role="alert"
-                className="rounded-2xl border border-red-200 bg-red-50 dark:bg-red-950/30 dark:border-red-900 p-5 space-y-3"
+                className="rounded-lg border border-red-200 bg-red-50 dark:bg-red-950/30 dark:border-red-900 p-5 space-y-3"
               >
                 <h3 className="text-base font-semibold text-ink">
                   Bill not found
@@ -1197,13 +1197,13 @@ export function BillCheckerView({
                       setNotFound(null);
                       referenceInputRef.current?.focus();
                     }}
-                    className="min-h-[38px] px-4 py-1.5 rounded-full bg-teal-600 text-white hover:bg-teal-700 text-sm font-medium inline-flex items-center gap-2 transition-colors"
+                    className="min-h-[38px] px-4 py-1.5 rounded-md bg-teal-600 text-white hover:bg-teal-700 text-sm font-medium inline-flex items-center gap-2 transition-colors"
                   >
                     Try Again
                   </button>
                   <a
                     href={toHref("/guides/find-reference-number-consumer-id/")}
-                    className="min-h-[38px] px-4 py-1.5 rounded-full bg-surface-2 border border-line hover:bg-surface-3 text-sm font-medium inline-flex items-center gap-2 transition-colors"
+                    className="min-h-[38px] px-4 py-1.5 rounded-md bg-surface-2 border border-line hover:bg-surface-3 text-sm font-medium inline-flex items-center gap-2 transition-colors"
                   >
                     How to find your reference number
                   </a>
@@ -1218,12 +1218,12 @@ export function BillCheckerView({
             <section
               aria-live="polite"
               aria-label="Duplicate bill summary"
-              className="print-sheet bg-surface rounded-2xl border border-slate-200/80 dark:border-line shadow-sm p-6 sm:p-8 space-y-6"
+              className="print-sheet bg-surface rounded-lg border border-slate-200/80 dark:border-line shadow-sm p-6 sm:p-8 space-y-6"
             >
               {/* Cached copy: fetched earlier in this browser, labelled
                   with its date — never presented as the current bill. */}
               {viewingCached && (
-                <div className="rounded-2xl border border-amber-300 bg-amber-50 dark:bg-amber-950/40 dark:border-amber-800 p-4 space-y-2.5 no-print">
+                <div className="rounded-lg border border-amber-300 bg-amber-50 dark:bg-amber-950/40 dark:border-amber-800 p-4 space-y-2.5 no-print">
                   <p className="text-sm text-ink">
                     Last fetched{" "}
                     <span className="font-semibold">
@@ -1237,7 +1237,7 @@ export function BillCheckerView({
                       onClick={() =>
                         handleSavedRefChip(viewingCached.referenceNumber)
                       }
-                      className="min-h-[38px] px-4 py-1.5 rounded-full bg-teal-600 text-white hover:bg-teal-700 text-sm font-medium inline-flex items-center gap-2 transition-colors"
+                      className="min-h-[38px] px-4 py-1.5 rounded-md bg-teal-600 text-white hover:bg-teal-700 text-sm font-medium inline-flex items-center gap-2 transition-colors"
                     >
                       Check for a new bill
                     </button>
@@ -1272,7 +1272,7 @@ export function BillCheckerView({
                       onClick={handlePrint}
                       disabled={printing}
                       title="Print the full original bill"
-                      className="relative z-10 min-h-[38px] px-3.5 py-1.5 rounded-full bg-surface-2 border border-line hover:bg-surface-3 text-sm font-medium inline-flex items-center gap-2 transition-colors disabled:opacity-60 no-print"
+                      className="relative z-10 min-h-[38px] px-3.5 py-1.5 rounded-md bg-surface-2 border border-line hover:bg-surface-3 text-sm font-medium inline-flex items-center gap-2 transition-colors disabled:opacity-60 no-print"
                     >
                       {printing ? (
                         <Loader2 className="w-4 h-4 animate-spin" aria-hidden="true" />
@@ -1352,7 +1352,7 @@ export function BillCheckerView({
                     <div className="text-[11px] font-semibold uppercase tracking-[0.14em] text-oneui-text">
                       {group.label}
                     </div>
-                    <dl className="divide-y divide-line rounded-2xl border border-line overflow-hidden">
+                    <dl className="divide-y divide-line rounded-lg border border-line overflow-hidden">
                       {group.rows.map((row) => (
                         <div
                           key={row.label}
@@ -1375,7 +1375,7 @@ export function BillCheckerView({
                 ))}
                 {/* Payable total band — the amount due, at a glance. */}
                 {activeBill.payableWithinDueDate !== undefined && (
-                  <div className="flex flex-wrap items-baseline justify-between gap-2 rounded-2xl bg-[#E0F2FE] dark:bg-white/5 px-4 py-3.5">
+                  <div className="flex flex-wrap items-baseline justify-between gap-2 rounded-lg bg-[#E0F2FE] dark:bg-white/5 px-4 py-3.5">
                     <span className="text-sm font-medium text-ink">
                       Total payable
                       {activeBill.dueDate ? ` · by ${activeBill.dueDate}` : ""}
@@ -1393,7 +1393,7 @@ export function BillCheckerView({
                     6-Month History
                   </h3>
                   <div
-                    className="flex items-center gap-0.5 rounded-full border border-line bg-surface p-0.5"
+                    className="flex items-center gap-0.5 rounded-md border border-line bg-surface p-0.5"
                     role="group"
                     aria-label="History metric"
                   >
@@ -1408,7 +1408,7 @@ export function BillCheckerView({
                         type="button"
                         onClick={() => setHistoryMetric(value)}
                         aria-pressed={historyMetric === value}
-                        className={`min-h-[28px] px-3 rounded-full text-xs font-medium transition-colors ${
+                        className={`min-h-[28px] px-3 rounded-md text-xs font-medium transition-colors ${
                           historyMetric === value
                             ? "bg-teal-600 text-white"
                             : "text-ink-2 hover:text-ink"
@@ -1472,7 +1472,7 @@ export function BillCheckerView({
                   <button
                     type="button"
                     onClick={() => setShowFullBill((v) => !v)}
-                    className="min-h-[40px] px-5 py-2 rounded-full bg-teal-600 text-white hover:bg-teal-700 text-sm font-medium inline-flex items-center gap-2 transition-colors whitespace-nowrap shrink-0"
+                    className="min-h-[40px] px-5 py-2 rounded-md bg-teal-600 text-white hover:bg-teal-700 text-sm font-medium inline-flex items-center gap-2 transition-colors whitespace-nowrap shrink-0"
                   >
                     <FileText className="w-4 h-4" />
                     <span>{showFullBill ? "Hide Full Bill" : "View Full Bill"}</span>
@@ -1486,7 +1486,7 @@ export function BillCheckerView({
                   onFocus={warmPdfLibs}
                   disabled={pdfBusy}
                   title={`Download the original bill as ${activeBill ? billPdfFileName(activeBill.referenceDigits) : "a PDF"}`}
-                  className="min-h-[40px] px-5 py-2 rounded-full bg-surface-2 border border-line hover:bg-surface-3 text-sm font-medium inline-flex items-center gap-2 transition-colors whitespace-nowrap shrink-0 disabled:opacity-60"
+                  className="min-h-[40px] px-5 py-2 rounded-md bg-surface-2 border border-line hover:bg-surface-3 text-sm font-medium inline-flex items-center gap-2 transition-colors whitespace-nowrap shrink-0 disabled:opacity-60"
                 >
                   {pdfBusy ? (
                     <Loader2 className="w-4 h-4 animate-spin" aria-hidden="true" />
@@ -1499,7 +1499,7 @@ export function BillCheckerView({
                 <button
                   type="button"
                   onClick={handleCopyRef}
-                  className="min-h-[40px] px-5 py-2 rounded-full bg-surface-2 border border-line hover:bg-surface-3 text-sm font-medium inline-flex items-center gap-2 transition-colors whitespace-nowrap shrink-0"
+                  className="min-h-[40px] px-5 py-2 rounded-md bg-surface-2 border border-line hover:bg-surface-3 text-sm font-medium inline-flex items-center gap-2 transition-colors whitespace-nowrap shrink-0"
                 >
                   {copiedRef ? (
                     <>
@@ -1544,7 +1544,7 @@ export function BillCheckerView({
                       and the iframe itself scrolls rather than clips. */}
                   <div
                     ref={fullBillWrapRef}
-                    className="full-bill-wrap rounded-2xl border border-line bg-white"
+                    className="full-bill-wrap rounded-lg border border-line bg-white"
                     style={{
                       height: fullBillSize
                         ? `${Math.ceil(fullBillSize.height * fullBillScale)}px`
@@ -1585,7 +1585,7 @@ export function BillCheckerView({
           {/* Quick Info Card */}
           <section
             aria-label="Provider quick info"
-            className="bg-surface rounded-2xl border border-slate-200/80 dark:border-line shadow-sm p-6 space-y-4"
+            className="bg-surface rounded-lg border border-slate-200/80 dark:border-line shadow-sm p-6 space-y-4"
           >
             <div className="flex items-center gap-2 text-base font-medium">
               <Info className="w-4 h-4 text-oneui-text" aria-hidden="true" />
@@ -1633,7 +1633,7 @@ export function BillCheckerView({
           {/* Other Companies in Category */}
           <section
             aria-label={`Other ${CATEGORY_LABELS[selectedProvider.category]} companies`}
-            className="bg-surface rounded-2xl border border-slate-200/80 dark:border-line shadow-sm p-6 space-y-4"
+            className="bg-surface rounded-lg border border-slate-200/80 dark:border-line shadow-sm p-6 space-y-4"
           >
             <h2 className="text-base font-medium">
               Other {CATEGORY_LABELS[selectedProvider.category]} Companies
@@ -1644,7 +1644,7 @@ export function BillCheckerView({
                   key={prov.id}
                   type="button"
                   onClick={() => handleSelectProvider(prov)}
-                  className="disco-card min-h-[36px] px-3 py-1.5 rounded-2xl bg-surface-2 border border-line hover:border-oneui text-xs font-medium text-ink transition-colors inline-flex items-center gap-2"
+                  className="disco-card min-h-[36px] px-3 py-1.5 rounded-lg bg-surface-2 border border-line hover:border-oneui text-xs font-medium text-ink transition-colors inline-flex items-center gap-2"
                 >
                   <ProviderLogo provider={prov} size={20} />
                   {prov.name}

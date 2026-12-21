@@ -126,10 +126,10 @@ export function PeakHoursTool() {
         intro="On a time-of-use meter, a unit used in the evening peak costs more than the same unit at noon — but only during the four peak hours, and the window moves with the seasons. This tool shows the current window live, the full seasonal timetable, and how to shift load out of the expensive hours."
       />
 
-      <div className="bg-surface rounded-2xl border border-slate-200/80 dark:border-line shadow-sm p-6 sm:p-8 space-y-6">
+      <div className="bg-surface rounded-lg border border-slate-200/80 dark:border-line shadow-sm p-6 sm:p-8 space-y-6">
         <div
           role="status"
-          className="flex items-center gap-3 bg-surface-2 rounded-2xl border border-line px-4 py-3"
+          className="flex items-center gap-3 bg-surface-2 rounded-lg border border-line px-4 py-3"
         >
           <span
             aria-hidden="true"
@@ -160,7 +160,7 @@ export function PeakHoursTool() {
           <h2 className="text-lg font-semibold text-ink mb-3">
             Seasonal peak hours — all DISCOs
           </h2>
-          <div className="overflow-x-auto rounded-2xl border border-line">
+          <div className="overflow-x-auto rounded-lg border border-line">
             <table className="w-full text-left text-sm">
               <thead>
                 <tr className="bg-surface-2">
@@ -190,7 +190,7 @@ export function PeakHoursTool() {
                       <td className="px-4 py-3 font-medium text-ink whitespace-nowrap">
                         {period.monthsLabel}
                         {current && (
-                          <span className="ml-2 text-xs font-medium text-oneui-text bg-oneui-soft rounded-full px-2.5 py-0.5">
+                          <span className="ml-2 text-xs font-medium text-oneui-text bg-oneui-soft rounded-md px-2.5 py-0.5">
                             Current season
                           </span>
                         )}
@@ -214,7 +214,7 @@ export function PeakHoursTool() {
           <h2 className="text-lg font-semibold text-ink mb-3">
             K-Electric (Karachi) has different peak hours
           </h2>
-          <div className="overflow-x-auto rounded-2xl border border-line">
+          <div className="overflow-x-auto rounded-lg border border-line">
             <table className="w-full text-left text-sm">
               <thead>
                 <tr className="bg-surface-2">
