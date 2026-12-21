@@ -21,7 +21,12 @@
 
 import { createContext, useContext } from "react";
 
-export const SITE_BASE = "";
+// Empty on the custom domain (site root). The GitHub Pages preview is
+// served from the /pakportalonline/ subpath, so the deploy workflow sets
+// VITE_SITE_BASE=/pakportalonline for that build only; remove that env
+// line when the custom domain goes live. SSR prerender runs in the same
+// build, so prerendered hrefs and the hydrated client agree.
+export const SITE_BASE = import.meta.env?.VITE_SITE_BASE ?? "";
 
 /** Live base URL used for canonical + OG URLs and the sitemap. */
 export const SITE_URL = "https://pakportalonline.com";
