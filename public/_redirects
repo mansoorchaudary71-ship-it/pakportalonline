@@ -1,0 +1,3 @@
+# Keep www.pakportalonline.com redirecting to the apex, exactly as it does now.
+# (Cloudflare Pages _redirects format; inert on GitHub Pages.)
+https://www.pakportalonline.com/* https://pakportalonline.com/:splat 301
