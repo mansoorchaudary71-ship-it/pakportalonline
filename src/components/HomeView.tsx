@@ -858,6 +858,19 @@ export function HomeView({
     onOpenProvider(lookupProvider.id, validation.cleaned);
   };
 
+  const handleHeroSearch = (e: FormEvent) => {
+    e.preventDefault();
+    document
+      .getElementById("providers")
+      ?.scrollIntoView({ behavior: "smooth", block: "start" });
+  };
+  const handleChip = (term: string) => {
+    setProviderQuery(term);
+    document
+      .getElementById("providers")
+      ?.scrollIntoView({ behavior: "smooth", block: "start" });
+  };
+
   const lookupInputRef = useRef<HTMLInputElement>(null);
   const handleClearLookupRef = () => {
     setLookupRef("");
@@ -904,171 +917,189 @@ export function HomeView({
     : "--:--";
 
   return (
-    <div className="space-y-20 sm:space-y-24">
-      {/* 1. Hero — premium rebuild (user 2026-12-15): 3-second clarity,
-          benefit H1, concise sub, ONE high-contrast primary CTA
-          (Check bill), subordinate secondary link, honest trust strip
-          (11 DISCOs / 5 portals / free / no sign-up — no ratings or
-          user counts), interactive checker + CSS-only 3D bill-stack
-          diagram (concept 1, pakportalonline-hero-premium-v2). No images and
-          fixed-height visual = zero CLS. Search logic unchanged:
-          company select + reference input + handleLookupSubmit. */}
-      <section id="bill-checker" className="hero-premium relative scroll-mt-20 overflow-hidden rounded-[32px] border border-line">
-        <div className="relative grid items-center gap-8 p-5 sm:p-10 lg:grid-cols-[1.08fr_0.92fr] lg:gap-4 lg:p-12">
-          <div className="min-w-0">
-            <h1 className="text-[32px] font-extrabold leading-[1.06] tracking-[-0.025em] text-ink sm:text-5xl">
-              Check any bill.<br/>Anywhere in Pakistan.
+    <div>
+      {/* Hero — Idea 1A exact: full-bleed Faisal Mosque photo edge to
+          edge (left/right screen), official strip + transparent header
+          overlay it (Header.tsx), centre heading, rectangular search
+          bar, quick chips, rectangular stats table. */}
+      <section id="bill-checker" className="relative w-full overflow-hidden bg-[#071c36] text-white">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Ali_Mujtaba_WLM2021_FAISAL_MOSQUE_4.jpg/1920px-Ali_Mujtaba_WLM2021_FAISAL_MOSQUE_4.jpg"
+          alt=""
+          aria-hidden="true"
+          className="absolute inset-0 h-full w-full object-cover object-center"
+          fetchPriority="high"
+        />
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 bg-[linear-gradient(180deg,rgba(7,28,54,0.78),rgba(7,28,54,0.34)_42%,rgba(7,28,54,0.86))]"
+        />
+        <div className="relative z-[2] mx-auto flex min-h-[640px] w-full max-w-[1280px] flex-col px-4 pb-9 pt-[168px] sm:px-6 md:min-h-[700px] md:pt-[176px]">
+          <div className="flex flex-1 flex-col items-center justify-center text-center">
+            <p className="text-[11px] font-extrabold uppercase tracking-[0.26em] text-[#f3c969]">
+              Federal Portal Style · Islamabad
+            </p>
+            <h1 className="font-heading mt-[13px] text-[40px] font-extrabold leading-[1.08] tracking-[-0.025em] text-white sm:text-[55px] lg:text-[64px]">
+              Check any bill.
+              <br />
+              Anywhere in Pakistan.
             </h1>
-            <p className="mt-4 max-w-[46ch] text-base leading-relaxed text-ink-2 sm:text-[17px]">
-              Electricity, gas, water, telecom aur government services — sab official portals, aik hi jagah.
+            <p className="mt-[13px] max-w-[540px] text-[15.5px] leading-[1.55] text-white/95">
+              Electricity, gas, water, telecom aur government services — sab
+              official portals, aik hi jagah.
             </p>
-            <p
-              className="urdu urdu-headline mt-1 text-lg sm:mt-2 sm:text-xl font-semibold leading-[1.9] text-ink-2 sm:text-2xl"
-              dir="rtl"
-              lang="ur"
+          </div>
+
+          <form
+            onSubmit={handleHeroSearch}
+            className="mx-auto mt-6 flex w-full max-w-[1060px] overflow-hidden rounded-[4px] bg-white shadow-[0_14px_32px_rgba(0,0,0,0.32)]"
+            role="search"
+          >
+            <label className="sr-only" htmlFor="hero-portal-search">
+              Search portals
+            </label>
+            <input
+              id="hero-portal-search"
+              type="search"
+              value={providerQuery}
+              onChange={(e) => setProviderQuery(e.target.value)}
+              placeholder="Search LESCO, SNGPL, NADRA, passport…"
+              autoComplete="off"
+              className="min-w-0 flex-1 px-5 py-[17px] text-[15px] text-[#0f172a] placeholder:text-[#526176] focus:outline-none"
+            />
+            <button
+              type="submit"
+              className="shrink-0 bg-[#0b2d54] px-6 py-[17px] text-[15px] font-extrabold text-white transition hover:bg-[#071c36] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#c9a227] sm:px-8"
             >
-              اپنا بجلی کا بل گھر بیٹھے چیک کریں
-            </p>
+              Search
+            </button>
+          </form>
 
-            <form onSubmit={handleLookupSubmit} className="mt-5 sm:mt-6">
-              <div className="hero-search flex flex-col gap-2 rounded-[26px] bg-white p-2 shadow-[0_18px_40px_rgba(13,12,34,0.14)] ring-1 ring-black/5 dark:bg-surface-2 dark:ring-white/10 sm:flex-row sm:items-center sm:rounded-full">
-                <label className="sr-only" htmlFor="home-company-select">
-                  Electricity company
-                </label>
-                <select
-                  id="home-company-select"
-                  value={lookupProviderId}
-                  onChange={(e) => {
-                    setLookupProviderId(e.target.value);
-                    setLookupError(null);
-                  }}
-                  className="hero-company-select min-h-[48px] shrink-0 cursor-pointer rounded-full bg-[#f3f4f2] py-3 pl-4 pr-9 text-[15px] font-bold text-ink focus:outline-none focus-visible:ring-2 focus-visible:ring-[#15803d]/50 dark:bg-white/10"
-                >
-                  {FETCH_PROVIDERS.map((p) => (
-                    <option key={p.id} value={p.id}>
-                      {p.name}
-                    </option>
-                  ))}
-                </select>
-                <div className="flex min-w-0 flex-1 items-center gap-1 pl-2 sm:pl-1">
-                  <input
-                    type="text"
-                    inputMode="numeric"
-                    autoComplete="off"
-                    ref={lookupInputRef}
-                    value={lookupRef}
-                    onFocus={ensureWorkerPreconnect}
-                    onChange={(e) => {
-                      setLookupRef(e.target.value);
-                      setLookupError(null);
-                    }}
-                    placeholder="Reference number"
-                    aria-label={spec.label}
-                    className="min-w-0 flex-1 bg-transparent py-3 text-lg font-semibold font-mono-tabular text-ink placeholder:text-[15px] placeholder:font-normal placeholder:tracking-normal placeholder:text-ink-3 focus:outline-none"
-                  />
-                  {lookupRef.length > 0 && (
-                    <button
-                      type="button"
-                      onClick={handleClearLookupRef}
-                      aria-label="Clear reference number"
-                      className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#e7f6ec] text-[#166534] transition-colors hover:bg-[#d3efdd] dark:bg-white/10 dark:text-[#4ade80]"
-                    >
-                      <X className="h-4 w-4" aria-hidden="true" />
-                    </button>
-                  )}
-                </div>
-                <button
-                  type="submit"
-                  className="hero-cta min-h-[52px] w-full shrink-0 rounded-full px-8 text-base font-extrabold text-white inline-flex items-center justify-center gap-2 transition-transform active:scale-[0.97] sm:w-auto"
-                >
-                  <span>Check bill</span>
-                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                </button>
-              </div>
-              {lookupError ? (
-                <p
-                  role="alert"
-                  className="mt-3 flex items-center gap-2 rounded-[14px] bg-oneui-red-soft px-4 py-2 text-sm font-semibold text-oneui-red-text"
-                >
-                  <AlertTriangle className="h-4 w-4 shrink-0" aria-hidden="true" />
-                  <span>{lookupError}</span>
-                </p>
-              ) : (
-                <p className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1 text-[13px] text-ink-3">
-                  <span>{spec.hint}</span>
-                  <a
-                    href="#providers"
-                    className="font-semibold text-[#0e6b34] underline decoration-[#0e6b34]/30 underline-offset-4 hover:decoration-[#0e6b34] dark:text-[#4ade80]"
-                  >
-                    Browse all providers
-                  </a>
-                </p>
-              )}
-            </form>
-
-            {/* Trust strip — honest, verifiable facts only. */}
-            <ul className="mt-7 flex flex-wrap gap-x-7 gap-y-3 border-t border-line pt-5" aria-label="Why PakPortalOnline">
-              {[
-                ["233","PORTALS & TOOLS"],["11","DISCO COMPANIES"],["5","PROVINCES"],["100%","FREE TO USE"],
-              ].map(([big, small]) => (
-                <li key={small} className="flex items-center gap-2.5">
-                  <CheckCircle2 className="h-5 w-5 shrink-0 text-[#15803d] dark:text-[#4ade80]" aria-hidden="true" />
-                  <span className="leading-tight">
-                    <b className="block text-[17px] font-extrabold tracking-tight text-ink">{big}</b>
-                    <span className="block text-[11.5px] font-semibold text-ink-3">{small}</span>
-                  </span>
-                </li>
-              ))}
-            </ul>
+          <div className="mt-[14px] flex flex-wrap justify-center gap-[9px]">
+            {["LESCO", "SNGPL", "PTCL", "NADRA", "Passport"].map((chip) => (
+              <button
+                key={chip}
+                type="button"
+                onClick={() => handleChip(chip)}
+                className="rounded-[4px] border border-white/55 bg-[rgba(7,28,54,0.42)] px-[13px] py-2 text-[12.5px] font-bold text-white backdrop-blur-sm transition hover:bg-[rgba(7,28,54,0.7)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a227]"
+              >
+                {chip}
+              </button>
+            ))}
           </div>
 
-          {/* Purposeful visual: CSS-only 3D bill stack + usage diagram.
-              Decorative (aria-hidden); amounts are a labelled sample.
-              Fixed height reserves space — zero layout shift. */}
-          <div aria-hidden="true" className="hero3d-scene">
-            <div className="hero3d-ring" />
-            <div className="hero3d-floor" />
-            <div className="hero3d-stack">
-              <div className="hero3d-bill hero3d-back">
-                <p className="hero3d-prov">SNGPL · Gas</p>
-                <p className="hero3d-amt">Rs 3,240</p>
-                <p className="hero3d-due">Due 28 Dec</p>
+          <dl className="mx-auto mt-4 grid w-full max-w-[1060px] grid-cols-2 overflow-hidden rounded-[4px] bg-white/[0.97] text-left text-[#0f172a] sm:grid-cols-4">
+            {[
+              ["233", "PORTALS & TOOLS"],
+              ["11", "DISCO COMPANIES"],
+              ["5", "PROVINCES"],
+              ["100%", "FREE TO USE"],
+            ].map(([big, small], i) => (
+              <div
+                key={small}
+                className={`px-[18px] py-[13px] ${i > 0 ? "border-l border-[#dbe3ee]" : ""} ${i >= 2 ? "max-sm:border-t max-sm:border-[#dbe3ee]" : ""} ${i === 2 ? "max-sm:border-l-0" : ""}`}
+              >
+                <dd className="font-heading text-[22px] font-extrabold leading-tight text-[#071c36]">
+                  {big}
+                </dd>
+                <dt className="text-[11px] font-bold tracking-[0.04em] text-[#64748b]">
+                  {small}
+                </dt>
               </div>
-              <div className="hero3d-bill hero3d-mid">
-                <p className="hero3d-prov">WASA · Water</p>
-                <p className="hero3d-amt">Rs 1,180</p>
-                <p className="hero3d-due">Due 02 Jan</p>
-              </div>
-              <div className="hero3d-bill hero3d-front">
-                <p className="hero3d-prov">
-                  {lookupProvider.name} · Electricity
-                  <span className="hero3d-sample">Sample</span>
-                </p>
-                <p className="hero3d-amt">Rs 8,450</p>
-                <p className="hero3d-due">Units used · last 8 months</p>
-                <div className="hero3d-bars">
-                  {[38, 52, 46, 64, 58, 76, 92, 70].map((h, i) => (
-                    <i
-                      key={i}
-                      className={i === 6 ? "hero3d-bar-gold" : undefined}
-                      style={{ height: `${h}%` }}
-                    />
-                  ))}
-                </div>
-                <span className="hero3d-stamp">PAID</span>
-              </div>
-            </div>
-            <div className="hero3d-chip hero3d-chip-a">
-              <small>See</small>
-              <b>Amount + due date</b>
-            </div>
-            <div className="hero3d-chip hero3d-chip-b">
-              <small>Then</small>
-              <b>Print &amp; PDF</b>
-            </div>
-          </div>
+            ))}
+          </dl>
+          <p className="mt-2 text-right text-[9.5px] text-white/70">
+            Photo: Ali Mujtaba, Wikimedia Commons
+          </p>
         </div>
       </section>
+
+      {/* Below-hero content keeps the site container. */}
+      <div className="mx-auto w-full max-w-[1060px] space-y-20 px-[18px] pb-12 pt-10 sm:space-y-24 sm:pt-12">
+        {/* Bill checker — same lookup logic, rectangular navy/gold panel */}
+        <section aria-label="Check your electricity bill" className="rounded-[4px] border border-[#dbe3ee] bg-white p-5 shadow-[0_14px_36px_rgba(7,28,54,0.10)] sm:p-7">
+          <h2 className="font-heading text-xl font-extrabold tracking-[-0.01em] text-[#071c36]">
+            Check your electricity bill
+          </h2>
+          <p className="mt-1 text-[13.5px] text-ink-3">
+            Company chunein, reference number likhein — bill yahin nazar aayega.
+          </p>
+          <form onSubmit={handleLookupSubmit} className="mt-5">
+            <div className="flex flex-col gap-2 rounded-[4px] border border-[#dbe3ee] bg-[#f4f7fb] p-2 sm:flex-row sm:items-center">
+              <label className="sr-only" htmlFor="home-company-select">
+                Electricity company
+              </label>
+              <select
+                id="home-company-select"
+                value={lookupProviderId}
+                onChange={(e) => {
+                  setLookupProviderId(e.target.value);
+                  setLookupError(null);
+                }}
+                className="min-h-[48px] shrink-0 cursor-pointer rounded-[4px] bg-white py-3 pl-4 pr-9 text-[15px] font-bold text-[#071c36] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a227]"
+              >
+                {FETCH_PROVIDERS.map((p) => (
+                  <option key={p.id} value={p.id}>
+                    {p.name}
+                  </option>
+                ))}
+              </select>
+              <div className="flex min-w-0 flex-1 items-center gap-1 rounded-[4px] bg-white pl-3">
+                <input
+                  type="text"
+                  inputMode="numeric"
+                  autoComplete="off"
+                  ref={lookupInputRef}
+                  value={lookupRef}
+                  onFocus={ensureWorkerPreconnect}
+                  onChange={(e) => {
+                    setLookupRef(e.target.value);
+                    setLookupError(null);
+                  }}
+                  placeholder="Reference number"
+                  aria-label={spec.label}
+                  className="min-w-0 flex-1 bg-transparent py-3 text-lg font-semibold font-mono-tabular text-ink placeholder:text-[15px] placeholder:font-normal placeholder:tracking-normal placeholder:text-ink-3 focus:outline-none"
+                />
+                {lookupRef.length > 0 && (
+                  <button
+                    type="button"
+                    onClick={handleClearLookupRef}
+                    aria-label="Clear reference number"
+                    className="mr-2 inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-[4px] bg-[#e8eef6] text-[#0b2d54] transition-colors hover:bg-[#d7e2f0]"
+                  >
+                    <X className="h-4 w-4" aria-hidden="true" />
+                  </button>
+                )}
+              </div>
+              <button
+                type="submit"
+                className="inline-flex min-h-[52px] w-full shrink-0 items-center justify-center gap-2 rounded-[4px] bg-[#c9a227] px-8 text-base font-extrabold text-[#071c36] transition hover:brightness-110 active:scale-[0.97] sm:w-auto"
+              >
+                <span>Check bill</span>
+                <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </button>
+            </div>
+            {lookupError ? (
+              <p
+                role="alert"
+                className="mt-3 flex items-center gap-2 rounded-[4px] bg-oneui-red-soft px-4 py-2 text-sm font-semibold text-oneui-red-text"
+              >
+                <AlertTriangle className="h-4 w-4 shrink-0" aria-hidden="true" />
+                <span>{lookupError}</span>
+              </p>
+            ) : (
+              <p className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1 text-[13px] text-ink-3">
+                <span>{spec.hint}</span>
+                <a
+                  href="#providers"
+                  className="font-semibold text-[#0b2d54] underline decoration-[#c9a227] decoration-2 underline-offset-4 hover:text-[#071c36]"
+                >
+                  Browse all providers
+                </a>
+              </p>
+            )}
+          </form>
+        </section>
 
       {/* Saved reference numbers — label a number once, one-tap lookup after */}
       <SavedRefsBar trackedBills={visibleTrackedBills} onOpenProvider={onOpenProvider} />
@@ -1800,6 +1831,7 @@ export function HomeView({
           items={FAQ_ITEMS.map((item) => ({ q: item.q, a: item.body }))}
         />
       </section>
+      </div>
     </div>
   );
 }

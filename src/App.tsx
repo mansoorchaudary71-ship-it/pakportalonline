@@ -258,6 +258,7 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
         </a>
 
         <SiteHeader
+          isHome={isHome && activeTab === "home"}
           trackedBills={trackedBills}
           onNavigateTab={handleNavigateTab}
           onOpenProvider={handleOpenProvider}
@@ -266,7 +267,11 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
         {/* Main Content Area */}
         <main
           id="main-content"
-          className="flex-1 max-w-[1060px] w-full mx-auto px-[18px] py-6 sm:py-8 md:pb-12 scroll-mt-20"
+          className={
+            isHome && activeTab === "home"
+              ? "flex-1 w-full scroll-mt-20"
+              : "flex-1 max-w-[1060px] w-full mx-auto px-[18px] py-6 sm:py-8 md:pb-12 scroll-mt-20"
+          }
         >
           {isHome ? (
             <>
@@ -282,7 +287,7 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
                       staged in the route record but previously never
                       rendered. HomeView does not render it. */}
                   {route?.content && route.content.length > 0 && (
-                    <div className="mt-8">
+                    <div className="mx-auto mt-8 max-w-[1060px] px-[18px] pb-12">
                       <ContentBlocks blocks={route.content} />
                     </div>
                   )}

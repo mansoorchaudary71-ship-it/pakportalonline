@@ -1280,18 +1280,5 @@ hr { border-color: rgba(15, 23, 42, 0.07); }
 /* PakPortal 1A federal navy/gold rectangular system */
 :root{--green:#0b2d54;--green-dark:#071c36;--green-soft:#e8eef6;--blue:#0b2d54;--blue-dark:#071c36;--blue-soft:#e8eef6;--navy:#071c36;--gradient:linear-gradient(90deg,#071c36,#0b2d54,#c9a227)}
 button,a,input,select,textarea,[class*="rounded"]{border-radius:4px!important}
-.hero-premium{background:linear-gradient(180deg,rgba(7,28,54,.78),rgba(7,28,54,.34) 42%,rgba(7,28,54,.88)),url('/pakportalonline/og-portal-pak.png') center/cover!important;color:#fff;border:0!important;border-radius:4px!important}
-.hero-premium::before{content:"PAKISTAN  •  CITIZEN SERVICES  •  OFFICIAL PORTALS";display:block;text-align:center;padding:9px;background:rgba(4,18,36,.72);color:#f3c969;font-size:10.5px;letter-spacing:.24em;font-weight:800}
-.hero-premium .grid{grid-template-columns:1fr!important;text-align:center;max-width:900px;margin:auto}
-.hero-premium h1{color:#fff!important;font-size:clamp(38px,6vw,64px)!important}
-.hero-premium h1::before{content:"FEDERAL PORTAL STYLE · ISLAMABAD";display:block;color:#f3c969;font-size:11px;letter-spacing:.26em;margin-bottom:14px}
-.hero-premium p{color:#fff!important;margin-inline:auto}
-.hero3d-scene{display:none!important}
-.hero-search{border-radius:4px!important}
-.hero-cta{background:#c9a227!important;color:#071c36!important;border-radius:4px!important}
-.hero-premium ul{background:rgba(255,255,255,.97);border-radius:4px;padding:14px;justify-content:space-around}
-.hero-premium ul b{color:#071c36!important}.hero-premium ul span{color:#64748b!important}
-header{background:rgba(7,28,54,.92)!important;color:#fff!important}
-header a,header button{color:#fff!important}
 footer{background:#071c36!important;color:#fff!important}
 footer a,footer p,footer span{color:#dbe3ee!important}

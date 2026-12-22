@@ -47,7 +47,7 @@ function DropdownItem({ provider }: { provider: ProviderInfo }) {
   return (
     <a
       href={toHref(provider.route)}
-      className="flex items-center gap-2.5 rounded-xl px-2.5 py-2 text-left transition-colors hover:bg-[rgba(5,150,105,0.18)] focus-visible:bg-[rgba(5,150,105,0.18)] dark:hover:bg-emerald-400/25 dark:focus-visible:bg-emerald-400/25"
+      className="flex items-center gap-2.5 rounded-[4px] px-2.5 py-2 text-left transition-colors hover:bg-[#e8eef6] focus-visible:bg-[#e8eef6]"
     >
       <ProviderLogo provider={provider} size={28} />
       <span className="min-w-0">
@@ -109,13 +109,13 @@ function NavDropdown({
             requestAnimationFrame(() => rootRef.current?.querySelector<HTMLElement>("[data-dropdown-panel] a")?.focus());
           }
         }}
-        className={`inline-flex min-h-[38px] items-center gap-1 whitespace-nowrap rounded-full px-3 py-1.5 text-[13.5px] font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-600 ${open ? "bg-[rgba(5,150,105,0.22)] text-[#0f172a] dark:bg-emerald-400/25 dark:text-white" : "text-ink-2 hover:bg-[rgba(5,150,105,0.18)] hover:text-[#0f172a] dark:hover:bg-emerald-400/25 dark:hover:text-white"}`}
+        className={`inline-flex min-h-[42px] items-center gap-1 whitespace-nowrap rounded-[4px] px-3 py-1.5 text-[14.5px] font-semibold text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a227] ${open ? "bg-white/15" : "hover:bg-white/10"}`}
       >
         {label}
         <ChevronDown className={`h-3.5 w-3.5 transition-transform duration-200 ${open ? "rotate-180" : ""}`} aria-hidden="true" />
       </button>
       <div data-dropdown-panel className={`absolute left-1/2 top-full z-50 ${wide ? "w-[340px]" : "w-72"} -translate-x-1/2 pt-2 transition-all duration-150 ${open ? "visible opacity-100" : "invisible opacity-0"}`}>
-        <div className="max-h-[70vh] overflow-y-auto rounded-2xl border border-[#e7e7e9] bg-white p-2 shadow-[0_24px_48px_-20px_rgba(13,12,34,0.25)] dark:border-white/10 dark:bg-[#101511]">
+        <div className="max-h-[70vh] overflow-y-auto rounded-[4px] border border-[#dbe3ee] bg-white p-2 shadow-[0_24px_48px_-20px_rgba(7,28,54,0.45)]">
           {children}
         </div>
       </div>
@@ -127,7 +127,7 @@ function NavLink({ href, label }: { href: string; label: string }) {
   return (
     <a
       href={toHref(href)}
-      className="inline-flex min-h-[38px] items-center whitespace-nowrap rounded-full px-3 py-1.5 text-[13.5px] font-medium text-ink-2 transition-colors hover:bg-[rgba(5,150,105,0.18)] hover:text-[#0f172a] dark:hover:bg-emerald-400/25 dark:hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-600"
+      className="inline-flex min-h-[42px] items-center whitespace-nowrap rounded-[4px] px-3 py-1.5 text-[14.5px] font-semibold text-white transition-colors hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a227]"
     >
       {label}
     </a>
@@ -135,9 +135,11 @@ function NavLink({ href, label }: { href: string; label: string }) {
 }
 
 export function SiteHeader({
+  isHome = false,
   onNavigateTab,
   onOpenProvider,
 }: {
+  isHome?: boolean;
   trackedBills: TrackedBill[];
   onNavigateTab: (tab: ActiveTab) => void;
   onOpenProvider: (providerId: string, referenceNumber?: string) => void;
@@ -146,6 +148,13 @@ export function SiteHeader({
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [query, setQuery] = useState("");
   const [currentPath, setCurrentPath] = useState("");
+  const [scrolled, setScrolled] = useState(false);
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 24);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
   useEffect(() => { setCurrentPath(window.location.pathname); }, []);
   const searchInputRef = useRef<HTMLInputElement | null>(null);
 
@@ -231,48 +240,50 @@ export function SiteHeader({
 
   return (
     <>
-      <header className="no-print glass-bar sticky top-0 z-40 border-b border-slate-200/60 dark:border-white/10">
-        <div className="mx-auto flex h-14 max-w-[1060px] items-center justify-between gap-2 px-2 max-[379px]:px-1.5 sm:px-3 md:h-16 md:px-[18px] md:gap-3">
-          {/* Left: brand */}
+      <header
+        className={`no-print z-40 text-white transition-[background-color] duration-200 ${
+          isHome ? "fixed inset-x-0 top-0" : "sticky top-0"
+        } ${isHome && !scrolled ? "bg-transparent" : "bg-[#071c36]/[.97] shadow-[0_10px_30px_rgba(7,28,54,0.35)] backdrop-blur"}`}
+      >
+        {/* Official strip — Idea 1A */}
+        <div
+          className={`overflow-hidden bg-[rgba(4,18,36,0.72)] transition-[max-height,opacity] duration-200 ${
+            scrolled ? "max-h-0 opacity-0" : "max-h-10 opacity-100"
+          }`}
+        >
+          <div className="mx-auto flex max-w-[1280px] items-center justify-between px-4 py-[9px] text-[9px] font-extrabold uppercase tracking-[0.24em] text-[#f3c969] sm:px-6 sm:text-[10.5px]">
+            <span>Pakistan</span>
+            <span className="hidden sm:inline">Citizen Services</span>
+            <span>Official Portals</span>
+          </div>
+        </div>
+        <div className="mx-auto flex h-[68px] max-w-[1280px] items-center justify-between gap-3 px-4 sm:px-6 md:h-[76px]">
+          {/* Left: brand — gold P tile, Idea 1A */}
           <button
             type="button"
             onClick={() => onNavigateTab("home")}
-            className="flex shrink-0 items-center gap-[11px] max-[379px]:gap-2 rounded-[13px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-oneui"
+            className="flex shrink-0 items-center gap-[13px] rounded-[4px] text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a227]"
             aria-label="PakPortalOnline — home"
           >
-            <LogoLockup
-              iconClassName="h-8 w-8 max-[379px]:h-7 max-[379px]:w-7 md:h-10 md:w-10"
-              wordmarkClassName="text-[18px] max-[379px]:text-[15px] md:text-[22px]"
-            />
+            <span className="font-heading flex h-11 w-11 flex-none items-center justify-center rounded-[4px] bg-[#c9a227] text-[20px] font-extrabold text-[#071c36]">
+              P
+            </span>
+            <span className="leading-[1.08]">
+              <span className="font-heading block whitespace-nowrap text-[19px] font-extrabold tracking-[-0.02em] text-white sm:text-[21px]">
+                PakPortalOnline
+              </span>
+              <span className="mt-[2px] block text-[11px] font-medium tracking-[0.03em] text-white/85">
+                Independent citizen directory
+              </span>
+            </span>
           </button>
 
-          {/* Center: desktop nav */}
+          {/* Center/right: desktop nav — Portals, Bills, Guides, Contact */}
           <nav
             aria-label="Primary navigation"
-            className="hidden items-center gap-0.5 xl:flex"
+            className="ml-auto hidden items-center gap-1 lg:flex"
           >
-            <NavDropdown label="Electricity">
-              {FETCH_PROVIDERS.map((p) => (
-                <DropdownItem key={p.id} provider={p} />
-              ))}
-            </NavDropdown>
-            <NavLink href="/gas-bills/" label="Gas" />
-            <NavDropdown label="Water & WASA">
-              {WATER_PROVIDERS.map((p) => (
-                <DropdownItem key={p.id} provider={p} />
-              ))}
-            </NavDropdown>
-            <NavDropdown label="Cellular">
-              {CELLULAR_PROVIDERS.map((p) => (
-                <DropdownItem key={p.id} provider={p} />
-              ))}
-            </NavDropdown>
-            <NavDropdown label="Vehicle & Challan">
-              {VEHICLE_CHALLAN_PROVIDERS.map((p) => (
-                <DropdownItem key={p.id} provider={p} />
-              ))}
-            </NavDropdown>
-            <NavDropdown label="Government Portals" wide>
+            <NavDropdown label="Portals" wide>
               <div className="flex flex-wrap gap-1.5 p-1.5" role="tablist" aria-label="Government portals">
                 {PORTAL_TABS.map((tab) => {
                   const selected = currentPath.startsWith(tab.match);
@@ -285,8 +296,8 @@ export function SiteHeader({
                       aria-current={selected ? "page" : undefined}
                       className={
                         selected
-                          ? "rounded-full bg-[#059669] px-3.5 py-2 text-[13px] font-semibold text-white opacity-100 shadow-sm transition hover:bg-[#047857] hover:opacity-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#059669]"
-                          : "rounded-full bg-[rgba(5,150,105,0.12)] px-3.5 py-2 text-[13px] font-semibold text-[#047857] opacity-100 transition hover:bg-[rgba(5,150,105,0.34)] hover:text-[#0f172a] focus-visible:bg-[rgba(5,150,105,0.34)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-600 dark:bg-white/15 dark:text-emerald-200 dark:hover:bg-emerald-400/40 dark:hover:text-white"
+                          ? "rounded-[4px] bg-[#0b2d54] px-3.5 py-2 text-[13px] font-semibold text-white transition hover:bg-[#071c36] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a227]"
+                          : "rounded-[4px] bg-[#e8eef6] px-3.5 py-2 text-[13px] font-semibold text-[#0b2d54] transition hover:bg-[#d7e2f0] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a227]"
                       }
                     >
                       {tab.label}
@@ -298,6 +309,24 @@ export function SiteHeader({
                 Federal and provincial government services, schemes and results.
               </p>
             </NavDropdown>
+            <NavDropdown label="Bills">
+              {FETCH_PROVIDERS.map((p) => (
+                <DropdownItem key={p.id} provider={p} />
+              ))}
+              <a
+                href={toHref("/gas-bills/")}
+                className="mt-1 block rounded-[4px] bg-[#e8eef6] px-3 py-2.5 text-sm font-bold text-[#0b2d54] transition-colors hover:bg-[#d7e2f0]"
+              >
+                Gas bills — SNGPL &amp; SSGC
+              </a>
+            </NavDropdown>
+            <NavLink href="/guides/" label="Guides" />
+            <a
+              href={toHref("/contact/")}
+              className="ml-2 inline-flex min-h-[42px] items-center rounded-[4px] bg-[#c9a227] px-5 text-[15px] font-extrabold text-[#071c36] transition hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+            >
+              Contact
+            </a>
           </nav>
 
           {/* Right: search, hamburger */}
@@ -306,19 +335,16 @@ export function SiteHeader({
               type="button"
               onClick={() => setSearchOpen(true)}
               aria-label="Search provider or city"
-              className="inline-flex min-h-[44px] min-w-[44px] items-center gap-2 rounded-full border border-slate-200/80 bg-white/70 backdrop-blur px-2 md:px-2.5 text-sm text-ink-3 shadow-sm transition-colors hover:border-slate-300 hover:text-ink dark:bg-white/10 sm:px-3"
+              className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center gap-2 rounded-[4px] border border-white/35 bg-[rgba(7,28,54,0.35)] px-2.5 text-sm text-white backdrop-blur transition-colors hover:bg-white/15 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a227]"
             >
               <Search className="h-4 w-4" aria-hidden="true" />
-              <span className="hidden text-[13px] 2xl:inline">
-                Search provider or city...
-              </span>
             </button>
             <button
               type="button"
               onClick={() => setDrawerOpen(true)}
               aria-label="Open menu"
               aria-expanded={drawerOpen}
-              className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-full border border-line bg-white/70 backdrop-blur px-2 text-ink-2 transition-colors hover:border-surface-3 hover:text-ink dark:bg-white/10 xl:hidden"
+              className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-[4px] border border-white/35 bg-[rgba(7,28,54,0.35)] px-2 text-white backdrop-blur transition-colors hover:bg-white/15 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a227] lg:hidden"
             >
               <Menu className="h-5 w-5" aria-hidden="true" />
             </button>
@@ -372,7 +398,7 @@ export function SiteHeader({
           Search buttons (Lighthouse: aria-hidden must not contain
           focusable descendants). */}
       <div
-        className={`fixed inset-0 z-[60] xl:hidden ${drawerOpen ? "" : "pointer-events-none"}`}
+        className={`fixed inset-0 z-[60] lg:hidden ${drawerOpen ? "" : "pointer-events-none"}`}
         aria-hidden={!drawerOpen}
         inert={!drawerOpen}
       >
