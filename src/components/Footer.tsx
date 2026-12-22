@@ -115,7 +115,7 @@ export function SiteFooter({
           <div className="flex flex-col gap-6 md:flex-row md:items-start md:justify-between">
             {/* Brand + contact */}
             <div className="max-w-sm space-y-2.5">
-              <LogoLockup iconClassName="h-10 w-10" />
+              <LogoLockup iconClassName="h-10 w-10" variant="dark" />
               <p className="font-medium leading-relaxed text-[#DCE6F2]">
                 Check duplicate bills for every Pakistani utility — free, no
                 sign-up, from the official portal.

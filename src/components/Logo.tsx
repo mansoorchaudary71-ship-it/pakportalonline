@@ -1,25 +1,39 @@
 /**
- * PakPortalOnline logo — unified Pakistan digital portal + utility gateway.
+ * PakPortalOnline logo — Search Portal (concept 15, picked 2026-12-22).
  *
- * Icon mark: a navy (#071C36) rounded tile holding a gold (#CCA125)
- * portal arch. The white inner doorway carries a small navy utility
- * bolt, and two white nodes on the base line read as connected services
- * feeding through one gateway. Flat shapes only, so the mark stays crisp
- * from the header down to favicon size (public/favicon.svg is the same
- * artwork).
+ * Icon mark: a magnifier ring around a gold portal arch with a gold
+ * handle — search and reach any official portal. Geometry is the exact
+ * artwork from the approved concept board (viewBox 80x80): ring centre
+ * (35,35) r25 stroke 8, handle from (53,53) to (71,71) stroke 10, arch
+ * M25 50V33a10 10 0 0 1 20 0v17 with a knocked-out inner doorway.
+ * The doorway is a true hole (fill-rule evenodd), so the mark sits
+ * cleanly on light and dark surfaces alike. public/favicon.svg is the
+ * same artwork.
  *
- * Wordmark: "PakPortalOnline" in Plus Jakarta Sans ExtraBold — Pak and
- * Online in slate ink, Portal in gold (#CCA125). Light mode only; the slate
- * tile and ink wordmark are designed for the light canvas.
+ * Variants: "light" = navy ring for light surfaces (mobile drawer);
+ * "dark" = white ring for dark surfaces (header, footer). The arch and
+ * handle stay gold (#CCA125) in both, matching the concept board.
+ *
+ * Wordmark: "PakPortalOnline" in Plus Jakarta Sans ExtraBold — Portal
+ * in gold (#CCA125), Pak/Online in navy on light, white on dark.
  */
 
 const ARIA_LABEL =
   "PakPortalOnline - Pakistan utility and public-services portal directory";
 
-export function IconMark({ className }: { className?: string }) {
+export type LogoVariant = "light" | "dark";
+
+export function IconMark({
+  className,
+  variant = "light",
+}: {
+  className?: string;
+  variant?: LogoVariant;
+}) {
+  const ring = variant === "dark" ? "#FFFFFF" : "#0B2D54";
   return (
     <svg
-      viewBox="0 0 48 48"
+      viewBox="0 0 80 80"
       role="img"
       aria-label={ARIA_LABEL}
       className={className}
@@ -27,24 +41,16 @@ export function IconMark({ className }: { className?: string }) {
       strokeLinecap="round"
       strokeLinejoin="round"
     >
-      {/* Navy tile */}
-      <rect x="3" y="3" width="42" height="42" rx="11" fill="#071C36" />
-      {/* Gold portal arch */}
+      {/* Magnifier ring */}
+      <circle cx="35" cy="35" r="25" fill="none" stroke={ring} strokeWidth="8" />
+      {/* Gold handle */}
+      <line x1="53" y1="53" x2="71" y2="71" stroke="#CCA125" strokeWidth="10" strokeLinecap="round" />
+      {/* Gold portal arch with knocked-out inner doorway */}
       <path
-        d="M14.5 38 V23.5 a9.5 9.5 0 0 1 19 0 V38 Z"
+        d="M25 50V33a10 10 0 0 1 20 0v17Z M32 50V38a3.5 3.5 0 0 1 7 0v12Z"
         fill="#CCA125"
+        fillRule="evenodd"
       />
-      {/* White inner doorway */}
-      <path d="M19.5 38 V25 a4.5 4.5 0 0 1 9 0 V38 Z" fill="#FFFFFF" />
-      {/* Utility bolt inside the doorway */}
-      <path
-        d="M25.6 23.8 L21.9 29.6 H24 L23.1 34.2 L27.1 28.6 H25 Z"
-        fill="#0B2D54"
-      />
-      {/* Connected-service nodes on the base line */}
-      <path d="M10 38 H38" stroke="#CCA125" strokeWidth="2" />
-      <circle cx="10" cy="38" r="2.2" fill="#FFFFFF" />
-      <circle cx="38" cy="38" r="2.2" fill="#FFFFFF" />
     </svg>
   );
 }
@@ -52,20 +58,24 @@ export function IconMark({ className }: { className?: string }) {
 export function LogoLockup({
   iconClassName = "h-12 w-12",
   wordmarkClassName = "text-[20px] sm:text-[24px]",
+  variant = "light",
 }: {
   /** Size classes for the icon mark (e.g. "h-10 w-10 sm:h-12 sm:w-12"). */
   iconClassName?: string;
   /** Size classes for the wordmark (e.g. "text-[19px] md:text-[24px]"). */
   wordmarkClassName?: string;
+  /** "dark" for dark surfaces (white ring + white wordmark). */
+  variant?: LogoVariant;
 }) {
+  const main = variant === "dark" ? "text-white" : "text-[#0B2D54]";
   return (
     <span className="flex items-center gap-[11px]">
-      <IconMark className={`${iconClassName} shrink-0`} />
+      <IconMark className={`${iconClassName} shrink-0`} variant={variant} />
       <span className="text-left leading-none">
         <span className={`font-heading block ${wordmarkClassName} font-extrabold tracking-[-0.02em] whitespace-nowrap`}>
-          <span className="text-[#0B2D54]">Pak</span>
+          <span className={main}>Pak</span>
           <span className="logo-portal-gold text-[#CCA125]">Portal</span>
-          <span className="text-[#0B2D54]">Online</span>
+          <span className={main}>Online</span>
         </span>
       </span>
     </span>

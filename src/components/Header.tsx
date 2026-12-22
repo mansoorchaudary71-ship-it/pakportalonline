@@ -22,7 +22,7 @@ import {
   type ProviderInfo,
 } from "../utils/providers";
 import type { TrackedBill } from "../utils/billStorage";
-import { LogoLockup } from "./Logo";
+import { IconMark, LogoLockup } from "./Logo";
 import { toHref } from "../router/router";
 import { ProviderLogo } from "./ProviderIdentity";
 
@@ -246,19 +246,17 @@ export function SiteHeader({
         } ${isHome && !scrolled ? "bg-transparent" : "bg-[#071c36]/[.97] shadow-[0_10px_30px_rgba(7,28,54,0.35)] backdrop-blur"}`}
       >
         <div className="mx-auto flex h-[68px] max-w-[1280px] items-center justify-between gap-3 px-4 sm:px-6 md:h-[76px]">
-          {/* Left: brand — gold P tile, Idea 1A */}
+          {/* Left: brand — Search Portal logo (concept 15) */}
           <button
             type="button"
             onClick={() => onNavigateTab("home")}
             className="flex shrink-0 items-center gap-[13px] rounded-[4px] text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#cca125]"
             aria-label="PakPortalOnline — home"
           >
-            <span className="font-heading flex h-11 w-11 flex-none items-center justify-center rounded-[4px] bg-[#cca125] text-[20px] font-extrabold text-[#071c36]">
-              P
-            </span>
+            <IconMark className="h-11 w-11 flex-none" variant="dark" />
             <span className="leading-[1.08]">
               <span className="font-heading block whitespace-nowrap text-[19px] font-extrabold tracking-[-0.02em] text-white sm:text-[21px]">
-                PakPortalOnline
+                Pak<span className="text-[#cca125]">Portal</span>Online
               </span>
               <span className="mt-[2px] block text-[11px] font-medium tracking-[0.03em] text-white/85">
                 Independent citizen directory
