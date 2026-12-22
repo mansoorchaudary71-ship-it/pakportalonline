@@ -1109,36 +1109,18 @@ export function buildInstitutionBlocks(inst: HubInstitution): ContentBlock[] {
   // Long-form guide: the custom sections ARE the article (intro[0]
   // renders as the header lead in InstitutionPage).
   if (inst.sections) {
-    const blocks = [...inst.sections];
+    // Government portal pages carry no images (owner order 2026-12-22):
+    // image/svgFigure blocks in long-form sections are dropped.
+    const blocks: ContentBlock[] = inst.sections.filter(
+      (b) => b.type !== "image" && b.type !== "svgFigure",
+    );
     blocks.push(...sourcesBlocks(inst));
     return blocks;
   }
   const blocks: ContentBlock[] = [];
-  inst.intro.forEach((p, i) => {
+  inst.intro.forEach((p) => {
     blocks.push({ type: "paragraph", text: p });
-    if (inst.photo && i + 1 === (inst.photo.after ?? 1)) {
-      blocks.push({
-        type: "image",
-        src: inst.photo.src,
-        alt: inst.photo.alt,
-        caption: inst.photo.caption,
-        width: inst.photo.width,
-        height: inst.photo.height,
-        variant: inst.photo.variant,
-      });
-    }
   });
-  if (inst.photo && inst.intro.length === 0) {
-    blocks.push({
-      type: "image",
-      src: inst.photo.src,
-      alt: inst.photo.alt,
-      caption: inst.photo.caption,
-      width: inst.photo.width,
-      height: inst.photo.height,
-      variant: inst.photo.variant,
-    });
-  }
   if (inst.introLink) {
     blocks.push({
       type: "richParagraph",

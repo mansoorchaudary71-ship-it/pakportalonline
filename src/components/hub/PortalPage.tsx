@@ -298,13 +298,6 @@ export function PortalPage(): ReactElement {
           never a dark-green chip) and the name in bold display type. */}
       <section className="bbb-panel overflow-hidden rounded-[28px]">
         <div className="bbb-header flex items-center gap-4 sm:gap-5 px-6 py-5 sm:px-8">
-          <span className="medallion inline-flex h-24 w-24 sm:h-28 sm:w-28 shrink-0 items-center justify-center p-3">
-            <img
-              src={publicAsset(portal.emblem)}
-              alt={`${portal.short} government emblem`}
-              className="h-full w-full object-contain"
-            />
-          </span>
           <h1 className="min-w-0 text-2xl sm:text-3xl font-extrabold tracking-[-0.01em] text-[#0b3d1e] dark:text-[#e6f4e8]">
             {portal.name}
           </h1>
@@ -314,44 +307,6 @@ export function PortalPage(): ReactElement {
         <p className="text-[15px] leading-relaxed text-ink-2 max-w-[72ch]">
           {portal.intro[0]}
         </p>
-        {/* Portal photo (verified Commons image, credited) between the
-            two intro paragraphs. Figure/img/caption classes mirror the
-            ContentBlocks image variants (wide/card/inset). */}
-        {portal.photo && (
-          <figure
-            className={
-              portal.photo.variant === "inset"
-                ? "space-y-2 sm:float-right sm:ml-6 sm:mb-4 sm:w-2/5 mt-4"
-                : portal.photo.variant === "card"
-                  ? "space-y-2 rounded-3xl border border-line bg-surface-2 p-3 shadow-sm mt-4"
-                  : "space-y-2 mt-4"
-            }
-          >
-            <img
-              src={publicAsset(portal.photo.src)}
-              alt={portal.photo.alt}
-              width={portal.photo.width}
-              height={portal.photo.height}
-              loading="lazy"
-              className={
-                portal.photo.variant === "card"
-                  ? "w-full rounded-2xl border border-line bg-white object-cover"
-                  : "w-full rounded-2xl border border-line bg-white"
-              }
-            />
-            {portal.photo.caption && (
-              <figcaption
-                className={
-                  portal.photo.variant === "inset"
-                    ? "text-xs text-ink-2"
-                    : "text-xs text-ink-2 text-center"
-                }
-              >
-                {portal.photo.caption}
-              </figcaption>
-            )}
-          </figure>
-        )}
         {portal.intro.slice(1).map((p, i) => (
           <p
             key={i}

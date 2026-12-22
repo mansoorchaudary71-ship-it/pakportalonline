@@ -11,7 +11,7 @@
  * pages (which are not hub pages and are not rendered here).
  */
 
-import { lazy, Suspense, type ReactElement } from "react";
+import { type ReactElement } from "react";
 import { ArrowUpRight } from "lucide-react";
 import { ContentBlocks } from "../ContentBlocks";
 import { getRoute } from "../../router/routes";
@@ -20,7 +20,6 @@ import {
   HUB_DISCLAIMER,
   HUB_PORTALS,
   categoryLabel,
-  type DiagramId,
 } from "../../data/hub/hubTypes";
 import { SEARCH_INDEX } from "../../data/hub/search-index";
 
@@ -57,34 +56,6 @@ function relatedServices(rawPath: string) {
     .slice(0, 8);
 }
 
-/**
- * In-content schematic diagram (src/data/hub/diagrams.ts), loaded
- * LAZILY: diagrams.ts is its own chunk, fetched only on institution
- * pages that set `diagram`. InstitutionPage itself already lives in
- * the lazy hub chunk (hubTypes is only ever reached through
- * ensureHubRoutes' dynamic import in routes.ts), so diagrams.ts never
- * enters the client main chunk either way — the lazy import is belt
- * and braces, and keeps the hub chunk itself lean.
- */
-const DiagramFigure = lazy(() =>
-  import("../../data/hub/diagrams").then((mod) => ({
-    default: function DiagramFigureInner({ id }: { id: DiagramId }) {
-      const d = mod.DIAGRAMS[id];
-      return (
-        <figure className="space-y-2">
-          <div
-            {...(d.alt ? { role: "img", "aria-label": d.alt } : {})}
-            className="overflow-hidden rounded-2xl border border-slate-200/80 dark:border-line bg-surface shadow-sm [&>svg]:block [&>svg]:h-auto [&>svg]:w-full"
-            dangerouslySetInnerHTML={{ __html: d.svg }}
-          />
-          <figcaption className="text-center text-xs leading-relaxed text-ink-3">
-            {d.caption}
-          </figcaption>
-        </figure>
-      );
-    },
-  })),
-);
 
 const H1_CLASS =
   "text-2xl sm:text-3xl font-semibold tracking-[-0.01em] text-ink";
@@ -244,18 +215,10 @@ export function InstitutionPage(): ReactElement {
       {/* Verified article body */}
       {content.length > 0 && (
         <section className="bbb-panel rounded-2xl p-6 sm:p-8">
-          <ContentBlocks blocks={content} />
+          <ContentBlocks blocks={content.filter((b) => b.type !== "image" && b.type !== "svgFigure")} />
         </section>
       )}
 
-      {/* In-content schematic diagram — sample only, fictitious
-          numbers. Shown where it helps the user find the input the
-          official portal asks for. */}
-      {inst.diagram ? (
-        <Suspense fallback={null}>
-          <DiagramFigure id={inst.diagram} />
-        </Suspense>
-      ) : null}
 
       {/* FAQs */}
       {faq.length > 0 && (
@@ -271,7 +234,7 @@ export function InstitutionPage(): ReactElement {
       {/* After-FAQ blocks (long-form guides: related programmes) */}
       {inst.afterFaq && inst.afterFaq.length > 0 && (
         <section className="bbb-panel rounded-2xl p-6 sm:p-8">
-          <ContentBlocks blocks={inst.afterFaq} />
+          <ContentBlocks blocks={inst.afterFaq.filter((b) => b.type !== "image" && b.type !== "svgFigure")} />
         </section>
       )}
 
