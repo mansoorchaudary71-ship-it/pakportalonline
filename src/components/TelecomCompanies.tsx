@@ -65,7 +65,7 @@ export function TelecomCompanies() {
                     <span className="mt-0.5 block truncate text-[12px] font-medium text-white/65">
                       {identity.scopeLabel ?? provider.region}
                     </span>
-                    <span className="mt-1 block text-[11.5px] font-semibold text-[#2ee6a8]">
+                    <span className="mt-1 block text-[11.5px] font-semibold text-[#e8c766]">
                       Helpline {provider.helpline}
                     </span>
                   </span>

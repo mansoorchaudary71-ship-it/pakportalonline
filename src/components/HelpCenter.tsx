@@ -234,7 +234,7 @@ export function HelpCenter() {
         {/* Helpline search — same search-bar pill as the home checker. */}
         <div className="search-bar flex items-center gap-2.5 rounded-full px-4">
           <Search
-            className="h-5 w-5 shrink-0 text-teal-600 dark:text-teal-400"
+            className="h-5 w-5 shrink-0 text-[#0b2d54]"
             aria-hidden="true"
           />
           <input

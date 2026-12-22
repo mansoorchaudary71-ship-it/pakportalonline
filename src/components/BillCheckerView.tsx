@@ -850,9 +850,9 @@ export function BillCheckerView({
                     aria-current={step.state === "active" ? "step" : undefined}
                     className={`inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-[11px] font-bold ${
                       step.state === "done"
-                        ? "bg-teal-600 text-white"
+                        ? "bg-[#0b2d54] text-white"
                         : step.state === "active"
-                          ? "bg-teal-600 text-white ring-4 ring-teal-600/15"
+                          ? "bg-[#0b2d54] text-white ring-4 ring-[#cca125]/30"
                           : "bg-surface-3 text-ink-3"
                     }`}
                   >
@@ -916,7 +916,7 @@ export function BillCheckerView({
                     magnifier. The 6-char captcha input below stays as is. */}
                 <div className="search-bar flex items-center gap-2.5 rounded-full px-4 py-1.5 transition-shadow">
                   <Search
-                    className="h-5 w-5 shrink-0 text-teal-600 dark:text-teal-400"
+                    className="h-5 w-5 shrink-0 text-[#0b2d54]"
                     aria-hidden="true"
                   />
                   <input
@@ -1019,7 +1019,7 @@ export function BillCheckerView({
                 {/* Last fetched bill for this number: view it again
                     without typing the security code, or check live. */}
                 {cachedMatch && (
-                  <div className="rounded-2xl border border-teal-200 bg-teal-50 dark:bg-teal-950/30 dark:border-teal-900 p-4 space-y-2.5">
+                  <div className="rounded-2xl border border-[#d7e0ec] border-t-[3px] border-t-[#cca125] bg-[#eef2f8] p-4 space-y-2.5">
                     <p className="text-sm text-ink">
                       You last checked this bill on{" "}
                       <span className="font-semibold">
@@ -1031,7 +1031,7 @@ export function BillCheckerView({
                       <button
                         type="button"
                         onClick={() => handleViewCachedBill(cachedMatch)}
-                        className="min-h-[38px] px-4 py-1.5 rounded-full bg-teal-600 text-white hover:bg-teal-700 text-sm font-medium inline-flex items-center gap-2 transition-colors"
+                        className="min-h-[38px] px-4 py-1.5 rounded-full bg-[#0b2d54] text-white hover:bg-[#071c36] text-sm font-medium inline-flex items-center gap-2 transition-colors"
                       >
                         View last fetched bill
                       </button>
@@ -1142,7 +1142,7 @@ export function BillCheckerView({
                   disabled={busy}
                   className={`flex-1 min-h-[44px] px-5 py-2 rounded-full disabled:opacity-60 text-white font-medium text-sm inline-flex items-center justify-center gap-2 transition-colors whitespace-nowrap ${
                     showCaptcha
-                      ? "bg-[#10B981] hover:bg-[#0B9E77]"
+                      ? "bg-[#cca125] text-[#071c36] hover:brightness-110"
                       : "btn-gradient"
                   }`}
                 >
@@ -1197,7 +1197,7 @@ export function BillCheckerView({
                       setNotFound(null);
                       referenceInputRef.current?.focus();
                     }}
-                    className="min-h-[38px] px-4 py-1.5 rounded-full bg-teal-600 text-white hover:bg-teal-700 text-sm font-medium inline-flex items-center gap-2 transition-colors"
+                    className="min-h-[38px] px-4 py-1.5 rounded-full bg-[#0b2d54] text-white hover:bg-[#071c36] text-sm font-medium inline-flex items-center gap-2 transition-colors"
                   >
                     Try Again
                   </button>
@@ -1237,7 +1237,7 @@ export function BillCheckerView({
                       onClick={() =>
                         handleSavedRefChip(viewingCached.referenceNumber)
                       }
-                      className="min-h-[38px] px-4 py-1.5 rounded-full bg-teal-600 text-white hover:bg-teal-700 text-sm font-medium inline-flex items-center gap-2 transition-colors"
+                      className="min-h-[38px] px-4 py-1.5 rounded-full bg-[#0b2d54] text-white hover:bg-[#071c36] text-sm font-medium inline-flex items-center gap-2 transition-colors"
                     >
                       Check for a new bill
                     </button>
@@ -1375,12 +1375,12 @@ export function BillCheckerView({
                 ))}
                 {/* Payable total band — the amount due, at a glance. */}
                 {activeBill.payableWithinDueDate !== undefined && (
-                  <div className="flex flex-wrap items-baseline justify-between gap-2 rounded-2xl bg-[#E0F2FE] dark:bg-white/5 px-4 py-3.5">
+                  <div className="flex flex-wrap items-baseline justify-between gap-2 rounded-2xl bg-[#eef2f8] border border-[#d7e0ec] px-4 py-3.5">
                     <span className="text-sm font-medium text-ink">
                       Total payable
                       {activeBill.dueDate ? ` · by ${activeBill.dueDate}` : ""}
                     </span>
-                    <span className="text-xl font-semibold font-mono-tabular text-teal-600 dark:text-teal-400">
+                    <span className="text-xl font-semibold font-mono-tabular text-[#0b2d54]">
                       {formatPKR(activeBill.payableWithinDueDate)}
                     </span>
                   </div>
@@ -1410,7 +1410,7 @@ export function BillCheckerView({
                         aria-pressed={historyMetric === value}
                         className={`min-h-[28px] px-3 rounded-full text-xs font-medium transition-colors ${
                           historyMetric === value
-                            ? "bg-teal-600 text-white"
+                            ? "bg-[#0b2d54] text-white"
                             : "text-ink-2 hover:text-ink"
                         }`}
                       >
@@ -1449,7 +1449,7 @@ export function BillCheckerView({
                           <div className="w-full flex-1 flex items-end">
                             <div
                               style={{ height: `${heightPct}%` }}
-                              className="w-full rounded-t-xl bg-teal-600 transition-all"
+                              className="w-full rounded-t-[4px] bg-[#0b2d54] transition-all"
                               title={`${point.month}: ${formatPKR(point.bill)} · ${point.units} units`}
                             />
                           </div>
@@ -1472,7 +1472,7 @@ export function BillCheckerView({
                   <button
                     type="button"
                     onClick={() => setShowFullBill((v) => !v)}
-                    className="min-h-[40px] px-5 py-2 rounded-full bg-teal-600 text-white hover:bg-teal-700 text-sm font-medium inline-flex items-center gap-2 transition-colors whitespace-nowrap shrink-0"
+                    className="min-h-[40px] px-5 py-2 rounded-full bg-[#0b2d54] text-white hover:bg-[#071c36] text-sm font-medium inline-flex items-center gap-2 transition-colors whitespace-nowrap shrink-0"
                   >
                     <FileText className="w-4 h-4" />
                     <span>{showFullBill ? "Hide Full Bill" : "View Full Bill"}</span>

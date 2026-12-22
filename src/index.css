@@ -1286,3 +1286,141 @@ footer a,footer p,footer span,footer button{color:#eef3fa!important}
 footer h3{color:#ffffff!important}
 footer a:hover,footer button:hover{color:#cca125!important}
 footer .logo-portal-gold,footer .footer-gold-link{color:#cca125!important}
+
+/* ===== Cards redesign — federal navy/gold rectangular (2026-12-22) =====
+   Remaining cards brought into the Idea 1A system: primary navy
+   #0B2D54 / dark navy #071C36, gold #CCA125, rectangular 4px corners.
+   Accent tokens remapped to navy/gold shades so category chips, pills
+   and icon tiles match; red stays semantic (due/error). Provider and
+   telecom brand colours are untouched. */
+:root{
+  --bg:#f4f6fa;--canvas-warm:#f7f5ef;--surface-3:#eef2f8;
+  --ink:#10233c;--ink-2:#43536b;--ink-3:#64748f;--line:#d7e0ec;
+  --teal:#0b2d54;--teal-soft:#e8eef6;--teal-text:#0b2d54;
+  --sky:#14508f;--sky-soft:#e3ecf7;--sky-text:#0b2d54;
+  --amber:#cca125;--amber-soft:#faf3dd;--amber-text:#7a5c0e;
+  --orange:#b07d10;--orange-soft:#faf3dd;--orange-text:#7a5c0e;
+  --violet:#334e73;--violet-soft:#e8eef6;--violet-text:#0b2d54;
+  --pink:#8a6d14;--pink-soft:#faf3dd;--pink-text:#7a5c0e;
+  --navy-soft:#e8eef6;
+  --shadow:0 1px 3px rgba(7,28,54,.06);
+  --shadow-lg:0 16px 40px -16px rgba(7,28,54,.22);
+}
+::selection{background:rgba(204,161,37,.28)}
+
+/* Link cards (hubs, guides, providers, portals, institutions):
+   white, navy hairline, 3px navy top rule that turns gold on hover. */
+.disco-card,.portal-card,.inst-card{
+  background:#fff;border:1px solid #d7e0ec;border-top:3px solid #0b2d54;
+  border-radius:4px;box-shadow:0 1px 2px rgba(7,28,54,.05),0 12px 32px -18px rgba(7,28,54,.20);
+}
+@media (hover:hover){
+  .disco-card:hover,.portal-card:hover,.inst-card:hover{
+    transform:translateY(-3px);border-color:#cca125;border-top-color:#cca125;
+    box-shadow:0 2px 4px rgba(7,28,54,.05),0 20px 40px -20px rgba(7,28,54,.30);
+  }
+}
+.disco-card:focus-visible,.portal-card:focus-visible,.inst-card:focus-visible{
+  outline:3px solid rgba(204,161,37,.65);outline-offset:3px;
+}
+/* Generic surface panels/cards (checker, estimator, peak, FAQ, tools) */
+main [class~="bg-surface"][class*="rounded"],main [class~="bg-white"][class*="rounded"]{
+  border-color:#d7e0ec;box-shadow:0 1px 2px rgba(7,28,54,.05),0 12px 32px -20px rgba(7,28,54,.18);
+}
+.bbb-panel{background:#fff;border:1px solid #d7e0ec;border-top:3px solid #0b2d54;border-radius:4px;
+  box-shadow:0 1px 2px rgba(7,28,54,.05),0 12px 32px -18px rgba(7,28,54,.20)}
+.portal-card-header,.bbb-header{background:linear-gradient(180deg,#ffffff,#eef2f8);color:#0b2d54}
+.portal-card-header::after,.bbb-header::after{
+  background:repeating-linear-gradient(115deg,rgba(11,45,84,.05) 0 2px,transparent 2px 9px,rgba(204,161,37,.10) 9px 11px,transparent 11px 18px);
+}
+/* Rectangular gold-ring emblem tile + navy arrow tile */
+.medallion{border-radius:4px;background:#fff;border:2px solid #cca125;
+  box-shadow:0 0 0 3px #e8eef6,0 8px 18px rgba(7,28,54,.16)}
+.medallion-sm{border-radius:4px;background:#fff;border:1.5px solid #cca125;
+  box-shadow:0 0 0 3px #e8eef6,0 6px 14px rgba(7,28,54,.14)}
+.arrow-disc{border-radius:4px;background:#e8eef6;color:#0b2d54}
+.group:hover .arrow-disc{background:#cca125;color:#071c36}
+.eyebrow-gold{color:#8a6d14}
+.portal-stat{background:#eef2f8;border:1px solid #d7e0ec;border-radius:4px}
+.portal-stat b{color:#0b2d54}
+.portal-stat span{color:#64748f}
+.portal-card-badge,.bbb-badge-gold{background:#faf3dd;border:1px solid rgba(204,161,37,.55);color:#7a5c0e;border-radius:4px}
+.portal-card-cta,.inst-card-open,.btn-soft,.bbb-chip-light,.bbb-tab{
+  background:#e8eef6;color:#0b2d54;border:1px solid transparent;border-radius:4px;
+}
+.group:hover .portal-card-cta,.group:hover .inst-card-open,.btn-soft:hover,.bbb-tab:hover{
+  background:#cca125;color:#071c36;
+}
+.bbb-tab-active{background:#0b2d54;color:#fff;box-shadow:inset 0 -3px 0 #cca125}
+.bbb-h2{border-bottom:3px solid #cca125}
+.hatch-band{background:linear-gradient(90deg,#071c36 0%,#0b2d54 38%,#cca125 72%,#e8c766 100%);
+  box-shadow:inset 0 1px 0 rgba(255,248,220,.6),0 1px 3px rgba(7,28,54,.30)}
+
+/* Portal 4C rail: navy rail, gold index; hover gold rail, navy index */
+.portal-4c{border-radius:4px}
+.portal-4c-rail{background:linear-gradient(180deg,#071c36,#0b2d54)}
+.portal-4c-rail span{color:#cca125}
+.portal-4c-rule{background:#cca125;border-radius:0}
+.portal-4c-stats{border-top:1px solid #e3d9b8;border-bottom:1px solid #e3d9b8}
+.portal-4c-stat b{color:#0b2d54}
+.portal-4c-stat span{color:#64748f}
+.portal-4c-cta u{text-decoration-color:#cca125}
+@media (hover:hover){
+  .portal-4c:hover{border-color:#cca125}
+  .portal-4c:hover .portal-4c-rail{background:linear-gradient(180deg,#cca125,#e8c766)}
+  .portal-4c:hover .portal-4c-rail span{color:#071c36}
+}
+.inst-4c{border-radius:4px}
+.inst-4c-rail{background:linear-gradient(180deg,#071c36,#0b2d54)}
+.inst-4c-rail span{color:#cca125}
+.inst-4c-wm{color:#0b2d54}
+@media (hover:hover){
+  .inst-4c:hover{border-color:#cca125}
+  .inst-4c:hover .inst-4c-rail{background:linear-gradient(180deg,#cca125,#e8c766)}
+  .inst-4c:hover .inst-4c-rail span{color:#071c36}
+}
+
+/* Helplines glow card: dark navy stage, gold bloom */
+.glow-card{border-radius:4px;background:
+  radial-gradient(120% 100% at 50% 0%,rgba(204,161,37,.34),rgba(204,161,37,0) 55%),
+  radial-gradient(80% 70% at 85% 100%,rgba(20,80,143,.42),rgba(20,80,143,0) 60%),
+  linear-gradient(160deg,#071c36 0%,#0b2d54 58%,#071c36 100%);
+  box-shadow:0 18px 50px -14px rgba(7,28,54,.55)}
+.checker-bar::before{background:linear-gradient(90deg,#0b2d54,#cca125)}
+.hero-glow{background:
+  radial-gradient(640px 320px at 18% 0%,rgba(11,45,84,.13),transparent 65%),
+  radial-gradient(560px 300px at 85% 10%,rgba(204,161,37,.16),transparent 65%)}
+.text-gradient{background-image:linear-gradient(135deg,#0b2d54,#8a6d14)}
+.urdu-headline{background:linear-gradient(90deg,#0b2d54,#8a6d14,#071c36,#0b2d54);background-size:200% 100%}
+
+/* Search + form fields inside cards */
+.search-bar{background:#eef2f8;border:1.5px solid #d7e0ec;border-radius:4px}
+.search-bar:hover{background:#e8eef6}
+.search-bar:focus-within{background:#fff;border-color:#cca125;box-shadow:0 0 0 4px rgba(204,161,37,.18)}
+.search-bar-btn{border-radius:4px;background:#0b2d54;color:#cca125}
+.search-bar-btn:hover{background:#cca125;color:#071c36}
+.search-bar-btn:focus-visible,.search-bar-seg:focus-visible{outline:3px solid rgba(204,161,37,.55)}
+.input-gradient{background:linear-gradient(#ffffff,#ffffff) padding-box,
+  linear-gradient(135deg,#0b2d54 0%,#cca125 100%) border-box;border-radius:4px}
+.input-gradient:focus{box-shadow:0 0 0 4px rgba(204,161,37,.18),0 8px 24px rgba(7,28,54,.14)}
+
+/* Cookie card joins the system */
+.cookie-consent-card{border:1px solid #d7e0ec;border-top:3px solid #cca125;border-radius:4px;
+  box-shadow:0 2px 6px rgba(7,28,54,.06),0 24px 48px -20px rgba(7,28,54,.35)}
+.cookie-consent-icon{border-radius:4px;background:#e8eef6;color:#0b2d54}
+.cookie-consent-title{color:#0b2d54}
+.cookie-consent-body a{color:#0b2d54;text-decoration-color:#cca125}
+.cookie-consent-accept,.cookie-consent-decline{border-radius:4px}
+@media (max-width:560px){.cookie-consent-card{border-radius:4px}}
+/* Teal remnants sweep: eyebrow pill, glass panel, telecom glare, hero bits */
+.banner-eyebrow{background:#e8eef6;color:#0b2d54;box-shadow:inset 0 0 0 1px rgba(204,161,37,.55),0 1px 2px rgba(7,28,54,.06)}
+.glass-panel{border:1px solid #d7e0ec;border-top:3px solid #cca125;box-shadow:0 18px 40px -12px rgba(7,28,54,.28)}
+.telecom-glare-second{background:linear-gradient(100deg,transparent,rgba(204,161,37,.22) 50%,transparent)}
+.hero-cta{background:linear-gradient(90deg,#071c36,#0b2d54);box-shadow:0 12px 26px rgba(7,28,54,.40),inset 0 1px 0 rgba(255,255,255,.25)}
+.hero-cta:focus-visible{box-shadow:0 0 0 3px rgba(204,161,37,.55),0 12px 26px rgba(7,28,54,.40)}
+.hero3d-bars i{background:linear-gradient(180deg,#14508f,#0b2d54)}
+.hero3d-bars i.hero3d-bar-gold{background:linear-gradient(180deg,#e8c766,#cca125)}
+.hero3d-stamp{border-color:#0b2d54;color:#0b2d54}
+.hero-premium{background:radial-gradient(600px 340px at 88% 0%,rgba(204,161,37,.16),transparent 60%),
+  radial-gradient(560px 380px at 4% 100%,rgba(11,45,84,.12),transparent 60%),
+  linear-gradient(160deg,#ffffff,#eef2f8)}

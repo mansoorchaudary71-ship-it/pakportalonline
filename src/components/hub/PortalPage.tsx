@@ -398,7 +398,7 @@ export function PortalPage(): ReactElement {
             type="button"
             onClick={() => setQuery("")}
             aria-label="Clear search"
-            className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-teal-50 dark:bg-teal-500/15 text-teal-700 dark:text-teal-300 shadow-sm ring-1 ring-teal-100 dark:ring-teal-500/30 transition-colors hover:bg-teal-100 dark:hover:bg-teal-500/25"
+            className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#e8eef6] text-[#0b2d54] shadow-sm ring-1 ring-[#d7e0ec] transition-colors hover:bg-[#cca125] hover:text-[#071c36]"
           >
             <X className="h-4 w-4" aria-hidden="true" />
           </button>

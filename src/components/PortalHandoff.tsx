@@ -213,7 +213,7 @@ export function PortalHandoff({ providerId }: { providerId: string }) {
           : ["Enter your ID", "Save it", "One tap next month"]
         ).map((label, i, arr) => (
           <li key={label} className="flex items-center gap-1.5">
-            <span className="inline-flex h-5 w-5 items-center justify-center rounded-full bg-[#E0F2FE] text-teal-700 dark:bg-white/10 dark:text-teal-300 text-[11px] font-bold">
+            <span className="inline-flex h-5 w-5 items-center justify-center rounded-full bg-[#faf3dd] text-[#7a5c0e] border border-[#cca125]/50 text-[11px] font-bold">
               {i + 1}
             </span>
             <span className="text-xs font-medium text-ink-2">{label}</span>
@@ -355,7 +355,7 @@ export function PortalHandoff({ providerId }: { providerId: string }) {
               type="checkbox"
               checked={saveChecked}
               onChange={(e) => setSaveChecked(e.target.checked)}
-              className="mt-0.5 h-4 w-4 shrink-0 accent-[#2FB457]"
+              className="mt-0.5 h-4 w-4 shrink-0 accent-[#0b2d54]"
             />
             <span>
               Save ID for Next Month
@@ -431,7 +431,7 @@ export function PortalHandoff({ providerId }: { providerId: string }) {
           role="status"
           className="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 flex items-center gap-2 rounded-full bg-ink px-5 py-3 text-sm font-medium text-white shadow-lg"
         >
-          <Check className="w-4 h-4 shrink-0 text-[#7AC142]" aria-hidden="true" />
+          <Check className="w-4 h-4 shrink-0 text-[#8a6d14]" aria-hidden="true" />
           <span>{toast}</span>
         </div>
       ) : null}

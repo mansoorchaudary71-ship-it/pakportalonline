@@ -424,7 +424,7 @@ export function EstimatorPanel({ idPrefix }: { idPrefix: string }) {
                     type="checkbox"
                     checked={filer}
                     onChange={(e) => setFiler(e.target.checked)}
-                    className="mt-0.5 w-4 h-4 accent-[#2FB457]"
+                    className="mt-0.5 w-4 h-4 accent-[#0b2d54]"
                   />
                   <span>
                     I am on the FBR Active Taxpayers List (filer) — no 7.5%

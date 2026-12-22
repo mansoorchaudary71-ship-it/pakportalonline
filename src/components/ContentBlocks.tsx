@@ -70,9 +70,9 @@ export function FaqAccordion({
               </span>
               <span
                 aria-hidden="true"
-                className={`inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full border text-xl leading-none text-teal-600 dark:text-teal-400 transition-all duration-300 ${
+                className={`inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full border text-xl leading-none text-[#0b2d54] transition-all duration-300 ${
                   isOpen
-                    ? "rotate-45 border-teal-600 bg-[#E0F2FE] dark:bg-white/10"
+                    ? "rotate-45 border-[#cca125] bg-[#faf3dd]"
                     : "border-line bg-surface"
                 }`}
               >

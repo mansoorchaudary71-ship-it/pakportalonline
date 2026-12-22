@@ -147,15 +147,15 @@ export function BillPileSvg({ className }: { className?: string }) {
       {/* Ground shadow */}
       <ellipse cx="280" cy="424" rx="205" ry="13" fill="#0F172A" opacity="0.08" />
       {/* Back sheets */}
-      <BillSheet x={18} y={58} rotate={-9} header="#0284C7" label="GAS" amount="Rs 2,340" bars={[22, 34, 28, 44]} />
+      <BillSheet x={18} y={58} rotate={-9} header="#0B2D54" label="GAS" amount="Rs 2,340" bars={[22, 34, 28, 44]} />
       <BillSheet x={312} y={38} rotate={8} header="#475569" label="PTCL" amount="Rs 1,850" bars={[30, 22, 40, 34]} />
       {/* Middle sheet */}
-      <BillSheet x={150} y={52} rotate={-2} header="#0D9488" label="WASA" amount="Rs 980" bars={[18, 30, 26, 38]} />
+      <BillSheet x={150} y={52} rotate={-2} header="#8A6D14" label="WASA" amount="Rs 980" bars={[18, 30, 26, 38]} />
       {/* Front sheet — electricity */}
       <BillSheet x={128} y={118} rotate={3} header="#16A34A" label="LESCO" amount="Rs 4,215" bars={[26, 40, 32, 48]} />
       {/* Verified checkmark badge */}
       <g transform="translate(398 118)">
-        <circle r="30" fill="#10B981" stroke="#FFFFFF" strokeWidth="5" />
+        <circle r="30" fill="#CCA125" stroke="#FFFFFF" strokeWidth="5" />
         <path
           d="M-11 1 L-4 8 L12 -8"
           fill="none"
@@ -176,7 +176,7 @@ export function HeroShowcase() {
       className="rounded-[28px]"
       style={{
         background:
-          "linear-gradient(135deg, #FFFFFF 0%, #E0F2FE 45%, #0D9488 100%)",
+          "linear-gradient(135deg, #FFFFFF 0%, #E8EEF6 45%, #0B2D54 100%)",
         boxShadow:
           "inset 0 0 0 1px rgba(255,255,255,0.6), 0 18px 40px -18px rgba(13,148,136,0.45)",
       }}

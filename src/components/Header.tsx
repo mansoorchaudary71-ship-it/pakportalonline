@@ -357,7 +357,7 @@ export function SiteHeader({
           <div className="glass-panel relative w-full max-w-[520px] overflow-hidden rounded-3xl">
             {/* Search row — same search-bar pill as the home checker. */}
             <div className="search-bar mx-3 mt-3 flex items-center gap-2.5 rounded-full px-4 py-2">
-              <Search className="h-5 w-5 shrink-0 text-teal-600 dark:text-teal-400" aria-hidden="true" />
+              <Search className="h-5 w-5 shrink-0 text-[#0b2d54]" aria-hidden="true" />
               <input
                 ref={searchInputRef}
                 type="text"

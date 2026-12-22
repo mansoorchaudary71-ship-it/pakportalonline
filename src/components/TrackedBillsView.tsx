@@ -331,7 +331,7 @@ export function TrackedBillsView({
               </label>
               <Search
                 aria-hidden="true"
-                className="h-4 w-4 shrink-0 text-teal-600 dark:text-teal-400 pointer-events-none"
+                className="h-4 w-4 shrink-0 text-[#0b2d54] pointer-events-none"
               />
               <input
                 id="tracked-search"

@@ -288,7 +288,7 @@ export function NetMeteringTool() {
                 type="checkbox"
                 checked={isFiler}
                 onChange={(e) => setIsFiler(e.target.checked)}
-                className="mt-0.5 w-4 h-4 accent-[#2FB457]"
+                className="mt-0.5 w-4 h-4 accent-[#0b2d54]"
               />
               <span>
                 I am on the FBR Active Taxpayers List (filer) — no 7.5%
