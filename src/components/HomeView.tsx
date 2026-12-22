@@ -917,12 +917,10 @@ export function HomeView({
         <div className="relative grid items-center gap-8 p-5 sm:p-10 lg:grid-cols-[1.08fr_0.92fr] lg:gap-4 lg:p-12">
           <div className="min-w-0">
             <h1 className="text-[32px] font-extrabold leading-[1.06] tracking-[-0.025em] text-ink sm:text-5xl">
-              Check your duplicate electricity bill{" "}
-              <span className="text-[#0e6b34] dark:text-[#4ade80]">in seconds.</span>
+              Check any bill.<br/>Anywhere in Pakistan.
             </h1>
             <p className="mt-4 max-w-[46ch] text-base leading-relaxed text-ink-2 sm:text-[17px]">
-              Pick your company, type the 14-digit reference number, and
-              your real bill opens here — amount, due date, print &amp; PDF.
+              Electricity, gas, water, telecom aur government services — sab official portals, aik hi jagah.
             </p>
             <p
               className="urdu urdu-headline mt-1 text-lg sm:mt-2 sm:text-xl font-semibold leading-[1.9] text-ink-2 sm:text-2xl"
@@ -1011,9 +1009,7 @@ export function HomeView({
             {/* Trust strip — honest, verifiable facts only. */}
             <ul className="mt-7 flex flex-wrap gap-x-7 gap-y-3 border-t border-line pt-5" aria-label="Why PakPortalOnline">
               {[
-                ["11", "DISCOs checked direct"],
-                ["5", "Government portals"],
-                ["100%", "Free, no sign-up"],
+                ["233","PORTALS & TOOLS"],["11","DISCO COMPANIES"],["5","PROVINCES"],["100%","FREE TO USE"],
               ].map(([big, small]) => (
                 <li key={small} className="flex items-center gap-2.5">
                   <CheckCircle2 className="h-5 w-5 shrink-0 text-[#15803d] dark:text-[#4ade80]" aria-hidden="true" />
