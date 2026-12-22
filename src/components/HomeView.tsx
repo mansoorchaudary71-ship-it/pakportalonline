@@ -937,16 +937,17 @@ export function HomeView({
         <div className="relative z-[2] mx-auto flex min-h-[640px] w-full max-w-[1280px] flex-col px-4 pb-9 pt-[128px] sm:px-6 md:min-h-[700px] md:pt-[136px]">
           <div className="flex flex-1 flex-col items-center justify-center text-center">
             <p className="text-[11px] font-extrabold uppercase tracking-[0.26em] text-[#f3c969]">
-              Federal Portal Style · Islamabad
+              Pakistan Online Portals &amp; Services
             </p>
             <h1 className="font-heading mt-[13px] text-[40px] font-extrabold leading-[1.08] tracking-[-0.025em] text-white sm:text-[55px] lg:text-[64px]">
-              Check any bill.
+              Pakistan ke tamam portals,
               <br />
-              Anywhere in Pakistan.
+              aik hi jagah.
             </h1>
-            <p className="mt-[13px] max-w-[540px] text-[15.5px] leading-[1.55] text-white/95">
-              Electricity, gas, water, telecom aur government services — sab
-              official portals, aik hi jagah.
+            <p className="mt-[13px] max-w-[620px] text-[15.5px] leading-[1.55] text-white/95">
+              Bijli, gas, pani, telecom aur government online services —
+              official portal search karein, bill check karein aur seedha
+              sahi service tak pohanchain.
             </p>
           </div>
 
