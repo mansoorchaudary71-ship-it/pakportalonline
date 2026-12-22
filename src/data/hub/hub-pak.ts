@@ -40,7 +40,6 @@ const INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://dirbs.pta.gov.pk",
     officialLabel: "dirbs.pta.gov.pk",
-    isNew: true,
     blurb: "Do a PTA DIRBS IMEI check before you buy or register a phone: what compliant means, how verification works and what to do if a device is non-compliant.",
     title: "PTA DIRBS IMEI Check: Is Your Phone Compliant?",
     description: "Do a PTA DIRBS IMEI check before you buy or register a phone: what compliant means, how verification works and what to do if a device is non-compliant.",
@@ -201,7 +200,6 @@ const INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://citizenportal.gov.pk",
     officialLabel: "citizenportal.gov.pk",
-    isNew: true,
     blurb:
       "File complaints and suggestions to federal and provincial departments through the Prime Minister's Citizen Portal — app or web.",
     title: "Pakistan Citizen Portal Complaints — PakPortalOnline",
@@ -288,7 +286,6 @@ const INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://mohtasib.gov.pk",
     officialLabel: "mohtasib.gov.pk",
-    isNew: true,
     blurb:
       "Complain free to the Federal Ombudsman about maladministration by a federal agency — no lawyer needed, decision within 60 days.",
     title: "Wafaqi Mohtasib Online Complaint — PakPortalOnline",
@@ -377,7 +374,6 @@ const INSTITUTIONS: HubInstitution[] = [
   mode: "B",
   officialUrl: "https://iris.fbr.gov.pk",
   officialLabel: "iris.fbr.gov.pk",
-  isNew: true,
   blurb: "Check your FBR Active Taxpayer List (ATL) filer status by CNIC on IRIS or by SMS to 9966, become a filer, and see filer vs non-filer rates.",
   title: "FBR ATL Filer Check by CNIC & IRIS Guide | PakPortalOnline",
   description: "Check FBR Active Taxpayer List status free by CNIC on IRIS or SMS ATL to 9966. Become a filer, late-filer surcharge, Form ATL-U and 2026-27 rates explained.",
@@ -752,7 +748,6 @@ const INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://eservices.secp.gov.pk/eServices/NameSearch.jsp",
     officialLabel: "eservices.secp.gov.pk/eServices/NameSearch.jsp",
-    isNew: true,
     blurb: "Search a SECP company name, reserve it on eServices, incorporate, verify company and director records, and keep annual filing and compliance on track.",
     title: "SECP Company Search, Name Reservation & Incorporation",
     description: "Search a SECP company name, reserve it on eServices, incorporate, verify company and director records, and keep annual filing and compliance on track.",
@@ -870,7 +865,6 @@ const INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://www.sbp.org.pk/raast",
     officialLabel: "sbp.org.pk/raast",
-    isNew: true,
     isInfoOnly: true,
     blurb:
       "RAAST is Pakistan's instant payment system — but it has no login portal of its own. It lives inside your bank or wallet app.",
@@ -954,7 +948,6 @@ const INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://account.nationalsavings.digital/",
     officialLabel: "account.nationalsavings.digital",
-    isNew: true,
     blurb: "Open a National Savings digital account from home: Digital Saving, Sarwa Islamic and Micro Saving accounts, who they suit and how to apply safely online.",
     title: "National Savings Digital Account: Open Online in Pakistan",
     description: "Open a National Savings digital account from home: Digital Saving, Sarwa Islamic and Micro Saving accounts, who they suit and how to apply safely online.",
@@ -1119,7 +1112,6 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://savings.gov.pk",
     officialLabel: "savings.gov.pk",
-    isNew: true,
     blurb: "Check your prize bond draw result on the official National Savings site: pick the denomination and draw, search the full bond number and claim safely.",
     title: "Prize Bond Draw Search: Check Your Bond Number Online",
     description: "Check your prize bond draw result on the official National Savings site: pick the denomination and draw, search the full bond number and claim safely.",
@@ -1279,7 +1271,6 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://nhmp.gov.pk",
     officialLabel: "nhmp.gov.pk",
-    isNew: true,
     blurb: "NHMP motorway police guide: emergency help, travel advisory, challan and fine payment, speed limits, road safety checks and complaints on Pakistan motorways.",
     title: "NHMP Motorway Police: Helpline, Challan and Safety",
     description: "NHMP motorway police guide: emergency help, travel advisory, challan and fine payment, speed limits, road safety checks and complaints on Pakistan motorways.",
@@ -1395,7 +1386,6 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://www.pakrail.gov.pk",
     officialLabel: "pakrail.gov.pk",
-    isNew: true,
     blurb:
       "Book train tickets and check train status on the official Pakistan Railways website — the only official address.",
     title: "Pakistan Railways e-Ticket & Train Status — PakPortalOnline",
@@ -1404,7 +1394,7 @@ INSTITUTIONS.push(
     intro: [
       "Pakistan Railways' sole official website is pakrail.gov.pk. Train status is available on the site, and booking is done through the e-ticketing link on that site. Booking needs an account with your name, CNIC, mobile number and email, and payment by JazzCash, Easypaisa or card.",
       "This page links only to pakrail.gov.pk. Published sources disagree about the booking subdomain, so no booking deep link is given here — use the booking link on the official website itself. Beware lookalike sites claiming to be the official Railways site.",
-      "Most Railways searches are really two searches in one: booking a seat before it sells out, and checking whether the train is running to time on the day. Both begin at the same official address. Because published sources disagree about the booking subdomain, the safe habit is to start at pakrail.gov.pk every time and follow the e-ticketing link the official site itself presents, instead of bookmarking a booking address copied from a blog or a social-media post.",
+      "Most Railways searches are really two searches in one: booking a seat before it sells out, and checking whether the train is running to time on the day. Both begin at the same official address. The safe habit is to start at pakrail.gov.pk every time and follow the e-ticketing link the official site itself presents, instead of bookmarking a booking address copied from a blog or a social-media post.",
       "Prepare the account details before you start choosing seats. The booking account is built on your name, CNIC, mobile number and email, and payment is taken through JazzCash, Easypaisa or card, so having the CNIC of the traveller and a working payment method beside you keeps the session from stalling halfway. Enter the traveller's own particulars carefully — correcting a name or CNIC after payment is far harder than typing it correctly the first time.",
       "Train travel connects naturally with the other federal transport pages here: NHMP for motorway advisories if part of the journey is by road, the Pakistan Airports Authority for flights, and Pakistan Post if a parcel is travelling instead of a person. PakPortalOnline does not sell tickets or hold seats — it explains the official booking route and sends you to pakrail.gov.pk to complete it.",
     ],
@@ -1482,7 +1472,6 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://paa.gov.pk",
     officialLabel: "paa.gov.pk",
-    isNew: true,
     blurb: "Pakistan Airports Authority guide: what PAA does, its Karachi headquarters, major airports named in official publications and where to check flight help.",
     title: "Pakistan Airports Authority (PAA): Airports and Services",
     description: "Pakistan Airports Authority guide: what PAA does, its Karachi headquarters, major airports named in official publications and where to check flight help.",
@@ -1646,7 +1635,6 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://www.fpsc.gov.pk",
     officialLabel: "fpsc.gov.pk",
-    isNew: true,
     blurb:
       "Apply for federal government jobs and check FPSC results and roll number slips on the official FPSC website.",
     title: "FPSC Apply Online & Results — PakPortalOnline",
@@ -1734,7 +1722,6 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://eservices.hec.gov.pk",
     officialLabel: "eservices.hec.gov.pk",
-    isNew: true,
     blurb:
       "Get your degree attested online from HEC — fully paperless since May 2026, with a blockchain-secured e-Attestation Certificate.",
     title: "HEC Degree Attestation Online — PakPortalOnline",
@@ -1822,7 +1809,6 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://my.pec.org.pk",
     officialLabel: "my.pec.org.pk",
-    isNew: true,
     blurb:
       "Verify a PEC-registered engineer and renew registration on the new Smart PEC portal — the old verification portal closed in Nov 2026.",
     title: "PEC Engineer Verification & Renewal — PakPortalOnline",
@@ -1908,7 +1894,6 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://pmdc.pk",
     officialLabel: "pmdc.pk",
-    isNew: true,
     blurb:
       "Verify a doctor's PMDC licence free — by registration number, name or father's name — and check its validity and qualifications.",
     title: "PMDC Doctor Licence Verification — PakPortalOnline",
@@ -1994,7 +1979,6 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://pnmc.gov.pk",
     officialLabel: "pnmc.gov.pk",
-    isNew: true,
     blurb:
       "Verify a nurse, midwife or LHV licence free with CNIC or passport on the Pakistan Nursing & Midwifery Council portal.",
     title: "PNMC Nurse Licence Verification — PakPortalOnline",
@@ -2077,7 +2061,6 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://pakistanbarcouncil.org",
     officialLabel: "pakistanbarcouncil.org",
-    isNew: true,
     blurb:
       "Verify a Supreme Court advocate by name on the Pakistan Bar Council site — provincial lawyers are checked on provincial councils.",
     title: "Pakistan Bar Council Advocate Verification — PakPortalOnline",
@@ -2162,7 +2145,6 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://8171.bisp.gov.pk",
     officialLabel: "8171.bisp.gov.pk",
-    isNew: true,
     blurb:
       "Check BISP Kafalat eligibility and payment status free on the official 8171 portal or by SMS — current amount Rs 14,500 per quarter.",
     title: "BISP 8171 Eligibility & Payment Check 2026 — Rs 14,500",
@@ -2344,7 +2326,6 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://www.statehealth.com.pk/social-plans/",
     officialLabel: "statehealth.com.pk",
-    isNew: true,
     blurb:
       "Federal Sehat Sahulat covers permanent-resident families of Islamabad, AJK and Gilgit-Baltistan — check eligibility by SMS to 8500 and find an empanelled hospital.",
     title: "Sehat Sahulat Eligibility Check by CNIC — PakPortalOnline",

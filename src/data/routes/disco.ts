@@ -137,11 +137,23 @@ const DISCO_PHOTOS: Record<string, ContentBlock> = {
 };
 
 function discoSiblings(selfId: string) {
-  return PROVIDERS.filter((p) => p.id !== selfId).map((p) => ({
+  // Electricity only (11 PITC DISCOs + K-Electric) under
+  // "Check another electricity bill" — gas/water/telecom/vehicle
+  // links live in the separate otherSiblings block below.
+  return PROVIDERS.filter(
+    (p) => p.id !== selfId && p.category === "electricity",
+  ).map((p) => ({
     label: `${p.name} Bill`,
     href: p.route,
   }));
 }
+
+const OTHER_BILLS = [
+  { label: "Gas Bills", href: "/gas-bills/" },
+  { label: "Water Bills", href: "/water-bills/" },
+  { label: "Internet Bills", href: "/internet-bills/" },
+  { label: "Vehicle & e-Challan", href: "/vehicle-challan/" },
+];
 
 /** The 4 steps under "How to check your {name} bill" — shared by the
  * visible ordered list in discoContent and the HowTo JSON-LD below, so
@@ -302,6 +314,7 @@ function buildDiscoRecord(p: ProviderInfo): RouteRecord {
       { label: `${p.name} Bill` },
     ],
     siblings: discoSiblings(p.id),
+    otherSiblings: OTHER_BILLS,
     content: discoContent(p),
     faq: faqs,
     lookup: "working",

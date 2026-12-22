@@ -374,7 +374,7 @@ export function PortalPage(): ReactElement {
         )}
         <p className="text-sm font-medium text-ink-2 mt-3">
           {cards.length} services listed ·{" "}
-          {cards.filter((c) => c.mode === "A").length} instant bill checks ·{" "}
+          {cards.filter((c) => c.mode === "A").length} instant bill check{cards.filter((c) => c.mode === "A").length === 1 ? "" : "s"} ·{" "}
           {cards.filter((c) => c.mode === "B").length} official-portal guides
         </p>
         </div>

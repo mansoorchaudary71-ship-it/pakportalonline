@@ -149,7 +149,7 @@ const GUIDES: Array<{ q: string; body: ReactNode }> = [
         <p>
           On every electricity bill, the <b>Reference No.</b> is printed in a
           box near the top-left, usually 14 digits (for example{" "}
-          <span className="font-mono-tabular">24 15123 456789 U</span> — type
+          <span className="font-mono-tabular">24 15123 4567890 U</span> — type
           it as digits only, without spaces).
         </p>
         <p>
@@ -498,7 +498,7 @@ function SavedRefsBar({
               setRef(e.target.value);
               setError(null);
             }}
-            placeholder="1234567890"
+            placeholder="14-digit reference number"
             className="min-w-0 flex-1 bg-transparent min-h-[44px] text-[15px] font-semibold font-mono-tabular text-ink placeholder:text-ink-3 placeholder:font-medium focus:outline-none"
           />
         </div>

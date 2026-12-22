@@ -227,6 +227,8 @@ export interface RouteRecord {
   breadcrumbs: Array<{ label: string; href?: string }>;
   /** Sibling pages shown as pills under the content (e.g. the other DISCOs). */
   siblings?: Array<{ label: string; href: string }>;
+  /** Separate "Other Bills & Services" block (DISCO pages). */
+  otherSiblings?: Array<{ label: string; href: string }>;
   /**
    * Override for the sibling-pills section heading. Used where the
    * kind-based heading ("More bills in this category", "More tools")
@@ -334,7 +336,7 @@ export const HOME_RECORD: RouteRecord = {
           name: "Where is my reference number?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "On every electricity bill, the Reference No. is printed in a box near the top-left, usually 14 digits (for example 24 15123 456789 U — type it as digits only, without spaces). Lost all your bills? Check a past JazzCash / Easypaisa / bank payment receipt — the reference number is on it. Or visit your local subdivision office with your CNIC and address, or call 118 and search by the mobile number or CNIC linked to the connection. Every DISCO bill uses the same 14-digit reference number — there are no other formats on this site.",
+            text: "On every electricity bill, the Reference No. is printed in a box near the top-left, usually 14 digits (for example 24 15123 4567890 U — type it as digits only, without spaces). Lost all your bills? Check a past JazzCash / Easypaisa / bank payment receipt — the reference number is on it. Or visit your local subdivision office with your CNIC and address, or call 118 and search by the mobile number or CNIC linked to the connection. Every DISCO bill uses the same 14-digit reference number — there are no other formats on this site.",
           },
         },
         {

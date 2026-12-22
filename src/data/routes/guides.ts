@@ -2572,7 +2572,7 @@ const GUIDES: GuideDef[] = [
       "Suthra Punjab sanitation fee rates by property size and type, how to pay by 20-digit PSID, where to confirm your exact amount, and the 1139 helpline.",
     heading: "Suthra Punjab Fee Rates",
     intro:
-      "Suthra Punjab is the Punjab government's province-wide sanitation programme — door-to-door collection, street sweeping and drain cleaning — funded by a monthly sanitation fee charged to property owners. This guide gives the published fee rates by property size, explains where the fee appears (not on your electricity bill), how to check and pay it by PSID, and where to confirm your exact amount — including the two figures that published sources disagree on.",
+      "Suthra Punjab is the Punjab government's province-wide sanitation programme — door-to-door collection, street sweeping and drain cleaning — funded by a monthly sanitation fee charged to property owners. This guide gives the published fee rates by property size, explains where the fee appears (not on your electricity bill), how to check and pay it by PSID, and where to confirm your exact amount — including the figures to confirm on your own bill.",
     published: "2026-12-06",
     modified: "2026-12-06",
     content: [
@@ -2648,7 +2648,7 @@ const GUIDES: GuideDef[] = [
       { type: "heading", level: 2, text: "How to confirm your exact amount" },
       {
         type: "paragraph",
-        text: "Your printed bill is the final word — especially for rural properties and homes above 40 marla, where published sources disagree. Check the bill itself through the PSID lookup, call 1139, or visit the local Excise office, which handles billing and corrections.",
+        text: "Your printed bill is the final word — especially for rural properties and homes above 40 marla, where amounts can differ. Check the bill itself through the PSID lookup, call 1139, or visit the local Excise office, which handles billing and corrections.",
       },
       {
         type: "heading",

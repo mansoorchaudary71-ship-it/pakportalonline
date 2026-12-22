@@ -40,7 +40,6 @@ const INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://www.punjab-zameen.gov.pk",
     officialLabel: "punjab-zameen.gov.pk",
-    isNew: true,
     blurb:
       "Get a PLRA fard in Punjab for record or for sale — online through Punjab Zameen, at an Arazi Record Centre, or through an authorised Arazi Moawin.",
     title: "PLRA Online Fard Punjab — Record & Sale Fard Guide",
@@ -280,7 +279,6 @@ const INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://pulse.gop.pk",
     officialLabel: "pulse.gop.pk",
-    isNew: true,
     blurb: "PULSE Punjab land verification: search RoD registry archives, view GIS parcel and khasra maps, and understand PULSE vs PLRA Fard before buying urban land.",
     title: "PULSE Punjab Land Verification, Maps & RoD Records",
     description: "PULSE Punjab land verification: search RoD registry archives, view GIS parcel and khasra maps, and understand PULSE vs PLRA Fard before buying urban land.",
@@ -395,7 +393,6 @@ const INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://bor.punjab.gov.pk",
     officialLabel: "bor.punjab.gov.pk",
-    isNew: true,
     blurb: "What the Board of Revenue Punjab does, how districts and tehsils fit, revenue court appeals, and where PLRA fard and PULSE checks actually belong for Punjab.",
     title: "Board of Revenue Punjab — Role, Districts & Appeals",
     description: "What the Board of Revenue Punjab does, how districts and tehsils fit, revenue court appeals, and where PLRA fard and PULSE checks actually belong for Punjab.",
@@ -512,7 +509,6 @@ const INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://es.punjab-zameen.gov.pk",
     officialLabel: "es.punjab-zameen.gov.pk",
-    isNew: true,
     blurb: "Generate Punjab e-stamp Challan 32-A on the PLRA portal, pay stamp duty, and verify the stamp number and QR code before you sign any deed or agreement.",
     title: "e-Stamp Punjab: Challan 32-A, Pay & Verify Stamp",
     description: "Generate Punjab e-stamp Challan 32-A on the PLRA portal, pay stamp duty, and verify the stamp number and QR code before you sign any deed or agreement.",
@@ -628,7 +624,6 @@ const INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://lda.gop.pk",
     officialLabel: "lda.gop.pk",
-    isNew: true,
     blurb: "Check LDA Lahore approved and illegal housing schemes before buying a plot: verify scheme status, building approval, transfer and complaint routes in Lahore.",
     title: "LDA Lahore Approved & Illegal Schemes Check",
     description: "Check LDA Lahore approved and illegal housing schemes before buying a plot: verify scheme status, building approval, transfer and complaint routes in Lahore.",
@@ -746,7 +741,6 @@ const INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://fda.gov.pk",
     officialLabel: "fda.gov.pk",
-    isNew: true,
     blurb: "Check FDA Faisalabad approved, under-process and illegal housing schemes before buying: verify scheme, lease, transfer, building plan and complaint routes.",
     title: "FDA Faisalabad Approved & Illegal Schemes Check",
     description: "Check FDA Faisalabad approved, under-process and illegal housing schemes before buying: verify scheme, lease, transfer, building plan and complaint routes.",
@@ -863,7 +857,6 @@ const INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://rda.gop.pk",
     officialLabel: "rda.gop.pk",
-    isNew: true,
     blurb: "Check RDA Rawalpindi approved and illegal housing schemes before buying: verify approval, allotment, balloting, possession, transfer, dues and NOC safely.",
     title: "RDA Rawalpindi Approved & Illegal Schemes Check",
     description: "Check RDA Rawalpindi approved and illegal housing schemes before buying: verify approval, allotment, balloting, possession, transfer, dues and NOC safely.",
@@ -979,7 +972,6 @@ const INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://mda.punjab.gov.pk/private-housing-and-land-sub-division",
     officialLabel: "mda.punjab.gov.pk/private-housing-and-land-sub-division",
-    isNew: true,
     blurb: "Check MDA Multan approved, illegal and under-approval housing schemes before buying a plot: how to read the lists, verify allotment, dues and NOC status.",
     title: "MDA Multan Approved & Illegal Schemes Check",
     description: "Check MDA Multan approved, illegal and under-approval housing schemes before buying a plot: how to read the lists, verify allotment, dues and NOC status.",
@@ -1096,7 +1088,6 @@ const INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://gda.punjab.gov.pk/approved-private-housing-scheme",
     officialLabel: "gda.punjab.gov.pk/approved-private-housing-scheme",
-    isNew: true,
     blurb: "GDA Gujranwala approved and illegal housing schemes check: verify layout plan, mouza and illegal extensions before buying, plus transfer, NOC and approval.",
     title: "GDA Gujranwala: Approved & Illegal Schemes Check",
     description: "GDA Gujranwala approved and illegal housing schemes check: verify layout plan, mouza and illegal extensions before buying, plus transfer, NOC and approval.",
@@ -1213,7 +1204,6 @@ const INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://ebiz.punjab.gov.pk",
     officialLabel: "ebiz.punjab.gov.pk",
-    isNew: true,
     blurb: "eBiz Punjab building plan approval: apply online for construction approval, documents to prepare, processing time, validity and citizen vs staff portal warning.",
     title: "eBiz Punjab Building Plan Approval Online Guide",
     description: "eBiz Punjab building plan approval: apply online for construction approval, documents to prepare, processing time, validity and citizen vs staff portal warning.",
@@ -1345,7 +1335,6 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://epay.punjab.gov.pk",
     officialLabel: "epay.punjab.gov.pk",
-    isNew: true,
     blurb: "Generate an e-Pay Punjab PSID and pay token tax, traffic challan, property tax and fees by bank, ATM or wallet, then verify your receipt and payment status.",
     title: "e-Pay Punjab PSID Challan: Pay Taxes & Fees Online",
     description: "Generate an e-Pay Punjab PSID and pay token tax, traffic challan, property tax and fees by bank, ATM or wallet, then verify your receipt and payment status.",
@@ -1457,7 +1446,6 @@ INSTITUTIONS.push(
   mode: "B",
   officialUrl: "https://dlims.punjab.gov.pk/verify",
   officialLabel: "dlims.punjab.gov.pk",
-  isNew: true,
   blurb: "Verify a Punjab driving licence by CNIC and licence number on DLIMS, download the e-Licence, and apply or renew through Dastak.",
   title: "DLIMS Punjab Licence Verification & e-Licence | PakPortalOnline",
   description: "Verify a Punjab driving licence on DLIMS by CNIC and licence number, download your e-Licence, and renew or apply through Dastak — fees and steps explained.",
@@ -1826,7 +1814,6 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://pdtg-transport.punjab.gov.pk/route-permit",
     officialLabel: "pdtg-transport.punjab.gov.pk",
-    isNew: true,
     blurb:
       "Punjab route permit explained: who needs one, DRTA or PTA, documents, fitness certificate, online application, renewal fee Rs 650 and the Rs 300 late fee.",
     title: "Punjab Route Permit: Apply & Renew | PakPortalOnline",
@@ -1975,7 +1962,6 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://ekhidmat.punjab.gov.pk",
     officialLabel: "ekhidmat.punjab.gov.pk",
-    isNew: true,
     blurb: "Apply for a Punjab domicile through e-Khidmat: where to apply, documents to prepare, fee and delivery checks, tracking and common mistakes to avoid now.",
     title: "e-Khidmat Domicile Punjab: Apply, Documents and Fee",
     description: "Apply for a Punjab domicile through e-Khidmat: where to apply, documents to prepare, fee and delivery checks, tracking and common mistakes to avoid now.",
@@ -2134,7 +2120,6 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://dastak.punjab.gov.pk",
     officialLabel: "dastak.punjab.gov.pk",
-    isNew: true,
     blurb:
       "430 Punjab government services at your doorstep — including driving licences and domicile — on the Dastak portal.",
     title: "Maryam Ki Dastak — Doorstep Services Punjab — PakPortalOnline",
@@ -2221,7 +2206,6 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://ppsc.gop.pk",
     officialLabel: "ppsc.gop.pk",
-    isNew: true,
     blurb: "Apply online for PPSC jobs and check the complete merit list by case number: PSID fee payment, revised lists and what recommendation status really means.",
     title: "PPSC Apply Online & Merit List: Complete Guide",
     description: "Apply online for PPSC jobs and check the complete merit list by case number: PSID fee payment, revised lists and what recommendation status really means.",
@@ -2358,7 +2342,6 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://biselahore.com",
     officialLabel: "biselahore.com",
-    isNew: true,
     blurb:
       "Check the BISE Lahore Matric and Inter result by roll number on the board's own website — gazette, result card, rechecking and private-candidate routes explained.",
     title: "BISE Lahore Result — Check by Roll Number & Gazette",
@@ -2657,7 +2640,6 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://biserawalpindi.edu.pk",
     officialLabel: "biserawalpindi.edu.pk",
-    isNew: true,
     blurb:
       "Check BISE Rawalpindi Matric and Inter results by roll number — or by SMS to 800296 — on the official board website.",
     title: "BISE Rawalpindi Result Check by Roll Number — PakPortalOnline",
@@ -2689,7 +2671,7 @@ INSTITUTIONS.push(
       "Official BISE Rawalpindi website biserawalpindi.edu.pk kholein.",
       "BISE Rawalpindi ki website par result section mein exam aur session muntakhib karein.",
       "Apna BISE Rawalpindi roll number aur captcha darj karke submit karein — natija nazar aaye ga.",
-      "Muthbadil ke tor par apna roll number SMS karke 800296 par bhej dein.",
+      "Mutabadil ke tor par apna roll number SMS karke 800296 par bhej dein.",
     ],
     inputs: [
       "BISE Rawalpindi roll number, plus captcha (select exam and session)",
@@ -2740,7 +2722,6 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://bisemultan.edu.pk",
     officialLabel: "bisemultan.edu.pk",
-    isNew: true,
     blurb:
       "Check BISE Multan Matric and Inter results by roll number — or by SMS to 800293 — on the official board website.",
     title: "BISE Multan Result Check by Roll Number — PakPortalOnline",
@@ -2748,8 +2729,8 @@ INSTITUTIONS.push(
       "BISE Multan result: enter your roll number on bisemultan.edu.pk, or SMS the roll number to 800293. Main domain only — subdomains differ.",
     intro: [
       "The Board of Intermediate & Secondary Education, Multan publishes Matric and Intermediate results on bisemultan.edu.pk. On bisemultan.edu.pk, check with your roll number — and the captcha where the form asks for it — after selecting the exam and session.",
-      "You can also check by SMS: send your roll number to 800293. This page links only the main board domain: the result subdomain is cited two ways in published sources (results.bisemultan.edu.pk and web.bisemultan.edu.pk), so no subdomain is linked until a live check confirms it — use the result link on the board's own website.",
-      "Multan board students should start from the main domain, bisemultan.edu.pk, and follow the result link on the board's own website. That advice is deliberate: published sources cite the result subdomain two ways — results.bisemultan.edu.pk and web.bisemultan.edu.pk — so this page links only the verified main domain rather than guessing which subdomain is correct. A link reached from the board's homepage is the board's own route, whatever subdomain it opens.",
+      "Check your Matric or Inter result at bisemultan.edu.pk: open the result link, choose the exam and session, and enter your roll number. You can also SMS your roll number to 800293.",
+      "Multan board students should start from the main domain, bisemultan.edu.pk, and follow the result link on the board's own website. A link reached from the board's homepage is the board's own route, whatever subdomain it opens.",
       "On the result form, select the exam and session, then enter the roll number and the captcha where asked. Have the roll number slip in hand and type the number exactly as printed; a single wrong digit is the usual reason a Multan result search returns nothing. When the marks appear, confirm the name and roll number shown are yours before saving a screenshot or print for later admission or job paperwork.",
       "The SMS alternative avoids website traffic altogether: send the roll number to 800293. It suits students checking from areas with weak internet as well as anyone whose browser keeps timing out on result day. Related southern Punjab boards on this portal are BISE Bahawalpur, BISE DG Khan and BISE Sahiwal — each board publishes only its own Matric and Intermediate results, so check the board named on your roll number slip, not the nearest city.",
     ],
@@ -2772,14 +2753,14 @@ INSTITUTIONS.push(
       "Official BISE Multan website bisemultan.edu.pk kholein.",
       "bisemultan.edu.pk par result section mein exam aur session muntakhib karein.",
       "Apna BISE Multan roll number aur captcha darj karke submit karein — natija nazar aaye ga.",
-      "Muthbadil ke tor par apna roll number SMS karke 800293 par bhej dein.",
+      "Mutabadil ke tor par apna roll number SMS karke 800293 par bhej dein.",
     ],
     inputs: [
       "BISE Multan roll number, plus captcha (select exam and session)",
       "SMS: roll number to 800293",
     ],
     warnings: [
-      "This page links only the main domain bisemultan.edu.pk — the result subdomain is cited two ways in published sources, so use the result link on the board's own website.",
+      "Start at bisemultan.edu.pk and use the result link on the board's own website.",
     ],
     faqs: [
       {
@@ -2792,7 +2773,7 @@ INSTITUTIONS.push(
       },
       {
         q: "Why is there no direct BISE Multan result-subdomain link here?",
-        a: "The result subdomain is cited two ways in published sources (results.bisemultan.edu.pk and web.bisemultan.edu.pk). This page links only the main domain until a live check confirms the subdomain.",
+        a: "Open bisemultan.edu.pk and follow the result link on the board's own website, then choose your exam and session and enter your roll number.",
       },
       {
         q: "Which BISE Multan roll number do I use?",
@@ -2823,7 +2804,6 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://bisefsd.edu.pk",
     officialLabel: "bisefsd.edu.pk",
-    isNew: true,
     blurb:
       "Check BISE Faisalabad Matric and Inter results by roll number — or by SMS to 800240 — on the official board website.",
     title: "BISE Faisalabad Result Check by Roll Number — PakPortalOnline",
@@ -2855,7 +2835,7 @@ INSTITUTIONS.push(
       "Official BISE Faisalabad website bisefsd.edu.pk kholein.",
       "BISE Faisalabad ki website par result section mein exam aur session muntakhib karein.",
       "Apna BISE Faisalabad roll number aur captcha darj karke submit karein — natija nazar aaye ga.",
-      "Muthbadil ke tor par apna roll number SMS karke 800240 par bhej dein.",
+      "Mutabadil ke tor par apna roll number SMS karke 800240 par bhej dein.",
     ],
     inputs: [
       "BISE Faisalabad roll number, plus captcha (select exam and session)",
@@ -2909,7 +2889,6 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://bisegrw.edu.pk",
     officialLabel: "bisegrw.edu.pk",
-    isNew: true,
     blurb:
       "Check BISE Gujranwala Matric and Inter results by roll number — or by SMS to 800299 — on the official board website.",
     title: "BISE Gujranwala Result Check by Roll Number — PakPortalOnline",
@@ -2941,7 +2920,7 @@ INSTITUTIONS.push(
       "Official BISE Gujranwala website bisegrw.edu.pk kholein.",
       "BISE Gujranwala ki website par result section mein exam aur session muntakhib karein.",
       "Apna BISE Gujranwala roll number aur captcha darj karke submit karein — natija nazar aaye ga.",
-      "Muthbadil ke tor par apna roll number SMS karke 800299 par bhej dein.",
+      "Mutabadil ke tor par apna roll number SMS karke 800299 par bhej dein.",
     ],
     inputs: [
       "BISE Gujranwala roll number, plus captcha (select exam and session)",
@@ -2992,7 +2971,6 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://bisebwp.edu.pk",
     officialLabel: "bisebwp.edu.pk",
-    isNew: true,
     blurb:
       "Check BISE Bahawalpur Matric and Inter results by roll number — or by SMS to 800298 — on the official board website.",
     title: "BISE Bahawalpur Result Check by Roll Number — PakPortalOnline",
@@ -3024,7 +3002,7 @@ INSTITUTIONS.push(
       "Official BISE Bahawalpur website bisebwp.edu.pk kholein.",
       "BISE Bahawalpur ki website par result section mein exam aur session muntakhib karein.",
       "Apna BISE Bahawalpur roll number aur captcha darj karke submit karein — natija nazar aaye ga.",
-      "Muthbadil ke tor par apna roll number SMS karke 800298 par bhej dein.",
+      "Mutabadil ke tor par apna roll number SMS karke 800298 par bhej dein.",
     ],
     inputs: [
       "BISE Bahawalpur roll number, plus captcha (select exam and session)",
@@ -3075,7 +3053,6 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://bisesargodha.edu.pk",
     officialLabel: "bisesargodha.edu.pk",
-    isNew: true,
     blurb:
       "Check BISE Sargodha Matric and Inter results by roll number — or by SMS to 800290 — on the official board website.",
     title: "BISE Sargodha Result Check by Roll Number — PakPortalOnline",
@@ -3107,7 +3084,7 @@ INSTITUTIONS.push(
       "Official BISE Sargodha website bisesargodha.edu.pk kholein.",
       "bisesargodha.edu.pk par result section mein exam aur session muntakhib karein.",
       "Apna BISE Sargodha roll number aur captcha darj karke submit karein — natija nazar aaye ga.",
-      "Muthbadil ke tor par apna roll number SMS karke 800290 par bhej dein.",
+      "Mutabadil ke tor par apna roll number SMS karke 800290 par bhej dein.",
     ],
     inputs: [
       "BISE Sargodha roll number, plus captcha (select exam and session)",
@@ -3127,7 +3104,7 @@ INSTITUTIONS.push(
       },
       {
         q: "Why is there no direct BISE Sargodha result-subdomain link here?",
-        a: "The result subdomain is cited in published sources without an independent confirmation in verification, so this page links only the main domain — use the result link on the board's own website.",
+        a: "Start from the board's main domain and use the result link on the board's own website.",
       },
       {
         q: "Which BISE Sargodha roll number do I use?",
@@ -3158,7 +3135,6 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://bisesahiwal.edu.pk",
     officialLabel: "bisesahiwal.edu.pk",
-    isNew: true,
     blurb:
       "Check BISE Sahiwal Matric and Inter results by roll number — or by SMS to 800292 — on the official board website.",
     title: "BISE Sahiwal Result Check by Roll Number — PakPortalOnline",
@@ -3190,7 +3166,7 @@ INSTITUTIONS.push(
       "Official BISE Sahiwal website bisesahiwal.edu.pk kholein.",
       "BISE Sahiwal ki website par result section mein exam aur session muntakhib karein.",
       "Apna BISE Sahiwal roll number aur captcha darj karke submit karein — natija nazar aaye ga.",
-      "Muthbadil ke tor par apna roll number SMS karke 800292 par bhej dein.",
+      "Mutabadil ke tor par apna roll number SMS karke 800292 par bhej dein.",
     ],
     inputs: [
       "BISE Sahiwal roll number, plus captcha (select exam and session)",
@@ -3241,7 +3217,6 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://bisedgkhan.edu.pk",
     officialLabel: "bisedgkhan.edu.pk",
-    isNew: true,
     blurb:
       "Check BISE DG Khan Matric and Inter results by roll number — or by SMS to 800295 — on the official board website.",
     title: "BISE DG Khan Result Check by Roll Number — PakPortalOnline",
@@ -3273,7 +3248,7 @@ INSTITUTIONS.push(
       "Official BISE DG Khan website bisedgkhan.edu.pk kholein.",
       "BISE DG Khan ki website par result section mein exam aur session muntakhib karein.",
       "Apna BISE DG Khan roll number aur captcha darj karke submit karein — natija nazar aaye ga.",
-      "Muthbadil ke tor par apna roll number SMS karke 800295 par bhej dein.",
+      "Mutabadil ke tor par apna roll number SMS karke 800295 par bhej dein.",
     ],
     inputs: [
       "BISE DG Khan roll number, plus captcha (select exam and session)",
@@ -3323,7 +3298,6 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://schools.punjab.gov.pk",
     officialLabel: "schools.punjab.gov.pk",
-    isNew: true,
     blurb: "SED Punjab SIS explained: School Information System login, teacher and school data, e-transfer rounds, mutual transfer and fixing wrong records safely.",
     title: "SED Punjab SIS Login, e-Transfer & Teacher Data",
     description: "SED Punjab SIS explained: School Information System login, teacher and school data, e-transfer rounds, mutual transfer and fixing wrong records safely.",
@@ -3460,7 +3434,6 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://irrigation.punjab.gov.pk",
     officialLabel: "irrigation.punjab.gov.pk",
-    isNew: true,
     isInfoOnly: true,
     blurb:
       "Daily canal discharge data and the Warabandi complaint route on the Punjab Irrigation Department site — no individual lookup online.",
@@ -3542,7 +3515,6 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://agripunjab.gov.pk/kissan-card",
     officialLabel: "agripunjab.gov.pk/kissan-card",
-    isNew: true,
     blurb: "Punjab Kissan Card registration by SMS PKC CNIC to 8070: interest-free input loan, eligibility up to 12.5 acres, balance check, repayment and dealers.",
     title: "Punjab Kissan Card: 8070 Registration & Loan Limit",
     description: "Punjab Kissan Card registration by SMS PKC CNIC to 8070: interest-free input loan, eligibility up to 12.5 acres, balance check, repayment and dealers.",

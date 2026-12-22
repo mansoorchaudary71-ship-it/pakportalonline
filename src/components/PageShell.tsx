@@ -116,6 +116,25 @@ export function PageShell({
           </div>
         </section>
       )}
+
+      {route.otherSiblings && route.otherSiblings.length > 0 && (
+        <section aria-label="Other Bills & Services" className="space-y-3">
+          <h2 className="text-lg font-semibold text-ink">
+            Other Bills &amp; Services
+          </h2>
+          <div className="flex flex-wrap gap-2">
+            {route.otherSiblings.map((s) => (
+              <a
+                key={s.href}
+                href={toHref(s.href)}
+                className="min-h-[36px] inline-flex items-center px-3.5 rounded-full border text-xs font-medium transition-colors bg-surface border-line text-ink-2 hover:border-oneui hover:text-oneui-text"
+              >
+                {s.label}
+              </a>
+            ))}
+          </div>
+        </section>
+      )}
     </div>
   );
 }

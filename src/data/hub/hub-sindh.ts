@@ -42,7 +42,6 @@ const INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://sindhzameen.gos.pk",
     officialLabel: "sindhzameen.gos.pk",
-    isNew: true,
     blurb: "Search Sindh land records on Sindh Zameen by owner name or CNIC: Village Forms VII-A, VII-B and II, certified copies and Revenue Service Centre help today.",
     title: "Sindh Zameen: Land Record Search by Name & CNIC",
     description: "Search Sindh land records on Sindh Zameen by owner name or CNIC: Village Forms VII-A, VII-B and II, certified copies and Revenue Service Centre help today.",
@@ -160,7 +159,6 @@ const INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://estamps.gos.pk/",
     officialLabel: "estamps.gos.pk",
-    isNew: true,
     blurb:
       "Generate a Sindh e-stamp Challan 32-A at estamps.gos.pk, pay the duty at a designated bank, collect the certificate and verify it online.",
     title: "e-Stamping Sindh — Challan 32-A, Pay & Verify Stamp",
@@ -401,7 +399,6 @@ const INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://tracs.sindhpolice.gov.pk",
     officialLabel: "tracs.sindhpolice.gov.pk",
-    isNew: true,
     blurb: "Check a Sindh TRACS e-challan on the Sindh Police portal: camera e-ticket evidence, payment reference, dispute route, fines and licence suspension risk.",
     title: "Sindh E-Challan TRACS Check, Payment and Dispute",
     description: "Check a Sindh TRACS e-challan on the Sindh Police portal: camera e-ticket evidence, payment reference, dispute route, fines and licence suspension risk.",
@@ -523,7 +520,6 @@ const INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://dls.sindhpolice.gov.pk",
     officialLabel: "dls.sindhpolice.gov.pk",
-    isNew: true,
     blurb: "Verify a Sindh driving licence online on the DLS Sindh Police portal: learner, permanent test, renewal, duplicate, international permit and card tracking.",
     title: "Sindh Driving Licence Verification Online by CNIC",
     description: "Verify a Sindh driving licence online on the DLS Sindh Police portal: learner, permanent test, renewal, duplicate, international permit and card tracking.",
@@ -640,7 +636,6 @@ const INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://epay.gos.pk",
     officialLabel: "epay.gos.pk",
-    isNew: true,
     blurb: "e-Pay Sindh guide: pay Sindh government taxes, fees and challans by app, internet banking, ATM and branchless banking, verify receipts and fix failed payments.",
     title: "e-Pay Sindh: Pay Government Challans and Taxes Online",
     description: "e-Pay Sindh guide: pay Sindh government taxes, fees and challans by app, internet banking, ATM and branchless banking, verify receipts and fix failed payments.",
@@ -753,7 +748,6 @@ const INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://spsc.gov.pk",
     officialLabel: "spsc.gov.pk",
-    isNew: true,
     blurb: "Apply for SPSC jobs online through the candidate portal: upload documents first, choose your advertisement and post, and follow test and interview results.",
     title: "SPSC Jobs: Apply Online, Documents & Results",
     description: "Apply for SPSC jobs online through the candidate portal: upload documents first, choose your advertisement and post, and follow test and interview results.",
@@ -894,7 +888,6 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://biek.edu.pk",
     officialLabel: "biek.edu.pk",
-    isNew: true,
     blurb:
       "Check BIEK Karachi Intermediate (11th & 12th) results — gazette PDFs by class and group, or the online result portal.",
     title: "BIEK Karachi Inter Result — Gazette & Online — PakPortalOnline",
@@ -925,7 +918,7 @@ INSTITUTIONS.push(
       "Official BIEK website biek.edu.pk kholein.",
       "Result Declaration mein apni class, group aur year muntakhib karke gazette PDF kholein.",
       "BIEK ki gazette mein apna seat (roll) number talash karein.",
-      "Muthbadil ke tor par online-result portal par roll number, naam, mobile number aur maths check se natija dekhein.",
+      "Mutabadil ke tor par online-result portal par roll number, naam, mobile number aur maths check se natija dekhein.",
     ],
     inputs: [
       "Gazette: class, group and year — then find your seat (roll) number",
@@ -977,7 +970,6 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://bsek.edu.pk",
     officialLabel: "bsek.edu.pk",
-    isNew: true,
     indexVerified: true,
     blurb:
       "Check BSEK Karachi Matric results by roll number on the official board website — BSEK covers Matric; BIEK covers Inter.",
@@ -1058,7 +1050,6 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://biseh.edu.pk",
     officialLabel: "biseh.edu.pk",
-    isNew: true,
     blurb:
       "Check BISE Hyderabad results by seat (roll) number in the gazette PDF — SSC-I Science gazette announced 9 Dec 2026.",
     title: "BISE Hyderabad Result Check — Gazette PDF — PakPortalOnline",
@@ -1136,7 +1127,6 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://bisesuksindh.edu.pk",
     officialLabel: "bisesuksindh.edu.pk",
-    isNew: true,
     blurb:
       "Check BISE Sukkur results by seat (roll) number in the gazette PDF — also split by district.",
     title: "BISE Sukkur Result Check — Gazette PDF — PakPortalOnline",
@@ -1214,7 +1204,6 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://biselrk.edu.pk",
     officialLabel: "biselrk.edu.pk",
-    isNew: true,
     blurb:
       "Check BISE Larkana results by seat (roll) number on the official board website — the site itself spells it \"Larkano\".",
     title: "BISE Larkana Result Check by Roll Number — PakPortalOnline",
@@ -1292,7 +1281,6 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://bisempk.edu.pk",
     officialLabel: "bisempk.edu.pk",
-    isNew: true,
     blurb:
       "Check BISE Mirpurkhas results by seat (roll) number on the official board website — online enrolment at online.bisempk.edu.pk.",
     title: "BISE Mirpurkhas Result Check by Roll Number — PakPortalOnline",

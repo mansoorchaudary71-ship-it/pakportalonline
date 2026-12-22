@@ -908,7 +908,7 @@ export function BillCheckerView({
                 >
                   {selectedProvider.idLabel}{" "}
                   <span className="font-normal text-ink-3">
-                    — e.g. 1234567890
+                    — e.g. {selectedProvider.input.primary.example}
                   </span>
                 </label>
                 {/* Reference input — same search-bar pill as the home

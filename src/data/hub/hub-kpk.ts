@@ -39,7 +39,6 @@ const INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://wsspeshawar.org.pk",
     officialLabel: "wsspeshawar.org.pk",
-    isNew: true,
     indexVerified: true,
     blurb:
       "Generate your WSSP Peshawar water, conservancy and sewerage bill online with your consumer code — the only KP water company with a bill generator.",
@@ -114,7 +113,6 @@ const INSTITUTIONS: HubInstitution[] = [
     dept: "Water & Sanitation Services Companies (divisional HQs)",
     category: "utilities",
     mode: "B",
-    isNew: true,
     isGuideOnly: true,
     indexVerified: true,
     ctaInternal: {
@@ -197,7 +195,6 @@ const INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://www.kpexcise.gov.pk/",
     officialLabel: "kpexcise.gov.pk",
-    isNew: true,
     blurb:
       "Zama KP app guide: pay KP vehicle token tax by PSID, verify a registration, check dues and receipts, and know when the district excise office is still needed.",
     title: "Zama KP App — Token Tax & Vehicle Check | PakPortalOnline",
@@ -338,7 +335,6 @@ const INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://efard.kplr.gkp.pk",
     officialLabel: "efard.kplr.gkp.pk",
-    isNew: true,
     blurb: "Get your KP eFard online: create an account, complete NADRA biometric verification, pay by PSID and download your land record Fard PDF from your home.",
     title: "KP eFard: Get Land Record Fard Online in KP",
     description: "Get your KP eFard online: create an account, complete NADRA biometric verification, pay by PSID and download your land record Fard PDF from your home.",
@@ -455,7 +451,6 @@ const INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://kpexcise.gov.pk",
     officialLabel: "kpexcise.gov.pk",
-    isNew: true,
     blurb: "Verify a KP-registered vehicle with KP Excise by registration number: owner record, token tax arrears, transfer, new registration and duplicate book.",
     title: "KP Vehicle Verification Online by Registration No",
     description: "Verify a KP-registered vehicle with KP Excise by registration number: owner record, token tax arrears, transfer, new registration and duplicate book guide.",
@@ -574,7 +569,6 @@ const INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://ptpkp.gov.pk/challan-verification",
     officialLabel: "ptpkp.gov.pk/challan-verification",
-    isNew: true,
     blurb: "Check a KP e-challan online by challan number on ptpkp.gov.pk: read the fine, pay by the slip route, dispute errors and understand proposed fine codes.",
     title: "KP E-Challan Check Online by Challan Number",
     description: "Check a KP e-challan online by challan number on ptpkp.gov.pk: read the fine, pay by the slip route, dispute errors and understand proposed fine codes.",
@@ -693,7 +687,6 @@ const INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://ptpkp.gov.pk/",
     officialLabel: "ptpkp.gov.pk",
-    isNew: true,
     blurb:
       "Verify a KP driving licence by CNIC on the Peshawar Traffic Police site, download the e-Licence, and use Dastak KP for learner, renewal and duplicate services.",
     title: "KP Driving Licence Verification by CNIC | PakPortalOnline",
@@ -831,7 +824,6 @@ const INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://kppsc.gov.pk",
     officialLabel: "kppsc.gov.pk",
-    isNew: true,
     blurb:
       "KPPSC jobs for Khyber Pakhtunkhwa government posts: apply online only, Rs 500 fee via 1Bill, then test, interview, merit list and recommendation.",
     title: "KPPSC Jobs — Apply Online, Fee, Test & Merit List",
@@ -1097,7 +1089,6 @@ const INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://www.bisep.edu.pk",
     officialLabel: "bisep.edu.pk",
-    isNew: true,
     indexVerified: true,
     blurb:
       "Check BISE Peshawar results by roll number — Peshawar, Charsadda, Chitral, Khyber and Mohmand.",
@@ -1172,7 +1163,6 @@ const INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://www.biseatd.edu.pk",
     officialLabel: "biseatd.edu.pk",
-    isNew: true,
     indexVerified: true,
     blurb:
       "Check BISE Abbottabad results by roll number, with e-DMC — Abbottabad, Haripur, Mansehra, Battagram, Torghar, Kohistan.",
@@ -1245,7 +1235,6 @@ const INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://www.bisemdn.edu.pk",
     officialLabel: "bisemdn.edu.pk",
-    isNew: true,
     indexVerified: true,
     blurb:
       "Check BISE Mardan results by roll number — Mardan, Nowshera and Swabi.",
@@ -1320,7 +1309,6 @@ const INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://www.bisess.edu.pk",
     officialLabel: "bisess.edu.pk",
-    isNew: true,
     indexVerified: true,
     blurb:
       "Check BISE Swat results by roll number — Swat, Shangla and Buner.",
@@ -1396,7 +1384,6 @@ const INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://www.biseb.edu.pk",
     officialLabel: "biseb.edu.pk",
-    isNew: true,
     indexVerified: true,
     blurb:
       "Check BISE Bannu results by roll number — or by name and father's name — Bannu, Lakki Marwat, North Waziristan.",
@@ -1469,7 +1456,6 @@ const INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://www.bisekt.edu.pk",
     officialLabel: "bisekt.edu.pk",
-    isNew: true,
     indexVerified: true,
     blurb:
       "Check BISE Kohat results by roll number and captcha — Kohat, Karak, Hangu, Orakzai, Kurram.",
@@ -1542,7 +1528,6 @@ const INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://www.bisemalakand.edu.pk",
     officialLabel: "bisemalakand.edu.pk",
-    isNew: true,
     indexVerified: true,
     blurb:
       "Check BISE Malakand results by roll number, with eDMC — Malakand, Lower Dir, Upper Dir, Bajaur.",
@@ -1615,7 +1600,6 @@ const INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://www.bisedik.edu.pk",
     officialLabel: "bisedik.edu.pk",
-    isNew: true,
     indexVerified: true,
     blurb:
       "Check BISE DI Khan results by roll number — DI Khan, Tank, Upper and Lower South Waziristan.",

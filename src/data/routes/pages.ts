@@ -321,9 +321,7 @@ function pageRoute(spec: PageSpec): RouteRecord {
     heading: spec.heading,
     content: spec.content,
     ...(spec.faq ? { faq: spec.faq } : {}),
-    ...(spec.siblingHeading
-      ? { siblingHeading: spec.siblingHeading }
-      : {}),
+    siblingHeading: spec.siblingHeading ?? "Legal & Transparency",
     lookup: "informational",
   };
 }
@@ -441,7 +439,7 @@ export const routes: RouteRecord[] = [
       { type: "heading", level: 2, text: "The two ways a bill is checked" },
       {
         type: "paragraph",
-        text: "The 11 electricity distribution companies (LESCO, IESCO, MEPCO, FESCO, GEPCO, PESCO, HESCO, HAZECO, SEPCO, QESCO and TESCO) are checked directly on this site: you enter the 14-digit reference number, read the 6-character security code from the official PITC portal yourself, and the live bill appears here — with a download-PDF and print option. The other 20 providers (K-Electric, SNGPL, SSGC, the five WASA companies, KWSC Karachi, Suthra Punjab, PTCL, Nayatel, StormFiber, Transworld, WorldCall, Wi-Tribe, Jazz, Zong, Telenor and Ufone) work by portal handoff: this site checks the ID you typed, saves it in your browser if you ask, copies it to your clipboard, and opens that provider's own official portal in a new tab — you check the bill there.",
+        text: "The 11 electricity distribution companies (LESCO, IESCO, MEPCO, FESCO, GEPCO, PESCO, HESCO, HAZECO, SEPCO, QESCO and TESCO) are checked directly on this site: you enter the 14-digit reference number, read the 6-character security code from the official PITC portal yourself, and the live bill appears here — with a download-PDF and print option. The other 24 providers (K-Electric, SNGPL, SSGC, the five WASA companies, KWSC Karachi, Suthra Punjab, PTCL, Nayatel, StormFiber, Transworld, WorldCall, Wi-Tribe, Jazz, Zong, Telenor, Ufone, Punjab and Islamabad e-Challan, and Punjab and Sindh vehicle verification) work by portal handoff: this site checks the ID you typed, saves it in your browser if you ask, copies it to your clipboard, and opens that provider's own official portal in a new tab — you check the bill there.",
       },
       { type: "heading", level: 2, text: "How a DISCO bill check works, step by step" },
       {
@@ -479,7 +477,7 @@ export const routes: RouteRecord[] = [
       { type: "heading", level: 2, text: "Free, and built to stay free" },
       {
         type: "paragraph",
-        text: "The whole service runs on free tiers — GitHub Pages for the site and Cloudflare Workers Free for the bill lookup. There is no paid service, no card on file, no advertising and no analytics. What is free today stays free.",
+        text: "Checking a bill on PakPortalOnline is free and needs no account. The site may display third-party advertising, such as Google AdSense; how advertising cookies work and how to opt out is explained in our Privacy Policy and Cookie Policy.",
       },
       {
         type: "image",
@@ -650,7 +648,7 @@ export const routes: RouteRecord[] = [
       { type: "heading", level: 2, text: "Privacy at a glance" },
       {
         type: "paragraph",
-        text: "PakPortalOnline has no accounts, no database, no advertising and no analytics. Nothing you type is kept on a server. What the site remembers — saved reference numbers, meter readings and tracked bills — lives only in your own browser, and you can erase it any time by clearing your browser data.",
+        text: "PakPortalOnline has no accounts and no database. The site may display third-party advertising, such as Google AdSense, as explained below and in our Cookie Policy. Nothing you type is kept on a server. What the site remembers — saved reference numbers, meter readings and tracked bills — lives only in your own browser, and you can erase it any time by clearing your browser data.",
       },
       { type: "heading", level: 2, text: "What PakPortalOnline collects" },
       {
@@ -680,12 +678,12 @@ export const routes: RouteRecord[] = [
       { type: "heading", level: 2, text: "The bill check: what the server sees" },
       {
         type: "paragraph",
-        text: "When you check a DISCO bill, a Cloudflare Worker (the free service that fetches the bill) sends your reference number and the security code you typed to the official PITC portal at bill.pitc.com.pk and returns the bill to your browser. It keeps nothing after the check — no log of reference numbers, no stored bills, no database. For the other 20 providers, nothing is sent anywhere at all: the ID stays in your browser and the provider's own portal opens in your tab.",
+        text: "When you check a DISCO bill, a Cloudflare Worker (the free service that fetches the bill) sends your reference number and the security code you typed to the official PITC portal at bill.pitc.com.pk and returns the bill to your browser. It keeps nothing after the check — no log of reference numbers, no stored bills, no database. For the other 24 providers, nothing is sent anywhere at all: the ID stays in your browser and the provider's own portal opens in your tab.",
       },
       { type: "heading", level: 2, text: "Third parties" },
       {
         type: "paragraph",
-        text: "Three other services are involved, and nothing else: the official PITC portal at bill.pitc.com.pk, which supplies the bill; Cloudflare, which runs the Worker that fetches it; Fonts are self-hosted on pakportalonline.com. No other third party receives your data.",
+        text: "Bill lookups pass through a Cloudflare Worker to the official PITC portal at bill.pitc.com.pk. Some photos load from Wikimedia servers (thumb.wikimedia.org), which receive your IP address and browser details when your browser requests the image. Fonts are self-hosted on pakportalonline.com.",
       },
       {
         type: "image",
@@ -699,7 +697,7 @@ export const routes: RouteRecord[] = [
       { type: "heading", level: 2, text: "Third-Party Advertising & Cookies (Google AdSense)" },
       {
         type: "paragraph",
-        text: "PakPortalOnline does not currently run advertising or an analytics service, and sets no advertising cookies today. If Google AdSense or a similar ad network is enabled in future, Google and its partners may use cookies (including the DoubleClick DART cookie) to serve ads based on your visits to this and other sites; you will be able to opt out of personalised advertising in Google Ads Settings, and this policy and the Cookie Policy will be updated before any such change takes effect. Standard hosting server logs (GitHub Pages / Cloudflare) and Google Search Console aggregate search data may be used to keep the site working and measure search performance.",
+        text: "PakPortalOnline may display third-party advertising, such as Google AdSense. Third-party vendors, including Google, use cookies to serve ads based on your previous visits to this and other websites. You can opt out of personalised advertising in Google Ads Settings. Standard hosting server logs (GitHub Pages / Cloudflare) and Google Search Console aggregate search data may be used to keep the site working and measure search performance.",
       },
       {
         type: "richParagraph",
@@ -984,12 +982,12 @@ export const routes: RouteRecord[] = [
       { type: "heading", level: 2, text: "Third-party cookies" },
       {
         type: "paragraph",
-        text: "There are none through this site. PakPortalOnline sets no cookies, and no third party sets a tracking or advertising cookie through pakportalonline.com. Bill images and styles load from bill.pitc.com.pk; fonts are self-hosted — those are plain file downloads, and PakPortalOnline does not use them to store anything about you.",
+        text: "PakPortalOnline itself sets no tracking cookies. Bill images and styles load from bill.pitc.com.pk and some photos load from Wikimedia servers (thumb.wikimedia.org), which receive your IP address and browser details when your browser requests them; fonts are self-hosted. The cookie banner choice itself is remembered in your browser storage (pakportalonline_cookie_consent_v1 in the table above) so the banner does not reappear on every visit.",
       },
       { type: "heading", level: 2, text: "Advertising cookies and opting out" },
       {
         type: "paragraph",
-        text: "No advertising cookies are set through this site today, because PakPortalOnline does not currently run advertising. If an ad network such as Google AdSense is enabled in future, this policy will be updated before it takes effect, and the ads.txt file at pakportalonline.com/ads.txt will list the authorised seller before any ad runs.",
+        text: "PakPortalOnline may display third-party advertising, such as Google AdSense. Third-party vendors, including Google, use cookies to serve ads based on your previous visits to this and other websites, and the ads.txt file at pakportalonline.com/ads.txt lists the authorised seller.",
       },
       {
         type: "richParagraph",

@@ -228,7 +228,7 @@ export function TrackedBillsView({
                 {selectedProvider.mode === "fetch" && (
                   <span className="font-normal text-ink-3">
                     {" "}
-                    — e.g. 1234567890
+                    — e.g. 14 digits
                   </span>
                 )}
               </label>
