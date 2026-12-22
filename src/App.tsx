@@ -252,7 +252,7 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
         {/* Skip to Main Content Accessibility Link */}
         <a
           href="#main-content"
-          className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:px-4 focus:py-2 focus:rounded-xl focus:bg-[#166534] focus:text-white focus:font-semibold"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:px-4 focus:py-2 focus:rounded-xl focus:bg-[#0B2D54] focus:text-white focus:font-semibold"
         >
           Skip to main content
         </a>

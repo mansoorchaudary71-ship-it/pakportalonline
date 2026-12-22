@@ -128,7 +128,7 @@ export function GuidesView() {
                   <span>{item.q}</span>
                   <span
                     aria-hidden="true"
-                    className="w-8 h-8 shrink-0 rounded-full bg-[#166534] text-white inline-flex items-center justify-center"
+                    className="w-8 h-8 shrink-0 rounded-full bg-[#0B2D54] text-white inline-flex items-center justify-center"
                   >
                     <Plus
                       className={`w-4 h-4 transition-transform ${

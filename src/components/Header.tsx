@@ -109,7 +109,7 @@ function NavDropdown({
             requestAnimationFrame(() => rootRef.current?.querySelector<HTMLElement>("[data-dropdown-panel] a")?.focus());
           }
         }}
-        className={`inline-flex min-h-[42px] items-center gap-1 whitespace-nowrap rounded-[4px] px-3 py-1.5 text-[14.5px] font-semibold text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a227] ${open ? "bg-white/15" : "hover:bg-white/10"}`}
+        className={`inline-flex min-h-[42px] items-center gap-1 whitespace-nowrap rounded-[4px] px-3 py-1.5 text-[14.5px] font-semibold text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#cca125] ${open ? "bg-white/15" : "hover:bg-white/10"}`}
       >
         {label}
         <ChevronDown className={`h-3.5 w-3.5 transition-transform duration-200 ${open ? "rotate-180" : ""}`} aria-hidden="true" />
@@ -127,7 +127,7 @@ function NavLink({ href, label }: { href: string; label: string }) {
   return (
     <a
       href={toHref(href)}
-      className="inline-flex min-h-[42px] items-center whitespace-nowrap rounded-[4px] px-3 py-1.5 text-[14.5px] font-semibold text-white transition-colors hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a227]"
+      className="inline-flex min-h-[42px] items-center whitespace-nowrap rounded-[4px] px-3 py-1.5 text-[14.5px] font-semibold text-white transition-colors hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#cca125]"
     >
       {label}
     </a>
@@ -220,7 +220,7 @@ export function SiteHeader({
                 closeAll();
                 onOpenProvider(p.id);
               }}
-              className="flex w-full items-center gap-3 rounded-xl px-3 py-2.5 text-left transition-colors hover:bg-[rgba(5,150,105,0.18)] focus-visible:bg-[rgba(5,150,105,0.18)] dark:hover:bg-emerald-400/25 dark:focus-visible:bg-emerald-400/25"
+              className="flex w-full items-center gap-3 rounded-xl px-3 py-2.5 text-left transition-colors hover:bg-[rgba(11,45,84,0.10)] focus-visible:bg-[rgba(11,45,84,0.10)] dark:hover:bg-[#CCA125]/25 dark:focus-visible:bg-[#CCA125]/25"
             >
               <ProviderLogo provider={p} size={32} />
               <span className="min-w-0">
@@ -250,10 +250,10 @@ export function SiteHeader({
           <button
             type="button"
             onClick={() => onNavigateTab("home")}
-            className="flex shrink-0 items-center gap-[13px] rounded-[4px] text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a227]"
+            className="flex shrink-0 items-center gap-[13px] rounded-[4px] text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#cca125]"
             aria-label="PakPortalOnline — home"
           >
-            <span className="font-heading flex h-11 w-11 flex-none items-center justify-center rounded-[4px] bg-[#c9a227] text-[20px] font-extrabold text-[#071c36]">
+            <span className="font-heading flex h-11 w-11 flex-none items-center justify-center rounded-[4px] bg-[#cca125] text-[20px] font-extrabold text-[#071c36]">
               P
             </span>
             <span className="leading-[1.08]">
@@ -284,8 +284,8 @@ export function SiteHeader({
                       aria-current={selected ? "page" : undefined}
                       className={
                         selected
-                          ? "rounded-[4px] bg-[#0b2d54] px-3.5 py-2 text-[13px] font-semibold text-white transition hover:bg-[#071c36] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a227]"
-                          : "rounded-[4px] bg-[#e8eef6] px-3.5 py-2 text-[13px] font-semibold text-[#0b2d54] transition hover:bg-[#d7e2f0] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a227]"
+                          ? "rounded-[4px] bg-[#0b2d54] px-3.5 py-2 text-[13px] font-semibold text-white transition hover:bg-[#071c36] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#cca125]"
+                          : "rounded-[4px] bg-[#e8eef6] px-3.5 py-2 text-[13px] font-semibold text-[#0b2d54] transition hover:bg-[#d7e2f0] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#cca125]"
                       }
                     >
                       {tab.label}
@@ -311,7 +311,7 @@ export function SiteHeader({
             <NavLink href="/guides/" label="Guides" />
             <a
               href={toHref("/contact/")}
-              className="ml-2 inline-flex min-h-[42px] items-center rounded-[4px] bg-[#c9a227] px-5 text-[15px] font-extrabold text-[#071c36] transition hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+              className="ml-2 inline-flex min-h-[42px] items-center rounded-[4px] bg-[#cca125] px-5 text-[15px] font-extrabold text-[#071c36] transition hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
             >
               Contact
             </a>
@@ -323,7 +323,7 @@ export function SiteHeader({
               type="button"
               onClick={() => setSearchOpen(true)}
               aria-label="Search provider or city"
-              className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center gap-2 rounded-[4px] border border-white/35 bg-[rgba(7,28,54,0.35)] px-2.5 text-sm text-white backdrop-blur transition-colors hover:bg-white/15 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a227]"
+              className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center gap-2 rounded-[4px] border border-white/35 bg-[rgba(7,28,54,0.35)] px-2.5 text-sm text-white backdrop-blur transition-colors hover:bg-white/15 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#cca125]"
             >
               <Search className="h-4 w-4" aria-hidden="true" />
             </button>
@@ -332,7 +332,7 @@ export function SiteHeader({
               onClick={() => setDrawerOpen(true)}
               aria-label="Open menu"
               aria-expanded={drawerOpen}
-              className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-[4px] border border-white/35 bg-[rgba(7,28,54,0.35)] px-2 text-white backdrop-blur transition-colors hover:bg-white/15 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a227] lg:hidden"
+              className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-[4px] border border-white/35 bg-[rgba(7,28,54,0.35)] px-2 text-white backdrop-blur transition-colors hover:bg-white/15 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#cca125] lg:hidden"
             >
               <Menu className="h-5 w-5" aria-hidden="true" />
             </button>
@@ -371,7 +371,7 @@ export function SiteHeader({
                 type="button"
                 onClick={() => setSearchOpen(false)}
                 aria-label="Close search"
-                className="rounded-full p-1 text-ink-3 transition-colors hover:bg-[rgba(5,150,105,0.18)] focus-visible:bg-[rgba(5,150,105,0.18)] dark:hover:bg-emerald-400/25 dark:focus-visible:bg-emerald-400/25 hover:text-ink"
+                className="rounded-full p-1 text-ink-3 transition-colors hover:bg-[rgba(11,45,84,0.10)] focus-visible:bg-[rgba(11,45,84,0.10)] dark:hover:bg-[#CCA125]/25 dark:focus-visible:bg-[#CCA125]/25 hover:text-ink"
               >
                 <X className="h-5 w-5" aria-hidden="true" />
               </button>
@@ -406,7 +406,7 @@ export function SiteHeader({
               type="button"
               onClick={() => setDrawerOpen(false)}
               aria-label="Close menu"
-              className="rounded-full p-2 text-ink-2 transition-colors hover:bg-[rgba(5,150,105,0.18)] focus-visible:bg-[rgba(5,150,105,0.18)] dark:hover:bg-emerald-400/25 dark:focus-visible:bg-emerald-400/25"
+              className="rounded-full p-2 text-ink-2 transition-colors hover:bg-[rgba(11,45,84,0.10)] focus-visible:bg-[rgba(11,45,84,0.10)] dark:hover:bg-[#CCA125]/25 dark:focus-visible:bg-[#CCA125]/25"
             >
               <X className="h-5 w-5" aria-hidden="true" />
             </button>
@@ -443,7 +443,7 @@ export function SiteHeader({
                     key={p.id}
                     href={toHref(p.route)}
                     onClick={() => setDrawerOpen(false)}
-                    className="block rounded-lg px-3 py-2 text-sm font-medium text-ink-2 transition-colors hover:bg-[rgba(5,150,105,0.18)] focus-visible:bg-[rgba(5,150,105,0.18)] dark:hover:bg-emerald-400/25 dark:focus-visible:bg-emerald-400/25 hover:text-ink"
+                    className="block rounded-lg px-3 py-2 text-sm font-medium text-ink-2 transition-colors hover:bg-[rgba(11,45,84,0.10)] focus-visible:bg-[rgba(11,45,84,0.10)] dark:hover:bg-[#CCA125]/25 dark:focus-visible:bg-[#CCA125]/25 hover:text-ink"
                   >
                     {p.name} Bill
                   </a>
@@ -458,7 +458,7 @@ export function SiteHeader({
                     key={p.id}
                     href={toHref(p.route)}
                     onClick={() => setDrawerOpen(false)}
-                    className="block rounded-lg px-3 py-2 text-sm font-medium text-ink-2 transition-colors hover:bg-[rgba(5,150,105,0.18)] focus-visible:bg-[rgba(5,150,105,0.18)] dark:hover:bg-emerald-400/25 dark:focus-visible:bg-emerald-400/25 hover:text-ink"
+                    className="block rounded-lg px-3 py-2 text-sm font-medium text-ink-2 transition-colors hover:bg-[rgba(11,45,84,0.10)] focus-visible:bg-[rgba(11,45,84,0.10)] dark:hover:bg-[#CCA125]/25 dark:focus-visible:bg-[#CCA125]/25 hover:text-ink"
                   >
                     {p.name} Bill
                   </a>
@@ -473,7 +473,7 @@ export function SiteHeader({
                     key={p.id}
                     href={toHref(p.route)}
                     onClick={() => setDrawerOpen(false)}
-                    className="block rounded-lg px-3 py-2 text-sm font-medium text-ink-2 transition-colors hover:bg-[rgba(5,150,105,0.18)] focus-visible:bg-[rgba(5,150,105,0.18)] dark:hover:bg-emerald-400/25 dark:focus-visible:bg-emerald-400/25 hover:text-ink"
+                    className="block rounded-lg px-3 py-2 text-sm font-medium text-ink-2 transition-colors hover:bg-[rgba(11,45,84,0.10)] focus-visible:bg-[rgba(11,45,84,0.10)] dark:hover:bg-[#CCA125]/25 dark:focus-visible:bg-[#CCA125]/25 hover:text-ink"
                   >
                     {p.name} Bill
                   </a>
@@ -488,7 +488,7 @@ export function SiteHeader({
                     key={p.id}
                     href={toHref(p.route)}
                     onClick={() => setDrawerOpen(false)}
-                    className="block rounded-lg px-3 py-2 text-sm font-medium text-ink-2 transition-colors hover:bg-[rgba(5,150,105,0.18)] focus-visible:bg-[rgba(5,150,105,0.18)] dark:hover:bg-emerald-400/25 dark:focus-visible:bg-emerald-400/25 hover:text-ink"
+                    className="block rounded-lg px-3 py-2 text-sm font-medium text-ink-2 transition-colors hover:bg-[rgba(11,45,84,0.10)] focus-visible:bg-[rgba(11,45,84,0.10)] dark:hover:bg-[#CCA125]/25 dark:focus-visible:bg-[#CCA125]/25 hover:text-ink"
                   >
                     {p.name}
                   </a>
@@ -503,7 +503,7 @@ export function SiteHeader({
                     const selected = currentPath.startsWith(tab.match);
                     return (
                       <a key={tab.href} href={toHref(tab.href)} onClick={() => setDrawerOpen(false)} aria-current={selected ? "page" : undefined}
-                        className={selected ? "rounded-full bg-[#059669] px-3.5 py-2 text-[13px] font-semibold text-white opacity-100" : "rounded-full bg-[rgba(5,150,105,0.12)] px-3.5 py-2 text-[13px] font-semibold text-[#047857] opacity-100 transition hover:bg-[rgba(5,150,105,0.34)] hover:text-[#0f172a] dark:bg-white/15 dark:text-emerald-200 dark:hover:bg-emerald-400/40 dark:hover:text-white"}>
+                        className={selected ? "rounded-full bg-[#0B2D54] px-3.5 py-2 text-[13px] font-semibold text-white opacity-100" : "rounded-full bg-[rgba(11,45,84,0.08)] px-3.5 py-2 text-[13px] font-semibold text-[#0B2D54] opacity-100 transition hover:bg-[rgba(204,161,37,0.28)] hover:text-[#0f172a] dark:bg-white/15 dark:text-[#CCA125] dark:hover:bg-[#CCA125]/40 dark:hover:text-white"}>
                         {tab.label}
                       </a>
                     );
@@ -521,7 +521,7 @@ export function SiteHeader({
                     key={link.href}
                     href={toHref(link.href)}
                     onClick={() => setDrawerOpen(false)}
-                    className="block rounded-lg px-3 py-2 text-sm font-medium text-ink-2 transition-colors hover:bg-[rgba(5,150,105,0.18)] focus-visible:bg-[rgba(5,150,105,0.18)] dark:hover:bg-emerald-400/25 dark:focus-visible:bg-emerald-400/25 hover:text-ink"
+                    className="block rounded-lg px-3 py-2 text-sm font-medium text-ink-2 transition-colors hover:bg-[rgba(11,45,84,0.10)] focus-visible:bg-[rgba(11,45,84,0.10)] dark:hover:bg-[#CCA125]/25 dark:focus-visible:bg-[#CCA125]/25 hover:text-ink"
                   >
                     {link.label}
                   </a>

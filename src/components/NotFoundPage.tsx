@@ -42,7 +42,7 @@ export function NotFoundPage() {
         <div className="pt-2">
           <a
             href={toHref("/")}
-            className="inline-flex min-h-[44px] items-center justify-center rounded-full bg-[#166534] px-5 py-2 text-sm font-medium text-white shadow-oneui transition-colors hover:bg-[#166534]/90"
+            className="inline-flex min-h-[44px] items-center justify-center rounded-full bg-[#0B2D54] px-5 py-2 text-sm font-medium text-white shadow-oneui transition-colors hover:bg-[#0B2D54]/90"
           >
             Go to the home page
           </a>

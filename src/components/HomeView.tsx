@@ -936,7 +936,7 @@ export function HomeView({
         />
         <div className="relative z-[2] mx-auto flex min-h-[640px] w-full max-w-[1280px] flex-col px-4 pb-9 pt-[128px] sm:px-6 md:min-h-[700px] md:pt-[136px]">
           <div className="flex flex-1 flex-col items-center justify-center text-center">
-            <p className="text-[11px] font-extrabold uppercase tracking-[0.26em] text-[#f3c969]">
+            <p className="text-[11px] font-extrabold uppercase tracking-[0.26em] text-[#cca125]">
               Pakistan Online Portals &amp; Services
             </p>
             <h1 className="font-heading mt-[13px] text-[40px] font-extrabold leading-[1.08] tracking-[-0.025em] text-white sm:text-[55px] lg:text-[64px]">
@@ -970,7 +970,7 @@ export function HomeView({
             />
             <button
               type="submit"
-              className="shrink-0 bg-[#0b2d54] px-6 py-[17px] text-[15px] font-extrabold text-white transition hover:bg-[#071c36] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#c9a227] sm:px-8"
+              className="shrink-0 bg-[#0b2d54] px-6 py-[17px] text-[15px] font-extrabold text-white transition hover:bg-[#071c36] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#cca125] sm:px-8"
             >
               Search
             </button>
@@ -982,7 +982,7 @@ export function HomeView({
                 key={chip}
                 type="button"
                 onClick={() => handleChip(chip)}
-                className="rounded-[4px] border border-white/55 bg-[rgba(7,28,54,0.42)] px-[13px] py-2 text-[12.5px] font-bold text-white backdrop-blur-sm transition hover:bg-[rgba(7,28,54,0.7)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a227]"
+                className="rounded-[4px] border border-white/55 bg-[rgba(7,28,54,0.42)] px-[13px] py-2 text-[12.5px] font-bold text-white backdrop-blur-sm transition hover:bg-[rgba(7,28,54,0.7)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#cca125]"
               >
                 {chip}
               </button>
@@ -1037,7 +1037,7 @@ export function HomeView({
                   setLookupProviderId(e.target.value);
                   setLookupError(null);
                 }}
-                className="min-h-[48px] shrink-0 cursor-pointer rounded-[4px] bg-white py-3 pl-4 pr-9 text-[15px] font-bold text-[#071c36] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a227]"
+                className="min-h-[48px] shrink-0 cursor-pointer rounded-[4px] bg-white py-3 pl-4 pr-9 text-[15px] font-bold text-[#071c36] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#cca125]"
               >
                 {FETCH_PROVIDERS.map((p) => (
                   <option key={p.id} value={p.id}>
@@ -1074,7 +1074,7 @@ export function HomeView({
               </div>
               <button
                 type="submit"
-                className="inline-flex min-h-[52px] w-full shrink-0 items-center justify-center gap-2 rounded-[4px] bg-[#c9a227] px-8 text-base font-extrabold text-[#071c36] transition hover:brightness-110 active:scale-[0.97] sm:w-auto"
+                className="inline-flex min-h-[52px] w-full shrink-0 items-center justify-center gap-2 rounded-[4px] bg-[#cca125] px-8 text-base font-extrabold text-[#071c36] transition hover:brightness-110 active:scale-[0.97] sm:w-auto"
               >
                 <span>Check bill</span>
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -1093,7 +1093,7 @@ export function HomeView({
                 <span>{spec.hint}</span>
                 <a
                   href="#providers"
-                  className="font-semibold text-[#0b2d54] underline decoration-[#c9a227] decoration-2 underline-offset-4 hover:text-[#071c36]"
+                  className="font-semibold text-[#0b2d54] underline decoration-[#cca125] decoration-2 underline-offset-4 hover:text-[#071c36]"
                 >
                   Browse all providers
                 </a>

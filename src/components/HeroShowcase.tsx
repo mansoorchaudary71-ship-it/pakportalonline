@@ -215,7 +215,7 @@ export function HeroShowcase() {
                 .getElementById("providers")
                 ?.scrollIntoView({ behavior: "smooth" });
             }}
-            className="mt-6 inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full bg-slate-900 px-6 text-sm font-semibold text-white shadow-sm transition-all hover:bg-emerald-700 active:scale-[0.97]"
+            className="mt-6 inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full bg-slate-900 px-6 text-sm font-semibold text-white shadow-sm transition-all hover:bg-[#0B2D54] active:scale-[0.97]"
           >
             Select Utility Below
             <span aria-hidden="true">↓</span>

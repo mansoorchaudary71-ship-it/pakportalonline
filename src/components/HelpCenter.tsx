@@ -262,7 +262,7 @@ export function HelpCenter() {
                 onClick={() => setCategory(c)}
                 className={`min-h-[36px] px-3.5 rounded-lg border text-xs font-medium transition-colors ${
                   active
-                    ? "bg-[#166534] text-white border-[#166534]"
+                    ? "bg-[#0B2D54] text-white border-[#0B2D54]"
                     : "border-line bg-surface text-ink-2 hover:border-oneui hover:text-oneui-text"
                 }`}
               >

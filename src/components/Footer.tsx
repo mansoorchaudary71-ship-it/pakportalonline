@@ -1,5 +1,5 @@
 /**
- * SiteFooter — compact light footer (white, emerald/slate).
+ * SiteFooter — dark navy footer, light noticeable words, gold accents.
  *
  * No company-name columns: the DISCO / WASA / gas / telecom provider
  * links live on the home page and in the header nav, not here. The
@@ -60,7 +60,7 @@ function FooterColumn({
 }) {
   return (
     <div className={`space-y-2.5 ${className}`}>
-      <h3 className="font-display text-sm font-bold text-ink">{title}</h3>
+      <h3 className="font-display text-sm font-extrabold uppercase tracking-[0.08em] text-white">{title}</h3>
       <div
         className={
           twoColOnMobile
@@ -78,7 +78,7 @@ function FooterLink({ href, label }: { href: string; label: string }) {
   return (
     <a
       href={toHref(href)}
-      className="text-sm font-medium text-ink-2 transition-colors hover:text-[#059669]"
+      className="text-sm font-semibold text-[#EEF3FA] transition-colors hover:text-[#CCA125]"
     >
       {label}
     </a>
@@ -92,11 +92,11 @@ export function SiteFooter({
 }) {
   return (
     <>
-      {/* Emerald-to-slate hairline above the light footer. */}
+      {/* Navy-to-gold hairline above the dark footer. */}
       <div aria-hidden="true" className="banner-gradient mt-16 h-1 w-full no-print" />
-      <footer className="no-print border-t border-line bg-white py-8 text-sm text-ink-2">
+      <footer className="no-print border-t border-white/10 bg-[#071C36] py-8 text-sm text-[#EEF3FA]">
         <div className="mx-auto max-w-[1060px] px-[18px]">
-          <div className="mb-8 rounded-[14px] border border-line bg-[#FAF9F6] px-[18px] py-4 leading-relaxed">
+          <div className="mb-8 rounded-[4px] border border-white/15 bg-white/[0.06] px-[18px] py-4 font-medium leading-relaxed text-[#EEF3FA]">
             PakPortalOnline.com is an independent citizen utility and
             public-services directory. We are not affiliated with,
             endorsed by, or operated by the Government of Pakistan or any
@@ -106,7 +106,7 @@ export function SiteFooter({
             {/* Brand + contact */}
             <div className="max-w-sm space-y-2.5">
               <LogoLockup iconClassName="h-10 w-10" />
-              <p className="leading-relaxed">
+              <p className="font-medium leading-relaxed text-[#DCE6F2]">
                 Check duplicate bills for every Pakistani utility — free, no
                 sign-up, from the official portal.
               </p>
@@ -118,9 +118,9 @@ export function SiteFooter({
                   phoneDisplay="03409290101"
                 />
               </div>
-              <p>
+              <p className="font-medium text-[#DCE6F2]">
                 Electricity complaints:{" "}
-                <a href="tel:118" className="font-medium text-[#059669]">
+                <a href="tel:118" className="footer-gold-link font-bold text-[#CCA125]">
                   118
                 </a>
               </p>
@@ -156,7 +156,7 @@ export function SiteFooter({
                 <button
                   type="button"
                   onClick={() => onNavigateTab("status")}
-                  className="text-sm font-medium text-ink-2 transition-colors hover:text-[#059669]"
+                  className="text-sm font-semibold text-[#EEF3FA] transition-colors hover:text-[#CCA125]"
                 >
                   Saved Bills
                 </button>
@@ -164,7 +164,7 @@ export function SiteFooter({
                   href="https://bill.pitc.com.pk"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-sm font-medium text-ink-2 transition-colors hover:text-[#059669]"
+                  className="text-sm font-semibold text-[#EEF3FA] transition-colors hover:text-[#CCA125]"
                 >
                   Official PITC Portal
                 </a>
@@ -172,7 +172,7 @@ export function SiteFooter({
             </div>
           </div>
 
-          <div className="mt-8 flex flex-col items-center justify-between gap-1 border-t border-line pt-5 text-[13px] text-ink-3 sm:flex-row">
+          <div className="mt-8 flex flex-col items-center justify-between gap-1 border-t border-white/15 pt-5 text-[13px] font-medium text-[#CBD8EA] sm:flex-row">
             <p>
               &copy; 2026 PakPortalOnline — made for everyone waiting on a
               paper bill.

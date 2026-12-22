@@ -259,7 +259,7 @@
  * buttons and for active pill/tab fills — the banner's teal-blue is
  * the dominant accent; green stays the secondary brand accent. */
 .btn-gradient {
-  background-image: linear-gradient(90deg, #059669, #0f766e, #0f172a);
+  background-image: linear-gradient(90deg, #071c36, #0b2d54);
   color: #fff;
   transition:
     transform 0.25s ease,
@@ -274,7 +274,7 @@
   .btn-gradient:hover {
     transform: scale(1.03);
     filter: brightness(1.08);
-    box-shadow: 0 14px 28px -10px rgba(5, 150, 105, 0.45);
+    box-shadow: 0 14px 28px -10px rgba(11, 45, 84, 0.45);
   }
   .btn-gradient:hover svg {
     transform: translate(2px, -2px);
@@ -285,7 +285,7 @@
 }
 .btn-gradient:focus-visible {
   outline: none;
-  box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.45);
+  box-shadow: 0 0 0 3px rgba(204, 161, 37, 0.55);
 }
 @media (prefers-reduced-motion: reduce) {
   .btn-gradient,
@@ -302,7 +302,7 @@
 /* Shared banner-gradient fill for active pills and tabs (category
  * filter, CompanyTabs). Same sky -> teal diagonal as .btn-gradient. */
 .banner-gradient {
-  background-image: linear-gradient(90deg, #059669, #0f766e, #0f172a);
+  background-image: linear-gradient(90deg, #071c36, #0b2d54, #cca125);
 }
 
 /* Portal cards (Pakistan + 4 provinces) — D-soft design chosen by
@@ -1040,15 +1040,15 @@ hr { border-color: rgba(15, 23, 42, 0.07); }
   transition: transform 0.2s ease, background 0.2s ease;
 }
 .cookie-consent-accept {
-  background: #047857; color: #ffffff; border: 1px solid #047857;
+  background: #0B2D54; color: #ffffff; border: 1px solid #0B2D54;
 }
 .cookie-consent-decline {
-  background: rgba(5, 150, 105, 0.08); color: #047857;
+  background: rgba(204, 161, 37, 0.14); color: #0B2D54;
   border: 1px solid transparent;
 }
 @media (hover: hover) {
-  .cookie-consent-accept:hover { background: #047857; transform: scale(1.03); }
-  .cookie-consent-decline:hover { background: rgba(5, 150, 105, 0.16); transform: scale(1.03); }
+  .cookie-consent-accept:hover { background: #071C36; transform: scale(1.03); }
+  .cookie-consent-decline:hover { background: rgba(204, 161, 37, 0.28); transform: scale(1.03); }
 }
 .cookie-consent-accept:active, .cookie-consent-decline:active { transform: scale(0.98); }
 .dark .cookie-consent-card {
@@ -1277,8 +1277,12 @@ hr { border-color: rgba(15, 23, 42, 0.07); }
   .telecom-arc { opacity: .5; transform: none; }
 }
 
-/* PakPortal 1A federal navy/gold rectangular system */
-:root{--green:#0b2d54;--green-dark:#071c36;--green-soft:#e8eef6;--blue:#0b2d54;--blue-dark:#071c36;--blue-soft:#e8eef6;--navy:#071c36;--gradient:linear-gradient(90deg,#071c36,#0b2d54,#c9a227)}
+/* PakPortal 1A federal navy/gold rectangular system.
+   Primary navy #0B2D54 (dark navy #071C36), gold accent #CCA125. */
+:root{--primary-navy:#0b2d54;--primary-navy-dark:#071c36;--gold:#cca125;--green:#0b2d54;--green-dark:#071c36;--green-soft:#e8eef6;--green-text:#0b2d54;--blue:#0b2d54;--blue-dark:#071c36;--blue-soft:#e8eef6;--navy:#071c36;--navy-text:#0b2d54;--gradient:linear-gradient(90deg,#071c36,#0b2d54,#cca125)}
 button,a,input,select,textarea,[class*="rounded"]{border-radius:4px!important}
 footer{background:#071c36!important;color:#fff!important}
-footer a,footer p,footer span{color:#dbe3ee!important}
+footer a,footer p,footer span,footer button{color:#eef3fa!important}
+footer h3{color:#ffffff!important}
+footer a:hover,footer button:hover{color:#cca125!important}
+footer .logo-portal-gold,footer .footer-gold-link{color:#cca125!important}
