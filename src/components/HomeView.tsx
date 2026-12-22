@@ -964,7 +964,7 @@ export function HomeView({
               type="search"
               value={providerQuery}
               onChange={(e) => setProviderQuery(e.target.value)}
-              placeholder="Search LESCO, SNGPL, NADRA, passport…"
+              placeholder="Search LESCO, SNGPL, WASA, e-Challan…"
               autoComplete="off"
               className="min-w-0 flex-1 px-5 py-[17px] text-[15px] text-[#0f172a] placeholder:text-[#526176] focus:outline-none"
             />
@@ -977,7 +977,7 @@ export function HomeView({
           </form>
 
           <div className="mt-[14px] flex flex-wrap justify-center gap-[9px]">
-            {["LESCO", "SNGPL", "PTCL", "NADRA", "Passport"].map((chip) => (
+            {["LESCO", "SNGPL", "PTCL", "WASA", "e-Challan"].map((chip) => (
               <button
                 key={chip}
                 type="button"
