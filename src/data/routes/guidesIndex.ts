@@ -127,6 +127,69 @@ const GUIDES: Array<{ href: string; title: string; text: string; lang?: "ur" }> 
   },
 ];
 
+
+/** Topical grouping for the guides index (audit P1). Every guide above
+ * appears in exactly one group; the build-time check in the tranche
+ * report verifies no guide is dropped or duplicated. */
+const GUIDE_GROUPS: Array<{ title: string; hrefs: string[] }> = [
+  {
+    title: "Bills — check, download and recover",
+    hrefs: [
+      "/guides/check-electricity-bill-online-pakistan/",
+      "/guides/duplicate-electricity-bill-download/",
+      "/guides/find-reference-number-consumer-id/",
+      "/guides/check-electricity-bill-by-cnic/",
+      "/guides/check-electricity-bill-from-abroad/",
+      "/guides/new-electricity-connection-enc-guide/",
+      "/guides/electricity-meter-name-change/",
+      "/guides/how-to-reduce-electricity-bill/",
+      "/guides/winter-electricity-bill-tips/",
+    ],
+  },
+  {
+    title: "Taxes, slabs and tariff lines",
+    hrefs: [
+      "/guides/protected-vs-unprotected-electricity-slabs/",
+      "/guides/electricity-bill-taxes-fca-qta-explained/",
+      "/guides/wapda-peak-hours-schedule/",
+      "/guides/lesco-detection-bill/",
+      "/guides/electricity-bill-installment-plan/",
+    ],
+  },
+  {
+    title: "Solar and net metering",
+    hrefs: [
+      "/guides/net-metering-solar-import-export-readings/",
+      "/guides/net-metering-apply-lesco/",
+    ],
+  },
+  {
+    title: "Gas",
+    hrefs: [
+      "/guides/sngpl-ssgc-duplicate-gas-bill/",
+      "/guides/sngpl-gas-tariff-rates/",
+    ],
+  },
+  {
+    title: "Sanitation",
+    hrefs: ["/guides/suthra-punjab-fee-rates/"],
+  },
+  {
+    title: "Complaints and helplines",
+    hrefs: [
+      "/guides/utility-helplines-complaint-numbers/",
+      "/guides/correct-wrong-meter-reading-overbilling/",
+    ],
+  },
+  {
+    title: "Urdu guides",
+    hrefs: [
+      "/guides/bijli-ka-bill-check-karne-ka-tarika/",
+      "/bijli-ka-bill-check-karne-ka-tariqa/",
+    ],
+  },
+];
+
 export const routes: RouteRecord[] = [
   {
     path: "/guides/",
@@ -181,15 +244,17 @@ export const routes: RouteRecord[] = [
         height: 561,
         variant: "wide",
       },
-      { type: "heading", level: 2, text: "All bill guides" },
-      ...GUIDES.map((g) => ({
-        type: "cta" as const,
-        title: g.title,
-        text: g.text,
-        label: "Read the guide",
-        href: g.href,
-        lang: g.lang,
-      })),
+      ...GUIDE_GROUPS.flatMap((group) => [
+        { type: "heading" as const, level: 2 as const, text: group.title },
+        ...GUIDES.filter((g) => group.hrefs.includes(g.href)).map((g) => ({
+          type: "cta" as const,
+          title: g.title,
+          text: g.text,
+          label: "Read the guide",
+          href: g.href,
+          lang: g.lang,
+        })),
+      ]),
       {
         type: "cta",
         title: "Electricity Bill & Slab Estimator",

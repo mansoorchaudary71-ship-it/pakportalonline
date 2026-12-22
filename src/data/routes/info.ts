@@ -1999,8 +1999,8 @@ export const routes: RouteRecord[] = [
     title: "Jazz Postpaid Bill Check Online 2026 | PakPortalOnline",
     description:
       "Check your Jazz postpaid bill in 2026: dial *1111# for a free SMS, message WhatsApp 0300-3008000, or the Jazz World app — plus how to pay online.",
-    hubLabel: "Help Center",
-    hubHref: "/help-center/",
+    hubLabel: "Mobile Bills",
+    hubHref: "/mobile-bills/",
     siblings: CELLULAR_SIBLINGS,
     content: [
       {
@@ -2097,8 +2097,8 @@ export const routes: RouteRecord[] = [
     title: "Zong Bill Check Online 2026 | PakPortalOnline",
     description:
       "Zong bill check online in 2026: use the My Zong app, dial *222# for your balance, or the postpaid page — plus helpline 310 and payment options.",
-    hubLabel: "Help Center",
-    hubHref: "/help-center/",
+    hubLabel: "Mobile Bills",
+    hubHref: "/mobile-bills/",
     siblings: CELLULAR_SIBLINGS,
     howTo: {
       name: "How to check your Zong bill, step by step",
@@ -2215,8 +2215,8 @@ export const routes: RouteRecord[] = [
     title: "Telenor Postpaid Bill Check Online 2026 | PakPortalOnline",
     description:
       "Check your Telenor postpaid bill in 2026: use the My Telenor app, dial *444# for your free balance, or visit the postpaid page — plus helpline 345.",
-    hubLabel: "Help Center",
-    hubHref: "/help-center/",
+    hubLabel: "Mobile Bills",
+    hubHref: "/mobile-bills/",
     siblings: CELLULAR_SIBLINGS,
     content: [
       {
@@ -2313,8 +2313,8 @@ export const routes: RouteRecord[] = [
     title: "Ufone Postpaid Bill Check Online 2026 | PakPortalOnline",
     description:
       "Check your Ufone postpaid bill in 2026: use the My Ufone app, dial *124# for balance, or visit the postpaid page — plus helpline 333 and payment options.",
-    hubLabel: "Help Center",
-    hubHref: "/help-center/",
+    hubLabel: "Mobile Bills",
+    hubHref: "/mobile-bills/",
     siblings: CELLULAR_SIBLINGS,
     content: [
       {

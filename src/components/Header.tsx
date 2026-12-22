@@ -301,12 +301,24 @@ export function SiteHeader({
               {FETCH_PROVIDERS.map((p) => (
                 <DropdownItem key={p.id} provider={p} />
               ))}
-              <a
-                href={toHref("/gas-bills/")}
-                className="mt-1 block rounded-[4px] bg-[#e8eef6] px-3 py-2.5 text-sm font-bold text-[#0b2d54] transition-colors hover:bg-[#d7e2f0]"
-              >
-                Gas bills — SNGPL &amp; SSGC
-              </a>
+              {PROVIDERS.filter((p) => ["ke", "sngpl", "ssgc"].includes(p.id)).map((p) => (
+                <DropdownItem key={p.id} provider={p} />
+              ))}
+              {[
+                { label: "Gas bills — SNGPL & SSGC", href: "/gas-bills/" },
+                { label: "Water bills — WASA & KWSC", href: "/water-bills/" },
+                { label: "Internet bills — PTCL & fibre", href: "/internet-bills/" },
+                { label: "Mobile bills — Jazz, Zong, Telenor, Ufone", href: "/mobile-bills/" },
+                { label: "Vehicle & e-Challan checks", href: "/vehicle-challan/" },
+              ].map((link) => (
+                <a
+                  key={link.href}
+                  href={toHref(link.href)}
+                  className="mt-1 block rounded-[4px] bg-[#e8eef6] px-3 py-2.5 text-sm font-bold text-[#0b2d54] transition-colors hover:bg-[#d7e2f0]"
+                >
+                  {link.label}
+                </a>
+              ))}
             </NavDropdown>
             <NavLink href="/guides/" label="Guides" />
             <a
@@ -515,7 +527,15 @@ export function SiteHeader({
                   More
                 </p>
                 {[
-                  { label: "Gas Bills", href: "/gas-bills/" },
+                  { label: "Electricity Bills", href: "/electricity-bills/" },
+                  { label: "K-Electric Bill", href: "/k-electric-bill/" },
+                  { label: "Gas Bills — SNGPL & SSGC", href: "/gas-bills/" },
+                  { label: "Water Bills — WASA & KWSC", href: "/water-bills/" },
+                  { label: "Internet Bills", href: "/internet-bills/" },
+                  { label: "Mobile Bills", href: "/mobile-bills/" },
+                  { label: "Vehicle & e-Challan", href: "/vehicle-challan/" },
+                  { label: "Guides", href: "/guides/" },
+                  { label: "Help Center", href: "/help-center/" },
                 ].map((link) => (
                   <a
                     key={link.href}

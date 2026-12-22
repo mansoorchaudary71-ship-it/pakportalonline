@@ -20,6 +20,16 @@ const TOOL_LINKS = [
   { label: "Peak Hours", href: "/tools/peak-hours/" },
 ];
 
+const BILL_LINKS = [
+  { label: "Electricity Bills", href: "/electricity-bills/" },
+  { label: "K-Electric Bill", href: "/k-electric-bill/" },
+  { label: "Gas Bills — SNGPL & SSGC", href: "/gas-bills/" },
+  { label: "Water Bills — WASA & KWSC", href: "/water-bills/" },
+  { label: "Internet Bills", href: "/internet-bills/" },
+  { label: "Mobile Bills", href: "/mobile-bills/" },
+  { label: "Vehicle & e-Challan", href: "/vehicle-challan/" },
+];
+
 const GUIDE_LINKS = [
   { label: "All Guides", href: "/guides/" },
   { label: "Find Your Reference Number", href: "/guides/find-reference-number-consumer-id/" },
@@ -127,6 +137,12 @@ export function SiteFooter({
             </div>
 
             <div className="grid grid-cols-2 gap-x-8 gap-y-6 md:flex md:flex-wrap md:gap-x-10 md:gap-y-6">
+              <FooterColumn title="Bills">
+                {BILL_LINKS.map((link) => (
+                  <FooterLink key={link.href} href={link.href} label={link.label} />
+                ))}
+              </FooterColumn>
+
               <FooterColumn title="Tools">
                 {TOOL_LINKS.map((link) => (
                   <FooterLink key={link.href} href={link.href} label={link.label} />

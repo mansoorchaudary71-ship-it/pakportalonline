@@ -16,10 +16,11 @@ const GROUPS: Array<{ title: string; ids: string[] }> = [
   },
 ];
 
-export function TelecomCompanies() {
+export function TelecomCompanies({ only }: { only?: "mobile" | "internet" } = {}) {
+  const groups = only === "mobile" ? GROUPS.slice(0, 1) : only === "internet" ? GROUPS.slice(1) : GROUPS;
   return (
     <div className="space-y-5">
-      {GROUPS.map((group) => (
+      {groups.map((group) => (
         <div key={group.title} className="space-y-2.5">
           <h3 className="mx-1 text-[13px] font-bold uppercase tracking-[0.14em] text-ink-3">
             {group.title}
@@ -80,4 +81,12 @@ export function TelecomCompanies() {
       ))}
     </div>
   );
+}
+
+export function MobileCompanies() {
+  return <TelecomCompanies only="mobile" />;
+}
+
+export function InternetCompanies() {
+  return <TelecomCompanies only="internet" />;
 }

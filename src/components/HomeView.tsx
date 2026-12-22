@@ -991,7 +991,7 @@ export function HomeView({
 
           <dl className="mx-auto mt-4 grid w-full max-w-[1060px] grid-cols-2 overflow-hidden rounded-[4px] bg-white/[0.97] text-left text-[#0f172a] sm:grid-cols-4">
             {[
-              ["233", "PORTALS & TOOLS"],
+              ["234", "PORTALS & TOOLS"],
               ["11", "DISCO COMPANIES"],
               ["5", "PROVINCES"],
               ["100%", "FREE TO USE"],

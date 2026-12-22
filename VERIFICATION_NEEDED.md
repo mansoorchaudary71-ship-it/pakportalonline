@@ -14,6 +14,6 @@ Manual checks only the owner / a live browser session can confirm. Nothing below
 - [ ] AdSense: real publisher ID for ads.txt (currently placeholder OWNERDOMAIN record); GitHub Pages commercial-use terms check before ads run.
 - [ ] Domain launch pack: pakportalonline.com DNS, support@pakportalonline.com mailbox, Worker CORS for the new origin, Search Console property + sitemap submit.
 - [ ] Institution guides (149): batch-review for genuine standalone value; noindex any that offer little beyond an official link until rewritten (not done in tranche 1).
-- [ ] /mobile-bills/ hub creation + Jazz/Zong/Telenor/Ufone breadcrumb repoint (P1, not in tranche 1).
-- [ ] Guides: named author byline + review date + official sources on every guide; grouping under Bills/Taxes/Solar/Gas/Sanitation/Complaints/Urdu (P1).
+- [x] /mobile-bills/ hub creation + Jazz/Zong/Telenor/Ufone breadcrumb repoint — done in tranche 2 (22 Dec 2026).
+- [ ] Guides: named author byline + review date + official sources on every guide (grouping under Bills/Taxes/Solar/Gas/Sanitation/Complaints/Urdu done in tranche 2).
 - [ ] Duplicate Urdu intent: /guides/bijli-ka-bill-check-karne-ka-tarika/ vs /bijli-ka-bill-check-karne-ka-tariqa/ — consolidate with 301 + lang/dir/hreflang decision (P1).

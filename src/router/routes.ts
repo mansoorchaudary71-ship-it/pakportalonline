@@ -600,6 +600,7 @@ const LAZY_ROUTE_GROUP_BY_PATH: Record<string, LazyRouteGroup> = {
   "/gas-bills": "pillars",
   "/water-bills": "pillars",
   "/internet-bills": "pillars",
+  "/mobile-bills": "pillars",
   "/suthra-punjab": "pillars",
   "/vehicle-challan": "pillars",
   "/help-center": "pages",

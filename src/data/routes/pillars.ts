@@ -36,13 +36,14 @@ import type { ContentBlock, RouteRecord } from "../../router/routes";
 import { SITE_URL, toHref, useRouteLocation } from "../../router/router";
 import { getRoute } from "../../router/routes";
 import { ContentBlocks } from "../../components/ContentBlocks";
-import { TelecomCompanies } from "../../components/TelecomCompanies";
+import { InternetCompanies, MobileCompanies } from "../../components/TelecomCompanies";
 
 const HUBS = [
   { path: "/electricity-bills/", label: "Electricity Bills" },
   { path: "/gas-bills/", label: "Gas Bills" },
   { path: "/water-bills/", label: "Water Bills" },
   { path: "/internet-bills/", label: "Internet Bills" },
+  { path: "/mobile-bills/", label: "Mobile Bills" },
   { path: "/suthra-punjab/", label: "Suthra Punjab" },
   { path: "/vehicle-challan/", label: "Vehicle & Challan Checks" },
 ];
@@ -230,11 +231,13 @@ const HUB_LINKS: Record<string, HubLink[]> = {
       href: "/suthra-punjab-bill/",
     },
   ],
-  "/internet-bills/": [
+  "/mobile-bills/": [
     { label: "Jazz bill", note: "Postpaid bill check and helpline 111.", href: "/jazz-bill/" },
     { label: "Ufone bill", note: "Postpaid bill check and helpline 333.", href: "/ufone-bill/" },
     { label: "Telenor bill", note: "Postpaid bill check and helpline 345.", href: "/telenor-bill/" },
     { label: "Zong bill", note: "Postpaid bill check and helpline 310.", href: "/zong-bill/" },
+  ],
+  "/internet-bills/": [
     { label: "PTCL bill", note: "How to check and helpline 1218.", href: "/ptcl-bill/" },
     { label: "Nayatel bill", note: "How to check and helpline 1441.", href: "/nayatel-bill/" },
     { label: "StormFiber bill", note: "How to check on the official portal.", href: "/stormfiber-bill/" },
@@ -296,7 +299,8 @@ const LINK_HEADINGS: Record<string, string> = {
   "/electricity-bills/": "Check a DISCO bill — tools and guides",
   "/gas-bills/": "SNGPL & SSGC bill pages",
   "/water-bills/": "Water bill pages by city",
-  "/internet-bills/": "Telecommunications Companies",
+  "/internet-bills/": "Internet & fibre companies",
+  "/mobile-bills/": "Mobile companies",
   "/suthra-punjab/": "Suthra Punjab — bill check, tools and help",
   "/vehicle-challan/": "Vehicle and e-challan checks",
 };
@@ -341,8 +345,10 @@ function HubPage(): ReactElement {
           { className: "text-lg font-semibold text-ink" },
           LINK_HEADINGS[route.path] ?? "Where to check",
         ),
-        route.path === "/internet-bills/"
-          ? createElement(TelecomCompanies)
+        route.path === "/internet-bills/" || route.path === "/mobile-bills/"
+          ? createElement(
+              route.path === "/mobile-bills/" ? MobileCompanies : InternetCompanies,
+            )
           : createElement(
           "div",
           { className: "grid gap-3 sm:grid-cols-2" },
@@ -904,6 +910,95 @@ const internetFaqs = [
   },
 ];
 
+
+/* ------------------------------------------------------------------ */
+/* Mobile hub — postpaid bills for the four cellular operators.        */
+/* Facts are transcribed from the verified operator pages in           */
+/* src/data/routes/info.ts (Jazz/Zong/Telenor/Ufone) — no new codes,   */
+/* helplines or URLs are introduced here.                              */
+/* ------------------------------------------------------------------ */
+
+const mobileContent: ContentBlock[] = [
+  {
+    type: "paragraph",
+    text: "A mobile postpaid bill in Pakistan belongs to your 11-digit mobile number starting with 03 — there is no separate account or reference number to find. Each operator checks the bill through channels tied to that number: its app signed in with the same number, a monthly bill SMS to the registered number, and a balance code dialled from the SIM itself. PakPortalOnline does not fetch mobile bills; this page routes you to the right operator page, where the exact steps are written out. Electricity lookup is the only live check on this site today.",
+  },
+  { type: "heading", level: 2, text: "The four mobile operators" },
+  {
+    type: "table",
+    headers: ["Operator", "Check the bill", "Balance code", "Helpline"],
+    rows: [
+      ["Jazz", "*1111# SMS, WhatsApp 0300-3008000, or the Jazz World app", "*1111# (bill SMS)", "111"],
+      ["Zong", "My Zong app or zong.com.pk/postpaid", "*222#", "310"],
+      ["Telenor", "My Telenor app or telenor.com.pk/postpaid", "*444#", "345"],
+      ["Ufone", "My Ufone app or ufone.com/postpaid", "*124#", "333"],
+    ],
+  },
+  { type: "heading", level: 2, text: "Postpaid bill or prepaid balance?" },
+  {
+    type: "paragraph",
+    text: "The balance codes above answer a smaller question than the bill. Dialling one returns a quick figure for the moment you dial, while the operator app and postpaid page show the generated bill itself, with its due date and usage breakdown. If the two seem to disagree, trust the bill in the app for what must be paid and by when, and treat the balance code as a snapshot. Jazz is the exception in this table: its *1111# code texts the postpaid bill itself, free, with the amount and due date.",
+  },
+  { type: "heading", level: 2, text: "When the bill SMS does not arrive" },
+  {
+    type: "list",
+    ordered: true,
+    items: [
+      "Check you are dialling from the operator's own SIM — in a dual-SIM phone the code must go from the number whose bill you want, not the second connection.",
+      "Open the operator app: it reads the account directly, so a bill shown there means billing is healthy and only the SMS failed.",
+      "If the app shows nothing either, call the helpline (Jazz 111, Zong 310, Telenor 345, Ufone 333) and ask whether a bill has been generated for this cycle at all — that separates a delivery problem from a billing problem.",
+    ],
+  },
+  { type: "heading", level: 2, text: "Paying a mobile postpaid bill" },
+  {
+    type: "paragraph",
+    text: "Pay in the operator app, on its postpaid page, or through your bank's mobile app, Easypaisa or JazzCash using your mobile number as the reference. Because the number itself identifies the account, one wrong digit pays a stranger's bill — read the name and amount on the confirmation screen before approving, and keep the payment receipt until the next bill SMS confirms the balance cleared.",
+  },
+  {
+    type: "links",
+    items: [
+      { label: "Jazz bill", href: "/jazz-bill/" },
+      { label: "Zong bill", href: "/zong-bill/" },
+      { label: "Telenor bill", href: "/telenor-bill/" },
+      { label: "Ufone bill", href: "/ufone-bill/" },
+      { label: "Internet bills — PTCL, Nayatel and fibre", href: "/internet-bills/" },
+      { label: "Utility helplines & complaint numbers", href: "/guides/utility-helplines-complaint-numbers/" },
+    ],
+  },
+  {
+    type: "callout",
+    tone: "info",
+    text: "PakPortalOnline is an independent helper site. It is not affiliated with, authorised or endorsed by Jazz, Zong, Telenor, Ufone or PTA. Mobile bills are issued by your operator and checked on its own app, SMS code or website. PakPortalOnline never asks for your password or OTP.",
+  },
+];
+
+const mobileFaqs = [
+  {
+    q: "Can PakPortalOnline check my Jazz, Zong, Telenor or Ufone bill?",
+    a: "No. PakPortalOnline's live lookup covers the 11 PITC electricity companies only. A mobile postpaid bill is checked on the operator's own channels — its app, the monthly bill SMS, or a code dialled from the SIM itself. Each operator page above writes out the exact steps.",
+  },
+  {
+    q: "What do I need to check a mobile postpaid bill?",
+    a: "Your 11-digit mobile number starting with 03. The bill is tied to that number, the same number signs you in to the operator app, and it is the reference you pay with — there is no separate account or reference number.",
+  },
+  {
+    q: "What are the balance check codes?",
+    a: "Jazz *1111# (texts the postpaid bill itself), Zong *222#, Telenor *444# and Ufone *124#. Dial the code from that operator's own SIM. For Zong, Telenor and Ufone the code returns a balance snapshot; the generated bill with its due date is in the app.",
+  },
+  {
+    q: "What are the mobile helpline numbers?",
+    a: "Jazz 111, Zong 310, Telenor 345 and Ufone 333. Call from the operator's own number where you can, so the agent opens the account attached to the line you are calling from.",
+  },
+  {
+    q: "I did not get my bill SMS. What now?",
+    a: "Open the operator app first — it reads the account directly, so a bill shown there means only the SMS failed. If the app shows nothing, dial the balance code, then call the helpline and ask whether this cycle's bill has been generated yet.",
+  },
+  {
+    q: "How do I pay a mobile postpaid bill?",
+    a: "In the operator app, on its postpaid page, or through your bank's mobile app, Easypaisa or JazzCash using your mobile number. Check the name and amount on the confirmation screen before approving — one wrong digit pays someone else's bill.",
+  },
+];
+
 /* ------------------------------------------------------------------ */
 /* Civic & Municipal Services hub — Suthra Punjab                     */
 /*                                                                     */
@@ -1290,6 +1385,22 @@ export const routes: RouteRecord[] = [
         "Ask neighbours on the same company whether they are offline too — if they are, it is a street or area fault.",
         "Call your provider: PTCL on 1218, Nayatel on 1441 (press 1 for technical support). Note the complaint number they give you.",
         "If the fault drags on, escalate to the Pakistan Telecommunication Authority (PTA) on 0800-55055 or at complaint.pta.gov.pk, with your complaint number and dates.",
+      ],
+    },
+  ),
+  buildHubRecord(
+    "/mobile-bills/",
+    "Mobile Bill Check Online 2026 — Jazz, Zong, Telenor, Ufone | PakPortalOnline",
+    "Mobile postpaid bill check online 2026: Jazz, Zong, Telenor and Ufone — app, bill SMS, balance codes *1111#, *222#, *444#, *124# and helplines.",
+    "Mobile Bills",
+    mobileContent,
+    mobileFaqs,
+    {
+      name: "When the mobile bill SMS does not arrive",
+      steps: [
+        "Check you are dialling from the operator's own SIM — in a dual-SIM phone the code must go from the number whose bill you want, not the second connection.",
+        "Open the operator app: it reads the account directly, so a bill shown there means billing is healthy and only the SMS failed.",
+        "If the app shows nothing either, call the helpline (Jazz 111, Zong 310, Telenor 345, Ufone 333) and ask whether a bill has been generated for this cycle at all — that separates a delivery problem from a billing problem.",
       ],
     },
   ),
