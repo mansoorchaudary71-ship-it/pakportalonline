@@ -918,8 +918,8 @@ export function HomeView({
 
   return (
     <div>
-      {/* Hero — Idea 1A exact: full-bleed Faisal Mosque photo edge to
-          edge (left/right screen), official strip + transparent header
+      {/* Hero — Idea 1A: full-bleed Faisal Mosque photo edge to
+          edge (left/right screen), transparent header
           overlay it (Header.tsx), centre heading, rectangular search
           bar, quick chips, rectangular stats table. */}
       <section id="bill-checker" className="relative w-full overflow-hidden bg-[#071c36] text-white">
@@ -934,7 +934,7 @@ export function HomeView({
           aria-hidden="true"
           className="absolute inset-0 bg-[linear-gradient(180deg,rgba(7,28,54,0.78),rgba(7,28,54,0.34)_42%,rgba(7,28,54,0.86))]"
         />
-        <div className="relative z-[2] mx-auto flex min-h-[640px] w-full max-w-[1280px] flex-col px-4 pb-9 pt-[168px] sm:px-6 md:min-h-[700px] md:pt-[176px]">
+        <div className="relative z-[2] mx-auto flex min-h-[640px] w-full max-w-[1280px] flex-col px-4 pb-9 pt-[128px] sm:px-6 md:min-h-[700px] md:pt-[136px]">
           <div className="flex flex-1 flex-col items-center justify-center text-center">
             <p className="text-[11px] font-extrabold uppercase tracking-[0.26em] text-[#f3c969]">
               Federal Portal Style · Islamabad

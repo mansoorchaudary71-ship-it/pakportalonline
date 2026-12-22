@@ -245,18 +245,6 @@ export function SiteHeader({
           isHome ? "fixed inset-x-0 top-0" : "sticky top-0"
         } ${isHome && !scrolled ? "bg-transparent" : "bg-[#071c36]/[.97] shadow-[0_10px_30px_rgba(7,28,54,0.35)] backdrop-blur"}`}
       >
-        {/* Official strip — Idea 1A */}
-        <div
-          className={`overflow-hidden bg-[rgba(4,18,36,0.72)] transition-[max-height,opacity] duration-200 ${
-            scrolled ? "max-h-0 opacity-0" : "max-h-10 opacity-100"
-          }`}
-        >
-          <div className="mx-auto flex max-w-[1280px] items-center justify-between px-4 py-[9px] text-[9px] font-extrabold uppercase tracking-[0.24em] text-[#f3c969] sm:px-6 sm:text-[10.5px]">
-            <span>Pakistan</span>
-            <span className="hidden sm:inline">Citizen Services</span>
-            <span>Official Portals</span>
-          </div>
-        </div>
         <div className="mx-auto flex h-[68px] max-w-[1280px] items-center justify-between gap-3 px-4 sm:px-6 md:h-[76px]">
           {/* Left: brand — gold P tile, Idea 1A */}
           <button
