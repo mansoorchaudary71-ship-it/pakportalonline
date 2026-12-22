@@ -101,7 +101,7 @@ export function useSeo(route: RouteRecord | undefined): void {
       route?.ogDescription ?? description,
     );
     upsertMeta("twitter:image", { name: "twitter:image" }, ogImage);
-    upsertMeta("theme-color", { name: "theme-color" }, "#059669");
+    upsertMeta("theme-color", { name: "theme-color" }, "#0B2D54");
     upsertLinkCanonical(canonical);
     upsertJsonLd(route?.jsonLd ?? []);
   }, [route]);

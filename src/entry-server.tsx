@@ -108,7 +108,7 @@ export function buildHead(route: RouteRecord | undefined): string {
     `<meta name="twitter:title" content="${esc(ogTitle)}" />`,
     `<meta name="twitter:description" content="${esc(ogDescription)}" />`,
     `<meta name="twitter:image" content="${esc(ogImage)}" />`,
-    `<meta name="theme-color" content="#059669" />`,
+    `<meta name="theme-color" content="#0B2D54" />`,
     ...(route?.jsonLd ?? []).map(jsonLdScript),
   ];
   return lines.join("\n    ");
