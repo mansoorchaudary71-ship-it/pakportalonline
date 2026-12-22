@@ -432,8 +432,8 @@ export function EstimatorPanel({ idPrefix }: { idPrefix: string }) {
                   </span>
                 </label>
                 <p className="text-xs text-ink-3">
-                  FPA and QTA are pre-filled with the November 2026 figures
-                  (Rs 2.3673 and Rs 0.5194 per unit). Duty defaults to 0% — it
+                  FPA and QTA are pre-filled with the December 2026–February 2027 figures
+                  (Rs 2.86 and Rs 1.1948 per unit). Duty defaults to 0% — it
                   was removed from most Punjab bills in July 2025; add 1.5%
                   only if your bill still shows a duty line.
                 </p>
@@ -446,7 +446,7 @@ export function EstimatorPanel({ idPrefix }: { idPrefix: string }) {
             onClick={handleReset}
             className="min-h-[40px] px-5 rounded-full bg-surface-2 border border-line text-sm font-medium text-ink-2 hover:text-ink transition-colors"
           >
-            Reset to November 2026 defaults
+            Reset to December 2026–February 2027 defaults
           </button>
         </div>
 

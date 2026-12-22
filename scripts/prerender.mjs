@@ -108,6 +108,7 @@ for (const route of routes) {
   const { html, head } = render(route.path);
   const depth = routeDepth(route.path);
   let page = injectHead(template, head);
+  if (route.lang) page = page.replace('<html lang="en">', `<html lang="${route.lang}">`);
   page = injectRoot(page, html);
   page = rebaseAssets(page, depth);
   const outPath =

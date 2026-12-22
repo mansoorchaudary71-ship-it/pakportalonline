@@ -90,7 +90,7 @@ const BILL_CALCULATOR_CONTENT: ContentBlock[] = [
   { type: "heading", level: 2, text: "Worked example: 100 protected units" },
   {
     type: "paragraph",
-    text: "Example: a protected home using 100 units at 1 kW sanctioned load pays energy at the protected rate, the fixed charge for 1 kW, FPA and QTA per unit, the protected FC surcharge of Rs 0.43 per unit, and 18% GST on those lines — about Rs 1,871 on current adjustment rates. FPA changes monthly and QTA quarterly, so copy both from your own bill. The result is an estimate, never the bill itself.",
+    text: "Example: a protected home using 100 units at 1 kW sanctioned load pays energy at the protected rate, the fixed charge for 1 kW, FPA and QTA per unit, the protected FC surcharge of Rs 0.43 per unit, and 18% GST on those lines — about Rs 2,008 on current adjustment rates. FPA changes monthly and QTA quarterly, so copy both from your own bill. The result is an estimate, never the bill itself.",
   },
   {
     type: "links",

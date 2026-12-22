@@ -103,7 +103,10 @@ export function buildHead(route: RouteRecord | undefined): string {
     `<meta property="og:url" content="${esc(canonical)}" />`,
     `<meta property="og:image" content="${esc(ogImage)}" />`,
     `<meta property="og:site_name" content="PakPortalOnline" />`,
-    `<meta property="og:locale" content="en_PK" />`,
+    `<meta property="og:locale" content="${route?.lang === "ur" ? "ur_PK" : "en_PK"}" />`,
+    ...(route?.alternates ?? []).map(
+      (a) => `<link rel="alternate" hreflang="${esc(a.hreflang)}" href="${esc(a.href)}" />`,
+    ),
     `<meta name="twitter:card" content="summary_large_image" />`,
     `<meta name="twitter:title" content="${esc(ogTitle)}" />`,
     `<meta name="twitter:description" content="${esc(ogDescription)}" />`,

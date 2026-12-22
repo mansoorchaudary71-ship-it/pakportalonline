@@ -84,7 +84,17 @@ export function useSeo(route: RouteRecord | undefined): void {
     const ogImage = route?.ogImage ? `${SITE_URL}${route.ogImage}` : OG_IMAGE;
     upsertMeta("og:image", { property: "og:image" }, ogImage);
     upsertMeta("og:site_name", { property: "og:site_name" }, "PakPortalOnline");
-    upsertMeta("og:locale", { property: "og:locale" }, "en_PK");
+    upsertMeta("og:locale", { property: "og:locale" }, route?.lang === "ur" ? "ur_PK" : "en_PK");
+    document.documentElement.lang = route?.lang ?? "en";
+    document.querySelectorAll('link[data-route-alternate]').forEach((el) => el.remove());
+    for (const a of route?.alternates ?? []) {
+      const link = document.createElement("link");
+      link.setAttribute("rel", "alternate");
+      link.setAttribute("hreflang", a.hreflang);
+      link.setAttribute("href", a.href);
+      link.setAttribute("data-route-alternate", "true");
+      document.head.appendChild(link);
+    }
     upsertMeta(
       "twitter:card",
       { name: "twitter:card" },

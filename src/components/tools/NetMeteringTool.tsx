@@ -411,9 +411,9 @@ export function NetMeteringTool() {
               </>
             )}
             <p className="text-xs text-ink-3">
-              {TARIFF_SOURCE}. Import bill uses the November 2026 fuel
+              {TARIFF_SOURCE}. Import bill uses the December 2026–February 2027 fuel
               adjustment (Rs {CURRENT_FPA_RATE}/unit) and the
-              September–November 2026 quarterly adjustment (Rs {CURRENT_QTA_RATE}
+              December 2026–February 2027 quarterly adjustment (Rs {CURRENT_QTA_RATE}
               /unit). Estimate only — your official bill is the amount to pay.
             </p>
             <p className="text-xs text-ink-3">

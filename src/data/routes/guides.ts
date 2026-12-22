@@ -48,7 +48,7 @@ interface GuideDef {
    * block carries lang "ur" (see ContentBlocks). Title/meta are Urdu
    * script too. Only set for a fully-Urdu guide.
    */
-  lang?: "ur";
+  lang?: "ur" | "ur-Latn";
   /** Cover illustration (public/guides/*.svg) — also the Article image. */
   cover: string;
   /** First published date (defaults to 2026-12-02). */
@@ -105,7 +105,7 @@ function GuidePageView({ def }: { def: GuideDef }) {
       createElement(
         "p",
         { className: "text-xs text-ink-3" },
-        "Source: ",
+        `By PakPortalOnline editorial team · Last updated ${def.modified ?? def.published ?? "2026-12-02"} · Official source: `,
         createElement(
           "a",
           {
@@ -145,7 +145,7 @@ function GuidePageView({ def }: { def: GuideDef }) {
           : "Frequently asked questions",
       ),
       createElement(ContentBlocks, {
-        blocks: [{ type: "faq", items: def.faq, lang: def.lang }],
+        blocks: [{ type: "faq", items: def.faq, lang: def.lang === "ur" ? "ur" : undefined }],
       }),
     ),
   );
@@ -178,6 +178,7 @@ function guideJsonLd(def: GuideDef): Array<Record<string, unknown>> {
       datePublished: def.published ?? "2026-12-02",
       dateModified: def.modified ?? "2026-12-02",
       author: { "@type": "Organization", name: "PakPortalOnline" },
+      ...(def.lang ? { inLanguage: def.lang } : {}),
       publisher: { "@type": "Organization", name: "PakPortalOnline" },
     },
     ...(def.howTo
@@ -226,6 +227,28 @@ function makeGuide(def: GuideDef, all: GuideDef[]): RouteRecord {
     content: def.content,
     faq: def.faq,
     lookup: "informational",
+    ...(def.lang ? { lang: def.lang, usesUrdu: def.lang === "ur" } : {}),
+    lastmod: def.modified ?? def.published ?? "2026-12-02",
+    ...(def.path === "/guides/bijli-ka-bill-check-karne-ka-tarika/" ||
+    def.path === "/bijli-ka-bill-check-karne-ka-tariqa/"
+      ? {
+          alternates: [
+            { hreflang: "ur", href: `${SITE_URL}/bijli-ka-bill-check-karne-ka-tariqa/` },
+            { hreflang: "ur-Latn", href: `${SITE_URL}/guides/bijli-ka-bill-check-karne-ka-tarika/` },
+            { hreflang: "en", href: `${SITE_URL}/guides/check-electricity-bill-online-pakistan/` },
+            { hreflang: "x-default", href: `${SITE_URL}/guides/check-electricity-bill-online-pakistan/` },
+          ],
+        }
+      : def.path === "/guides/check-electricity-bill-online-pakistan/"
+        ? {
+            alternates: [
+              { hreflang: "en", href: `${SITE_URL}/guides/check-electricity-bill-online-pakistan/` },
+              { hreflang: "ur", href: `${SITE_URL}/bijli-ka-bill-check-karne-ka-tariqa/` },
+              { hreflang: "ur-Latn", href: `${SITE_URL}/guides/bijli-ka-bill-check-karne-ka-tarika/` },
+              { hreflang: "x-default", href: `${SITE_URL}/guides/check-electricity-bill-online-pakistan/` },
+            ],
+          }
+        : {}),
   };
 }
 
@@ -3548,6 +3571,7 @@ const GUIDES: GuideDef[] = [
     description:
       "Bijli ka bill check karne ka tarika: 14-digit reference number se LESCO, MEPCO, IESCO aur tamam DISCOs ka bill check karein, free aur bina login ke.",
     heading: "Bijli Ka Bill Check Karne Ka Tarika",
+    lang: "ur-Latn",
     intro:
       "Bijli ka bill check karna bohat asaan hai: purane bill se 14-digit reference number lein, apni company ka checker kholein, 6 characters ka security code likhein, aur aap ka asli bill — raqam, due date aur units — foran screen par aa jayega. Yeh free hai, is ke liye koi account ya login nahi chahiye, aur yeh tamam 11 DISCOs ke liye kaam karta hai.",
     published: "2026-12-06",

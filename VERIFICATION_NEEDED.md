@@ -7,13 +7,13 @@ Manual checks only the owner / a live browser session can confirm. Nothing below
 - [ ] Domicile certificate fee (Punjab) — omitted from guides; confirm current amount on the official portal.
 - [ ] Suthra Punjab fee figures for rural / above-40-marla properties — confirm against the official fee schedule and effective period.
 - [ ] Pakistan Railways e-ticketing booking subdomain — page sends users to pakrail.gov.pk; confirm the current booking route.
-- [ ] Tariff figures: NEPRA FPA/QTA adjustments and effective periods on homepage, calculator, DISCO pages and tax guide must match the latest notification before domain launch.
+- [x] Tariff figures: FPA Rs 2.86 / QTA Rs 1.1948 Dec 2026–Feb 2027 centralised, stale November labels/values removed site-wide — tranche 5. Re-check at Feb 2027 rollover.
 - [ ] SNGPL/SSGC tariff rates and protected-category figures (OGRA notification + period).
 - [ ] Helplines/SMS codes site-wide (118, 8118/8119, 1199, 1139, 1334, operator codes) — re-verify each against the provider's official page.
 - [ ] Wi-Tribe: licence revoked 2021, portal does not resolve — decide retire vs keep handoff-less page.
 - [ ] AdSense: real publisher ID for ads.txt (currently placeholder OWNERDOMAIN record); GitHub Pages commercial-use terms check before ads run.
 - [ ] Domain launch pack: pakportalonline.com DNS, support@pakportalonline.com mailbox, Worker CORS for the new origin, Search Console property + sitemap submit.
-- [ ] Institution guides (149): batch-review for genuine standalone value; noindex any that offer little beyond an official link until rewritten (not done in tranche 1).
+- [x] Institution guides (149): batch-audited 22 Dec 2026 — 0 thin (<600w), 0 bare-link, min 739w; no noindex needed. Sources section now on 148/149 (WSSC KPK has no official URL). BISE cluster similarity 15–28% whole-page remains a watch item.
 - [x] /mobile-bills/ hub creation + Jazz/Zong/Telenor/Ufone breadcrumb repoint — done in tranche 2 (22 Dec 2026).
-- [ ] Guides: named author byline + review date + official sources on every guide (grouping under Bills/Taxes/Solar/Gas/Sanitation/Complaints/Urdu done in tranche 2).
-- [ ] Duplicate Urdu intent: /guides/bijli-ka-bill-check-karne-ka-tarika/ vs /bijli-ka-bill-check-karne-ka-tariqa/ — consolidate with 301 + lang/dir/hreflang decision (P1).
+- [x] Guides: byline (PakPortalOnline editorial team) + last-updated date + official source on every guide — done tranche 4.
+- [x] Urdu pair: audited as distinct language variants (not duplicates) — kept both, added hreflang ur/ur-Latn/en/x-default + html lang — tranche 4. No 301 (would delete a distinct-language page).

@@ -1087,12 +1087,20 @@ function formatIsoDate(iso: string): string {
 
 /** Visible Sources section + last-verified line appended to guides. */
 function sourcesBlocks(inst: HubInstitution): ContentBlock[] {
-  if (!inst.sources || inst.sources.length === 0) return [];
+  // Short-cohort pages without a hand-written sources list still get a
+  // Sources section from their verified official portal URL.
+  const sources =
+    inst.sources && inst.sources.length > 0
+      ? inst.sources
+      : inst.officialUrl
+        ? [{ label: `${inst.dept} — official portal`, href: inst.officialUrl }]
+        : [];
+  if (sources.length === 0) return [];
   const blocks: ContentBlock[] = [
     { type: "heading", level: 2, text: "Sources" },
     {
       type: "links",
-      items: inst.sources.map((s) => ({ label: s.label, href: s.href })),
+      items: sources.map((s) => ({ label: s.label, href: s.href })),
     },
   ];
   blocks.push({

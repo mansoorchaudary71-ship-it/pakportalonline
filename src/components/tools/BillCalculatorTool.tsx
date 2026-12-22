@@ -35,7 +35,7 @@ export const BILL_CALCULATOR_FAQS = [
   },
   {
     q: "Why can I change the FPA and QTA figures?",
-    a: "The fuel adjustment changes every month and the quarterly adjustment every quarter. They are pre-filled with the November 2026 figures (FPA Rs 2.3673, QTA Rs 0.5194 per unit) under Fine-tune — if your bill shows different figures, type them in for an exact match.",
+    a: "The fuel adjustment changes every month and the quarterly adjustment every quarter. They are pre-filled with the December 2026–February 2027 figures (FPA Rs 2.86, QTA Rs 1.1948 per unit) under Fine-tune — if your bill shows different figures, type them in for an exact match.",
   },
   {
     q: "Why is electricity duty 0% by default?",

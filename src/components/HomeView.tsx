@@ -205,8 +205,8 @@ const GUIDES: Array<{ q: string; body: ReactNode }> = [
         <p>
           <b>FPA / FCA (Fuel Price Adjustment)</b> — the difference between
           the fuel cost assumed in the tariff and the actual fuel cost in an
-          earlier month. November 2026 bills carry Rs 2.3673 per unit for
-          September 2026 consumption (NEPRA notification, 6 November 2026).
+          earlier month. December 2026–February 2027 bills carry Rs 2.86 per unit
+          (NEPRA FFCA decision, 8 December 2026).
           It changes every month and is worked out on an earlier
           month&apos;s units, so two months with the same units can cost
           differently. Lifeline homes do not pay it.
@@ -214,7 +214,7 @@ const GUIDES: Array<{ q: string; body: ReactNode }> = [
         <p>
           <b>QTA (Quarterly Tariff Adjustment)</b> — NEPRA revises the
           tariff every quarter for capacity payments and other fixed costs.
-          September–November 2026 bills carry Rs 0.5194 per unit. It is the
+          December 2026–February 2027 bills carry Rs 1.1948 per unit. It is the
           same for every DISCO.
         </p>
         <p>

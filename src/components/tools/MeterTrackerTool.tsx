@@ -51,7 +51,7 @@ export const METER_TRACKER_FAQS = [
   },
   {
     q: "How accurate is the estimated bill?",
-    a: "It uses the current NEPRA tariff with the November 2026 fuel adjustment (Rs 2.3673/unit) and the September–November 2026 quarterly adjustment (Rs 0.5194/unit), at 1 kW sanctioned load. Arrears on a real bill are not included, and your official bill is the amount to pay.",
+    a: "It uses the current NEPRA tariff with the December 2026–February 2027 fuel adjustment (Rs 2.86/unit) and quarterly adjustment (Rs 1.1948/unit), at 1 kW sanctioned load. Arrears on a real bill are not included, and your official bill is the amount to pay.",
   },
   {
     q: "Do my readings leave my device?",
@@ -410,8 +410,7 @@ export function MeterTrackerTool() {
         <p className="text-xs text-ink-3 mt-6">
           <strong>Estimate only; actual bill may differ.</strong> The forecast
           assumes a 30-day billing cycle and uses {TARIFF_SOURCE} with the
-          November 2026 fuel adjustment (Rs {CURRENT_FPA_RATE}/unit) and the
-          September–November 2026 quarterly adjustment (Rs {CURRENT_QTA_RATE}
+          December 2026–February 2027 fuel adjustment (Rs {CURRENT_FPA_RATE}/unit) and quarterly adjustment (Rs {CURRENT_QTA_RATE}
           /unit). Arrears on a real bill are not included.
         </p>
         <p className="text-xs text-ink-3 mt-2">

@@ -469,7 +469,7 @@ const electricityContent: ContentBlock[] = [
   },
   {
     type: "paragraph",
-    text: `On top of the energy charge, bills carry a Fuel Price Adjustment of Rs ${CURRENT_FPA_RATE} per unit (on November 2026 bills) and a Quarterly Tariff Adjustment of Rs ${CURRENT_QTA_RATE} per unit (September–November 2026 bills) — both change regularly, so always read them from your own bill. GST is 18% on the energy, fixed, FPA, QTA and surcharge lines. The FC/DSS surcharge is Rs 0.43 per unit for protected consumers and Rs 3.23 for unprotected. There is no TV fee and no electricity duty on most Punjab bills since July 2025. The bill estimator on the home page uses exactly these figures.`,
+    text: `On top of the energy charge, bills carry a Fuel Price Adjustment of Rs ${CURRENT_FPA_RATE} per unit (on December 2026–February 2027 bills) and a Quarterly Tariff Adjustment of Rs ${CURRENT_QTA_RATE} per unit (December 2026–February 2027 bills) — both change regularly, so always read them from your own bill. GST is 18% on the energy, fixed, FPA, QTA and surcharge lines. The FC/DSS surcharge is Rs 0.43 per unit for protected consumers and Rs 3.23 for unprotected. There is no TV fee and no electricity duty on most Punjab bills since July 2025. The bill estimator on the home page uses exactly these figures.`,
   },
     {
     type: "image",
@@ -530,7 +530,7 @@ const electricityFaqs = [
   },
   {
     q: "What is FPA on my bill?",
-    a: "Fuel Price Adjustment — a monthly per-unit charge (or credit) that follows fuel costs. It is the main reason two months with the same units cost differently. On November 2026 bills it was Rs 2.3673 per unit; it changes every month, so read it from your own bill.",
+    a: "Fuel Price Adjustment — a monthly per-unit charge (or credit) that follows fuel costs. It is the main reason two months with the same units cost differently. On December 2026–February 2027 bills it is Rs 2.86 per unit; it changes every month, so read it from your own bill.",
   },
   {
     q: "How do I pay my electricity bill online?",
