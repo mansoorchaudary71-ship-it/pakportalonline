@@ -17,6 +17,9 @@ import {
   Search,
   Gauge,
   CalendarDays,
+  Droplets,
+  ReceiptText,
+  Flame,
   X,
 } from "lucide-react";
 import {
@@ -681,29 +684,16 @@ const PORTAL_CARDS: Array<{
 ];
 
 /**
- * Home portal filters — exactly these eight tabs.
- *
- * Mapping uses only providers that already exist in the registry
- * (src/utils/providers.ts); no portal is invented for a tab.
- * - Electricity & Gas: category electricity or gas.
- * - Water & Sanitation: category water or sanitation.
- * - Federal: the capital's DISCO (IESCO, Islamabad) and the Islamabad
- *   e-challan.
- * - Provincial tabs: the DISCOs, gas company, WASA/KWSC, sanitation,
- *   vehicle and e-challan providers that actually serve that province,
- *   by provider id. SNGPL serves Punjab and KPK; SSGC serves Sindh and
- *   Balochistan, so each appears in both provinces.
- * - Telecommunications companies (category internet or cellular:
- *   PTCL, Nayatel, StormFiber, Transworld, WorldCall, Wi-Tribe, Jazz,
- *   Zong, Telenor, Ufone) never appear as cards in this main grid —
- *   not under All Portals, not under any filter, not via search. They
- *   live only inside the Telecommunications Companies tab below the
- *   grid (user 2026-12-23).
+ * Home grid filters — DISCOs only (user 2026-12-23: "Remove all tabs
+ * other than Discos tabs"). The main grid shows electricity
+ * distribution companies only: the 11 PITC DISCOs plus K-Electric.
+ * Every other provider card lives in a tab below the grid —
+ * Telecommunications, Gas, Water & Sanitation, e-Challan & Vehicle —
+ * never in the main grid, not under any filter, not via search.
+ * Their own pages and hubs are untouched.
  */
 type PortalFilterKey =
   | "all"
-  | "electricity-gas"
-  | "water-sanitation"
   | "federal"
   | "punjab"
   | "sindh"
@@ -711,9 +701,7 @@ type PortalFilterKey =
   | "balochistan";
 
 const PORTAL_FILTERS: Array<{ key: PortalFilterKey; label: string }> = [
-  { key: "all", label: "All Portals" },
-  { key: "electricity-gas", label: "Electricity & Gas" },
-  { key: "water-sanitation", label: "Water & Sanitation" },
+  { key: "all", label: "All DISCOs" },
   { key: "federal", label: "Federal" },
   { key: "punjab", label: "Punjab" },
   { key: "sindh", label: "Sindh" },
@@ -721,48 +709,53 @@ const PORTAL_FILTERS: Array<{ key: PortalFilterKey; label: string }> = [
   { key: "balochistan", label: "Balochistan" },
 ];
 
-const FEDERAL_PROVIDER_IDS = new Set(["iesco", "islamabad-echallan"]);
+const FEDERAL_PROVIDER_IDS = new Set(["iesco"]);
+
+/** Gas companies — cards live only in the Gas tab below. */
+const GAS_PROVIDER_IDS = new Set(["sngpl", "ssgc"]);
+
+/** Water & sanitation — WASA companies, KWSC and Suthra Punjab;
+ * cards live only in the Water & Sanitation tab below. */
+const WATER_PROVIDER_IDS = new Set([
+  "wasa-lahore",
+  "wasa-fsd",
+  "wasa-rwp",
+  "wasa-multan",
+  "wasa-gujranwala",
+  "kwsc",
+  "suthra-punjab",
+]);
+
+/** e-Challan & vehicle checks — cards live only in that tab below. */
+const ECHALLAN_PROVIDER_IDS = new Set([
+  "punjab-echallan",
+  "islamabad-echallan",
+  "punjab-vehicle",
+  "sindh-vehicle",
+]);
 
 const PROVINCE_PROVIDER_IDS: Record<
   "punjab" | "sindh" | "kpk" | "balochistan",
   ReadonlySet<string>
 > = {
-  punjab: new Set([
-    "lesco",
-    "mepco",
-    "fesco",
-    "gepco",
-    "sngpl",
-    "wasa-lahore",
-    "wasa-fsd",
-    "wasa-rwp",
-    "wasa-multan",
-    "wasa-gujranwala",
-    "suthra-punjab",
-    "punjab-echallan",
-    "punjab-vehicle",
-  ]),
-  sindh: new Set(["hesco", "sepco", "ke", "ssgc", "kwsc", "sindh-vehicle"]),
-  kpk: new Set(["pesco", "hazeco", "tesco", "sngpl"]),
-  balochistan: new Set(["qesco", "ssgc"]),
+  punjab: new Set(["lesco", "mepco", "fesco", "gepco"]),
+  sindh: new Set(["hesco", "sepco", "ke"]),
+  kpk: new Set(["pesco", "hazeco", "tesco"]),
+  balochistan: new Set(["qesco"]),
 };
 
 function providerMatchesPortalFilter(
   provider: ProviderInfo,
   filter: PortalFilterKey,
 ): boolean {
-  // Telecom cards belong only in the Telecommunications Companies tab
-  // below the grid — exclude them from every main-grid filter/search.
-  if (provider.category === "internet" || provider.category === "cellular") {
+  // Main grid is DISCOs only — every non-electricity provider belongs
+  // in its tab below the grid.
+  if (provider.category !== "electricity") {
     return false;
   }
   switch (filter) {
     case "all":
       return true;
-    case "electricity-gas":
-      return provider.category === "electricity" || provider.category === "gas";
-    case "water-sanitation":
-      return provider.category === "water" || provider.category === "sanitation";
     case "federal":
       return FEDERAL_PROVIDER_IDS.has(provider.id);
     default:
@@ -819,10 +812,18 @@ export function HomeView({
       providerMatchesQuery(p, providerQuery),
   );
   const activeFilterLabel =
-    PORTAL_FILTERS.find((f) => f.key === providerTab)?.label ?? "All Portals";
+    PORTAL_FILTERS.find((f) => f.key === providerTab)?.label ?? "All DISCOs";
 
   const providerById = (id: string) => PROVIDERS.find((p) => p.id === id);
   const [telecomOpen, setTelecomOpen] = useState(false);
+  const [gasOpen, setGasOpen] = useState(false);
+  const [wasaOpen, setWasaOpen] = useState(false);
+  const [echallanOpen, setEchallanOpen] = useState(false);
+  const gasProviders = PROVIDERS.filter((p) => GAS_PROVIDER_IDS.has(p.id));
+  const wasaProviders = PROVIDERS.filter((p) => WATER_PROVIDER_IDS.has(p.id));
+  const echallanProviders = PROVIDERS.filter((p) =>
+    ECHALLAN_PROVIDER_IDS.has(p.id),
+  );
 
   // Saved bills from before the site became electricity-only may name a
   // company that no longer exists — never render those cards.
@@ -861,6 +862,25 @@ export function HomeView({
       ?.scrollIntoView({ behavior: "smooth", block: "start" });
   };
   const handleChip = (term: string) => {
+    // Companies that live in a tab below the grid open that tab
+    // instead of searching the grid, where they no longer appear.
+    const tabTargets: Record<string, [() => void, string]> = {
+      SNGPL: [() => setGasOpen(true), "gas-tab"],
+      PTCL: [() => setTelecomOpen(true), "telecom-tab"],
+      WASA: [() => setWasaOpen(true), "wasa-tab"],
+      "e-Challan": [() => setEchallanOpen(true), "echallan-tab"],
+    };
+    const target = tabTargets[term];
+    if (target) {
+      setProviderQuery("");
+      target[0]();
+      requestAnimationFrame(() =>
+        document
+          .getElementById(target[1])
+          ?.scrollIntoView({ behavior: "smooth", block: "start" }),
+      );
+      return;
+    }
     setProviderQuery(term);
     document
       .getElementById("providers")
@@ -960,7 +980,7 @@ export function HomeView({
               type="search"
               value={providerQuery}
               onChange={(e) => setProviderQuery(e.target.value)}
-              placeholder="Search LESCO, SNGPL, WASA, e-Challan…"
+              placeholder="Search LESCO, IESCO, MEPCO…"
               autoComplete="off"
               className="min-w-0 flex-1 px-5 py-[17px] text-[15px] text-[#0f172a] placeholder:text-[#526176] focus:outline-none"
             />
@@ -1088,7 +1108,7 @@ export function HomeView({
                   href="#providers"
                   className="font-semibold text-[#0b2d54] underline decoration-[#cca125] decoration-2 underline-offset-4 hover:text-[#071c36]"
                 >
-                  Browse all providers
+                  Browse all DISCOs
                 </a>
               </p>
             )}
@@ -1098,15 +1118,16 @@ export function HomeView({
       {/* Saved reference numbers — label a number once, one-tap lookup after */}
       <SavedRefsBar trackedBills={visibleTrackedBills} onOpenProvider={onOpenProvider} />
 
-      {/* 2. All portals — instant search + filter tabs above the grid */}
-      <section id="providers" aria-label="All portals" className="scroll-mt-20">
+      {/* 2. DISCOs — instant search + filter tabs above the grid; all
+          other companies live in the tabs below the grid */}
+      <section id="providers" aria-label="Electricity companies" className="scroll-mt-20">
         <div className="flex items-baseline justify-between gap-3 mx-1 mb-[14px]">
           <div>
             <h2 className="text-xl font-semibold tracking-[-0.01em] text-ink">
-              All portals
+              Electricity Companies (DISCOs)
             </h2>
             <p className="text-[13.5px] font-normal text-ink-3 mt-0.5">
-              Search, filter, then tap a portal to check its bill
+              Search, filter, then tap a company to check its bill — gas, water, telecom and challan companies are in the tabs below
             </p>
           </div>
           <span
@@ -1114,7 +1135,7 @@ export function HomeView({
             aria-live="polite"
           >
             {categoryProviders.length}{" "}
-            {categoryProviders.length === 1 ? "portal" : "portals"}
+            {categoryProviders.length === 1 ? "company" : "companies"}
           </span>
         </div>
 
@@ -1124,14 +1145,14 @@ export function HomeView({
             aria-hidden="true"
           />
           <label className="sr-only" htmlFor="portal-search">
-            Search portals by name or category
+            Search electricity companies by name
           </label>
           <input
             id="portal-search"
             type="search"
             value={providerQuery}
             onChange={(e) => setProviderQuery(e.target.value)}
-            placeholder="Search portals — LESCO, gas, water…"
+            placeholder="Search DISCOs — LESCO, IESCO, HESCO…"
             autoComplete="off"
             className="w-full min-h-[52px] pl-12 pr-12 rounded-2xl bg-white border border-line text-[15px] font-medium text-ink placeholder:text-ink-3 shadow-oneui focus:outline-none focus:border-oneui"
           />
@@ -1149,7 +1170,7 @@ export function HomeView({
 
         <div
           role="tablist"
-          aria-label="Filter portals"
+          aria-label="Filter electricity companies"
           className="flex gap-1 overflow-x-auto rounded-xl bg-[#F1F5F9] border border-line p-1 mb-3 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
         >
           {PORTAL_FILTERS.map((tab) => {
@@ -1186,17 +1207,16 @@ export function HomeView({
         ) : (
           <div className="bg-white rounded-3xl border border-line shadow-oneui p-8 text-center space-y-3">
             <p className="text-base font-semibold text-ink">
-              No portals match
+              No DISCOs match
               {providerQuery.trim()
                 ? ` “${providerQuery.trim()}”`
                 : ""}{" "}
               in {activeFilterLabel}.
             </p>
             <p className="text-sm text-ink-2">
-              Try another name or category — for example LESCO, gas or
-              water — or clear the search to see every portal again.
-              Mobile and internet companies are in the
-              Telecommunications Companies tab below.
+              Try another company name — for example LESCO or IESCO —
+              or clear the search to see every DISCO again. Gas, water,
+              telecom and e-challan companies are in the tabs below.
             </p>
             <button
               type="button"
@@ -1206,7 +1226,7 @@ export function HomeView({
               }}
               className="min-h-[40px] px-5 rounded-full bg-oneui text-white text-sm font-medium inline-flex items-center justify-center hover:bg-oneui-dark transition-colors"
             >
-              Show all portals
+              Show all DISCOs
             </button>
           </div>
         )}
@@ -1218,6 +1238,7 @@ export function HomeView({
           type="button"
           onClick={() => setTelecomOpen((v) => !v)}
           aria-expanded={telecomOpen}
+          id="telecom-tab"
           aria-label="Telecommunications Companies — mobile, internet and fibre bills"
           className="group relative mt-10 flex h-[172px] w-full items-center gap-3 overflow-hidden rounded-[22px] border border-[#cca125]/50 p-4 text-left text-white shadow-[0_16px_36px_rgba(7,28,54,0.35)] transition-transform hover:-translate-y-0.5 sm:gap-5 sm:p-6"
           style={{
@@ -1341,6 +1362,147 @@ export function HomeView({
           <div className="mt-4 rounded-[4px] border border-[#d7e0ec] border-t-[3px] border-t-[#0b2d54] bg-surface p-4 sm:p-5">
             <TelecomCompanies includeWiTribe />
             <a href={toHref("/internet-bills/")} className="mt-4 inline-flex text-[13px] font-bold text-[#0b2d54] underline decoration-[#cca125] decoration-2 underline-offset-4">Open Telecommunications Companies hub →</a>
+          </div>
+        )}
+
+        {/* Gas Companies tab — SNGPL/SSGC cards live only here, below
+            the DISCO grid (user 2026-12-23), same pattern as telecom. */}
+        <button
+          type="button"
+          id="gas-tab"
+          onClick={() => setGasOpen((v) => !v)}
+          aria-expanded={gasOpen}
+          aria-label="Gas Companies — SNGPL and SSGC gas bills"
+          className="group mt-4 flex w-full scroll-mt-24 items-center gap-3 rounded-[4px] border border-[#cca125]/50 p-4 text-left text-white shadow-[0_16px_36px_rgba(7,28,54,0.35)] transition-transform hover:-translate-y-0.5 sm:gap-5 sm:p-6"
+          style={{
+            background:
+              "linear-gradient(120deg, #071c36 0%, #0b2d54 58%, #123a68 100%)",
+          }}
+        >
+          <span className="grid h-[52px] w-[52px] flex-none place-items-center rounded-[4px] border border-[#cca125]/60 bg-[#071c36]/70 sm:h-[60px] sm:w-[60px]">
+            <Flame className="h-7 w-7 text-[#cca125]" aria-hidden="true" />
+          </span>
+          <span className="min-w-0">
+            <span className="mb-1 block text-[9px] font-extrabold uppercase tracking-[0.18em] text-[#e8c766] sm:text-[10px]">
+              Check bill · Free
+            </span>
+            <span className="block text-[17px] font-bold leading-[1.12] tracking-[-0.02em] sm:text-[23px]">
+              Gas Companies
+            </span>
+            <span className="mt-1 block text-[12.5px] font-medium text-white/75">
+              SNGPL and SSGC — sui gas bills
+            </span>
+          </span>
+          <span className="ml-auto flex-none whitespace-nowrap rounded-[4px] bg-[#cca125] px-2.5 py-2 text-[11px] font-extrabold text-[#071c36] shadow-[0_8px_18px_rgba(204,161,37,0.35)] transition-transform group-hover:translate-x-0.5 sm:px-[17px] sm:py-[11px] sm:text-[12.5px]">
+            {gasOpen ? "Close ↑" : "View companies ↓"}
+          </span>
+        </button>
+        {gasOpen && (
+          <div className="mt-4 rounded-[4px] border border-[#d7e0ec] border-t-[3px] border-t-[#0b2d54] bg-surface p-4 sm:p-5">
+            <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2 lg:grid-cols-3 lg:gap-4">
+              {gasProviders.map((provider) => (
+                <CompanyIdentityCard
+                  key={provider.id}
+                  provider={provider}
+                  onOpen={onOpenProvider}
+                />
+              ))}
+            </div>
+            <a href={toHref("/gas-bills/")} className="mt-4 inline-flex text-[13px] font-bold text-[#0b2d54] underline decoration-[#cca125] decoration-2 underline-offset-4">Open Gas Bills hub →</a>
+          </div>
+        )}
+
+        {/* Water & Sanitation tab — WASA cards live only here, below the
+            main grid (user 2026-12-23), same pattern as telecom. */}
+        <button
+          type="button"
+          id="wasa-tab"
+          onClick={() => setWasaOpen((v) => !v)}
+          aria-expanded={wasaOpen}
+          aria-label="Water and Sanitation Companies — WASA, KWSC and Suthra Punjab bills"
+          className="group mt-4 flex w-full scroll-mt-24 items-center gap-3 rounded-[4px] border border-[#cca125]/50 p-4 text-left text-white shadow-[0_16px_36px_rgba(7,28,54,0.35)] transition-transform hover:-translate-y-0.5 sm:gap-5 sm:p-6"
+          style={{
+            background:
+              "linear-gradient(120deg, #071c36 0%, #0b2d54 58%, #123a68 100%)",
+          }}
+        >
+          <span className="grid h-[52px] w-[52px] flex-none place-items-center rounded-[4px] border border-[#cca125]/60 bg-[#071c36]/70 sm:h-[60px] sm:w-[60px]">
+            <Droplets className="h-7 w-7 text-[#cca125]" aria-hidden="true" />
+          </span>
+          <span className="min-w-0">
+            <span className="mb-1 block text-[9px] font-extrabold uppercase tracking-[0.18em] text-[#e8c766] sm:text-[10px]">
+              Check bill · Free
+            </span>
+            <span className="block text-[17px] font-bold leading-[1.12] tracking-[-0.02em] sm:text-[23px]">
+              Water &amp; Sanitation Companies
+            </span>
+            <span className="mt-1 block text-[12.5px] font-medium text-white/75">
+              WASA by city, KWSC Karachi and Suthra Punjab sanitation
+            </span>
+          </span>
+          <span className="ml-auto flex-none whitespace-nowrap rounded-[4px] bg-[#cca125] px-2.5 py-2 text-[11px] font-extrabold text-[#071c36] shadow-[0_8px_18px_rgba(204,161,37,0.35)] transition-transform group-hover:translate-x-0.5 sm:px-[17px] sm:py-[11px] sm:text-[12.5px]">
+            {wasaOpen ? "Close ↑" : "View companies ↓"}
+          </span>
+        </button>
+        {wasaOpen && (
+          <div className="mt-4 rounded-[4px] border border-[#d7e0ec] border-t-[3px] border-t-[#0b2d54] bg-surface p-4 sm:p-5">
+            <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2 lg:grid-cols-3 lg:gap-4">
+              {wasaProviders.map((provider) => (
+                <CompanyIdentityCard
+                  key={provider.id}
+                  provider={provider}
+                  onOpen={onOpenProvider}
+                />
+              ))}
+            </div>
+            <a href={toHref("/water-bills/")} className="mt-4 inline-flex text-[13px] font-bold text-[#0b2d54] underline decoration-[#cca125] decoration-2 underline-offset-4">Open Water Bills hub →</a>
+          </div>
+        )}
+
+        {/* e-Challan tab — e-challan cards live only here, below the
+            main grid (user 2026-12-23), same pattern as telecom. */}
+        <button
+          type="button"
+          id="echallan-tab"
+          onClick={() => setEchallanOpen((v) => !v)}
+          aria-expanded={echallanOpen}
+          aria-label="e-Challan and Vehicle — traffic challan and vehicle record checks"
+          className="group mt-4 flex w-full scroll-mt-24 items-center gap-3 rounded-[4px] border border-[#cca125]/50 p-4 text-left text-white shadow-[0_16px_36px_rgba(7,28,54,0.35)] transition-transform hover:-translate-y-0.5 sm:gap-5 sm:p-6"
+          style={{
+            background:
+              "linear-gradient(120deg, #071c36 0%, #0b2d54 58%, #123a68 100%)",
+          }}
+        >
+          <span className="grid h-[52px] w-[52px] flex-none place-items-center rounded-[4px] border border-[#cca125]/60 bg-[#071c36]/70 sm:h-[60px] sm:w-[60px]">
+            <ReceiptText className="h-7 w-7 text-[#cca125]" aria-hidden="true" />
+          </span>
+          <span className="min-w-0">
+            <span className="mb-1 block text-[9px] font-extrabold uppercase tracking-[0.18em] text-[#e8c766] sm:text-[10px]">
+              Check challan · Free
+            </span>
+            <span className="block text-[17px] font-bold leading-[1.12] tracking-[-0.02em] sm:text-[23px]">
+              e-Challan &amp; Vehicle
+            </span>
+            <span className="mt-1 block text-[12.5px] font-medium text-white/75">
+              Traffic challan checks and vehicle record verification
+            </span>
+          </span>
+          <span className="ml-auto flex-none whitespace-nowrap rounded-[4px] bg-[#cca125] px-2.5 py-2 text-[11px] font-extrabold text-[#071c36] shadow-[0_8px_18px_rgba(204,161,37,0.35)] transition-transform group-hover:translate-x-0.5 sm:px-[17px] sm:py-[11px] sm:text-[12.5px]">
+            {echallanOpen ? "Close ↑" : "View portals ↓"}
+          </span>
+        </button>
+        {echallanOpen && (
+          <div className="mt-4 rounded-[4px] border border-[#d7e0ec] border-t-[3px] border-t-[#0b2d54] bg-surface p-4 sm:p-5">
+            <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2 lg:grid-cols-3 lg:gap-4">
+              {echallanProviders.map((provider) => (
+                <CompanyIdentityCard
+                  key={provider.id}
+                  provider={provider}
+                  onOpen={onOpenProvider}
+                />
+              ))}
+            </div>
+            <a href={toHref("/vehicle-challan/")} className="mt-4 inline-flex text-[13px] font-bold text-[#0b2d54] underline decoration-[#cca125] decoration-2 underline-offset-4">Open Vehicle &amp; Challan Checks hub →</a>
           </div>
         )}
       </section>

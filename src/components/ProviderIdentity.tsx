@@ -99,20 +99,93 @@ interface CompanyIdentityCardProps {
   onOpen: (providerId: string) => void;
 }
 
+/** No.1 Federal Navy Solid DISCO card (user-picked 2026-12-23). */
+function DiscoFederalNavyCard({
+  provider,
+  onOpen,
+}: CompanyIdentityCardProps) {
+  const identity = getProviderIdentity(provider);
+  const [failed, setFailed] = useState(false);
+  const showLogo = Boolean(identity.logoImage) && !failed;
+  const caption =
+    provider.id === "tesco" ? "Tribal Districts" : identity.scopeLabel;
+
+  return (
+    <button
+      type="button"
+      onClick={() => onOpen(provider.id)}
+      aria-label={`Check ${provider.name} bill${caption ? ` — ${caption}` : ""}`}
+      className="group disco-card relative flex min-h-[138px] w-full items-center gap-[18px] overflow-hidden rounded-[4px] p-5 text-left text-white shadow-[0_10px_24px_rgba(7,28,54,0.22)] transition-transform duration-200 hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#CCA125] focus-visible:ring-offset-2"
+      // Inline so the site-wide .disco-card white-card rule in
+      // index.css cannot override the navy/gold No.1 design.
+      style={{
+        background: "#0B2D54",
+        border: "1px solid #0B2D54",
+        borderLeft: "8px solid #CCA125",
+        borderRadius: 4,
+      }}
+    >
+      <span className="grid h-[76px] w-[76px] shrink-0 place-items-center overflow-hidden rounded-[4px] border border-[#d6e0ee] bg-white p-1.5">
+        {showLogo ? (
+          <img
+            src={publicAsset(identity.logoImage)}
+            alt={`${provider.name} logo`}
+            width={64}
+            height={64}
+            onError={() => setFailed(true)}
+            loading="lazy"
+            className="max-h-full max-w-full object-contain"
+          />
+        ) : (
+          <span
+            aria-hidden="true"
+            className="text-[15px] font-black text-[#0B2D54]"
+          >
+            {providerInitials(provider)}
+          </span>
+        )}
+      </span>
+      <span className="min-w-0">
+        <span className="block truncate font-display text-[30px] font-extrabold leading-tight tracking-[0.01em]">
+          {provider.name}
+        </span>
+        {caption && (
+          <span className="mt-1 block truncate text-[15px] text-white/85">
+            {caption}
+          </span>
+        )}
+        <span className="mt-3.5 inline-flex items-center gap-1.5 rounded-[4px] bg-[#CCA125] px-[18px] py-2.5 text-[15px] font-extrabold text-[#071C36]">
+          Check bill
+          <ArrowRight
+            className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5"
+            aria-hidden="true"
+          />
+        </span>
+      </span>
+    </button>
+  );
+}
+
 /**
- * Company card for the home category grid — H1 refined landmark
- * strip (user-approved 2026-12-16): dusk gradient, the provider
- * city's real landmark silhouette on the right, real logo
- * medallion + name + city + Check bill pill on the left. Slim
- * 122px strip; grid is 1 per row mobile, 2 tablet, 3 desktop.
- * Non-electricity providers (no landmark) get the same strip in
- * their brand gradient so every category tab stays uniform.
+ * Company card for the home category grid.
+ * Electricity (DISCO) cards: No.1 "Federal Navy Solid" — user-picked
+ * 2026-12-23 from the DISCO card ideas board: solid navy #0B2D54,
+ * 8px gold #CCA125 left bar, rectangular 4px corners, white square
+ * logo tile, name + city, gold Check bill button. No rainbow
+ * gradients, no landmark silhouettes or labels.
+ * Non-electricity providers (gas/water/e-challan tabs below the
+ * grid) keep the earlier dusk landmark strip unchanged.
  */
 export function CompanyIdentityCard({
   provider,
   onOpen,
 }: CompanyIdentityCardProps) {
   const identity = getProviderIdentity(provider);
+  if (provider.category === "electricity") {
+    return (
+      <DiscoFederalNavyCard provider={provider} onOpen={onOpen} />
+    );
+  }
   const landmark = DISCO_LANDMARKS[provider.id];
   const caption =
     provider.id === "tesco" ? "Tribal Districts" : identity.scopeLabel;
