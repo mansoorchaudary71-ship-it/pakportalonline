@@ -44,6 +44,8 @@ const PORTAL_LINKS = [
   { label: "Sindh Portal", href: "/sindh-portal/" },
   { label: "Khyber Pakhtunkhwa Portal", href: "/kpk-portal/" },
   { label: "Balochistan Portal", href: "/balochistan-portal/" },
+  { label: "Azad Kashmir Portal", href: "/ajk-portal/" },
+  { label: "Gilgit-Baltistan Portal", href: "/gb-portal/" },
 ];
 
 const LEGAL_LINKS = [

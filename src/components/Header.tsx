@@ -34,6 +34,8 @@ const PORTAL_TABS = [
   { label: "Sindh", href: "/sindh-portal/", match: "/sindh-portal" },
   { label: "KPK", href: "/kpk-portal/", match: "/kpk-portal" },
   { label: "Balochistan", href: "/balochistan-portal/", match: "/balochistan-portal" },
+  { label: "AJK", href: "/ajk-portal/", match: "/ajk-portal" },
+  { label: "Gilgit-Baltistan", href: "/gb-portal/", match: "/gb-portal" },
 ];
 
 const WATER_PROVIDERS = PROVIDERS.filter((p) => p.category === "water");

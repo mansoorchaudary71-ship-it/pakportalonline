@@ -18,9 +18,13 @@ import { buildHubRecords as buildPunjabRecords } from "./hub-punjab";
 import { buildHubRecords as buildSindhRecords } from "./hub-sindh";
 import { buildHubRecords as buildKpkRecords } from "./hub-kpk";
 import { buildHubRecords as buildBalochistanRecords } from "./hub-balochistan";
+import { buildHubRecords as buildAjkRecords } from "./hub-ajk";
+import { buildHubRecords as buildGbRecords } from "./hub-gb";
 
 registerRoutes(buildPakRecords());
 registerRoutes(buildPunjabRecords());
 registerRoutes(buildSindhRecords());
 registerRoutes(buildKpkRecords());
 registerRoutes(buildBalochistanRecords());
+registerRoutes(buildAjkRecords());
+registerRoutes(buildGbRecords());

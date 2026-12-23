@@ -449,6 +449,8 @@ const HUB_PORTAL_BY_PATH: Record<string, string> = {
   "/sindh-portal": "sindh",
   "/kpk-portal": "kpk",
   "/balochistan-portal": "balochistan",
+  "/ajk-portal": "ajk",
+  "/gb-portal": "gb",
 };
 
 /** True for the 5 portal paths and every /institution/<slug>/ path. */

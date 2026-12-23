@@ -23,6 +23,7 @@ import {
   type HubInstitution,
 } from "./hubTypes";
 import { V2_INSTITUTIONS } from "./hub-kpk-v2";
+import { V3_INSTITUTIONS } from "./hub-kpk-v3";
 
 const EVIDENCE = "hub-verify-sindh-kpk-balochistan-2026-12-10.md, KPK table";
 
@@ -1633,11 +1634,11 @@ const LIVE_CARDS: HubCard[] = [
 
 export function buildHubRecords(): RouteRecord[] {
   const portal = getPortalMeta("kpk");
-  const all: HubCard[] = [...INSTITUTIONS, ...V2_INSTITUTIONS, ...LIVE_CARDS];
+  const all: HubCard[] = [...INSTITUTIONS, ...V2_INSTITUTIONS, ...V3_INSTITUTIONS, ...LIVE_CARDS];
   const cardsByPath = new Map(all.map((c) => [c.path, c]));
   return [
     buildPortalRecord(portal, all),
-    ...[...INSTITUTIONS, ...V2_INSTITUTIONS].map((inst) =>
+    ...[...INSTITUTIONS, ...V2_INSTITUTIONS, ...V3_INSTITUTIONS].map((inst) =>
       buildInstitutionRecord(inst, portal, cardsByPath),
     ),
   ];

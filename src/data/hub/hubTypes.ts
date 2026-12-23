@@ -34,7 +34,7 @@ import { PortalPage } from "../../components/hub/PortalPage";
 /* Portals + categories                                                */
 /* ------------------------------------------------------------------ */
 
-export type HubPortalId = "pak" | "punjab" | "sindh" | "kpk" | "balochistan";
+export type HubPortalId = "pak" | "punjab" | "sindh" | "kpk" | "balochistan" | "ajk" | "gb";
 
 export interface HubPortalMeta {
   id: HubPortalId;
@@ -130,10 +130,10 @@ export const HUB_PORTALS: HubPortalMeta[] = [
     faqHeading: "Questions about federal services on PakPortalOnline",
     lastUpdated: "2026-12-13",
     intro: [
-      "Some government services belong to no single province. Income support, health cover, tax filer status, degree attestation and professional licences work the same way whether you live in Lahore, Karachi, Peshawar or Quetta, and this portal gathers those federal and nationwide services in one place. It carries 35 cards: 32 institution guides covering welfare, health, scholarships, jobs, tax, verification, everyday services and complaints, plus three nationwide internet and phone bill pages for PTCL, Nayatel and StormFiber. If a service is run by a provincial department instead — a land record, a board result, a driving licence — it lives on that province's portal, and the links at the foot of this page take you there.",
+      "Some government services belong to no single province. Income support, health cover, tax filer status, degree attestation and professional licences work the same way whether you live in Lahore, Karachi, Peshawar or Quetta, and this portal gathers those federal and nationwide services in one place. It carries 57 cards: 54 institution guides covering welfare, health, scholarships, jobs, tax, verification, everyday services and complaints, plus three nationwide internet and phone bill pages for PTCL, Nayatel and StormFiber. If a service is run by a provincial department instead — a land record, a board result, a driving licence — it lives on that province's portal, and the links at the foot of this page take you there.",
       "PakPortalOnline is an independent guide, not a government department, and it does not hold your record. Each card opens a short guide that explains, in plain words, what the official portal will ask for, the order to do things in, and the traps to avoid — then hands you over to the department's own website, where you enter your own details yourself. Nothing on this federal portal is checked inside PakPortalOnline: there is no federal electricity bill to fetch here, because distribution companies are provincial. Electricity bills that PakPortalOnline does fetch in-site, through the official PITC system, sit on the Punjab, Sindh, Khyber Pakhtunkhwa and Balochistan portals.",
       "Two honest limits are worth knowing before you start. The National Highways and Motorway Police publish no public online challan lookup, so that page explains what exists instead of offering a check that does not. RAAST likewise has no website login; it works inside your bank or wallet app, and its page says so plainly. Where a check does exist — BISP 8171 eligibility, the FBR active taxpayer list, a PTA DIRBS IMEI status, an EOBI pension record — the guide names the exact input needed, usually a CNIC, a registration number or the phone's IMEI, so you can keep it ready before you leave this site.",
-      "To find a service quickly, type a word into the search box above the cards — \"filer\", \"IMEI\", \"attestation\" and \"pension\" all work — or tap a category tab to narrow the grid to welfare, verification, complaints and so on. Search and tabs only filter this portal's 35 cards; if nothing matches, the service is probably provincial, and the other four portals are one tap away.",
+      "To find a service quickly, type a word into the search box above the cards — \"filer\", \"IMEI\", \"attestation\" and \"pension\" all work — or tap a category tab to narrow the grid to welfare, verification, complaints and so on. Search and tabs only filter this portal's 57 cards; if nothing matches, the service is probably provincial, and the provincial and regional portals are one tap away.",
     ],
     clusters: [
       {
@@ -239,7 +239,7 @@ export const HUB_PORTALS: HubPortalMeta[] = [
         a: "Checking your own record on an official portal is free. Never pay anyone who offers to check BISP, a licence or a result for you through Easypaisa or JazzCash, and never share a password or one-time code with a caller claiming to be from a department.",
       },
       {
-        q: "The service I need is not among the 35 cards. Where else should I look?",
+        q: "The service I need is not among the 57 cards. Where else should I look?",
         a: "First try the search box with a different word, then check the provincial portal for where you live — land, boards, licences and most welfare cards are provincial. If it is a federal service we have not covered, the Pakistan Citizen Portal page explains how to reach the responsible department. ---",
       },
     ],
@@ -752,6 +752,47 @@ export const HUB_PORTALS: HubPortalMeta[] = [
       },
     ],
   },
+  {
+    id: "ajk",
+    emblem: "/emblems/pakistan.svg",
+    name: "Azad Jammu & Kashmir — Regional Services",
+    short: "AJK",
+    path: "/ajk-portal/",
+    title: "Azad Kashmir Government Services Portal | PakPortalOnline",
+    description: "AJK services in one place: AJK PSC jobs, BISE Mirpur results, AJK Police complaints and the official AJK government portal — verified links, free.",
+    lastUpdated: "2026-12-23",
+    sources: [{ label: "Government of Azad Jammu & Kashmir (ajk.gov.pk)", href: "https://ajk.gov.pk" }],
+    faqHeading: "Questions about AJK services on PakPortalOnline",
+    intro: [
+      "Azad Jammu and Kashmir runs its own public service commission, education board and police force, separate from the federal bodies and from Punjab across the line. This portal gathers the AJK services citizens ask for most: AJK PSC advertisements and applications, BISE Mirpur matric and intermediate results, AJK Police complaints and Khidmat Markaz services, and the official AJK government portal that links every department.",
+      "PakPortalOnline is an independent guide, not an AJK government department. Each card explains what the official service asks for and the order to do things in, then hands you to the department's own website, where you enter your details yourself. Where a service has no single online window — AJK's unified digital portal is still being operationalised — the guide says so plainly instead of inventing one.",
+    ],
+    faqs: [
+      { q: "Is this AJK portal run by the AJK government?", a: "No. PakPortalOnline is an independent information platform. Every application, result check and complaint happens on the AJK department's own official website, linked from each guide." },
+      { q: "Where do I check a BISE Mirpur result?", a: "On the AJK Board of Intermediate and Secondary Education, Mirpur website (ajkbise.net), using the roll number on the slip. The BISE Mirpur guide walks through the result services and warns about unverified SMS codes." },
+    ],
+  },
+  {
+    id: "gb",
+    emblem: "/emblems/pakistan.svg",
+    name: "Gilgit-Baltistan — Regional Services",
+    short: "Gilgit-Baltistan",
+    path: "/gb-portal/",
+    title: "Gilgit-Baltistan Government Services Portal | PakPortalOnline",
+    description: "Gilgit-Baltistan services: KIU examination board results, GB Police stations, government departments and the honest route to GB government jobs.",
+    lastUpdated: "2026-12-23",
+    sources: [{ label: "Government of Gilgit-Baltistan (gilgitbaltistan.gov.pk)", href: "https://gilgitbaltistan.gov.pk" }],
+    faqHeading: "Questions about Gilgit-Baltistan services",
+    intro: [
+      "Gilgit-Baltistan's services do not mirror a province exactly. School and college examinations run through the Karakoram International University Examination Board rather than a BISE, senior government recruitment is conducted by the federal FPSC on GB requisitions, and department services sit on the Government of Gilgit-Baltistan portal. This page gathers those routes honestly, including where a body people expect — a working GB Public Service Commission website — could not be verified.",
+      "PakPortalOnline is an independent guide, not a GB government department. Each card explains the verified route and links to the official website; nothing is checked inside PakPortalOnline, and no fee, helpline or portal is printed unless an official source states it.",
+    ],
+    faqs: [
+      { q: "Is there a GB Public Service Commission website?", a: "No operating commission website could be verified in December 2026. Senior GB posts are recruited through FPSC on GB requisitions; the GB PSC guide explains the real routes and warns against look-alike sites." },
+      { q: "Which board publishes GB matric and inter results?", a: "The Karakoram International University Examination Board (External Examination KIU), not a BISE. Check the board named on the admit card, because some GB institutions affiliate with the Federal Board instead." },
+    ],
+  },
+
 ];
 
 export function getPortalMeta(id: HubPortalId): HubPortalMeta {
