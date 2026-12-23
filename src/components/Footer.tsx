@@ -56,6 +56,7 @@ const LEGAL_LINKS = [
   { label: "Disclaimer", href: "/disclaimer/" },
   { label: "Cookie Policy", href: "/cookie-policy/" },
   { label: "Methodology", href: "/methodology/" },
+  { label: "Changelog", href: "/changelog/" },
 ];
 
 function FooterColumn({

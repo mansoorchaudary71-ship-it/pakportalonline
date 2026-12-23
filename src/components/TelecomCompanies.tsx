@@ -103,5 +103,5 @@ export function MobileCompanies() {
 }
 
 export function InternetCompanies() {
-  return <TelecomCompanies only="internet" />;
+  return <TelecomCompanies only="internet" includeWiTribe />;
 }

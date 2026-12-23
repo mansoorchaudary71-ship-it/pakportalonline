@@ -198,11 +198,11 @@ const PEAK_HOURS_CONTENT: ContentBlock[] = [
 export const routes: RouteRecord[] = [
   {
     path: "/tools/meter-reading-tracker/",
-    title: "Meter Reading Tracker & Bill Predictor 2026 | PakPortalOnline",
+    title: "Meter Reading Tracker & Bill Predictor | PakPortalOnline",
     description:
       "Track your meter readings and forecast your month-end units and bill before you cross the 200-unit protected limit. Free — readings stay on your device.",
     canonical: `${SITE_URL}/tools/meter-reading-tracker/`,
-    ogTitle: "Meter Reading Tracker & Bill Predictor 2026 | PakPortalOnline",
+    ogTitle: "Meter Reading Tracker & Bill Predictor | PakPortalOnline",
     ogDescription:
       "Track your meter readings and forecast your month-end units and bill before you cross the 200-unit protected limit. Free — readings stay on your device.",
     jsonLd: toolJsonLd("/tools/meter-reading-tracker/", "Meter Reading Tracker"),

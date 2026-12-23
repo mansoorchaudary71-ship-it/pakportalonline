@@ -42,6 +42,7 @@ import { SITE_URL, normalizePath } from "./router";
  * hub data files (and their components) are lazy chunks — this import
  * is erased at compile time, so it adds nothing to the client bundle. */
 import type { HubData } from "../data/hub/hubTypes";
+import { enrichRouteMeta } from "./pageMeta";
 
 /**
  * Props App passes to every route component. Content pages (info/guide/
@@ -360,6 +361,111 @@ export const HOME_RECORD: RouteRecord = {
 };
 
 /* ------------------------------------------------------------------ */
+/* Changelog record (built-in)                                         */
+/* ------------------------------------------------------------------ */
+
+/**
+ * /changelog/ lives here, not in src/data/routes/, so the route ships
+ * with the template QA gate that created it. Entries are real, dated
+ * milestones from the work reports in the repo root — nothing is
+ * announced before it happens. Content-only record: App renders it
+ * through GenericRoutePage inside PageShell (which adds the Sources
+ * block and the exact updated date).
+ */
+export const CHANGELOG_RECORD: RouteRecord = {
+  path: "/changelog/",
+  title: "Changelog — What Changed on PakPortalOnline",
+  description:
+    "Dated record of real changes on PakPortalOnline: new institution guides, official app sections, guide and template updates, newest first.",
+  canonical: `${SITE_URL}/changelog/`,
+  ogTitle: "Changelog — What Changed on PakPortalOnline",
+  ogDescription:
+    "Dated record of real changes on PakPortalOnline: new institution guides, official app sections, guide and template updates, newest first.",
+  lastmod: "2026-12-23",
+  jsonLd: [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/` },
+        {
+          "@type": "ListItem",
+          position: 2,
+          name: "Changelog",
+          item: `${SITE_URL}/changelog/`,
+        },
+      ],
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      name: "Changelog — What Changed on PakPortalOnline",
+      url: `${SITE_URL}/changelog/`,
+      dateModified: "2026-12-23",
+    },
+  ],
+  kind: "info",
+  breadcrumbs: [{ label: "Home", href: "/" }, { label: "Changelog" }],
+  heading: "Changelog",
+  content: [
+    {
+      type: "paragraph",
+      text: "Every entry below is a change that actually shipped on this site, newest first. Dates are the day the work was done; where a change is still being rolled out, the entry says so instead of claiming it is finished.",
+    },
+    { type: "heading", level: 2, text: "23 December 2026" },
+    {
+      type: "list",
+      items: [
+        "Content-workflow QA gate: every page now carries a labelled Sources block with its official links, one exact Last updated date that matches its structured data and sitemap entry, and related guide/portal links between institution and guide pages. The four tool pages gained FAQ structured data matching their visible questions, and this changelog page was added.",
+        "Official mobile app sections: 90 pages (29 provider pages and 61 institution pages) now show the publisher-verified official app with direct store buttons and a clone-app warning. Where no official app could be verified, no link was added.",
+        "73 new institution guides plus two new regional portals (Azad Kashmir and Gilgit-Baltistan), taking the site from 234 to 309 pages. Each new guide carries quick facts, steps, FAQs and its official sources; unverified fees and helplines were left out with a warning instead of guessed.",
+        "Question coverage pass: 546 new FAQs across all 222 institution pages and the home page, built only from facts already verified on each page — no new fee, date, helpline or URL was introduced.",
+        "English sitewide: Roman Urdu summaries were removed from the home page and institution guides; Urdu-script pages (such as the Urdu bill guide) stay as they are.",
+        "DISCO duplicate-content audit: the 11 electricity company pages were checked against each other and rewritten where sections repeated, so each company page carries its own content.",
+      ],
+    },
+    { type: "heading", level: 2, text: "22 December 2026" },
+    {
+      type: "list",
+      items: [
+        "Master overhaul tranches: editorial notes purged from reader pages, provider counts reconciled to the registry (35 providers: 11 PITC DISCOs plus 24 official-portal handoffs), and every guide gained a byline, exact last-updated date and official source line, with matching sitemap dates.",
+        "Government portal pages restyled as a navy-and-gold portal design, with images removed from institution and portal pages.",
+      ],
+    },
+    { type: "heading", level: 2, text: "17 December 2026" },
+    {
+      type: "list",
+      items: [
+        "Trust pages refreshed: About, Contact, Privacy Policy, Cookie Policy and Methodology updated and re-dated.",
+      ],
+    },
+    { type: "heading", level: 2, text: "13 December 2026" },
+    {
+      type: "list",
+      items: [
+        "Government portals rebuilt: federal and provincial portal pages regrouped into service clusters with category tabs, search, FAQs and a visible Sources section on each portal.",
+      ],
+    },
+    { type: "heading", level: 2, text: "2 December 2026" },
+    {
+      type: "list",
+      items: [
+        "Bill guides published: protected vs unprotected slabs, bill taxes and adjustments, reference numbers, peak hours, new connections and helplines, each sourced to NEPRA, PITC or the provider's own portal.",
+      ],
+    },
+    {
+      type: "links",
+      items: [
+        { label: "How PakPortalOnline checks its pages — Methodology", href: "/methodology/" },
+        { label: "All bill guides", href: "/guides/" },
+        { label: "Government portals", href: "/pak-portal/" },
+      ],
+    },
+  ],
+  lookup: "informational",
+};
+
+/* ------------------------------------------------------------------ */
 /* Auto-discovery                                                      */
 /* ------------------------------------------------------------------ */
 
@@ -401,6 +507,13 @@ function discoverRoutes(): RouteRecord[] {
   if (!found.some((r) => normalizePath(r.path) === "/")) {
     found.unshift(HOME_RECORD);
   }
+  // The changelog record is built-in (see CHANGELOG_RECORD above).
+  if (!found.some((r) => normalizePath(r.path) === "/changelog")) {
+    found.push(CHANGELOG_RECORD);
+  }
+  // QA gate: one honest updated date per route (visible + JSON-LD
+  // dateModified + sitemap lastmod) and tool FAQPage schema.
+  for (const r of found) enrichRouteMeta(r);
   return found;
 }
 
@@ -436,6 +549,7 @@ export function getAllRoutes(): RouteRecord[] {
 /** Add (or replace, by path) records in the live registry. */
 export function registerRoutes(records: RouteRecord[]): void {
   for (const rec of records) {
+    enrichRouteMeta(rec);
     const p = normalizePath(rec.path);
     const i = ROUTES.findIndex((r) => normalizePath(r.path) === p);
     if (i >= 0) ROUTES[i] = rec;

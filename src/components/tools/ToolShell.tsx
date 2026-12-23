@@ -4,10 +4,11 @@
  * tools on the same design system (white cards, pill controls, Inter,
  * JetBrains Mono tabular numbers, green #2FB457 via the oneui tokens).
  *
- * NOTE: App renders a route component directly inside PageShell and
- * does not render the record's `content`/`faq` for component routes,
- * so each tool renders its own FAQs here — the record's `faq` field
- * stays in sync and feeds the FAQPage JSON-LD.
+ * NOTE: each tool renders its own FAQs here from the same array the
+ * route record carries as `faq`; src/router/pageMeta.ts turns that
+ * array into the page's FAQPage JSON-LD, and ToolFaq keeps every
+ * answer in the DOM (collapsed, like FaqAccordion) so the schema
+ * matches the served page exactly.
  */
 
 import { useState, type ReactNode } from "react";
@@ -67,11 +68,23 @@ export function ToolFaq({
                   aria-hidden="true"
                 />
               </button>
-              {isOpen && (
-                <p className="px-5 pb-4 text-sm text-ink-2 leading-relaxed">
-                  {item.a}
-                </p>
-              )}
+              {/* Answer stays in the DOM when collapsed (grid-rows
+                  transition, same as FaqAccordion) so the prerendered
+                  HTML carries every FAQ answer the FAQPage JSON-LD
+                  claims. */}
+              <div
+                className={`grid transition-all duration-300 ease-out ${
+                  isOpen
+                    ? "grid-rows-[1fr] opacity-100"
+                    : "grid-rows-[0fr] opacity-0"
+                }`}
+              >
+                <div className="min-h-0 overflow-hidden">
+                  <p className="px-5 pb-4 text-sm text-ink-2 leading-relaxed">
+                    {item.a}
+                  </p>
+                </div>
+              </div>
             </div>
           );
         })}

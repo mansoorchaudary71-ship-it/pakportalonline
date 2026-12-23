@@ -282,7 +282,7 @@ export const DISCO_UNIQUE: Record<string, DiscoUniqueContent> = {
         ]
       },
       {
-        "h": "The fourteen digits that unlock everything",
+        "h": "The fourteen digits that open everything",
         "paras": [
           "On every MEPCO bill, the reference number occupies the top-left corner and consists of fourteen digits. A trailing R or U sometimes appears after those digits on the printed sheet; the online form wants the digits alone, so the letter is left out. Just underneath, the ten-digit consumer ID identifies the connection in company files, but typing that shorter number into the duplicate search will not bring up a bill.",
           "Treat the reference the way you treat a bank account number: store it somewhere deliberate. A photo of the bill's top-left corner, named after the house or shop it belongs to, saves a family in DG Khan from searching the whole house each month. Because the number stays the same for the same meter, saving it once quietly removes the lost-bill problem for every future month, and sharing it with a trusted family member lets someone else pay when you are travelling."
@@ -1003,7 +1003,7 @@ export const DISCO_UNIQUE: Record<string, DiscoUniqueContent> = {
       {
         "h": "The Reference Number and Security Code, Explained",
         "paras": [
-          "Look at the top-left corner of an old HESCO bill and you will find the 14-digit reference number that unlocks the online duplicate. Type only the digits, dropping the R or U printed at the front, and avoid spaces. The portal then asks for a security code, a short set of characters shown on screen that proves a person, not a script, is making the request. Copy it carefully; if the characters are unclear, refresh for a new code instead of guessing repeatedly. Note that the 10-digit consumer ID elsewhere on the bill serves other enquiries and will not open the duplicate on its own, so keep both numbers saved separately in your phone.",
+          "Look at the top-left corner of an old HESCO bill and you will find the 14-digit reference number that opens the online duplicate. Type only the digits, dropping the R or U printed at the front, and avoid spaces. The portal then asks for a security code, a short set of characters shown on screen that proves a person, not a script, is making the request. Copy it carefully; if the characters are unclear, refresh for a new code instead of guessing repeatedly. Note that the 10-digit consumer ID elsewhere on the bill serves other enquiries and will not open the duplicate on its own, so keep both numbers saved separately in your phone.",
           "If the portal rejects your entry, slow down before assuming the record is missing. Most failures trace back to an R or U left in the number, a swapped digit, or a security code copied from an earlier, expired screen. Refresh the page, retype the reference from the bill itself, and try once more."
         ],
         "list": [

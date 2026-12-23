@@ -104,6 +104,26 @@ function writePage(outPath, html) {
 const routes = getAllRoutes();
 console.log(`prerender: ${routes.length} route(s)`);
 
+// QA gate (2026-12-23): every route must carry one honest updated
+// date — sitemap <lastmod> and JSON-LD dateModified, identical. The
+// registry enrichment (src/router/pageMeta.ts) fills both; fail the
+// build rather than ship a page missing either.
+for (const route of routes) {
+  const dateModified = (route.jsonLd ?? [])
+    .map((obj) => obj.dateModified)
+    .find((d) => typeof d === "string");
+  if (!route.lastmod || !dateModified) {
+    throw new Error(
+      `prerender: route ${route.path} is missing ${!route.lastmod ? "lastmod" : "JSON-LD dateModified"} (QA gate)`,
+    );
+  }
+  if (dateModified !== route.lastmod) {
+    throw new Error(
+      `prerender: route ${route.path} dateModified ${dateModified} != lastmod ${route.lastmod} (QA gate)`,
+    );
+  }
+}
+
 for (const route of routes) {
   const { html, head } = render(route.path);
   const depth = routeDepth(route.path);

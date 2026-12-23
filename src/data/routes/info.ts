@@ -311,6 +311,17 @@ export const routes: RouteRecord[] = [
         type: "paragraph",
         text: "Once you have the bill, pay it through Easypaisa or JazzCash (under electricity bills, then AJK, with your reference number), through your bank's mobile app, or at a bank counter with the printed duplicate. Always check the billing month on the bill before paying — until your new bill is issued, the portal shows last month's bill.",
       },
+      { type: "heading", level: 2, text: "If the AJK portal shows no bill: what each result means" },
+      {
+        type: "table",
+        headers: ["What you see", "Likely cause", "Next step"],
+        rows: [
+          ["Last month's bill, not the new one", "The new bill is not issued yet — your batch has not been processed", "Wait a few days and check the billing month before paying"],
+          ["No bill for a new or changed connection", "A new connection can take one billing cycle before its first bill appears online", "Wait for the first cycle, or call 1912 / visit the sub-division office with an old bill"],
+          ["Reference number not accepted", "Spaces or dashes typed in, a wrong digit, or a CNIC used instead — CNIC search does not exist", "Retype the 18-digit reference (14 on older bills) exactly as printed, or use the 10-digit Customer ID"],
+          ["Security code refused", "The code was typed differently from how it is shown", "Retype the security code exactly as it appears on the portal page"],
+        ],
+      },
             { type: "heading", level: 2, text: "Related bill checks and tools" },
       {
         type: "links",
@@ -766,7 +777,7 @@ export const routes: RouteRecord[] = [
   infoRoute({
     path: "/wasa-rawalpindi-bill/",
     label: "WASA Rawalpindi Bill",
-    title: "WASA Rawalpindi Water Bill Check Online 2026 | PakPortalOnline",
+    title: "WASA Rawalpindi Bill Check Online 2026 | PakPortalOnline",
     description:
       "How to check your WASA Rawalpindi water bill online in 2026 with your consumer code (C-Code) on wasarwp.gop.pk, plus helpline 1334 and payment options.",
     hubLabel: "Water Bills",
@@ -810,6 +821,16 @@ export const routes: RouteRecord[] = [
       {
         type: "paragraph",
         text: "A WASA Rawalpindi duplicate bill can be paid through the ePay Punjab app, JazzCash or Easypaisa, your bank app through 1Bill, or at a bank counter with the printed copy. The helpline on 1334 covers more than billing: it is also how you book a water tanker (bowser) for your area when supply runs short, or you can visit the Consumer Care Center at Liaquat Bagh in person. Quote your C-Code on every call so the operator opens the right connection record first time.",
+      },
+      { type: "heading", level: 2, text: "If the C-Code search finds nothing" },
+      {
+        type: "table",
+        headers: ["What you see", "Likely cause", "Next step"],
+        rows: [
+          ["No record for your C-Code", "A lowercase leading letter or a swapped digit — the letter must be in capitals", "Compare the code character by character with the paper bill and retype it exactly"],
+          ["No record, and you live in a cantonment area", "Chaklala, Westridge and similar areas may be billed by the Cantonment Board, not WASA", "Read the authority printed at the top of your bill — a Cantonment Board number never works in WASA's search"],
+          ["You have lost the bill and the code", "The C-Code is printed on the bill; there is no CNIC search on this page", "Call 1334, or visit the Consumer Care Center at Liaquat Bagh in person"],
+        ],
       },
       {
         type: "links",
@@ -866,7 +887,7 @@ export const routes: RouteRecord[] = [
   infoRoute({
     path: "/wasa-faisalabad-bill/",
     label: "WASA Faisalabad Bill",
-    title: "WASA Faisalabad Water Bill Check Online 2026 | PakPortalOnline",
+    title: "WASA Faisalabad Bill Check Online 2026 | PakPortalOnline",
     description:
       "How to check your WASA Faisalabad water bill online with the 10-digit account number on wasafaisalabad.gop.pk, plus helpline 1334 and payment options.",
     hubLabel: "Water Bills",
@@ -880,7 +901,7 @@ export const routes: RouteRecord[] = [
       { type: "heading", level: 2, text: "WASA Faisalabad bill check online, step by step" },
       {
         type: "paragraph",
-        text: "Anyone typing “WASA Faisalabad bill check online” into a search engine wants the Duplicate Bill page on wasafaisalabad.gop.pk — and the 10-digit account number that unlocks it. That number sits near the top of every bill with your name and address, and Faisalabad bills may label it the account number, the consumer number or the reference number; all three labels mean the same ten digits. It belongs to the property's water connection, so it stays constant month after month. PakPortalOnline does not fetch Faisalabad water bills — its live lookup covers the 11 PITC electricity companies only — so the tab above copies your number and opens WASA's official page for the bill itself.",
+        text: "Anyone typing “WASA Faisalabad bill check online” into a search engine wants the Duplicate Bill page on wasafaisalabad.gop.pk — and the 10-digit account number that opens it. That number sits near the top of every bill with your name and address, and Faisalabad bills may label it the account number, the consumer number or the reference number; all three labels mean the same ten digits. It belongs to the property's water connection, so it stays constant month after month. PakPortalOnline does not fetch Faisalabad water bills — its live lookup covers the 11 PITC electricity companies only — so the tab above copies your number and opens WASA's official page for the bill itself.",
       },
       {
         type: "list",
@@ -1066,7 +1087,7 @@ export const routes: RouteRecord[] = [
   infoRoute({
     path: "/wasa-gujranwala-bill/",
     label: "WASA Gujranwala Bill",
-    title: "WASA Gujranwala Water Bill Check Online 2026 | PakPortalOnline",
+    title: "WASA Gujranwala Bill Check Online 2026 | PakPortalOnline",
     description:
       "How to check your WASA Gujranwala water bill online in 2026 with the 6-digit account number on onlinebill.wasagujranwala.gop.pk, plus helpline 1334.",
     hubLabel: "Water Bills",
@@ -1331,6 +1352,17 @@ export const routes: RouteRecord[] = [
         width: 900,
         height: 600,
         variant: "card",
+      },
+      { type: "heading", level: 2, text: "If the Suthra bill check finds nothing" },
+      {
+        type: "table",
+        headers: ["What you see", "Likely cause", "Next step"],
+        rows: [
+          ["No record for your PSID", "Fewer than 20 digits copied, or a gap left while typing", "Copy all 20 digits exactly from the field labelled PSID, Payment Slip ID or consumer reference"],
+          ["A bill appears, but the month or category looks wrong", "The PSID belongs to a different billing month or service category", "Check the billing month and service category before paying; the QR code on the bill opens the official verification page"],
+          ["The bill never arrived, or the amount looks wrong", "A delivery or billing error, not a search error", "Call the toll-free citizen helpline 1139 for billing help"],
+          ["You are looking for a water or sewerage bill", "That is your city's WASA bill, not the Suthra sanitation fee", "Use your WASA portal — WASA helpline 1334, Suthra helpline 1139"],
+        ],
       },
       {
         type: "links",
@@ -2492,6 +2524,17 @@ export const routes: RouteRecord[] = [
         tone: "warning",
         text: "Genuine PSCA messages come only from 9915 and never include a payment link. A challan SMS from any other number, or with a link asking you to pay, is fake — pay only through the official portal, e-Pay Punjab, your bank, JazzCash or Easypaisa.",
       },
+      { type: "heading", level: 2, text: "If the PSCA portal shows no challan" },
+      {
+        type: "table",
+        headers: ["What you see", "Likely cause", "Next step"],
+        rows: [
+          ["No challan found", "The plate, CNIC or chassis number does not match the registered record — dashes in the CNIC are a common cause", "Enter the plate as printed, plus the owner's 13-digit CNIC without dashes or the chassis number from the registration book"],
+          ["Security code refused", "The code was typed differently from how it is shown", "Complete the security code again, exactly as shown on the portal"],
+          ["Paid, but the challan still shows unpaid", "Payment has not reflected yet", "Check again after 24 to 48 hours; if it still shows unpaid, confirm with your bank or wallet, then contact PSCA on 15 (option 6) with the receipt and PSID"],
+          ["The photo shows a different vehicle, or you sold the vehicle", "A wrong or cloned-plate challan", "Do not pay — dispute it in the portal's Review section with evidence, or email etclhr@psca.gop.pk"],
+        ],
+      },
       {
         type: "links",
         items: [
@@ -2638,6 +2681,17 @@ export const routes: RouteRecord[] = [
         type: "callout",
         tone: "info",
         text: "A challan usually appears on the portal within 12 to 24 hours of the violation. If nothing shows after 24 to 48 hours, call 1915 before concluding there is no fine.",
+      },
+      { type: "heading", level: 2, text: "If the ITP portal shows no challan" },
+      {
+        type: "table",
+        headers: ["What you see", "Likely cause", "Next step"],
+        rows: [
+          ["Nothing shows within a day of the violation", "A challan usually appears on the portal within 12 to 24 hours", "Wait, and if nothing shows after 24 to 48 hours, call 1915 before concluding there is no fine"],
+          ["No record for a Rawalpindi plate", "Rawalpindi is in Punjab — its challans are PSCA's, not ITP's", "Check on the Punjab e-Challan page on this site instead"],
+          ["Search or captcha refused", "Dashes typed into the vehicle number or CNIC, or the captcha mistyped", "Type the vehicle number or the owner's 13-digit CNIC without dashes, enter the captcha, and press Verify Challan"],
+          ["Paid, but the challan still shows", "Payment has not reflected yet, or the portal will not load", "Save the receipt and check again after a day; for portal trouble call 051-9001541 or 1915"],
+        ],
       },
       {
         type: "links",
@@ -2820,6 +2874,17 @@ export const routes: RouteRecord[] = [
         tone: "info",
         text: "There is no SMS check for challans — 8785 is for the vehicle record only. Text the registration number to 8785 and the owner, chassis, engine and token tax details come back by reply.",
       },
+      { type: "heading", level: 2, text: "If MTMIS finds no record" },
+      {
+        type: "table",
+        headers: ["What you see", "Likely cause", "Next step"],
+        rows: [
+          ["The search will not run", "The registration date is missing — the MTMIS form marks it required", "Enter the registration date from the registration book or smart card; the portal will not search without it"],
+          ["No record for the number", "The format does not match the portal's examples, or the vehicle is not Punjab-registered", "Enter the plate letters and digits without spaces or dashes (the portal's examples: LXZ 123, LXZ-07-1111); the SMS check on 8785 also works for Punjab vehicles only"],
+          ["Captcha refused", "The security code was typed differently from how it is shown", "Complete the captcha again, exactly as shown on the portal"],
+          ["A record appears, but it does not match the car", "The book, plate and record disagree — a serious warning sign", "Stop the deal, match the chassis and engine numbers stamped on the car against the book, and contact the district Excise office or helpline 1035"],
+        ],
+      },
       {
         type: "links",
         items: [
@@ -2969,6 +3034,17 @@ export const routes: RouteRecord[] = [
         type: "callout",
         tone: "warning",
         text: "A clean Excise record does not prove a vehicle is not stolen. For a stolen-vehicle check, call the Citizens-Police Liaison Committee (CPLC) Karachi on 1102, 021-35662222 or 021-35682222 with the registration, engine and chassis numbers.",
+      },
+      { type: "heading", level: 2, text: "If the Sindh portal finds no record" },
+      {
+        type: "table",
+        headers: ["What you see", "Likely cause", "Next step"],
+        rows: [
+          ["No record for the number", "The wrong vehicle category was picked, or the number was typed differently from the plate", "Pick two-wheeler or four-wheeler first, then enter the registration number as on the plate — or search by the owner's 13-digit CNIC"],
+          ["Security check refused", "The security code was typed differently from how it is shown", "Complete the portal's security check again, exactly as shown"],
+          ["The record has no chassis number or registration date", "That is normal — the Sindh record does not show either field", "Match both from the registration book and the numbers stamped on the vehicle"],
+          ["The plate no longer matches the car after a sale", "Since 16 February 2026 Sindh plates are linked to the owner's CNIC and the seller may keep the plate", "Trust the chassis number stamped on the body over the plate; the Sindh Excise call centre is (021) 111-374-634"],
+        ],
       },
       {
         type: "links",

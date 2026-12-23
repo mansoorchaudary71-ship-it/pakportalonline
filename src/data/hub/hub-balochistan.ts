@@ -47,7 +47,7 @@ const INSTITUTIONS: HubInstitution[] = [
       "Find your Q-WASA Quetta water bill on the authority's online billing portal — use your consumer details.",
     title: "Q-WASA Quetta Water Bill — Online Billing — PakPortalOnline",
     description:
-      "Q-WASA Quetta water bill: find your bill on the online billing portal at qwasa.gob.pk with your consumer details.",
+      "Q-WASA Quetta water bill: use Citizen Services, then Find my bill, on qwasa.gob.pk to generate or view your bill with the consumer details printed on it.",
     intro: [
       "The Quetta Water & Sanitation Authority (Q-WASA) has an online billing portal linked from its website, qwasa.gob.pk — go to Citizen Services and choose \"Find my bill\" to reach it, then Generate Bill or View Bill.",
       "Enter your consumer details from the bill to generate or view it. The exact field labels could not be read (the direct fetch was blocked by the host's firewall, \"Unauthorized Access\"), so this page describes the navigation only and invents no field names. The billing portal host is linked from qwasa.gob.pk — the authority's site is the front door, not the billing host.",
@@ -619,7 +619,7 @@ const INSTITUTIONS: HubInstitution[] = [
       "Check BBISE Quetta results by roll number — all Balochistan districts, SSC and HSSC.",
     title: "BBISE Quetta Result by Roll Number — PakPortalOnline",
     description:
-      "BBISE Quetta result: check by roll number on bbise.edu.pk (SSC/HSSC). Covers all Balochistan districts.",
+      "BBISE Quetta result: check SSC or HSSC by roll number, year, session and class on bbise.edu.pk/Result. Covers all Balochistan districts; no SMS service.",
     intro: [
       "The Balochistan Board of Intermediate & Secondary Education (BBISE), Quetta is the province's board — it covers all Balochistan districts. Its new site is bbise.edu.pk (the old bbiseqta.edu.pk redirects here). The result portal is bbise.edu.pk/Result: choose SSC or HSSC, then enter the roll number, year, session and class and search.",
       "The 2026 results: SSC on 7 May 2026, HSSC on 20 July 2026. Gazette copies are on the Notifications page. No SMS result service is listed for this board.",

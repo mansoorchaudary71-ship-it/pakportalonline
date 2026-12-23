@@ -9,6 +9,15 @@ import type { ReactNode } from "react";
 import { ChevronRight } from "lucide-react";
 import type { RouteKind, RouteRecord } from "../router/routes";
 import { toHref } from "../router/router";
+import {
+  formatUpdatedDate,
+  routeUpdatedDate,
+} from "../router/pageMeta";
+import {
+  RouteSources,
+  RelatedPortalsServices,
+  hasSourcesHeading,
+} from "./PageMetaBlocks";
 
 /** Sibling-pills heading varies by page family — never "electricity bill" on a gas/water/guide page. */
 function siblingHeading(kind: RouteKind): string {
@@ -74,16 +83,33 @@ export function PageShell({
 
       {/*
         Last-updated badge — one shared home for every routed (non-home)
-        page. Month-level wording only: guide pages and the bill
-        estimator used to print their own "Last verified: 2 Dec 2026"
-        line, which would have shown a second, different date on the
-        same page, so those lines now print the source only. The exact
-        verification dates still live in each guide's Article JSON-LD
-        (dateModified) and the estimator's tariff source.
+        page, exact date (2026-12-23 QA gate): identical to the route's
+        JSON-LD dateModified and sitemap lastmod, which
+        src/router/pageMeta.ts derives from the same single date.
       */}
-      <p className="text-xs text-ink-3">Last Updated: December 2026</p>
+      <p className="text-xs text-ink-3">
+        Last updated:{" "}
+        <time dateTime={routeUpdatedDate(route)}>
+          {formatUpdatedDate(routeUpdatedDate(route))}
+        </time>
+      </p>
 
       {children}
+
+      {/*
+        QA-gate blocks (2026-12-23): guide pages link back into the
+        portals/institutions (reciprocal to the institution strip),
+        and every non-hub page gets a labelled Sources block from its
+        own official links. Hub pages carry their own Sources section
+        (PortalPage / institution content, with an InstitutionPage
+        fallback), so they are skipped here to avoid duplicates.
+      */}
+      {route.kind === "guide" && (
+        <RelatedPortalsServices path={route.path} />
+      )}
+      {!route.hubData && !hasSourcesHeading(route) && (
+        <RouteSources route={route} />
+      )}
 
       {/* Sibling pages (e.g. the other DISCOs) */}
       {route.siblings && route.siblings.length > 0 && (

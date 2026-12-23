@@ -205,6 +205,240 @@ function guideJsonLd(def: GuideDef): Array<Record<string, unknown>> {
   ];
 }
 
+
+/**
+ * Topically nearest sibling guides per guide (7 each), instead of
+ * linking every other guide. Clusters: checking/downloading a bill,
+ * tariff and cost, meter problems and connections, solar/net
+ * metering, gas, and municipal fees. Paths verified against GUIDES
+ * below; makeGuide falls back to the first guides if a path is ever
+ * missing here.
+ */
+const GUIDE_SIBLINGS: Record<string, string[]> = {
+  "/guides/protected-vs-unprotected-electricity-slabs/": [
+    "/guides/electricity-bill-taxes-fca-qta-explained/",
+    "/guides/how-to-reduce-electricity-bill/",
+    "/guides/wapda-peak-hours-schedule/",
+    "/guides/winter-electricity-bill-tips/",
+    "/guides/check-electricity-bill-online-pakistan/",
+    "/guides/electricity-bill-installment-plan/",
+    "/guides/net-metering-solar-import-export-readings/",
+  ],
+  "/guides/electricity-bill-taxes-fca-qta-explained/": [
+    "/guides/protected-vs-unprotected-electricity-slabs/",
+    "/guides/how-to-reduce-electricity-bill/",
+    "/guides/correct-wrong-meter-reading-overbilling/",
+    "/guides/electricity-bill-installment-plan/",
+    "/guides/check-electricity-bill-online-pakistan/",
+    "/guides/wapda-peak-hours-schedule/",
+    "/guides/utility-helplines-complaint-numbers/",
+  ],
+  "/guides/find-reference-number-consumer-id/": [
+    "/guides/check-electricity-bill-online-pakistan/",
+    "/guides/duplicate-electricity-bill-download/",
+    "/guides/check-electricity-bill-by-cnic/",
+    "/guides/check-electricity-bill-from-abroad/",
+    "/bijli-ka-bill-check-karne-ka-tariqa/",
+    "/guides/utility-helplines-complaint-numbers/",
+    "/guides/electricity-meter-name-change/",
+  ],
+  "/guides/wapda-peak-hours-schedule/": [
+    "/guides/how-to-reduce-electricity-bill/",
+    "/guides/protected-vs-unprotected-electricity-slabs/",
+    "/guides/winter-electricity-bill-tips/",
+    "/guides/electricity-bill-taxes-fca-qta-explained/",
+    "/guides/net-metering-solar-import-export-readings/",
+    "/guides/check-electricity-bill-online-pakistan/",
+    "/guides/utility-helplines-complaint-numbers/",
+  ],
+  "/guides/new-electricity-connection-enc-guide/": [
+    "/guides/electricity-meter-name-change/",
+    "/guides/net-metering-apply-lesco/",
+    "/guides/find-reference-number-consumer-id/",
+    "/guides/check-electricity-bill-online-pakistan/",
+    "/guides/utility-helplines-complaint-numbers/",
+    "/guides/protected-vs-unprotected-electricity-slabs/",
+    "/guides/correct-wrong-meter-reading-overbilling/",
+  ],
+  "/guides/utility-helplines-complaint-numbers/": [
+    "/guides/correct-wrong-meter-reading-overbilling/",
+    "/guides/lesco-detection-bill/",
+    "/guides/electricity-bill-installment-plan/",
+    "/guides/find-reference-number-consumer-id/",
+    "/guides/sngpl-ssgc-duplicate-gas-bill/",
+    "/guides/check-electricity-bill-online-pakistan/",
+    "/guides/suthra-punjab-fee-rates/",
+  ],
+  "/guides/correct-wrong-meter-reading-overbilling/": [
+    "/guides/lesco-detection-bill/",
+    "/guides/utility-helplines-complaint-numbers/",
+    "/guides/electricity-bill-installment-plan/",
+    "/guides/electricity-bill-taxes-fca-qta-explained/",
+    "/guides/protected-vs-unprotected-electricity-slabs/",
+    "/guides/find-reference-number-consumer-id/",
+    "/guides/check-electricity-bill-online-pakistan/",
+  ],
+  "/guides/net-metering-solar-import-export-readings/": [
+    "/guides/net-metering-apply-lesco/",
+    "/guides/protected-vs-unprotected-electricity-slabs/",
+    "/guides/how-to-reduce-electricity-bill/",
+    "/guides/wapda-peak-hours-schedule/",
+    "/guides/electricity-bill-taxes-fca-qta-explained/",
+    "/guides/new-electricity-connection-enc-guide/",
+    "/guides/check-electricity-bill-online-pakistan/",
+  ],
+  "/guides/check-electricity-bill-online-pakistan/": [
+    "/guides/duplicate-electricity-bill-download/",
+    "/guides/find-reference-number-consumer-id/",
+    "/guides/check-electricity-bill-by-cnic/",
+    "/guides/check-electricity-bill-from-abroad/",
+    "/bijli-ka-bill-check-karne-ka-tariqa/",
+    "/guides/protected-vs-unprotected-electricity-slabs/",
+    "/guides/electricity-bill-taxes-fca-qta-explained/",
+  ],
+  "/guides/duplicate-electricity-bill-download/": [
+    "/guides/check-electricity-bill-online-pakistan/",
+    "/guides/find-reference-number-consumer-id/",
+    "/guides/check-electricity-bill-by-cnic/",
+    "/guides/check-electricity-bill-from-abroad/",
+    "/guides/sngpl-ssgc-duplicate-gas-bill/",
+    "/bijli-ka-bill-check-karne-ka-tariqa/",
+    "/guides/utility-helplines-complaint-numbers/",
+  ],
+  "/guides/sngpl-ssgc-duplicate-gas-bill/": [
+    "/guides/sngpl-gas-tariff-rates/",
+    "/guides/duplicate-electricity-bill-download/",
+    "/guides/utility-helplines-complaint-numbers/",
+    "/guides/find-reference-number-consumer-id/",
+    "/guides/check-electricity-bill-online-pakistan/",
+    "/guides/winter-electricity-bill-tips/",
+    "/guides/how-to-reduce-electricity-bill/",
+  ],
+  "/guides/lesco-detection-bill/": [
+    "/guides/correct-wrong-meter-reading-overbilling/",
+    "/guides/utility-helplines-complaint-numbers/",
+    "/guides/electricity-bill-installment-plan/",
+    "/guides/electricity-meter-name-change/",
+    "/guides/net-metering-apply-lesco/",
+    "/guides/electricity-bill-taxes-fca-qta-explained/",
+    "/guides/find-reference-number-consumer-id/",
+  ],
+  "/guides/electricity-bill-installment-plan/": [
+    "/guides/correct-wrong-meter-reading-overbilling/",
+    "/guides/utility-helplines-complaint-numbers/",
+    "/guides/protected-vs-unprotected-electricity-slabs/",
+    "/guides/electricity-bill-taxes-fca-qta-explained/",
+    "/guides/how-to-reduce-electricity-bill/",
+    "/guides/check-electricity-bill-online-pakistan/",
+    "/guides/lesco-detection-bill/",
+  ],
+  "/guides/check-electricity-bill-by-cnic/": [
+    "/guides/check-electricity-bill-online-pakistan/",
+    "/guides/find-reference-number-consumer-id/",
+    "/guides/duplicate-electricity-bill-download/",
+    "/guides/check-electricity-bill-from-abroad/",
+    "/bijli-ka-bill-check-karne-ka-tariqa/",
+    "/guides/utility-helplines-complaint-numbers/",
+    "/guides/electricity-meter-name-change/",
+  ],
+  "/guides/suthra-punjab-fee-rates/": [
+    "/guides/utility-helplines-complaint-numbers/",
+    "/guides/sngpl-ssgc-duplicate-gas-bill/",
+    "/guides/check-electricity-bill-online-pakistan/",
+    "/guides/duplicate-electricity-bill-download/",
+    "/guides/find-reference-number-consumer-id/",
+    "/guides/electricity-bill-taxes-fca-qta-explained/",
+    "/guides/how-to-reduce-electricity-bill/",
+  ],
+  "/guides/net-metering-apply-lesco/": [
+    "/guides/net-metering-solar-import-export-readings/",
+    "/guides/new-electricity-connection-enc-guide/",
+    "/guides/lesco-detection-bill/",
+    "/guides/protected-vs-unprotected-electricity-slabs/",
+    "/guides/how-to-reduce-electricity-bill/",
+    "/guides/electricity-meter-name-change/",
+    "/guides/utility-helplines-complaint-numbers/",
+  ],
+  "/guides/electricity-meter-name-change/": [
+    "/guides/new-electricity-connection-enc-guide/",
+    "/guides/find-reference-number-consumer-id/",
+    "/guides/check-electricity-bill-by-cnic/",
+    "/guides/correct-wrong-meter-reading-overbilling/",
+    "/guides/utility-helplines-complaint-numbers/",
+    "/guides/check-electricity-bill-online-pakistan/",
+    "/guides/net-metering-apply-lesco/",
+  ],
+  "/guides/sngpl-gas-tariff-rates/": [
+    "/guides/sngpl-ssgc-duplicate-gas-bill/",
+    "/guides/utility-helplines-complaint-numbers/",
+    "/guides/winter-electricity-bill-tips/",
+    "/guides/how-to-reduce-electricity-bill/",
+    "/guides/electricity-bill-taxes-fca-qta-explained/",
+    "/guides/protected-vs-unprotected-electricity-slabs/",
+    "/guides/duplicate-electricity-bill-download/",
+  ],
+  "/guides/check-electricity-bill-from-abroad/": [
+    "/guides/check-electricity-bill-online-pakistan/",
+    "/guides/duplicate-electricity-bill-download/",
+    "/guides/find-reference-number-consumer-id/",
+    "/guides/check-electricity-bill-by-cnic/",
+    "/bijli-ka-bill-check-karne-ka-tariqa/",
+    "/guides/electricity-bill-installment-plan/",
+    "/guides/utility-helplines-complaint-numbers/",
+  ],
+  "/guides/how-to-reduce-electricity-bill/": [
+    "/guides/protected-vs-unprotected-electricity-slabs/",
+    "/guides/wapda-peak-hours-schedule/",
+    "/guides/winter-electricity-bill-tips/",
+    "/guides/electricity-bill-taxes-fca-qta-explained/",
+    "/guides/net-metering-solar-import-export-readings/",
+    "/guides/check-electricity-bill-online-pakistan/",
+    "/guides/electricity-bill-installment-plan/",
+  ],
+  "/guides/winter-electricity-bill-tips/": [
+    "/guides/how-to-reduce-electricity-bill/",
+    "/guides/protected-vs-unprotected-electricity-slabs/",
+    "/guides/wapda-peak-hours-schedule/",
+    "/guides/sngpl-gas-tariff-rates/",
+    "/guides/electricity-bill-taxes-fca-qta-explained/",
+    "/guides/check-electricity-bill-online-pakistan/",
+    "/guides/sngpl-ssgc-duplicate-gas-bill/",
+  ],
+  "/guides/bijli-ka-bill-check-karne-ka-tarika/": [
+    "/bijli-ka-bill-check-karne-ka-tariqa/",
+    "/guides/check-electricity-bill-online-pakistan/",
+    "/guides/duplicate-electricity-bill-download/",
+    "/guides/find-reference-number-consumer-id/",
+    "/guides/check-electricity-bill-by-cnic/",
+    "/guides/check-electricity-bill-from-abroad/",
+    "/guides/protected-vs-unprotected-electricity-slabs/",
+  ],
+  "/bijli-ka-bill-check-karne-ka-tariqa/": [
+    "/guides/bijli-ka-bill-check-karne-ka-tarika/",
+    "/guides/check-electricity-bill-online-pakistan/",
+    "/guides/duplicate-electricity-bill-download/",
+    "/guides/find-reference-number-consumer-id/",
+    "/guides/check-electricity-bill-by-cnic/",
+    "/guides/check-electricity-bill-from-abroad/",
+    "/guides/protected-vs-unprotected-electricity-slabs/",
+  ],
+};
+
+function guideSiblings(def: GuideDef, all: GuideDef[]) {
+  const nearest = GUIDE_SIBLINGS[def.path] ?? [];
+  const byPath = new Map(all.map((d) => [d.path, d]));
+  const picked = nearest
+    .map((path) => byPath.get(path))
+    .filter((d): d is GuideDef => d !== undefined && d.path !== def.path);
+  // Fallback only if the mapping ever drifts from GUIDES: top up to
+  // 7 from the remaining guides rather than linking all of them.
+  for (const d of all) {
+    if (picked.length >= 7) break;
+    if (d.path !== def.path && !picked.includes(d)) picked.push(d);
+  }
+  return picked.slice(0, 8).map((d) => ({ label: d.crumb, href: d.path }));
+}
+
 function makeGuide(def: GuideDef, all: GuideDef[]): RouteRecord {
   return {
     path: def.path,
@@ -221,9 +455,7 @@ function makeGuide(def: GuideDef, all: GuideDef[]): RouteRecord {
       { label: "Guides", href: GUIDES_HUB },
       { label: def.crumb },
     ],
-    siblings: all
-      .filter((d) => d.path !== def.path)
-      .map((d) => ({ label: d.crumb, href: d.path })),
+    siblings: guideSiblings(def, all),
     content: def.content,
     faq: def.faq,
     lookup: "informational",
@@ -255,7 +487,7 @@ const GUIDES: GuideDef[] = [
     cover: "/guides/slabs.svg",
     source: { label: "NEPRA uniform tariff S.R.O. 279(I)/2026", href: "https://www.nepra.org.pk" },
     crumb: "Protected vs Unprotected Slabs",
-    title: "Protected vs Unprotected Electricity Slabs 2026 | PakPortalOnline",
+    title: "Protected vs Unprotected Slabs 2026 | PakPortalOnline",
     description:
       "Protected or unprotected? The 200-unit rule, the 6-month test and the 200-vs-201 unit bill jump in 2026 — worked out from the Feb 2026 NEPRA tariff.",
     heading: "Protected vs Unprotected Electricity Slabs",
@@ -424,7 +656,7 @@ const GUIDES: GuideDef[] = [
     cover: "/guides/taxes-fca-qta.svg",
     source: { label: "NEPRA uniform tariff S.R.O. 279(I)/2026", href: "https://www.nepra.org.pk" },
     crumb: "Bill Taxes, FCA & QTA",
-    title: "Electricity Tax, FCA & QTA on Your Bill 2026 | PakPortalOnline",
+    title: "Electricity Tax, FCA & QTA Explained | PakPortalOnline",
     description:
       "Electricity tax on your bill explained: FPA/FCA, QTA, FC surcharge, fixed charge, 18% GST and income tax — plus the PTV fee, removed in July 2025.",
     modified: "2026-12-19",
@@ -943,7 +1175,7 @@ const GUIDES: GuideDef[] = [
     cover: "/guides/new-connection.svg",
     source: { label: "PITC ENC portal", href: "https://enc.com.pk" },
     crumb: "New Connection (ENC) Guide",
-    title: "ENC — New Electricity Connection Guide 2026 | PakPortalOnline",
+    title: "New Electricity Connection (ENC) 2026 | PakPortalOnline",
     description:
       "ENC — apply for a new electricity connection online on PITC's ENC portal: which portal for your DISCO, the documents, the demand notice and the timelines.",
     modified: "2026-12-08",
@@ -1130,7 +1362,7 @@ const GUIDES: GuideDef[] = [
     cover: "/guides/helplines.svg",
     source: { label: "PITC complaint system", href: "https://ccms.pitc.com.pk/complaint" },
     crumb: "Utility Helplines",
-    title: "Utility Helpline Numbers 118, 1199, 1218, 1334 | PakPortalOnline",
+    title: "Utility Helplines 118, 1199, 1218 | PakPortalOnline",
     description:
       "The electricity helpline number is 118 — plus all 11 DISCO direct lines, gas 1199, SNGPL, PTCL 1218, WASA 1334, NEPRA and Wafaqi Mohtasib.",
     modified: "2026-12-08",
@@ -1299,7 +1531,7 @@ const GUIDES: GuideDef[] = [
     modified: "2026-12-08",
     source: { label: "PITC complaint system (CCMS)", href: "https://ccms.pitc.com.pk/complaint" },
     crumb: "Correct a Wrong Meter Reading",
-    title: "Wrong Meter Reading? Correct Your Bill 2026 | PakPortalOnline",
+    title: "Wrong Meter Reading? Bill Correction | PakPortalOnline",
     description:
       "Wrong meter reading on your bill? How to prove it in 2026, complain on 118, SMS 8118 or CCMS, and what to take to the SDO office.",
     heading: "How to Correct a Wrong Meter Reading or Overbilling Complaint",
@@ -1597,7 +1829,7 @@ const GUIDES: GuideDef[] = [
     cover: "/guides/check-bill-online.svg",
     source: { label: "PITC official bill portal", href: "https://bill.pitc.com.pk" },
     crumb: "Check Electricity Bill Online",
-    title: "Check Electricity Bill Online in Pakistan 2026 | PakPortalOnline",
+    title: "Check Electricity Bill Online 2026 | PakPortalOnline",
     description:
       "Check a Pakistani electricity bill online in 2026 with the 14-digit reference number — the real bill from the official portal, free, for all 11 DISCOs.",
     heading: "How to Check Your Electricity Bill Online in Pakistan",

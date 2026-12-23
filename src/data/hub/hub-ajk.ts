@@ -535,9 +535,29 @@ export const INSTITUTIONS: HubInstitution[] = [
   },
 ];
 
+/**
+ * Already-live bill page shown as a utilities card on the AJK portal
+ * (its page is not rebuilt here). Mode "B": the bill is checked on
+ * the official PITC AJK page, not fetched inside PakPortalOnline.
+ */
+const LIVE_CARDS: HubCard[] = [
+  {
+    name: "AJK Electricity Bill — Duplicate Bill Check",
+    shortName: "AJK Electricity",
+    dept: "Azad Jammu & Kashmir Electricity Department (AJKED)",
+    category: "utilities",
+    mode: "B",
+    path: "/ajk-electricity-bill/",
+    blurb:
+      "Check your AJK electricity bill with the 18-digit reference number or 10-digit Customer ID on the official PITC AJK page.",
+    keywords:
+      "ajk electricity bill, ajked bill check, azad kashmir bijli bill, ajk duplicate bill, pitc ajk bill",
+  },
+];
+
 export function buildHubRecords(): RouteRecord[] {
   const portal = getPortalMeta("ajk");
-  const all: HubCard[] = [...INSTITUTIONS];
+  const all: HubCard[] = [...INSTITUTIONS, ...LIVE_CARDS];
   const cardsByPath = new Map(all.map((c) => [c.path, c]));
   return [
     buildPortalRecord(portal, all),

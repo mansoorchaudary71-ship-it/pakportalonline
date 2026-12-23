@@ -54,6 +54,11 @@ const HubSearch = lazy(() =>
 import { FAQS } from "../data/homeFaqs";
 import { FaqAccordion } from "./ContentBlocks";
 import { toHref, publicAsset } from "../router/router";
+import { SourcesBlock } from "./PageMetaBlocks";
+import {
+  TEMPLATE_CONTENT_DATE,
+  formatUpdatedDate,
+} from "../router/pageMeta";
 import { ensureWorkerPreconnect } from "../config/billApi";
 
 interface HomeViewProps {
@@ -585,10 +590,9 @@ function SavedRefsInline({
   );
 }
 
-/** Bill hub overview cards on the home page. Telecom companies are
- * deliberately absent here: they appear only after pressing the blue
- * Telecommunications Companies tab above (user 2026-12-21, MyBillPak;
- * mirrored here so the duplicate does not reintroduce the default card). */
+/** Bill hub overview cards on the home page, including the mobile
+ * bills pillar card. Individual telecom companies still appear only
+ * after pressing the blue Telecommunications Companies tab above. */
 const HUB_CARDS: Array<{ href: string; title: string; text: string }> = [
   {
     href: "/electricity-bills/",
@@ -604,6 +608,11 @@ const HUB_CARDS: Array<{ href: string; title: string; text: string }> = [
     href: "/water-bills/",
     title: "Water & Sanitation",
     text: "WASA by city and KWSC Karachi — helpline 1334 and the official portals.",
+  },
+  {
+    href: "/mobile-bills/",
+    title: "Mobile Bills",
+    text: "Jazz, Ufone, Telenor & Zong — postpaid bill checks and helplines 111, 333, 345 and 310.",
   },
   {
     href: "/suthra-punjab/",
@@ -1983,6 +1992,34 @@ export function HomeView({
           items={FAQ_ITEMS.map((item) => ({ q: item.q, a: item.body }))}
         />
       </section>
+
+      {/*
+        12. Sources + exact updated date (2026-12-23 QA gate) — the
+        home page previously had neither. Both official links already
+        appear on this page (PITC in the footer/checker flow, NEPRA
+        beside the estimator); the date matches the home record's
+        JSON-LD dateModified and sitemap lastmod.
+      */}
+      <p className="text-xs text-ink-3">
+        Last updated:{" "}
+        <time dateTime={TEMPLATE_CONTENT_DATE}>
+          {formatUpdatedDate(TEMPLATE_CONTENT_DATE)}
+        </time>
+      </p>
+      <SourcesBlock
+        date={TEMPLATE_CONTENT_DATE}
+        note="Duplicate electricity bills come from the official PITC portal; tariff and adjustment figures follow NEPRA. Each provider, guide and institution page lists its own official sources."
+        sources={[
+          {
+            label: "PITC official bill portal — duplicate DISCO bills",
+            href: "https://bill.pitc.com.pk",
+          },
+          {
+            label: "NEPRA — tariff and adjustments",
+            href: "https://www.nepra.org.pk",
+          },
+        ]}
+      />
       </div>
     </div>
   );

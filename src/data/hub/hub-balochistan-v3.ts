@@ -196,6 +196,8 @@ export const V3_INSTITUTIONS: HubInstitution[] = [
         type: "paragraph",
         text: "Disasters attract two kinds of harm beyond the event itself. The first is the recycled alert: an old advisory or a video from another province forwarded as current news, which can trigger needless evacuation or, worse, make people ignore a real warning later. Always match an alert against the dated documents on pdma.gob.pk or the Met Department before sharing it. The second is relief fraud — individuals collecting money or CNIC copies in PDMA's name, or promising a place on a relief list for a fee. Official relief is recorded through district administration; nobody needs your bank password or one-time code, and no fee buys a place on a government list. If someone demands either, report it to the district administration or police rather than paying.",
       },
+      { type: "heading", level: 2, text: "What you need" },
+      { type: "list", items: ["CNIC for relief and damage records", "Property or residence details for loss assessment", "District and tehsil name so the correct DDMA handles your case"] },
     ],
     sources: [
       { label: "PDMA Balochistan official site", href: "https://www.pdma.gob.pk/" },
@@ -309,6 +311,8 @@ export const V3_INSTITUTIONS: HubInstitution[] = [
         type: "paragraph",
         text: "Because no verified BDA housing portal exists, any website offering BDA plot booking, online allotment checks or file verification in exchange for CNIC copies or payments should be treated as unofficial until the Government of Balochistan itself links to it. Private property portals may list schemes and name approving authorities, but a listing is marketing, not government approval. The safe sequence never changes: identify the real authority for the location, see its written approval covering that exact land, verify with that authority, check the revenue record, and only then pay — through traceable banking channels against official receipts. The related QDA guide below covers Quetta's own schemes and approval checks in detail.",
       },
+      { type: "heading", level: 2, text: "What you need" },
+      { type: "list", items: ["CNIC", "Scheme approval or NOC letter with number and date", "Approved layout plan showing block and plot number", "Allotment letter and payment receipts for existing files"] },
     ],
     sources: [
       { label: "Balochistan Development Authority Act, 1974 (balochistan.gov.pk)", href: "https://balochistan.gov.pk/wp-content/uploads/2024/10/The-Balochistan-Development-Authority-Act-1974.pdf" },
@@ -420,6 +424,8 @@ export const V3_INSTITUTIONS: HubInstitution[] = [
         type: "paragraph",
         text: "BFA lists an official app on bfa.gob.pk, and its FAQ mentions applying through the BFA app as one of the licence routes. Because app-store search results are full of lookalikes, reach the app only through links on the authority's own website, and check the developer name before installing anything that asks for business documents. The same caution applies to complaint numbers: only the WhatsApp number published on bfa.gob.pk is BFA's, and nobody from the authority needs your bank details to register a complaint. Finally, keep expectations proportionate — a complaint triggers inspection and process, not instant closure — and use the tracking page to follow it rather than assuming silence means nothing happened.",
       },
+      { type: "heading", level: 2, text: "What you need" },
+      { type: "list", items: ["Business name and exact location", "Description and date of what you observed", "Photograph of product, label or expiry date where safe", "Complaint number for tracking", "Business documents for licence or product registration applications"] },
     ],
     sources: [
       { label: "Balochistan Food Authority official site and FAQ", href: "https://bfa.gob.pk/" },
@@ -532,8 +538,10 @@ export const V3_INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "Free means free: warnings" },
       {
         type: "paragraph",
-        text: "The portal states plainly that lodging a complaint costs nothing, and the Secretariat describes its service as independent and free. Anyone charging a fee to file, promising a favourable outcome, or asking for money to speed up your diary number is not acting for the Ombudsman — decline and, if they claim official connection, report them. Equally, guard your CNIC and diary number: together they unlock your tracking page, so share them only with the office itself. Finally, keep the Ombudsman in its lane in your own planning. It can press a department to act lawfully and fairly; it cannot overturn a court order, register an FIR, or award you a contract. For records a department refuses to share, the right-to-information route in the next guide is the companion tool.",
+        text: "The portal states plainly that lodging a complaint costs nothing, and the Secretariat describes its service as independent and free. Anyone charging a fee to file, promising a favourable outcome, or asking for money to speed up your diary number is not acting for the Ombudsman — decline and, if they claim official connection, report them. Equally, guard your CNIC and diary number: together they open your tracking page, so share them only with the office itself. Finally, keep the Ombudsman in its lane in your own planning. It can press a department to act lawfully and fairly; it cannot overturn a court order, register an FIR, or award you a contract. For records a department refuses to share, the right-to-information route in the next guide is the companion tool.",
       },
+      { type: "heading", level: 2, text: "What you need" },
+      { type: "list", items: ["CNIC", "Mobile number and email for WhatsApp and email updates", "Department or agency name, office and officer if known", "Up to five supporting documents (PDF or JPG)", "Diary number for tracking"] },
     ],
     sources: [
       { label: "Provincial Ombudsman Balochistan — official portal", href: "http://pob.gov.pk/pob-portal/" },
@@ -642,6 +650,8 @@ export const V3_INSTITUTIONS: HubInstitution[] = [
         type: "paragraph",
         text: "Never pay an intermediary to file an RTI request or a Commission complaint; the Act makes the complaint free and the request itself costs nothing to lodge. Do not send your original CNIC anywhere — a copy is what the Act asks for. Beware websites claiming to be the Balochistan Information Commission and soliciting fees or documents: none was verified for this guide, so confirm any address through the Government of Balochistan or the department concerned before trusting it. Finally, use RTI for records, not as a substitute for a service application: it can obtain the list, the order or the minutes, but the pension, plot or licence itself still comes through the responsible department, armed now with the record you obtained.",
       },
+      { type: "heading", level: 2, text: "What you need" },
+      { type: "list", items: ["Copy of CNIC", "Written request naming the record precisely", "Appropriate reasons for the request", "Proof of submission (stamped copy, registered post or email record)"] },
     ],
     sources: [
       { label: "Balochistan Right to Information Act, 2021 — full text", href: "https://mgsjuris.com/law/balochistan-right-to-information-act-2021/" },
@@ -865,6 +875,8 @@ export const V3_INSTITUTIONS: HubInstitution[] = [
         type: "paragraph",
         text: "Three cautions protect Balochistan litigants in particular. First, a list downloaded early can be superseded: benches are reconstituted, cases are transferred between benches, and additional benches at Quetta change where you must appear, so confirm again before a long journey and again on the hearing morning. Second, only trust bhc.gov.pk and the court's own portal for lists and status; third-party diary apps may copy the data late or wrongly, and no private site can confirm your fixation. Third, carry your CNIC and case papers when attending, and arrive expecting security checks at the court entrance. If a hearing is adjourned, note the next date from the court itself before leaving, then verify it against the next cause list rather than relying on memory or a forwarded message.",
       },
+      { type: "heading", level: 2, text: "What you need" },
+      { type: "list", items: ["Case number and year", "Seat or bench where the case is fixed", "Hearing date", "CNIC when attending court"] },
     ],
     sources: [
       { label: "High Court of Balochistan — cause lists", href: "https://bhc.gov.pk/resources/cause-lists" },

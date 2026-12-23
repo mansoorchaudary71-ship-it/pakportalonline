@@ -2094,7 +2094,7 @@ export const V3_INSTITUTIONS: HubInstitution[] = [
       { label: "Family benefits", value: "Education, housing, welfare and complaint services for members' families" },
     ],
     intro: [
-      "The Overseas Pakistanis Foundation exists for the millions of Pakistanis working abroad and the families they support at home. Membership connects an overseas worker and their dependents to OPF services — education facilities and quotas, housing schemes, welfare assistance, airport facilitation and complaint handling — and the membership card is the proof that unlocks them.",
+      "The Overseas Pakistanis Foundation exists for the millions of Pakistanis working abroad and the families they support at home. Membership connects an overseas worker and their dependents to OPF services — education facilities and quotas, housing schemes, welfare assistance, airport facilitation and complaint handling — and the membership card is the proof that gives access to them.",
       "Many workers are already members without knowing it. Those who travelled on protected work visas through official emigration channels were registered automatically, while others — professionals, students turned workers, those who emigrated independently — join voluntarily. This guide explains which category you fall in, what the card costs as OPF currently lists it, and how to apply without intermediaries.",
     ],
     sections: [

@@ -2047,7 +2047,7 @@ INSTITUTIONS.push(
       "Verify a nurse, midwife or LHV licence free with CNIC or passport on the Pakistan Nursing & Midwifery Council portal.",
     title: "PNMC Nurse Licence Verification — PakPortalOnline",
     description:
-      "Verify a PNMC nurse licence free with CNIC or passport on pnmc.gov.pk — Track Nursing Professionals. PNC is now PNMC.",
+      "Verify a PNMC nurse licence free with CNIC or passport on pnmc.gov.pk — Track Nursing Professionals covers nurses, LHVs, midwives and CNAs. PNC is now PNMC.",
     intro: [
       "The Pakistan Nursing Council is now the Pakistan Nursing & Midwifery Council (PNMC, under the amended Act 2023). Its official site is pnmc.gov.pk, with the online portal at online.pnmc.gov.pk. The old pnc.org.pk portal is legacy — use pnmc.gov.pk.",
       "The public licence check (\"Track Nursing Professionals\") is free and needs no login: enter a CNIC or passport number. It covers nurses, Lady Health Visitors (LHVs), midwives, community midwives and Certified Nursing Assistants (CNAs). A formal verification letter needs an application form, Rs 1,000 (local) or Rs 10,000 (foreign), plus the registration card and diplomas.",

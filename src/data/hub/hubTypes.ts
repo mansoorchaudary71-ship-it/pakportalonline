@@ -121,7 +121,7 @@ export const HUB_PORTALS: HubPortalMeta[] = [
     name: "Pakistan — Federal & Nationwide",
     short: "Pakistan",
     path: "/pak-portal/",
-    title: "Pakistan Federal Government Services Portal | PakPortalOnline",
+    title: "Federal Government Services Portal | PakPortalOnline",
     description: "Federal services for all Pakistan: BISP 8171, Sehat Sahulat, FBR filer check, HEC attestation, PTA IMEI check and FPSC jobs — official portals only, free.",
     ogImage: "/og-portal-pak.png",
     sources: [
@@ -184,6 +184,15 @@ export const HUB_PORTALS: HubPortalMeta[] = [
       anchorLinks: [
         { before: "Graduates start with ", label: "HEC degree attestation", href: "/institution/hec-degree-attestation/", after: ", and patients can confirm a doctor through the " },
         { before: "", label: "PMDC doctor verification guide", href: "/institution/pmdc-doctor-verification/", after: "." },
+      ],
+      },
+      {
+        categories: ["boards"],
+        heading: "Federal board results and certificate equivalence",
+        description: "FBISE matric and intermediate results for federal institutions, and IBCC attestation and equivalence for certificates earned under other boards or abroad. Match the board named on the roll number slip before searching.",
+      anchorLinks: [
+        { before: "Federal Board students check the ", label: "FBISE result check", href: "/institution/fbise-result-check/", after: ", and certificate holders use " },
+        { before: "", label: "IBCC attestation and equivalence", href: "/institution/ibcc-attestation-equivalence/", after: "." },
       ],
       },
       {
@@ -260,10 +269,10 @@ export const HUB_PORTALS: HubPortalMeta[] = [
     faqHeading: "Questions about Punjab services on PakPortalOnline",
     lastUpdated: "2026-12-13",
     intro: [
-      "Punjab runs more of daily life than any other level of government: the land record behind a plot sale, the board result a family waits for, the welfare card that reaches a widow or a farmer, and the electricity bill on the kitchen table. This portal brings those provincial services together — 64 cards in all, made up of 50 institution guides and 14 bill and vehicle pages that were already on PakPortalOnline. Welfare is the largest group, from the Himmat Card for persons with disabilities and the Rehmat Card to the Kissan, Livestock and Rashan cards, Asaan Karobar finance, Apni Chhat and Apni Zameen housing, and the solar panel and green tractor schemes. Alongside them sit all nine BISE boards, PLRA land record and PULSE verification, e-Stamping, the five development authorities, DLIMS driving licences, PPSC jobs and Honhaar and PEEF scholarships.",
+      "Punjab runs more of daily life than any other level of government: the land record behind a plot sale, the board result a family waits for, the welfare card that reaches a widow or a farmer, and the electricity bill on the kitchen table. This portal brings those provincial services together — 76 cards in all, made up of 62 institution guides and 14 bill and vehicle pages that were already on PakPortalOnline. Welfare is the largest group, from the Himmat Card for persons with disabilities and the Rehmat Card to the Kissan, Livestock and Rashan cards, Asaan Karobar finance, Apni Chhat and Apni Zameen housing, and the solar panel and green tractor schemes. Alongside them sit all nine BISE boards, PLRA land record and PULSE verification, e-Stamping, the five development authorities, DLIMS driving licences, PPSC jobs and Honhaar and PEEF scholarships.",
       "How a card works depends on the service. Five Punjab electricity bills — LESCO, MEPCO, FESCO, GEPCO and IESCO — are checked live inside PakPortalOnline through the official PITC system: enter the 14-digit reference number from your bill, type the security code the official portal shows, and the duplicate bill appears here. Everything else is an honest handoff. The guide page tells you what the official portal asks for, the steps in order and the warnings that matter, then sends you to the department's own website to finish. SNGPL gas, the five WASA water bills and the Suthra Punjab sanitation bill open on each provider's portal in the same way; PakPortalOnline never invents a bill or a record it cannot fetch.",
       "A few Punjab specifics deserve care. A Fard comes from PLRA — online through its portals or in person at an Arazi Record Center — and PULSE is the separate urban land verification and maps service, so the two pages are not interchangeable. Domicile certificates start at an e-Khidmat Markaz or through Maryam Ki Dastak doorstep services where rolled out; confirm the current domicile fee on the official portal before you apply. Development-authority pages check whether a housing scheme is approved or illegal in Lahore, Faisalabad, Rawalpindi, Multan and Gujranwala — always confirm the city, because scheme names repeat across Punjab.",
-      "With 64 cards, search earns its keep: type \"Fard\", \"Himmat\", \"result\" or your DISCO's name to cut the grid down, or use the category tabs to browse welfare, boards, land or utilities on their own. Search only filters this portal, so a federal service such as BISP or FBR filer status will not appear here — it is on the Pakistan portal linked below.",
+      "With 76 cards, search earns its keep: type \"Fard\", \"Himmat\", \"result\" or your DISCO's name to cut the grid down, or use the category tabs to browse welfare, boards, land or utilities on their own. Search only filters this portal, so a federal service such as BISP or FBR filer status will not appear here — it is on the Pakistan portal linked below.",
     ],
     introLink: {
       before: "For persons with disabilities, the ",
@@ -393,7 +402,7 @@ export const HUB_PORTALS: HubPortalMeta[] = [
       },
       {
         q: "Why does search here not find BISP or my FBR filer status?",
-        a: "Because those are federal services, and this portal's search only filters its own 64 Punjab cards. BISP 8171, Sehat Sahulat, FBR and HEC services are on the Pakistan portal linked at the foot of the page. ---",
+        a: "Because those are federal services, and this portal's search only filters its own 76 Punjab cards. BISP 8171, Sehat Sahulat, FBR and HEC services are on the Pakistan portal linked at the foot of the page. ---",
       },
     ],
   },
@@ -412,10 +421,10 @@ export const HUB_PORTALS: HubPortalMeta[] = [
     faqHeading: "Questions about Sindh services on PakPortalOnline",
     lastUpdated: "2026-12-13",
     intro: [
-      "Sindh's services divide naturally between Karachi and the rest of the province, and this portal keeps both in view. Its 29 cards — 23 institution guides plus six bill and vehicle pages — cover welfare support such as Sindh Zakat Guzara Allowance, the Benazir Hari Card for agriculture, Sindh Peoples Housing for flood affectees, and the worker and youth cards; the Sindh Zameen land record and e-Stamping; SPSC jobs; and a board section where Karachi alone has two separate boards. Electricity, gas and water bills that Sindh households already check on PakPortalOnline sit in the same grid, so a HESCO bill, a TRACS challan and a BSEK result are each one search away.",
+      "Sindh's services divide naturally between Karachi and the rest of the province, and this portal keeps both in view. Its 42 cards — 36 institution guides plus six bill and vehicle pages — cover welfare support such as Sindh Zakat Guzara Allowance, the Benazir Hari Card for agriculture, Sindh Peoples Housing for flood affectees, and the worker and youth cards; the Sindh Zameen land record and e-Stamping; SPSC jobs; and a board section where Karachi alone has two separate boards. Electricity, gas and water bills that Sindh households already check on PakPortalOnline sit in the same grid, so a HESCO bill, a TRACS challan and a BSEK result are each one search away.",
       "Two electricity bills are checked inside PakPortalOnline: HESCO and SEPCO, fetched live through the official PITC system with the 14-digit reference number from your bill and the security code the official portal displays. K-Electric is different — it runs its own duplicate-bill portal, so its card hands you over rather than fetching the bill here, and SSGC gas and KWSC Karachi water do the same. Every institution guide follows that handoff pattern: what the official portal will ask for, the steps in order, the warnings worth heeding, then a button to the department's own website where you enter your details yourself. PakPortalOnline does not run these services and never fabricates a record.",
       "Karachi drivers should note a change of system. Traffic challans are now checked on TRACS, the Traffic Regulation and Citation System run by Sindh Police, using CNIC, the mobile number registered to the vehicle and the vehicle number; TRACS replaced the old CTPL portal, so CTPL links still circulating in messages should not be used. Students face a similar fork: BIEK covers Intermediate and BSEK covers Matric in Karachi, while Hyderabad, Sukkur, Larkana and Mirpurkhas each have their own BISE, with technical and trade-testing boards beside them. Opening the wrong board's page is the commonest reason a result \"does not exist\".",
-      "Use the search box for a single word — \"challan\", \"Zameen\", \"Hari\", \"result\" — or tap a category tab to browse welfare, boards, land, transport or bills alone. The tabs filter only these 29 Sindh cards; federal services such as BISP and FBR filer status live on the Pakistan portal, linked below with the other provinces.",
+      "Use the search box for a single word — \"challan\", \"Zameen\", \"Hari\", \"result\" — or tap a category tab to browse welfare, boards, land, transport or bills alone. The tabs filter only these 42 Sindh cards; federal services such as BISP and FBR filer status live on the Pakistan portal, linked below with the other provinces.",
     ],
     clusters: [
       {
@@ -482,9 +491,29 @@ export const HUB_PORTALS: HubPortalMeta[] = [
       {
         categories: ["tax"],
         heading: "e-Pay Sindh and Sindh Revenue Board sales tax",
-        description: "Paying Sindh government charges through e-Pay Sindh and filing provincial sales tax with the Sindh Revenue Board.",
+        description: "Paying Sindh government charges through e-Pay Sindh and filing provincial sales tax with the Sindh Revenue Board, with each service on its official channel.",
       anchorLinks: [
         { before: "Businesses file through ", label: "SRB Sindh sales tax e-filing", href: "/institution/srb-sindh-sales-tax-efiling/", after: "." },
+      ],
+      },
+      {
+        categories: ["services"],
+        heading: "Sindh Police, Karachi municipal services and everyday help",
+        description: "Sindh Police online services, KMC Karachi municipal services, the Sindh Safe Cities Authority, PDMA Sindh disaster alerts and Sindh High Court cause lists — the everyday provincial services that are neither a bill nor a board result.",
+      anchorLinks: [
+        { before: "Residents start with ", label: "Sindh Police online services", href: "/institution/sindh-police-services/", after: ", Karachi municipal matters go through " },
+        { before: "", label: "KMC Karachi municipal services", href: "/institution/kmc-karachi/", after: ", and weather and relief updates through " },
+        { before: "", label: "PDMA Sindh disaster alerts", href: "/institution/pdma-sindh/", after: "." },
+      ],
+      },
+      {
+        categories: ["complaints"],
+        heading: "Complaints against Sindh departments, food businesses and withheld information",
+        description: "The Sindh Ombudsman for complaints against a department, the Sindh Information Commission for right-to-information requests, and the Sindh Food Authority for food-business complaints and licensing.",
+      anchorLinks: [
+        { before: "Department complaints go to the ", label: "Sindh Ombudsman complaint guide", href: "/institution/sindh-ombudsman-complaint/", after: ", information requests to the " },
+        { before: "", label: "Sindh Information Commission", href: "/institution/sindh-information-commission/", after: ", and food complaints to the " },
+        { before: "", label: "Sindh Food Authority", href: "/institution/sindh-food-authority/", after: "." },
       ],
       },
     ],
@@ -534,10 +563,10 @@ export const HUB_PORTALS: HubPortalMeta[] = [
     faqHeading: "Questions about Khyber Pakhtunkhwa services",
     lastUpdated: "2026-12-13",
     intro: [
-      "Khyber Pakhtunkhwa organises several services differently from the other provinces, and this portal is built around those differences. Its 29 cards — 26 institution guides and three bill pages — lead with Sehat Card Plus health cover and zakat and youth support, then the province's eight BISE boards, the eFard land record, vehicle and licence checks, KPPSC jobs and the Dastak citizen portal. Peshawar's water and sanitation bill and the divisional water companies have their own pages, because in KP water is a city-company service rather than a single provincial board.",
+      "Khyber Pakhtunkhwa organises several services differently from the other provinces, and this portal is built around those differences. Its 39 cards — 36 institution guides and three bill pages — lead with Sehat Card Plus health cover and zakat and youth support, then the province's eight BISE boards, the eFard land record, vehicle and licence checks, KPPSC jobs and the Dastak citizen portal. Peshawar's water and sanitation bill and the divisional water companies have their own pages, because in KP water is a city-company service rather than a single provincial board.",
       "Electricity is the one check completed inside PakPortalOnline: PESCO and TESCO bills are fetched live through the official PITC system when you enter the 14-digit reference number from your bill and the security code the official portal shows. SNGPL gas opens on the gas company's portal, and every institution guide is a handoff of the same honest kind — the page explains what the official portal or app asks for and the order to do things in, then sends you there to enter your own details. PakPortalOnline runs none of these services, holds no KP government record, and will not pretend a check exists where the province offers none.",
       "Three KP specifics catch people out. Zama KP, the Excise and Taxation service for token tax, vehicle verification and property tax, is a mobile app with no website at all, so any site claiming to be Zama KP should not be trusted; its guide explains getting the genuine app. The eFard portal only finds land records linked to your own CNIC, which means a buyer cannot inspect someone else's land from home and must use the Service Delivery Centre route the guide describes. And Dastak KP is the province's citizen-services and complaints channel, distinct from Punjab's doorstep service of a similar name — the guide keeps the two apart.",
-      "Search with a word such as \"Sehat\", \"eFard\", \"challan\" or your board's city to shorten the grid, or tap a category tab for boards, land, transport or bills. Filtering covers only these 29 KP cards; BISP, FBR and other federal services are on the Pakistan portal linked below.",
+      "Search with a word such as \"Sehat\", \"eFard\", \"challan\" or your board's city to shorten the grid, or tap a category tab for boards, land, transport or bills. Filtering covers only these 39 KP cards; BISP, FBR and other federal services are on the Pakistan portal linked below.",
     ],
     clusters: [
       {
@@ -595,7 +624,7 @@ export const HUB_PORTALS: HubPortalMeta[] = [
       {
         categories: ["tax"],
         heading: "KP Revenue Authority sales tax e-filing",
-        description: "Provincial sales tax registration and e-filing through the Khyber Pakhtunkhwa Revenue Authority for KP businesses.",
+        description: "Provincial sales tax registration and e-filing through the Khyber Pakhtunkhwa Revenue Authority for KP businesses, on the authority's own official system.",
       anchorLinks: [
         { before: "Businesses file through ", label: "KPRA sales tax e-filing", href: "/institution/kpra-sales-tax-efiling/", after: "." },
       ],
@@ -603,9 +632,19 @@ export const HUB_PORTALS: HubPortalMeta[] = [
       {
         categories: ["complaints"],
         heading: "Dastak KP citizen services and complaints",
-        description: "Filing and tracking complaints and reaching citizen services through Dastak KP, the province's own channel.",
+        description: "Filing and tracking complaints and reaching citizen services through Dastak KP, the province's own channel, plus KP helplines and service departments.",
       anchorLinks: [
         { before: "Residents start with the ", label: "Dastak KP citizen portal guide", href: "/institution/dastak-kp-citizen-portal/", after: "." },
+      ],
+      },
+      {
+        categories: ["services"],
+        heading: "Rescue 1122, disaster alerts, IT board, tourism and court lists in KP",
+        description: "Rescue 1122 KP emergency services, PDMA KP disaster alerts, the KP Information Technology Board, KP Tourism Authority help for visitors, and Peshawar High Court cause lists.",
+      anchorLinks: [
+        { before: "Emergencies start with ", label: "Rescue 1122 KP", href: "/institution/rescue-1122-kp/", after: ", weather and relief updates with " },
+        { before: "", label: "PDMA KP disaster alerts", href: "/institution/pdma-kp-helpline-1700/", after: ", and case lists with the " },
+        { before: "", label: "Peshawar High Court cause list", href: "/institution/peshawar-high-court-cause-list/", after: "." },
       ],
       },
     ],
@@ -655,10 +694,10 @@ export const HUB_PORTALS: HubPortalMeta[] = [
     faqHeading: "Questions about Balochistan services on PakPortalOnline",
     lastUpdated: "2026-12-13",
     intro: [
-      "Balochistan's portal is the smallest of the five, and it is deliberately honest about why. Its 20 cards — 18 institution guides and two bill pages — cover the Balochistan Health Card, social welfare and worker support, the Benazir Kissan Card, BBISE Quetta and technical board results, BPSC jobs and TEVTA courses, excise vehicle verification, Quetta driving licence checks, and the Q-WASA water bill. Where the province runs a genuine online service, the guide takes you to it; where it does not, the page explains the in-person route instead of dressing it up as a portal.",
+      "Balochistan's portal is deliberately honest about what the province does and does not run online. Its 28 cards — 26 institution guides and two bill pages — cover the Balochistan Health Card, social welfare and worker support, the Benazir Kissan Card, BBISE Quetta and technical board results, BPSC jobs and TEVTA courses, excise vehicle verification, Quetta driving licence checks, and the Q-WASA water bill. Where the province runs a genuine online service, the guide takes you to it; where it does not, the page explains the in-person route instead of dressing it up as a portal.",
       "One bill is checked inside PakPortalOnline: QESCO electricity, fetched live through the official PITC system with the 14-digit reference number from your bill and the security code the official portal displays. SSGC gas and Q-WASA Quetta water open on each provider's own portal, and every institution guide works as a handoff — what the official portal asks for, the steps in order, the warnings that matter, then a button to the department's website. PakPortalOnline is independent of the Government of Balochistan, holds none of its records, and never invents a lookup the province does not offer.",
       "Two limits shape this portal more than any other. There is no public online land-record search in Balochistan: a Fard is issued in person at an Arazi Record Centre with your CNIC and plot or owner identification, so the land page is a step-by-step guide to that visit, with e-Stamping and the Quetta and Gwadar development authorities beside it. Quetta likewise has no official online e-challan check, so there is no challan card here at all — keep the paper slip and pay at the counters it directs you to. Naming these gaps plainly is part of the service; a page promising either check online is not official.",
-      "Because the grid is short, browsing by category tab — welfare, boards, land, transport, bills — is often fastest, but the search box still helps with words like \"Health Card\", \"BBISE\" or \"Q-WASA\". Search filters only these 20 Balochistan cards; federal services such as BISP and Sehat Sahulat's federal programme are on the Pakistan portal linked below.",
+      "Because the grid is short, browsing by category tab — welfare, boards, land, transport, bills — is often fastest, but the search box still helps with words like \"Health Card\", \"BBISE\" or \"Q-WASA\". Search filters only these 28 Balochistan cards; federal services such as BISP and Sehat Sahulat's federal programme are on the Pakistan portal linked below.",
     ],
     clusters: [
       {
@@ -720,6 +759,25 @@ export const HUB_PORTALS: HubPortalMeta[] = [
         { before: "Businesses file through ", label: "BRA Balochistan sales tax", href: "/institution/bra-balochistan-sales-tax/", after: "." },
       ],
       },
+      {
+        categories: ["services"],
+        heading: "Disaster alerts and court cause lists in Balochistan",
+        description: "PDMA Balochistan weather alerts and disaster relief information, and Balochistan High Court cause lists and case status for litigants and lawyers.",
+      anchorLinks: [
+        { before: "Weather and relief updates come from ", label: "PDMA Balochistan alerts", href: "/institution/pdma-balochistan-alerts/", after: ", and case lists from the " },
+        { before: "", label: "Balochistan High Court cause list", href: "/institution/balochistan-high-court-cause-list/", after: "." },
+      ],
+      },
+      {
+        categories: ["complaints"],
+        heading: "Police, food, ombudsman and information complaints in Balochistan",
+        description: "Balochistan Police complaint and FIR guidance, the Balochistan Food Authority, the provincial Ombudsman for complaints against departments, and the Balochistan Information Commission for right-to-information requests.",
+      anchorLinks: [
+        { before: "Police matters start with the ", label: "Balochistan Police complaint guide", href: "/institution/balochistan-police-complaint/", after: ", department complaints with the " },
+        { before: "", label: "Balochistan Ombudsman online complaint", href: "/institution/balochistan-ombudsman-complaint/", after: ", and information requests with the " },
+        { before: "", label: "Balochistan Information Commission", href: "/institution/balochistan-information-commission-rti/", after: "." },
+      ],
+      },
     ],
     faqs: [
       {
@@ -744,7 +802,7 @@ export const HUB_PORTALS: HubPortalMeta[] = [
       },
       {
         q: "Why is this portal smaller than Punjab's?",
-        a: "Because it lists only services that genuinely exist online or as a clear in-person process: 18 institution guides and two bill pages. Punjab runs more digitised provincial schemes, so its portal is larger; padding Balochistan's grid with invented portals would mislead users.",
+        a: "Because it lists only services that genuinely exist online or as a clear in-person process: 26 institution guides and two bill pages. Punjab runs more digitised provincial schemes, so its portal is larger; padding Balochistan's grid with invented portals would mislead users.",
       },
       {
         q: "How were the official Balochistan links checked?",
@@ -759,17 +817,59 @@ export const HUB_PORTALS: HubPortalMeta[] = [
     short: "AJK",
     path: "/ajk-portal/",
     title: "Azad Kashmir Government Services Portal | PakPortalOnline",
-    description: "AJK services in one place: AJK PSC jobs, BISE Mirpur results, AJK Police complaints and the official AJK government portal — verified links, free.",
+    description: "AJK services in one place: electricity bill, AJK PSC jobs, BISE Mirpur results, AJK Police complaints and the official AJK government portal — verified links.",
     lastUpdated: "2026-12-23",
     sources: [{ label: "Government of Azad Jammu & Kashmir (ajk.gov.pk)", href: "https://ajk.gov.pk" }],
     faqHeading: "Questions about AJK services on PakPortalOnline",
     intro: [
-      "Azad Jammu and Kashmir runs its own public service commission, education board and police force, separate from the federal bodies and from Punjab across the line. This portal gathers the AJK services citizens ask for most: AJK PSC advertisements and applications, BISE Mirpur matric and intermediate results, AJK Police complaints and Khidmat Markaz services, and the official AJK government portal that links every department.",
-      "PakPortalOnline is an independent guide, not an AJK government department. Each card explains what the official service asks for and the order to do things in, then hands you to the department's own website, where you enter your details yourself. Where a service has no single online window — AJK's unified digital portal is still being operationalised — the guide says so plainly instead of inventing one.",
+      "Azad Jammu and Kashmir is a self-governing state with its own President, Prime Minister, Legislative Assembly and courts, and it runs its own public service commission, education board, police force and electricity department, separate from the federal bodies and from Punjab across the line. That is why AJK services do not sit on the Punjab portal or the federal portal: a merit job in an AJK department is advertised by the Azad Jammu & Kashmir Public Service Commission in Muzaffarabad, a matric or intermediate result for anywhere in AJK — Muzaffarabad, Rawalakot, Bagh, Kotli, Bhimber or Mirpur — is declared by the single Board of Intermediate & Secondary Education at Mirpur, and a police complaint belongs to the AJK Police. This portal gathers those AJK services in one place: the AJK electricity bill page, AJK PSC jobs, BISE Mirpur results, AJK Police complaints and Khidmat Markaz services, and the official AJK government portal that links every department.",
+      "How each card works depends on the service, and the portal is honest about the difference. The electricity bill is checked on the official PITC AJK page, not inside PakPortalOnline: the Azad Jammu and Kashmir Electricity Department prints an 18-digit reference number on current bills (older bills may show 14 digits), or a 10-digit Customer ID, and entering that number with the security code on the official page opens the current bill with its billing month, units, amount payable and due date. PakPortalOnline's live in-site lookup covers the 11 PITC electricity companies only, and AJKED is a separate government department, not a DISCO, so its card hands you over rather than pretending to fetch the bill here. Every other card follows the same handoff pattern: the guide explains what the official service asks for and the order to do things in, then sends you to the department's own website, where you enter your details yourself.",
+      "Three AJK specifics catch people out, and each guide names them plainly. AJKPSC application fees and payment channels are set advertisement by advertisement, so no single figure is safe to quote — pay only the amount and channel printed in your numbered advertisement, through the candidate portal reached from ajkpsc.gov.pk. BISE Mirpur results are free on ajkbise.net, checked by roll number under the correct class and session, with official gazettes for the complete record; an SMS result code circulated by third-party sites was not confirmed on the board's own pages, so it is deliberately not printed here. And AJK Police publishes distinct numbers for distinct situations — complaint by SMS to 9121 or online, Tourist Helpline 1422, and 15 or the nearest station for suspicious activity — so using the right route, taken only from ajkpolice.gok.pk, gets a faster response than a forwarded post.",
+      "The official portal of the AJK government, ajk.gov.pk, is an information and directory front door — an overview of AJK, government news and a departments section — not a single counter where every service is completed in one login. AJK's unified state digital portal was still being operationalised in late 2026, so services remain department-wise for now, and each guide says so instead of inventing a single window. Where no online route exists for a service, the correct route is the department or district office that owns the record, with your CNIC and supporting documents and a receipt or diary number for anything you submit. PakPortalOnline is an independent guide, not an AJK government department, and it holds none of your records.",
+      "To find a service quickly, type a word into the search box above the cards — \"PSC\", \"result\", \"police\" or \"bill\" all work — or tap a category tab to narrow the grid to jobs, boards, complaints, services or utilities. Search and tabs only filter this portal's cards; federal services such as BISP and FBR filer status, and Punjab services such as PLRA land record, live on their own portals, linked at the foot of this page. Before entering a CNIC, a roll number or a payment anywhere, check the address in your browser: official AJK addresses follow recognisable patterns — ajk.gov.pk, ajkpsc.gov.pk, ajkpolice.gok.pk and ajkbise.net — and a page asking for payment to a personal account is not official, however it is dressed.",
+    ],
+    clusters: [
+      {
+        categories: ["utilities"],
+        heading: "AJK electricity bill — checked on the official PITC AJK page",
+        description: "The AJKED duplicate bill route: 18-digit reference number (14 digits on older bills) or 10-digit Customer ID, entered with the security code on PITC's AJK page. PakPortalOnline does not fetch AJK bills in-site.",
+      anchorLinks: [
+        { before: "Start with the ", label: "AJK electricity bill guide", href: "/ajk-electricity-bill/", after: " for the reference-number format and the official portal link." },
+      ],
+      },
+      {
+        categories: ["jobs"],
+        heading: "AJK PSC jobs and merit recruitment",
+        description: "Numbered AJKPSC advertisements, the candidate portal, test and interview schedules and results, all published by the commission in Muzaffarabad. The fee and payment channel are set in each advertisement.",
+      anchorLinks: [
+        { before: "Applicants begin with the ", label: "AJK PSC jobs guide", href: "/institution/ajk-psc-jobs/", after: " before applying through the candidate portal." },
+      ],
+      },
+      {
+        categories: ["boards"],
+        heading: "BISE Mirpur matric and intermediate results",
+        description: "AJK's single board declares SSC and HSSC results for the whole of AJK at ajkbise.net, checked by roll number under the correct class and session, with official gazettes for the complete record.",
+      anchorLinks: [
+        { before: "Students check the ", label: "AJK BISE Mirpur result", href: "/institution/ajk-bise-mirpur-result/", after: " by roll number on the board's own site." },
+      ],
+      },
+      {
+        categories: ["complaints", "services"],
+        heading: "AJK Police complaints, licences and the government portal",
+        description: "Complaint by SMS 9121 or online, Tourist Helpline 1422, DLIMS and legacy driving-licence verification, character certificates through the Police Khidmat Markaz, and ajk.gov.pk as the directory to every AJK department.",
+      anchorLinks: [
+        { before: "Police matters start with the ", label: "AJK Police complaint and helpline guide", href: "/institution/ajk-police/", after: ", and department hunting with the " },
+        { before: "", label: "AJK government portal guide", href: "/institution/ajk-government-portal/", after: "." },
+      ],
+      },
     ],
     faqs: [
       { q: "Is this AJK portal run by the AJK government?", a: "No. PakPortalOnline is an independent information platform. Every application, result check and complaint happens on the AJK department's own official website, linked from each guide." },
-      { q: "Where do I check a BISE Mirpur result?", a: "On the AJK Board of Intermediate and Secondary Education, Mirpur website (ajkbise.net), using the roll number on the slip. The BISE Mirpur guide walks through the result services and warns about unverified SMS codes." },
+      { q: "Where do I check a BISE Mirpur result?", a: "On the AJK Board of Intermediate and Secondary Education, Mirpur website (ajkbise.net), using the roll number on the slip under the correct class and session. The BISE Mirpur guide walks through the result services, the official gazette, and warns about unverified SMS codes." },
+      { q: "How do I check my AJK electricity bill online?", a: "On the official PITC AJK page linked from the AJK electricity bill guide: enter the 18-digit reference number from a current bill (older bills may show 14 digits) or the 10-digit Customer ID, type the security code, and the current bill opens with its month, units, amount and due date. PakPortalOnline does not fetch AJK bills in-site." },
+      { q: "How do I apply for AJK PSC jobs?", a: "Read the current numbered advertisement at ajkpsc.gov.pk in full, check the post, qualification, age, quota and closing date against your documents, apply through the candidate portal, and pay the fee exactly as that advertisement directs — the amount and channel change by advertisement." },
+      { q: "How do I register a complaint with AJK Police?", a: "Online through the complaints service linked from ajkpolice.gok.pk, by SMS to 9121, or in person at a Complaint Redressal Center or your nearest police station. Tourists call 1422, and suspicious activity is reported on 15 or at the nearest station." },
+      { q: "Can I complete all AJK services on ajk.gov.pk with one login?", a: "No. The AJK government portal is an information and directory front door, and services are completed department-wise on each institution's own site while a unified state digital portal is being rolled out. Where no online route exists, use the department or district office that owns the record." },
     ],
   },
   {
@@ -778,18 +878,59 @@ export const HUB_PORTALS: HubPortalMeta[] = [
     name: "Gilgit-Baltistan — Regional Services",
     short: "Gilgit-Baltistan",
     path: "/gb-portal/",
-    title: "Gilgit-Baltistan Government Services Portal | PakPortalOnline",
+    title: "Gilgit-Baltistan Services Portal | PakPortalOnline",
     description: "Gilgit-Baltistan services: KIU examination board results, GB Police stations, government departments and the honest route to GB government jobs.",
     lastUpdated: "2026-12-23",
     sources: [{ label: "Government of Gilgit-Baltistan (gilgitbaltistan.gov.pk)", href: "https://gilgitbaltistan.gov.pk" }],
     faqHeading: "Questions about Gilgit-Baltistan services",
     intro: [
-      "Gilgit-Baltistan's services do not mirror a province exactly. School and college examinations run through the Karakoram International University Examination Board rather than a BISE, senior government recruitment is conducted by the federal FPSC on GB requisitions, and department services sit on the Government of Gilgit-Baltistan portal. This page gathers those routes honestly, including where a body people expect — a working GB Public Service Commission website — could not be verified.",
-      "PakPortalOnline is an independent guide, not a GB government department. Each card explains the verified route and links to the official website; nothing is checked inside PakPortalOnline, and no fee, helpline or portal is printed unless an official source states it.",
+      "Gilgit-Baltistan's services do not mirror a province exactly, and this portal is built around those differences. School and college examinations run through the Karakoram International University Examination Board rather than a BISE, senior government recruitment is conducted by the federal FPSC on GB requisitions, policing is the Gilgit-Baltistan Police's own force, and department services sit on the Government of Gilgit-Baltistan portal at gilgitbaltistan.gov.pk. This page gathers those routes honestly, including where a body people expect — a working GB Public Service Commission website, or a standalone board called BISE Karakoram — could not be verified, because naming those gaps plainly is what stops a candidate paying a lookalike site.",
+      "Start with the board question, because it decides where a result exists. There is no board called BISE Karakoram: GB's own matric and intermediate examinations are conducted by the Karakoram International University Examination Board, the External Examination wing of KIU in Gilgit, for its affiliated institutions, while many other GB institutions sit Federal Board (FBISE) examinations instead. The board named on the admit card or roll number slip settles it — a KIU result is checked by roll number at examinations.kiu.edu.pk under the correct exam year, examination and session, and an FBISE result will never appear on the KIU portal however correctly the roll number is typed. Checking the wrong board is the commonest reason GB students conclude a result is missing, so the KIU guide puts that check first.",
+      "Government jobs split the same honest way. A Gilgit-Baltistan Public Service Commission is envisaged in GB's governance framework and named in the GB government portal's own FAQ, but no operating commission website could be verified in December 2026, and candidate domains circulating on third-party sites were not confirmed and are not linked here. In practice, BS-16-and-above recruitment, including the GB Combined Competitive Examination for administrative posts, is conducted by FPSC on GB government requisitions, while lower-grade, contract and project posts are advertised by the recruiting GB department itself on its official site, the GB portal and in newspapers. The GB PSC guide explains both routes and warns against GBPSC lookalikes; the advertisement, wherever it is published, is the contract for qualification, domicile, age, fee and application method.",
+      "For policing, the official website is gbp.gov.pk, the force's noticeboard and directory rather than an online police station: it publishes the district-wise police station list with locations — Diamer, Astore, Gilgit, Ghizer, Nagar, Hunza, Skardu, Shigar, Kharmang and Ghanche, including women police stations listed for Chilas, Astore, Gilgit, Gahkuch, Hunza, Skardu and Khaplu — plus constable and corporal recruitment notices and shortlists, and a public feedback route. No force-wide helpline number was verified on the official pages read for this portal, so none is printed here; a crime, accident or emergency is reported at the nearest station to where the incident happened, because jurisdiction follows the location of the offence, and distances in GB make identifying the correct station before travelling essential.",
+      "The Government of Gilgit-Baltistan portal itself is a directory and noticeboard linking core departments outward to their own sites — Rescue 1122, Excise & Taxation, the Anti-Corruption Establishment, School Education, Information Technology, Water and Power and Mines and Minerals among them — with notifications, downloads, projects and citizen FAQs. There is no single GB login completing every service: each scheme, certificate and vacancy belongs to a department and is completed on that department's site or at its office, and GB's terrain means many records still run through district offices in person, so confirming documents before a long journey matters. PakPortalOnline is an independent guide, not a GB government department; nothing is checked inside PakPortalOnline, and no fee, helpline or portal is printed unless an official source states it. Use the search box or category tabs to narrow these cards to jobs, boards, complaints or services, and check the address bar before entering a CNIC or roll number anywhere.",
+    ],
+    clusters: [
+      {
+        categories: ["jobs"],
+        heading: "GB government jobs — the FPSC and department routes",
+        description: "No verified GBPSC website exists: BS-16-and-above posts and the GB Combined Competitive Examination run through FPSC on GB requisitions, and other posts are advertised by the recruiting department itself.",
+      anchorLinks: [
+        { before: "Candidates start with the ", label: "GB PSC jobs guide", href: "/institution/gb-public-service-commission/", after: " for the honest recruitment routes and the lookalikes to avoid." },
+      ],
+      },
+      {
+        categories: ["boards"],
+        heading: "KIU Examination Board matric and intermediate results",
+        description: "SSC and HSSC results for KIU-affiliated institutions, checked by roll number at examinations.kiu.edu.pk under the correct year, examination and session. Many GB institutions sit FBISE instead — the admit card decides.",
+      anchorLinks: [
+        { before: "Students check the ", label: "KIU Examination Board result", href: "/institution/kiu-examination-board-result/", after: " by roll number on the university's examination portal." },
+      ],
+      },
+      {
+        categories: ["complaints"],
+        heading: "GB Police stations, recruitment and feedback",
+        description: "The district-wise station list with locations, women police stations, constable and corporal recruitment shortlists, and the public feedback route at gbp.gov.pk. No force-wide helpline was verified, so none is listed.",
+      anchorLinks: [
+        { before: "Residents and travellers use the ", label: "Gilgit-Baltistan Police guide", href: "/institution/gilgit-baltistan-police/", after: " to find the station covering an incident." },
+      ],
+      },
+      {
+        categories: ["services"],
+        heading: "GB government departments and official services",
+        description: "gilgitbaltistan.gov.pk as the directory to core departments — Rescue 1122, Excise & Taxation, Anti-Corruption, School Education, IT, Water and Power, Mines and Minerals — with notifications and citizen FAQs.",
+      anchorLinks: [
+        { before: "Department hunting starts with the ", label: "GB government portal guide", href: "/institution/gilgit-baltistan-government-portal/", after: "." },
+      ],
+      },
     ],
     faqs: [
       { q: "Is there a GB Public Service Commission website?", a: "No operating commission website could be verified in December 2026. Senior GB posts are recruited through FPSC on GB requisitions; the GB PSC guide explains the real routes and warns against look-alike sites." },
-      { q: "Which board publishes GB matric and inter results?", a: "The Karakoram International University Examination Board (External Examination KIU), not a BISE. Check the board named on the admit card, because some GB institutions affiliate with the Federal Board instead." },
+      { q: "Which board publishes GB matric and inter results?", a: "The Karakoram International University Examination Board (External Examination KIU), not a BISE, for its affiliated institutions. Check the board named on the admit card, because many GB institutions affiliate with the Federal Board instead." },
+      { q: "How do I check a KIU board result by roll number?", a: "Open examinations.kiu.edu.pk/results, select the exam year, examination (SSC-I, SSC-II, HSSC-I or HSSC-II) and session from your admit card, and enter the roll number exactly as printed, including any leading zero. Wrong selections return nothing for a genuine roll number." },
+      { q: "Where are lower-grade and departmental GB jobs advertised?", a: "By the recruiting department itself, on its official website, the GB government portal at gilgitbaltistan.gov.pk, and in newspapers. Follow that advertisement's qualification, domicile, age, fee and application method exactly." },
+      { q: "How do I find my police station in Gilgit-Baltistan, and is there a helpline?", a: "Open the district-wise station list on gbp.gov.pk, which gives each station's location including women police stations. No force-wide helpline was verified on the official pages read, so none is listed here — report at the nearest station to the incident." },
+      { q: "Can I complete all GB services on gilgitbaltistan.gov.pk with one login?", a: "No. The GB government portal is a directory and noticeboard linking core departments to their own sites; each service, scheme, certificate and vacancy belongs to a department and is completed there or at its office." },
     ],
   },
 

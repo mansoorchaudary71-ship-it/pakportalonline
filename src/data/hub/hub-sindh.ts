@@ -894,7 +894,7 @@ INSTITUTIONS.push(
     lastUpdated: "2026-12-23",
     blurb:
       "Check BIEK Karachi Intermediate (11th & 12th) results — gazette PDFs by class and group, or the online result portal.",
-    title: "BIEK Karachi Inter Result — Gazette & Online — PakPortalOnline",
+    title: "BIEK Karachi Inter Result — Gazette | PakPortalOnline",
     description:
       "BIEK Karachi Inter result: gazette PDF by class/group/year on biek.edu.pk — find your seat (roll) number. BIEK covers Inter only.",
     intro: [
@@ -986,7 +986,7 @@ INSTITUTIONS.push(
       "Check BSEK Karachi Matric results by roll number on the official board website — BSEK covers Matric; BIEK covers Inter.",
     title: "BSEK Karachi Matric Result Check — PakPortalOnline",
     description:
-      "BSEK Karachi Matric result: check by roll number on bsek.edu.pk. BSEK covers Matric for Karachi; BIEK covers Inter.",
+      "BSEK Karachi Matric result: check by roll number on bsek.edu.pk, selecting the Matric exam and session. BSEK covers Matric for Karachi; BIEK covers Inter.",
     intro: [
       "The Board of Secondary Education Karachi (BSEK) covers Matric for Karachi. Its official site is bsek.edu.pk. Karachi has two boards — BSEK for Matric and BIEK for Intermediate — and this portal has a separate page for each, so you check the right board for your class.",
       "Check the Matric result on bsek.edu.pk with your roll number, using the result link on the board's own website. Note: BSEK is named with its domain in the verification file's Karachi note, but it has no full verification row of its own — this page is flagged for a live-browser re-check, and no SMS code or result-subdomain claim is made here.",
@@ -1073,7 +1073,7 @@ INSTITUTIONS.push(
       "Check BISE Hyderabad results by seat (roll) number in the gazette PDF — SSC-I Science gazette announced 9 Dec 2026.",
     title: "BISE Hyderabad Result Check — Gazette PDF — PakPortalOnline",
     description:
-      "BISE Hyderabad result: open the gazette PDF on biseh.edu.pk and find your seat (roll) number. Covers 9 districts.",
+      "BISE Hyderabad result: open the gazette PDF on biseh.edu.pk via Important Updates and find your seat (roll) number. Covers Hyderabad, Thatta, Badin and 6 more.",
     intro: [
       "The Board of Intermediate & Secondary Education, Hyderabad publishes results on biseh.edu.pk. Check with your seat (roll) number: open the Important Updates box, follow the RESULT link for your exam, and find your number in the gazette PDF with Find-in-page. The SSC-I Science gazette was announced on 9 December 2026.",
       "The board covers Hyderabad, Matiari, Tando Allahyar, Tando Muhammad Khan, Jamshoro, Dadu, Thatta, Sujawal and Badin. The address bisehyd.edu.pk appears in one directory — it is not the verified address; use biseh.edu.pk.",
@@ -1326,9 +1326,9 @@ INSTITUTIONS.push(
     lastUpdated: "2026-12-23",
     blurb:
       "Check BISE Mirpurkhas results by seat (roll) number on the official board website — online enrolment at online.bisempk.edu.pk.",
-    title: "BISE Mirpurkhas Result Check by Roll Number — PakPortalOnline",
+    title: "BISE Mirpurkhas Result by Roll Number | PakPortalOnline",
     description:
-      "BISE Mirpurkhas result: enter your seat (roll) number on bisempk.edu.pk. Covers Mirpurkhas, Umerkot, Tharparkar.",
+      "BISE Mirpurkhas result: enter your seat (roll) number in the result search form on bisempk.edu.pk. Covers Mirpurkhas, Umerkot and Tharparkar districts.",
     intro: [
       "The Board of Intermediate & Secondary Education, Mirpurkhas publishes results on bisempk.edu.pk. Check with your seat (roll) number through the result search form on bisempk.edu.pk, as the board's guides describe. Online enrolment runs at online.bisempk.edu.pk.",
       "The board covers Mirpurkhas, Umerkot and Tharparkar. The address bisemirpurkhas.edu.pk appears in two directories — it is not the verified address; use bisempk.edu.pk.",

@@ -23,6 +23,11 @@ import {
 } from "../../data/hub/hubTypes";
 import { SEARCH_INDEX } from "../../data/hub/search-index";
 import { OfficialAppSection } from "../OfficialAppSection";
+import {
+  RelatedGuidesTools,
+  RouteSources,
+  hasSourcesHeading,
+} from "../PageMetaBlocks";
 
 /**
  * Related services (internal-link depth fix, 2026-12-15): institution
@@ -282,6 +287,27 @@ export function InstitutionPage(): ReactElement {
           </section>
         );
       })()}
+
+      {/*
+        Sources fallback (2026-12-23 QA gate): most institution records
+        already carry a Sources section inside their content blocks.
+        When they do not (e.g. a guide-only page whose data gains
+        `sources`/`officialUrl` later), render the labelled block from
+        the institution data fields so the page is never source-less
+        once data provides an official link. No link is invented when
+        data provides none.
+      */}
+      {!hasSourcesHeading(route) && <RouteSources route={route} />}
+
+      {/*
+        Related guides & tools (2026-12-23 QA gate): category-based
+        links into /guides/* and /tools/* so institution pages are no
+        longer an island apart from the guide cluster.
+      */}
+      <RelatedGuidesTools
+        category={inst.category}
+        slug={path.replace(/^\/institution\/|\/$/g, "")}
+      />
 
       {/* Independent-directory disclaimer (every handoff page). */}
       <p className="text-xs leading-relaxed text-ink-3 border-t border-line pt-4">

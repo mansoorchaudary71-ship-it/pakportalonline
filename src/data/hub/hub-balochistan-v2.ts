@@ -39,7 +39,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       "Verify your BBTE result by roll number — DAE, HND, Matric Tech and DIT.",
     title: "BBTE Quetta Result Verification by Roll Number",
     description:
-      "BBTE Quetta result verification by roll number at bbte.edu.pk/results — DAE, HND, Matric Tech and DIT.",
+      "BBTE Quetta result verification by roll number at bbte.edu.pk/results — DAE, HND, Matric Tech and DIT. Institutions verify via the board's Contact Us page.",
     intro: [
       "The Balochistan Board of Technical Education (BBTE), established in 1980 under the BBTE Ordinance, runs a result verification page at bbte.edu.pk/results. Its own wording is: “Result Verification … Individuals can only verify Examination Result using Roll Numbers” — with an “Enter Roll No.” field. The board covers DAE, HND, Matric Tech and DIT.",
       "One note: the latest news item on the board's site (DAE Annual Result 2023) is stale — but the result form itself is live. Departmental or institutional verification goes through the board's Contact Us page.",
@@ -1452,7 +1452,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
         type: "paragraph",
         text: "After registering, check that the record exists. On the official portal, open the Farmer Registration Status page, type your CNIC in the format 12345-1234567-1, and press Search. If a record exists, the page shows it; keep a screenshot with the date. If nothing shows, first re-check the CNIC digits and hyphens, then wait and search again if you registered very recently. If the record still does not appear, take your CNIC and land papers to the district Agriculture (Extension) office and ask them to trace or correct the entry. For unresolved problems, guides point to a complaint route on the portal and the department helpline shown on the official site, +92-311-1333294. Do not send your CNIC to unofficial numbers or social-media pages promising to \"activate\" the card.",
       },
-      { type: "heading", level: 2, text: "What registration unlocks — subsidies and HBL disbursement" },
+      { type: "heading", level: 2, text: "What registration opens up — subsidies and HBL disbursement" },
       {
         type: "paragraph",
         text: "When the Balochistan government formally approved the card's launch, reported by Dawn on 19 January 2026, it finalised an agreement with HBL Konnect and said farmers' bank accounts would be opened through HBL so financial assistance could be disbursed transparently. The same report said provincial assistance would come from time to time as subsidies covering seeds, fertilisers, agricultural pesticides and farm machinery, and that farmers who do not complete registration will not be issued the card. That is the pattern to expect: the card and registry stay constant, while individual offers — a seed subsidy one season, an input or machinery offer another — are announced with their own districts, conditions and dates.",

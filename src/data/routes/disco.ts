@@ -148,6 +148,54 @@ function discoSiblings(selfId: string) {
   }));
 }
 
+/**
+ * Province/region portal for each DISCO's service area, so a bill
+ * page also routes readers to that province's government services
+ * (land, boards, welfare, complaints). HAZECO's verified region —
+ * Abbottabad, Mansehra, Haripur, Battagram, Kohistan — is Hazara
+ * division in Khyber Pakhtunkhwa, hence the KPK portal.
+ */
+const PROVINCE_PORTAL: Record<string, { label: string; href: string }> = {
+  lesco: { label: "Punjab Government Services Portal", href: "/punjab-portal/" },
+  fesco: { label: "Punjab Government Services Portal", href: "/punjab-portal/" },
+  gepco: { label: "Punjab Government Services Portal", href: "/punjab-portal/" },
+  mepco: { label: "Punjab Government Services Portal", href: "/punjab-portal/" },
+  iesco: { label: "Punjab Government Services Portal", href: "/punjab-portal/" },
+  hesco: { label: "Sindh Government Services Portal", href: "/sindh-portal/" },
+  sepco: { label: "Sindh Government Services Portal", href: "/sindh-portal/" },
+  pesco: { label: "Khyber Pakhtunkhwa Government Services Portal", href: "/kpk-portal/" },
+  tesco: { label: "Khyber Pakhtunkhwa Government Services Portal", href: "/kpk-portal/" },
+  hazeco: { label: "Khyber Pakhtunkhwa Government Services Portal", href: "/kpk-portal/" },
+  qesco: { label: "Balochistan Government Services Portal", href: "/balochistan-portal/" },
+};
+
+/**
+ * Guides/tools block appended to every DISCO page (topical cluster):
+ * the calculator and the three bill guides a reader checking a bill
+ * needs next, plus the province portal for non-electricity services.
+ * Slugs verified against src/data/routes/tools.ts and guides.ts.
+ */
+function discoGuideBlocks(p: ProviderInfo): ContentBlock[] {
+  const portal = PROVINCE_PORTAL[p.id];
+  return [
+    { type: "heading", level: 2, text: `Guides and tools for your ${p.name} bill` },
+    {
+      type: "paragraph",
+      text: `Checking the bill is only the first step. Estimate next month's amount before it arrives with the electricity bill calculator, download a duplicate if the paper bill is lost, find the reference number if you cannot locate it on an old bill, and read how protected and unprotected slabs decide what each unit costs.${portal ? ` For provincial services beyond electricity — land record, board results, welfare cards and complaints — the ${portal.label} gathers the official routes for your area.` : ""}`,
+    },
+    {
+      type: "links",
+      items: [
+        { label: "Electricity Bill Calculator — estimate your bill", href: "/tools/electricity-bill-calculator/" },
+        { label: "Duplicate electricity bill download guide", href: "/guides/duplicate-electricity-bill-download/" },
+        { label: "Find your reference number and consumer ID", href: "/guides/find-reference-number-consumer-id/" },
+        { label: "Protected vs unprotected electricity slabs", href: "/guides/protected-vs-unprotected-electricity-slabs/" },
+        ...(portal ? [{ label: portal.label, href: portal.href }] : []),
+      ],
+    },
+  ];
+}
+
 const OTHER_BILLS = [
   { label: "Gas Bills", href: "/gas-bills/" },
   { label: "Water Bills", href: "/water-bills/" },
@@ -252,6 +300,7 @@ function discoContent(p: ProviderInfo): ContentBlock[] {
       blocks.push({ type: "list", ordered: true, items: section.list });
     }
   }
+  blocks.push(...discoGuideBlocks(p));
   blocks.push(
     { type: "heading", level: 2, text: "بل چیک کرنے کا طریقہ", lang: "ur" },
     { type: "list", ordered: true, lang: "ur", items: unique.urdu },

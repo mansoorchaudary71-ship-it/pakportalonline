@@ -44,7 +44,7 @@ const INSTITUTIONS: HubInstitution[] = [
     indexVerified: true,
     blurb:
       "Generate your WSSP Peshawar water, conservancy and sewerage bill online with your consumer code — the only KP water company with a bill generator.",
-    title: "WSSP Peshawar Water Bill — Online Generator — PakPortalOnline",
+    title: "WSSP Peshawar Water Bill Generator | PakPortalOnline",
     description:
       "WSSP Peshawar bill: generate your water, conservancy and sewerage bill online with your consumer code on wsspeshawar.org.pk. Helpline 1334.",
     intro: [
@@ -162,6 +162,10 @@ const INSTITUTIONS: HubInstitution[] = [
       "Verification note: the two company sites are confirmed by indexed official pages, but the direct fetch could not be completed — a live-browser re-check is recommended.",
     ],
     helpline: "1334",
+    sources: [
+      { label: "WSSC Swat (Mingora) — official site (wsscswat.org.pk)", href: "https://wsscswat.org.pk/" },
+      { label: "WSSC Mardan — official site (wsscm.org.pk)", href: "https://wsscm.org.pk/" },
+    ],
     faqs: [
       {
         q: "Can I check my WSSC bill online?",
@@ -252,7 +256,7 @@ const INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "Setting up your account" },
       {
         type: "paragraph",
-        text: "Registration is tied to your mobile number. You sign up with the number, confirm it with the one-time password sent by SMS, and set the verification PIN the app asks for. That PIN then guards the account, so treat it like a banking PIN: do not reuse your phone unlock code, and do not share the OTP with anyone who calls claiming to be from the department. If you change your SIM, expect to re-verify; an account locked to a dead number is a common reason owners end up back at the excise office with their CNIC and registration book.",
+        text: "Registration is tied to your mobile number. You sign up with the number, confirm it with the one-time password sent by SMS, and set the verification PIN the app asks for. That PIN then guards the account, so treat it like a banking PIN: do not reuse your phone screen-lock code, and do not share the OTP with anyone who calls claiming to be from the department. If you change your SIM, expect to re-verify; an account locked to a dead number is a common reason owners end up back at the excise office with their CNIC and registration book.",
       },
       { type: "heading", level: 2, text: "Verifying a vehicle before you pay — or before you buy" },
       {
@@ -773,7 +777,7 @@ const INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "Fraud warnings around KP licences" },
       {
         type: "paragraph",
-        text: "The province's licence fees are published, modest and paid by voucher or One Bill — any offer of a licence without a test, without biometrics or for cash to a personal account is an offer of a fake document, and driving on it compounds the offence. Imitation verification websites harvest CNIC numbers; the genuine doors are ptpkp.gov.pk for checking and the KP Dastak app for applying. Guard the trio of CNIC, licence number and date of birth as you would a bank credential, because together they unlock your e-Licence copy.",
+        text: "The province's licence fees are published, modest and paid by voucher or One Bill — any offer of a licence without a test, without biometrics or for cash to a personal account is an offer of a fake document, and driving on it compounds the offence. Imitation verification websites harvest CNIC numbers; the genuine doors are ptpkp.gov.pk for checking and the KP Dastak app for applying. Guard the trio of CNIC, licence number and date of birth as you would a bank credential, because together they open your e-Licence copy.",
       },
     ],
     afterFaq: [
@@ -1121,7 +1125,7 @@ const INSTITUTIONS: HubInstitution[] = [
       "Check BISE Peshawar results by roll number — Peshawar, Charsadda, Chitral, Khyber and Mohmand.",
     title: "BISE Peshawar Result by Roll Number — PakPortalOnline",
     description:
-      "BISE Peshawar result: check by roll number on bisep.edu.pk. Covers Peshawar, Charsadda, Chitral, Khyber, Mohmand.",
+      "BISE Peshawar result: check by roll number on bisep.edu.pk. Covers Peshawar, Charsadda, Chitral, Khyber and Mohmand. Use bisep.edu.pk only — not bisep.com.pk.",
     intro: [
       "The Board of Intermediate & Secondary Education, Peshawar covers Peshawar, Charsadda, Chitral, Khyber and Mohmand districts. Results are published on the board's Results page and checked by roll number.",
       "The SSC Annual-I 2026 result was announced on 4 August 2026. Note: bisep.com.pk is not verified — use bisep.edu.pk only.",
@@ -1283,7 +1287,7 @@ const INSTITUTIONS: HubInstitution[] = [
       "Check BISE Mardan results by roll number — Mardan, Nowshera and Swabi.",
     title: "BISE Mardan Result by Roll Number — PakPortalOnline",
     description:
-      "BISE Mardan result: check by roll number on bisemdn.edu.pk. Covers Mardan, Nowshera, Swabi.",
+      "BISE Mardan result: check by roll number on bisemdn.edu.pk, where a separate results site shows the current exam. Covers Mardan, Nowshera and Swabi districts.",
     intro: [
       "The Board of Intermediate & Secondary Education, Mardan covers Mardan, Nowshera and Swabi. Results are checked by roll number on the board's website (a separate results site shows the current exam).",
       "Note: bisemardan.edu.pk is not verified — use bisemdn.edu.pk only.",
@@ -1365,7 +1369,7 @@ const INSTITUTIONS: HubInstitution[] = [
       "Check BISE Swat results by roll number — Swat, Shangla and Buner.",
     title: "BISE Swat Result by Roll Number — PakPortalOnline",
     description:
-      "BISE Swat result: check by roll number, class, exam and year on bisess.edu.pk. Covers Swat, Shangla, Buner.",
+      "BISE Swat result: check by roll number, class, exam and year on bisess.edu.pk. Covers Swat, Shangla and Buner. Use bisess.edu.pk only; no SMS code is claimed.",
     intro: [
       "The Board of Intermediate & Secondary Education, Swat covers Swat, Shangla and Buner. Results are checked by roll number, with the class, exam and year, on bisess.edu.pk.",
       "Note: bisesswat.edu.pk is not verified — use bisess.edu.pk only. No SMS result service is claimed here: the SMS code reported for this board rests on thin evidence and is omitted.",
@@ -1528,7 +1532,7 @@ const INSTITUTIONS: HubInstitution[] = [
       "Check BISE Kohat results by roll number and captcha — Kohat, Karak, Hangu, Orakzai, Kurram.",
     title: "BISE Kohat Result by Roll Number — PakPortalOnline",
     description:
-      "BISE Kohat result: check by roll number + captcha on bisekt.edu.pk. Covers Kohat, Karak, Hangu, Orakzai, Kurram.",
+      "BISE Kohat result: check by roll number plus captcha on bisekt.edu.pk. Covers Kohat, Karak, Hangu, Orakzai and Kurram — five districts, one board search.",
     intro: [
       "The Board of Intermediate & Secondary Education, Kohat covers Kohat, Karak, Hangu, Orakzai and Kurram. Results are checked by roll number plus a captcha on bisekt.edu.pk.",
       "Kohat, Karak, Hangu, Orakzai and Kurram — BISE Kohat's five districts stretch from the settled Kohat valley into the merged tribal districts, and its result page at bisekt.edu.pk reflects a slightly more guarded approach than some boards: alongside the roll number, you complete a captcha before the result is shown. That small extra step is simply the board protecting its result system from automated abuse, and it is worth expecting so it does not read as an error. If the captcha is rejected, enter the new characters shown and submit again with the same roll number.",
@@ -1688,7 +1692,7 @@ const INSTITUTIONS: HubInstitution[] = [
       "Check BISE DI Khan results by roll number — DI Khan, Tank, Upper and Lower South Waziristan.",
     title: "BISE DI Khan Result by Roll Number — PakPortalOnline",
     description:
-      "BISE DI Khan result: check by roll number on bisedik.edu.pk. Covers DI Khan, Tank, Upper/Lower South Waziristan.",
+      "BISE DI Khan result: check by roll number on the current result page at bisedik.edu.pk. Covers DI Khan, Tank and Upper and Lower South Waziristan districts.",
     intro: [
       "The Board of Intermediate & Secondary Education, Dera Ismail Khan covers Dera Ismail Khan, Tank and Upper and Lower South Waziristan. Results are checked by roll number on the current result page at bisedik.edu.pk.",
       "Dera Ismail Khan, Tank and Upper and Lower South Waziristan form BISE DI Khan's territory — the southernmost board in Khyber Pakhtunkhwa, serving districts where a trip to the board office is a serious journey. That is precisely why the online result matters here: the current result page at bisedik.edu.pk lets a candidate in Tank or Waziristan see the same announcement, at the same moment, as a student in DI Khan city, using nothing but the roll number from the slip. No intermediary, no fee, and no waiting for a list to be pasted up somewhere.",

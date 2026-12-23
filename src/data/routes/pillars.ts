@@ -151,6 +151,26 @@ const HUB_LINKS: Record<string, HubLink[]> = {
       href: `/${p.id}-bill/`,
     })),
     {
+      label: "K-Electric bill",
+      note: "Karachi — duplicate bill on K-Electric's own portal.",
+      href: "/k-electric-bill/",
+    },
+    {
+      label: "AJK Electricity Bill",
+      note: "18-digit reference number on the official PITC AJK page.",
+      href: "/ajk-electricity-bill/",
+    },
+    {
+      label: "Net Metering Calculator",
+      note: "Solar import and export units, credit and payable balance.",
+      href: "/tools/net-metering-calculator/",
+    },
+    {
+      label: "Peak & Off-Peak Hours",
+      note: "Live peak-hours status and the seasonal time-of-use timetable.",
+      href: "/tools/peak-hours/",
+    },
+    {
       label: "Electricity bill calculator",
       note: "Estimate your bill from the Feb 2026 NEPRA tariff.",
       href: "/tools/electricity-bill-calculator/",
@@ -186,6 +206,11 @@ const HUB_LINKS: Record<string, HubLink[]> = {
       label: "SSGC bill",
       note: "How to check, tariff and helpline 1199.",
       href: "/ssgc-bill/",
+    },
+    {
+      label: "SNGPL & SSGC duplicate gas bill guide",
+      note: "Download a duplicate gas bill from either company, step by step.",
+      href: "/guides/sngpl-ssgc-duplicate-gas-bill/",
     },
     {
       label: "OGRA — tariff notifications",
@@ -243,6 +268,7 @@ const HUB_LINKS: Record<string, HubLink[]> = {
     { label: "StormFiber bill", note: "How to check on the official portal.", href: "/stormfiber-bill/" },
     { label: "Transworld bill", note: "How to check and helpline 1837.", href: "/transworld-bill/" },
     { label: "WorldCall bill", note: "How to check and helpline 111-111-965.", href: "/worldcall-bill/" },
+    { label: "Wi-Tribe bill", note: "No live portal — the helpline, email and SMS routes that still work.", href: "/wi-tribe-bill/" },
   ],
   "/suthra-punjab/": [
     {
@@ -291,6 +317,26 @@ const HUB_LINKS: Record<string, HubLink[]> = {
       label: "Sindh Vehicle Verification",
       note: "Excise Sindh record by registration number, all Sindh plates.",
       href: "/sindh-vehicle-verification/",
+    },
+    {
+      label: "Sindh e-Challan (TRACS)",
+      note: "Karachi challans by CNIC, registered mobile number and vehicle number.",
+      href: "/institution/sindh-e-challan/",
+    },
+    {
+      label: "KP e-Challan",
+      note: "Khyber Pakhtunkhwa Traffic Police e-challan verification.",
+      href: "/institution/kp-e-challan/",
+    },
+    {
+      label: "KP Vehicle Verification",
+      note: "KP Excise vehicle verification and token tax.",
+      href: "/institution/kp-vehicle-verification/",
+    },
+    {
+      label: "Balochistan Vehicle Verification",
+      note: "Balochistan Excise vehicle verification and tax.",
+      href: "/institution/balochistan-vehicle-verification/",
     },
   ],
 };
@@ -1390,7 +1436,7 @@ export const routes: RouteRecord[] = [
   ),
   buildHubRecord(
     "/mobile-bills/",
-    "Mobile Bill Check Online 2026 — Jazz, Zong, Telenor, Ufone | PakPortalOnline",
+    "Mobile Bill Check Online 2026 | PakPortalOnline",
     "Mobile postpaid bill check online 2026: Jazz, Zong, Telenor and Ufone — app, bill SMS, balance codes *1111#, *222#, *444#, *124# and helplines.",
     "Mobile Bills",
     mobileContent,

@@ -1602,6 +1602,8 @@ export const V3_INSTITUTIONS: HubInstitution[] = [
         type: "paragraph",
         text: "Keep copies of every submitted form and endorsement, and note the programme's financial year on your file. Universities should also keep their utilisation and completion reporting current after a grant is spent, because a clean record on one programme is the practical foundation for being trusted with the next, and unresolved audit observations can stall fresh approvals long after the original work is done. Where a notice gives an email or office for queries, use that channel in writing so the answer is on record, rather than relying on a phone assurance about eligibility or deadlines.",
       },
+      { type: "heading", level: 2, text: "What you need" },
+      { type: "list", items: ["Current grant application form for the relevant financial year", "Institutional endorsement where the form requires it", "Budgets, invitations or approvals specified by the programme", "CNIC, domicile and qualifications for job applications"] },
     ],
     stepsEn: [
       "For grants, download the current financial year's form from sindhhec.gov.pk and check eligibility.",
