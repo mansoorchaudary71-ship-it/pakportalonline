@@ -28,6 +28,7 @@ import { getRoute, type RouteComponentProps } from "../router/routes";
 import { useRouteLocation } from "../router/router";
 import { BillCheckerView } from "./BillCheckerView";
 import { ContentBlocks } from "./ContentBlocks";
+import { DISCO_UNIQUE } from "../data/routes/discoUnique";
 
 export function DiscoPage({
   providerId,
@@ -79,10 +80,8 @@ export function DiscoPage({
           {route?.heading ?? `${provider.name} Bill — Check Duplicate Bill Online`}
         </h1>
         <p className="text-[15px] leading-relaxed text-ink-2 max-w-[68ch]">
-          Check your {provider.name} electricity bill with your 14-digit
-          reference number. The bill is fetched live from the official
-          portal — no sign-up, no fee, and your reference number never
-          leaves this page except to fetch your bill.
+          {DISCO_UNIQUE[provider.id]?.standfirst ??
+            `Check your ${provider.name} electricity bill with your 14-digit reference number, fetched live from the official portal.`}
         </p>
         <dl className="flex flex-wrap gap-x-6 gap-y-2 text-sm">
           <div className="flex gap-2">

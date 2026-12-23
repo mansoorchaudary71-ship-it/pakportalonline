@@ -1009,9 +1009,6 @@ export function HomeView({
               </div>
             ))}
           </dl>
-          <p className="mt-2 text-right text-[9.5px] text-white/70">
-            Photo: Ali Mujtaba, Wikimedia Commons
-          </p>
         </div>
       </section>
 

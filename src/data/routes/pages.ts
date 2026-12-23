@@ -1116,6 +1116,11 @@ export const routes: RouteRecord[] = [
           "Figures in guides can go out of date when a tariff or fee changes by notification. The date on each page shows when it was last checked and updated.",
         ],
       },
+      { type: "heading", level: 2, text: "Photo credits" },
+      {
+        type: "paragraph",
+        text: "Homepage hero photograph of Faisal Mosque, Islamabad: Ali Mujtaba, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Ali_Mujtaba_WLM2021_FAISAL_MOSQUE_4.jpg). The photograph is displayed cropped to fill the hero area with a dark overlay for text readability.",
+      },
       { type: "heading", level: 2, text: "Corrections" },
       {
         type: "paragraph",

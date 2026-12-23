@@ -7,6 +7,8 @@
  * surcharge). Do not regenerate from a shared template.
  */
 export interface DiscoUniqueContent {
+  /** Unique header standfirst shown above the checker (no template line). */
+  standfirst: string;
   intro: string;
   sections: Array<{ h: string; paras: string[]; list?: string[] }>;
   urdu: string[];
@@ -15,6 +17,7 @@ export interface DiscoUniqueContent {
 
 export const DISCO_UNIQUE: Record<string, DiscoUniqueContent> = {
   "lesco": {
+    "standfirst": "Lahore, Sheikhupura, Kasur, Okara and Nankana homes can open the current LESCO bill with the 14-digit reference from any old copy \u2014 check the name and amount on screen before paying.",
     "intro": "A paper bill can vanish into a drawer in Lahore, get soaked during a monsoon evening in Kasur, or simply never reach a rented house in Sheikhupura, yet the payment date keeps moving closer. Lahore Electric Supply Company customers do not need to wait for a reprint at an office counter. With the fourteen-digit reference number printed on any earlier bill, a duplicate copy can be opened online in moments, checked line by line, saved as a PDF and paid through ordinary banking channels. This guide explains where that number sits, how the security code step works, what the extra charges on a bill generally mean, and which official routes to use when something looks wrong.",
     "sections": [
       {
@@ -94,6 +97,13 @@ export const DISCO_UNIQUE: Record<string, DiscoUniqueContent> = {
           "Helpline 118 is toll-free, day and night",
           "LESCO direct line: 042-99204811"
         ]
+      },
+      {
+        "h": "Renting in Lahore: settle the bill before you move",
+        "paras": [
+          "Tenancy changes are where LESCO bills most often turn into disputes. On the day you take a rented house or shop in Lahore, Sheikhupura or Kasur, photograph the meter reading, ask the landlord for the most recent bill, and check online whether any arrears are already travelling with that reference number. A balance left by the previous tenant does not disappear because a new family has moved in, so seeing it on day one lets both sides agree in writing who will clear it.",
+          "Repeat the same routine when you leave: note the reading, fetch the latest duplicate, pay what your period of occupation owes, and keep the receipt with the tenancy agreement. Landlords who collect a fixed monthly amount for electricity should still share the actual bill copy, because the reference number lets the tenant verify units and charges independently. That small transparency prevents the common end-of-tenancy argument about whether summer cooling or an old unpaid balance caused the final amount."
+        ]
       }
     ],
     "urdu": [
@@ -130,6 +140,7 @@ export const DISCO_UNIQUE: Record<string, DiscoUniqueContent> = {
     ]
   },
   "iesco": {
+    "standfirst": "For Islamabad, Rawalpindi, Attock, Chakwal and Jhelum connections, the 14-digit reference on a previous IESCO bill fetches the live duplicate here, with no office visit and no sign-up.",
     "intro": "Winter in Rawalpindi can mean heaters running through the night, while a summer afternoon in Islamabad keeps air conditioners working for hours, so electricity bills in this region rarely stay flat across the year. Islamabad Electric Supply Company customers who want to see the current bill before the paper copy turns up, or who have misplaced it altogether, can retrieve a duplicate online using the reference number from any previous month. The process takes only a minute, but small details matter: the correct company selection, digits entered without the trailing letter, and a quick check that the name on screen is really yours.",
     "sections": [
       {
@@ -211,6 +222,13 @@ export const DISCO_UNIQUE: Record<string, DiscoUniqueContent> = {
           "118 answers toll-free, around the clock",
           "IESCO direct line: 051-9252933"
         ]
+      },
+      {
+        "h": "Shared flats and student houses in the twin cities",
+        "paras": [
+          "Students and young professionals sharing a flat in Islamabad or Rawalpindi often split the IESCO bill by headcount, yet the connection itself belongs to the premises and one named consumer. The fairest routine is to fetch the duplicate as soon as it is issued, share the PDF in the house group, and divide the printed payable amount — not an estimate — before the due date. If one flatmate leaves mid-month, the meter reading on their last day gives the house a defensible split instead of a guess.",
+          "Keep a simple running record of who paid which month and through which wallet or bank app. When a landlord later asks for proof, or a departing flatmate questions an old share, the saved PDFs and transaction receipts answer in minutes. The reference number can be shared freely inside the house for viewing and paying the bill; bank passwords and one-time codes never need to travel with it."
+        ]
       }
     ],
     "urdu": [
@@ -247,6 +265,7 @@ export const DISCO_UNIQUE: Record<string, DiscoUniqueContent> = {
     ]
   },
   "mepco": {
+    "standfirst": "Multan and the southern Punjab districts MEPCO serves can retrieve this month's bill from the reference number alone \u2014 useful when the paper copy is still in transit or has gone missing.",
     "intro": "Heat defines the electricity year across much of the Multan region, where a household in Bahawalpur may run fans and coolers from morning to midnight and a shop in Sahiwal keeps its freezer working through every outage-free hour. Multan Electric Power Company issues the monthly bill for these connections, but the printed copy does not always survive the journey home. Fortunately the duplicate lives online: anyone holding the fourteen-digit reference number from a previous bill can pull up the current one, examine each charge, save it and pay it without visiting an office or waiting for a reprint.",
     "sections": [
       {
@@ -328,6 +347,13 @@ export const DISCO_UNIQUE: Record<string, DiscoUniqueContent> = {
           "SMS the reference to 8118",
           "MEPCO direct line: 061-9220313"
         ]
+      },
+      {
+        "h": "Homes, shops and tube wells on one connection",
+        "paras": [
+          "In Multan's surrounding districts a single MEPCO connection may serve a home together with a small shop, a dairy chiller or a tube well, and the bill then reflects every load combined. When the total jumps, separate the causes before disputing it: extra pumping hours in a dry spell, a longer gap between meter readings, guests during harvest, or arrears carried from a month that was only partly paid. Comparing units and reading dates with the previous bill usually shows which of these moved.",
+          "A weekly meter reading, taken at the same hour, turns that comparison into evidence. Note pumping days and busy shop days beside the reading, and an unusual week stands out while there is still time to act. If the printed reading does not match the meter at all, photograph the meter with the date visible and raise it through 118 or the complaint portal rather than letting the disputed amount roll into next month's arrears."
+        ]
       }
     ],
     "urdu": [
@@ -364,6 +390,7 @@ export const DISCO_UNIQUE: Record<string, DiscoUniqueContent> = {
     ]
   },
   "fesco": {
+    "standfirst": "Faisalabad, Jhang, Sargodha and neighbouring FESCO areas: enter the fourteen reference digits, pass the security code, and verify the payable amount and due date before paying.",
     "intro": "A Faisalabad household that cannot find this month's electricity bill does not need to wait for a second paper copy to arrive. With the 14-digit reference number from any earlier FESCO bill, you can open the current duplicate online, confirm the amount and due date, and pay through a bank or mobile wallet. This guide covers the reference, security code, lost bills, payment, charges and complaints.",
     "sections": [
       {
@@ -499,7 +526,7 @@ export const DISCO_UNIQUE: Record<string, DiscoUniqueContent> = {
         "a": "Enter the 14-digit reference number from the top-left of an earlier FESCO bill into the checker on this page, then type the security code shown in the image. The current bill opens through the official PITC system. Confirm the name, billing month and due date before paying through any channel."
       },
       {
-        "q": "Where exactly is the reference number printed?",
+        "q": "On a FESCO bill, where do I find the reference number?",
         "a": "It sits at the top-left of the bill and contains 14 digits. Type only those digits, without spaces, and leave out any R or U letter printed beside them. The separate 10-digit consumer ID identifies the connection but does not replace the reference number for fetching a duplicate bill online."
       },
       {
@@ -521,6 +548,7 @@ export const DISCO_UNIQUE: Record<string, DiscoUniqueContent> = {
     ]
   },
   "gepco": {
+    "standfirst": "Gujranwala to Mandi Bahauddin, GEPCO customers can pull up the official duplicate from an old bill's reference number and download the PDF for bank or wallet payment.",
     "intro": "The bill was due this week, the envelope never arrived, and now a household in Sialkot is wondering whether payment must wait. It does not. GEPCO consumers can pull up the current duplicate bill online with the reference number from an earlier month, check the payable amount in minutes, and settle it through a bank counter, JazzCash, Easypaisa or a banking app. Below is a practical walkthrough of the reference number, the security code, payment choices, late charges and complaint routes. Keep an old bill beside you; nearly every step returns to those fourteen digits.",
     "sections": [
       {
@@ -640,7 +668,7 @@ export const DISCO_UNIQUE: Record<string, DiscoUniqueContent> = {
         "a": "Take the 14-digit reference number from the top-left of any earlier GEPCO bill, enter it in the checker on this page, and type the security code shown. The latest bill loads through the official PITC system at bill.pitc.com.pk. Verify the name, month and due date before making payment."
       },
       {
-        "q": "Is the consumer ID the same as the reference number?",
+        "q": "GEPCO consumer ID or reference number — which one do I enter?",
         "a": "No, they are different identifiers. The reference number has 14 digits, appears at the top-left of the bill, and is what the duplicate-bill checker requires, without any R or U letter. The consumer ID has 10 digits and is mainly useful when discussing the connection with GEPCO staff."
       },
       {
@@ -652,7 +680,7 @@ export const DISCO_UNIQUE: Record<string, DiscoUniqueContent> = {
         "a": "Search your bank, JazzCash or Easypaisa history, document photographs and family messages for a previous payment showing the reference number. If that fails, call GEPCO on 055-9200516 or the toll-free 118 helpline for guidance on identifying the connection. Never hand banking passwords to anyone offering to help."
       },
       {
-        "q": "How much extra is charged for late payment?",
+        "q": "What does paying a GEPCO bill late actually cost?",
         "a": "Paying after the due date adds a late payment surcharge of 10%. The bill prints the higher amount payable after the due date, and that full figure should be paid. Paying only the original amount leaves a balance that can appear as arrears on the next month's bill."
       },
       {
@@ -662,6 +690,7 @@ export const DISCO_UNIQUE: Record<string, DiscoUniqueContent> = {
     ]
   },
   "pesco": {
+    "standfirst": "Peshawar, Mardan, Swat, Kohat and the wider PESCO region \u2014 first confirm PESCO is your supplier, then use the 14-digit reference to open the current bill in seconds.",
     "intro": "For consumers in Peshawar, Mardan, Swat and Kohat, a missing electricity bill no longer means a trip to the office just to learn the amount. The current PESCO duplicate can be opened online with the reference number printed on an earlier bill, checked against the due date, and paid from a phone or bank counter. One important change comes first, though: since 1 July 2025 the Hazara region, including Abbottabad, has moved from PESCO to HAZECO, so readers there should use their new company's bill route instead.",
     "sections": [
       {
@@ -773,15 +802,14 @@ export const DISCO_UNIQUE: Record<string, DiscoUniqueContent> = {
         "paras": [
           "Electricity planning in the PESCO region changes sharply with place and season. A home in Peshawar or Mardan may lean heavily on fans and cooling through long, hot months, while a family in Swat faces a different balance, with cooler nights but greater reliance on heating, lighting and water heating when temperatures fall. Kohat households may move between both patterns as the year turns. Instead of copying another city's routine, map your own: list the appliances that dominate in summer, those that return in winter, and the few that run all year. That seasonal map explains why two bills from the same house can look unrelated, and helps you prepare before the expensive months arrive.",
           "A meter reading diary is the most reliable companion to that map. Once a week, record the date, the meter reading, and a short note about the week: guests staying over, a cold spell, a heatwave, extra pumping, or a room closed off and unused. The difference between readings gives the units consumed, and the notes explain the story behind the number. Over two or three cycles, patterns emerge. You may find winter heating in one room costs more than expected, or summer cooling is concentrated in a few evening hours. With that evidence, small changes become targeted: servicing a fan, sealing a draughty door, shifting a load, or fixing a leaking tap that keeps a pump cycling.",
-          "Timing and payment discipline complete the plan. The peak windows are 5-9 in December to February, 6-10 in March to May, 7-11 in June to August, and 6-10 in September to November, so flexible tasks are best scheduled away from those hours where your routine allows. To avoid arrears, check each bill as soon as it arrives, compare its units and reading dates with your diary, and set aside the amount early instead of waiting for the due date. If a bill looks inconsistent with your records, query it promptly through the official channel shown on the bill rather than letting it sit unpaid while another cycle accumulates. Steady records, seasonal awareness and early payment keep surprises small."
+          "Timing and payment discipline complete the plan. Season by season, peak time runs 5pm-9pm (December-February), 6pm-10pm (March-May), 7pm-11pm (June-August) and 6pm-10pm (September-November), so flexible tasks are best scheduled away from those hours where your routine allows. To avoid arrears, check each bill as soon as it arrives, compare its units and reading dates with your diary, and set aside the amount early instead of waiting for the due date. If a bill looks inconsistent with your records, query it promptly through the official channel shown on the bill rather than letting it sit unpaid while another cycle accumulates. Steady records, seasonal awareness and early payment keep surprises small."
         ]
       },
       {
-        "h": "A Simple Bill Calendar for Homes in Swat, Kohat and Mardan",
+        "h": "After long outages: reading the next PESCO bill calmly",
         "paras": [
-          "A bill calendar suits PESCO households because the rhythm of the month is predictable even when daily life is not. Whether home is in Swat, Kohat or Mardan, mark three points on a wall calendar or phone reminder: the week the new bill is usually expected, the day you will check it, and the due date printed on it once it arrives. Set the checking reminder a few days before the due date rather than on the date itself, so there is time to arrange money or sort out a question without rushing.",
-          "Turn each month into the same short routine. Open the bill with your reference number, confirm the name and address are yours, then read the amount payable, the units consumed, any carried-forward balance, and the due date before paying anything. Paying a little early is calmer than paying at the last moment, especially in weeks when work, weather or family commitments crowd the calendar. Once payment is done, save the receipt, write the paid date beside the due date, and note the method used. That single line, repeated monthly, becomes a complete payment history you can consult whenever a later bill looks unclear.",
-          "Review the calendar as seasons change, because usage in a cold Swat winter and a hot Kohat or Mardan summer will not look alike, and heavier months deserve earlier saving rather than last-minute borrowing. Note the seasonal peak windows too, 5-9 during December-February and 7-11 during June-August, and plan heavy appliance use outside those hours where the household reasonably can. Finally, let one other trusted family member know where the reference number and receipts are kept. If illness or travel interrupts your routine, that person can follow the same calendar, check the bill, and keep the home's payments on schedule."
+          "A month with long supply interruptions can still produce a bill that looks ordinary, and that mismatch is what unsettles many PESCO households from Peshawar to Swat. Before assuming an error, read the parts in order: the meter reading dates, the units recorded between them, any arrears carried forward, and the fuel price adjustment line. A longer billing period, heaters or water motors working harder when supply returns, and an old unpaid balance can each lift the total without the reading itself being wrong.",
+          "If the printed reading genuinely does not resemble your meter, write down the current reading, photograph the meter, and report the difference through 118, PESCO's direct line or ccms.pitc.com.pk, keeping the complaint reference you are given. Pay the undisputed routine amount on time where you can, so a query about one line does not grow a late surcharge on the whole bill. Keeping that month's PDF beside your own reading note makes the follow-up conversation specific instead of emotional."
         ]
       }
     ],
@@ -819,6 +847,7 @@ export const DISCO_UNIQUE: Record<string, DiscoUniqueContent> = {
     ]
   },
   "hazeco": {
+    "standfirst": "Abbottabad, Mansehra, Haripur, Battagram and Kohistan homes in HAZECO's Hazara area can fetch the duplicate online instead of travelling to an office in cold weather.",
     "intro": "Hazara Electric Supply Company, known to most households simply as HAZECO, supplies electricity across the Hazara belt, including Abbottabad, Mansehra, Haripur, Battagram and Kohistan. If a printed HAZECO bill has gone missing, arrived damaged, or never reached your home, you do not need to visit an office just to learn what you owe. A duplicate copy can be viewed online through the PITC bill portal at bill.pitc.com.pk, and the same result can be checked on this page before you pay. Keep your reference number ready, confirm the amount and due date carefully, then settle through a bank, JazzCash, Easypaisa or a banking app. Checking early protects you from a late-payment surcharge and gives you time to question any charge that looks wrong.",
     "sections": [
       {
@@ -904,7 +933,7 @@ export const DISCO_UNIQUE: Record<string, DiscoUniqueContent> = {
         "paras": [
           "Cold evenings shape electricity use across Abbottabad, Mansehra, Haripur, Battagram and Kohistan, where a house may need room heating and hot water at the very hours everyone returns home. Instead of switching every appliance on together, plan the order. Warm the room that is actually occupied, close doors to unused spaces, and let bedding, curtains and suitable clothing do part of the work. A heater left running in an empty room adds units without adding comfort, so brief, deliberate use usually serves a family better than heating the whole house all night.",
           "The geyser deserves the same discipline. Heat water for the morning or evening need rather than keeping it ready around the clock, check that taps and pipes are not leaking warmed water away, and avoid running the geyser, heater, iron and water pump at the same moment where you can stagger them. If several people bathe one after another, one planned heating period may cover the household; if bathing times are scattered, shorter separate periods may avoid long standby losses. Note which routine your home follows for a week, read the meter at a fixed time, and compare a careful week with an unplanned one before blaming the tariff alone.",
-          "Timing completes the plan. The peak windows are 5-9 in December to February, 6-10 in March to May, 7-11 in June to August, and 6-10 in September to November. In the coldest months, that evening window overlaps exactly with heating and hot-water demand, so shifting laundry, ironing, pumping and other flexible jobs outside it can reduce pressure during the busiest hours, especially where time-of-use metering applies. Keep the routine realistic for mountain weather: comfort and health come first, but sequencing appliances, heating only occupied rooms and switching off promptly can keep a hill home warm without letting winter units drift upward unnoticed."
+          "Timing completes the plan. In Hazara the costly evening window is 5pm to 9pm in midwinter, 6pm to 10pm in spring and autumn, and 7pm to 11pm through the June-to-August stretch. In the coldest months, that evening window overlaps exactly with heating and hot-water demand, so shifting laundry, ironing, pumping and other flexible jobs outside it can reduce pressure during the busiest hours, especially where time-of-use metering applies. Keep the routine realistic for mountain weather: comfort and health come first, but sequencing appliances, heating only occupied rooms and switching off promptly can keep a hill home warm without letting winter units drift upward unnoticed."
         ]
       }
     ],
@@ -942,6 +971,7 @@ export const DISCO_UNIQUE: Record<string, DiscoUniqueContent> = {
     ]
   },
   "hesco": {
+    "standfirst": "Hyderabad and lower Sindh households supplied by HESCO can check the live bill with the reference number from a previous copy, then pay by bank, JazzCash, Easypaisa or app.",
     "intro": "Hyderabad Electric Supply Company, or HESCO, keeps the lights on across much of lower Sindh, from Hyderabad city to Mirpurkhas, Nawabshah, Thatta and Badin. Summer demand in this region is fierce, bills climb quickly, and a missing paper bill can leave a family guessing at a large amount. The safer habit is to pull a duplicate copy online through bill.pitc.com.pk, or check it right here, the moment the billing month closes. With the amount and due date confirmed, you can pay through a bank, JazzCash, Easypaisa or a mobile banking app, keep the receipt, and challenge any line that does not match your meter reading.",
     "sections": [
       {
@@ -1021,6 +1051,13 @@ export const DISCO_UNIQUE: Record<string, DiscoUniqueContent> = {
           "Track complaints: ccms.pitc.com.pk",
           "SMS alerts: 8118"
         ]
+      },
+      {
+        "h": "Heat, water pumping and the Hyderabad summer bill",
+        "paras": [
+          "Summer in Hyderabad and lower Sindh loads a HESCO bill from two directions at once: cooling through long hot afternoons, and water pumping whenever supply arrives. Fans, coolers and air conditioners running together in several rooms can push monthly units into costlier slabs even when each appliance feels modest on its own. Cooling the room people actually occupy, shading sun-facing windows and switching off empty rooms protects the slab position more reliably than enduring heat in short bursts.",
+          "Check the duplicate early in the month rather than on the due date. Reading the units, billing period and any arrears while there is still time lets a household spread the payment, query a reading that looks wrong, or trim flexible loads before the next cycle. Saving each month's PDF also builds the comparison that matters next summer: the same month last year, with similar weather, is the honest benchmark for whether usage really changed."
+        ]
       }
     ],
     "urdu": [
@@ -1035,7 +1072,7 @@ export const DISCO_UNIQUE: Record<string, DiscoUniqueContent> = {
         "a": "Use the checker on this page or visit bill.pitc.com.pk, enter your 14-digit reference number without the leading R or U, and complete the security code. The current bill appears immediately, and you can download the PDF, print it, and pay through any bank, JazzCash, Easypaisa or banking app."
       },
       {
-        "q": "What is the difference between the reference number and consumer ID?",
+        "q": "HESCO reference number vs consumer ID: what is the difference?",
         "a": "The reference number has fourteen digits, sits at the top-left of the bill, and is what the duplicate-bill checker and payment systems use. The consumer ID is a separate ten-digit number for identifying your connection in other enquiries, so saving both, clearly labelled, prevents confusion every month."
       },
       {
@@ -1057,6 +1094,7 @@ export const DISCO_UNIQUE: Record<string, DiscoUniqueContent> = {
     ]
   },
   "sepco": {
+    "standfirst": "Sukkur, Larkana, Shikarpur, Jacobabad and Dadu \u2014 SEPCO's upper Sindh customers can open the current duplicate here and skip the queue, keeping the PDF as payment proof.",
     "intro": "Sukkur Electric Power Company, widely called SEPCO, distributes electricity across upper Sindh, including Sukkur, Larkana, Shikarpur, Jacobabad and Dadu. In districts where summer temperatures soar and a single month's bill can strain a household budget, losing the paper bill is more than an inconvenience. Fortunately, a duplicate is available online through the PITC portal at bill.pitc.com.pk, and you can check it on this page with nothing more than your reference number. Confirm the amount, note the due date, pay through a bank, JazzCash, Easypaisa or an app, and keep the receipt safe. A two-minute check each month prevents surcharges, arrears and needless trips.",
     "sections": [
       {
@@ -1180,6 +1218,7 @@ export const DISCO_UNIQUE: Record<string, DiscoUniqueContent> = {
     ]
   },
   "qesco": {
+    "standfirst": "Quetta, Khuzdar, Sibi, Turbat and Gwadar connections: QESCO's duplicate bill is one reference number away, handy before a long journey across Balochistan.",
     "intro": "Quetta Electric Supply Company, known across Balochistan simply as QESCO, supplies electricity to Quetta and to towns and districts including Gwadar, Turbat, Khuzdar and Sibi. Distances here are long, and a trip to a subdivision office just to ask for a copy of a bill can take half a day. That is why checking your QESCO duplicate bill online matters: with the reference number printed on any earlier bill, you can open the current month's bill on your phone, confirm the amount and due date, and pay before the late payment surcharge applies. This page explains where to find that number, how the security code works, what each charge on the bill means, and where to complain when something looks wrong.",
     "sections": [
       {
@@ -1278,6 +1317,7 @@ export const DISCO_UNIQUE: Record<string, DiscoUniqueContent> = {
     ]
   },
   "tesco": {
+    "standfirst": "Khyber, Bajaur, Kurram, Mohmand and Waziristan families served by TESCO can view and pay the bill with the shared 14-digit reference \u2014 no bank password or code is ever needed here.",
     "intro": "Tribal Areas Electric Supply Company, shortened to TESCO, is the electricity distributor for the merged tribal districts, serving communities across Khyber, Bajaur, Kurram, Mohmand and Waziristan. In these areas a paper bill can arrive late, get lost on its way to a village, or be misplaced at home, yet the due date does not move. Checking your TESCO duplicate bill online solves that problem: one reference number from an earlier bill opens the current month's bill on a mobile phone, showing the units used, the amount payable and the last date for payment without the late surcharge. Below is how to find that number, use the security code, understand the charges, and get help when the bill looks wrong.",
     "sections": [
       {
@@ -1358,7 +1398,7 @@ export const DISCO_UNIQUE: Record<string, DiscoUniqueContent> = {
         "a": "TESCO, the Tribal Areas Electric Supply Company, serves the merged tribal districts including Khyber, Bajaur, Kurram, Mohmand and Waziristan. If your earlier bills carry the TESCO name, fetch your duplicate under TESCO even if you now pay the family's bill from another city."
       },
       {
-        "q": "What is the difference between the reference number and consumer ID?",
+        "q": "TESCO bills show two numbers — which one checks the duplicate?",
         "a": "The reference number has 14 digits, sits at the top-left of the bill, and is what the online duplicate check needs. The consumer ID has 10 digits and identifies the consumer in company records. Entering the consumer ID in the bill check is a common cause of failed searches."
       },
       {
