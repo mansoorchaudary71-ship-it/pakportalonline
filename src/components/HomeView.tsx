@@ -374,64 +374,79 @@ function lookupSpec(provider: ProviderInfo): {
   };
 }
 
-/** "Saved Reference Numbers" — quick-save bar on the home page.
- * Two sources, one row of 1-click chips:
- *  - tracked bills (App-owned, localStorage key
- *    pakportalonline_tracked_bills_v1) — shown with their nickname as the
- *    label, read-only here;
- *  - manually saved numbers (shared key pakportalonline_saved_refs_v1, see
- *    billStorage.ts) — a provider, a validated ID and a custom label
- *    (Home / Shop / Office).
- * Saving here never touches the tracker: it only adds a chip that
- * opens the company page with the number, like a bookmark. */
+/** Saved references, merged into the "Check your electricity bill" card
+ * (user 2026-12-23: no separate Saved Reference Numbers section).
+ * When the visitor types a reference number in the checker above, a
+ * compact save row appears here — pick a label (Home / Shop / Office)
+ * and press Save. Saved numbers stay as one-tap chips inside the same
+ * card. Storage is unchanged: manually saved numbers keep the shared
+ * pakportalonline_saved_refs_v1 key (see billStorage.ts), so numbers
+ * saved before this merge still appear; tracked bills (App-owned) are
+ * shown read-only with their nickname. Saving never touches the tracker. */
 
 const REF_LABELS = ["Home", "Shop", "Office"] as const;
 
-function SavedRefsBar({
+function SavedRefsInline({
   trackedBills,
   onOpenProvider,
+  lookupProvider,
+  lookupRef,
 }: {
   trackedBills: TrackedBill[];
   onOpenProvider: (providerId: string, referenceNumber?: string) => void;
+  lookupProvider: ProviderInfo;
+  lookupRef: string;
 }) {
   const [savedRefs, setSavedRefs] = useState<SavedRef[]>(() => loadSavedRefs());
-  const [providerId, setProviderId] = useState<string>("lesco");
-  const [ref, setRef] = useState("");
   const [label, setLabel] = useState<string>("Home");
-  const [error, setError] = useState<string | null>(null);
-
-  const provider = PROVIDERS.find((p) => p.id === providerId) || PROVIDERS[0];
+  const [saveError, setSaveError] = useState<string | null>(null);
+  const [justSaved, setJustSaved] = useState<string | null>(null);
 
   const persist = (next: SavedRef[]) => {
     setSavedRefs(next);
     saveSavedRefs(next);
   };
 
-  const handleSave = (e: FormEvent) => {
-    e.preventDefault();
-    const validation = validateReferenceNumber(provider, ref);
-    if (!validation.valid) {
-      setError(validation.error || "Please check the reference number format.");
-      return;
-    }
-    const cleaned = validation.cleaned;
-    if (
-      savedRefs.some(
-        (r) => r.providerId === provider.id && r.referenceNumber === cleaned,
-      ) ||
+  const cleanedRef = lookupRef.replace(/[\s-]/g, "");
+
+  // The "Saved as …" confirmation belongs to the number just saved;
+  // typing a different number clears it.
+  useEffect(() => {
+    if (justSaved && cleanedRef !== justSaved) setJustSaved(null);
+  }, [cleanedRef, justSaved]);
+  const alreadySaved =
+    cleanedRef.length > 0 &&
+    (savedRefs.some(
+      (r) =>
+        r.providerId === lookupProvider.id &&
+        r.referenceNumber === cleanedRef,
+    ) ||
       trackedBills.some(
-        (b) => b.providerId === provider.id && b.referenceNumber === cleaned,
-      )
-    ) {
-      setError("That number is already saved.");
+        (b) =>
+          b.providerId === lookupProvider.id &&
+          b.referenceNumber === cleanedRef,
+      ));
+
+  const handleSave = () => {
+    const validation = validateReferenceNumber(lookupProvider, lookupRef);
+    if (!validation.valid) {
+      setSaveError(
+        validation.error || "Please check the reference number format.",
+      );
+      setJustSaved(null);
       return;
     }
-    setError(null);
+    if (alreadySaved) {
+      setSaveError("That number is already saved.");
+      setJustSaved(null);
+      return;
+    }
+    setSaveError(null);
     persist([
-      { providerId: provider.id, referenceNumber: cleaned, label },
+      { providerId: lookupProvider.id, referenceNumber: validation.cleaned, label },
       ...savedRefs,
     ]);
-    setRef("");
+    setJustSaved(validation.cleaned);
   };
 
   const removeSaved = (target: SavedRef) => {
@@ -458,102 +473,86 @@ function SavedRefsBar({
   ];
 
   return (
-    <section
-      aria-label="Saved reference numbers"
-      className="bg-surface rounded-2xl border border-slate-200/80 dark:border-line shadow-sm p-5 sm:p-6 space-y-4"
-    >
-      <div>
-        <h2 className="text-lg font-semibold tracking-[-0.01em] text-ink">
-          Saved Reference Numbers
-        </h2>
-        <p className="text-xs sm:text-sm text-ink-2 mt-0.5">
-          Save a number once with a label — Home, Shop or Office — and check
-          it with one tap next month. Saved only in this browser.
-        </p>
-      </div>
-      <form onSubmit={handleSave} noValidate className="flex flex-col sm:flex-row gap-2.5">
-        <label className="sr-only" htmlFor="saved-ref-provider">
-          Company
-        </label>
-        <select
-          id="saved-ref-provider"
-          value={providerId}
-          onChange={(e) => setProviderId(e.target.value)}
-          className="min-h-[48px] px-3 rounded-2xl bg-surface-2 border border-line text-sm font-medium text-ink focus:outline-none focus:border-oneui"
-        >
-          {PROVIDERS.map((p) => (
-            <option key={p.id} value={p.id}>
-              {p.name}
-            </option>
-          ))}
-        </select>
-        <label className="sr-only" htmlFor="saved-ref-number">
-          Reference number (14 digits)
-        </label>
-        {/* Saved-ref number — same search-bar pill as the home checker. */}
-        <div className="search-bar flex min-w-0 flex-1 items-center rounded-full px-4">
-          <input
-            id="saved-ref-number"
-            type="text"
-            inputMode="numeric"
-            value={ref}
-            onChange={(e) => {
-              setRef(e.target.value);
-              setError(null);
-            }}
-            placeholder="14-digit reference number"
-            className="min-w-0 flex-1 bg-transparent min-h-[44px] text-[15px] font-semibold font-mono-tabular text-ink placeholder:text-ink-3 placeholder:font-medium focus:outline-none"
-          />
+    <div className="mt-4 border-t border-[#e3eaf3] pt-4">
+      {cleanedRef.length > 0 && (
+        <div className="flex flex-wrap items-center gap-2">
+          {alreadySaved ? (
+            !justSaved && (
+            <p className="inline-flex items-center gap-1.5 text-[13px] font-semibold text-[#0b2d54]">
+              <Check className="h-4 w-4 text-[#cca125]" aria-hidden="true" />
+              This number is saved — tap it below next month.
+            </p>
+            )
+          ) : (
+            <>
+              <span className="text-[13px] font-semibold text-[#071c36]">
+                Save this number for next month:
+              </span>
+              <label className="sr-only" htmlFor="save-ref-label">
+                Label
+              </label>
+              <select
+                id="save-ref-label"
+                value={label}
+                onChange={(e) => setLabel(e.target.value)}
+                className="min-h-[40px] cursor-pointer rounded-[4px] border border-[#dbe3ee] bg-white px-3 text-sm font-semibold text-[#071c36] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#cca125]"
+              >
+                {REF_LABELS.map((l) => (
+                  <option key={l} value={l}>
+                    {l}
+                  </option>
+                ))}
+              </select>
+              <button
+                type="button"
+                onClick={handleSave}
+                className="inline-flex min-h-[40px] items-center justify-center rounded-[4px] bg-[#0b2d54] px-5 text-sm font-extrabold text-white transition hover:bg-[#071c36] active:scale-[0.97]"
+              >
+                Save number
+              </button>
+              <span className="text-xs text-ink-3">
+                Saved only in this browser.
+              </span>
+            </>
+          )}
         </div>
-        <label className="sr-only" htmlFor="saved-ref-label">
-          Label
-        </label>
-        <select
-          id="saved-ref-label"
-          value={label}
-          onChange={(e) => setLabel(e.target.value)}
-          className="min-h-[48px] px-3 rounded-2xl bg-surface-2 border border-line text-sm font-medium text-ink focus:outline-none focus:border-oneui"
-        >
-          {REF_LABELS.map((l) => (
-            <option key={l} value={l}>
-              {l}
-            </option>
-          ))}
-        </select>
-        <button
-          type="submit"
-          className="btn-gradient min-h-[42px] px-5 rounded-full text-sm font-medium self-center inline-flex items-center justify-center gap-2 whitespace-nowrap"
-        >
-          Save number
-        </button>
-      </form>
-      {error && (
+      )}
+      {saveError && (
         <p
           role="alert"
-          className="flex items-center gap-2 bg-oneui-red-soft text-oneui-red-text font-semibold text-sm px-4 py-2 rounded-[14px]"
+          className="mt-2.5 flex items-center gap-2 rounded-[4px] bg-oneui-red-soft px-4 py-2 text-sm font-semibold text-oneui-red-text"
         >
-          <AlertTriangle className="w-4 h-4 shrink-0" />
-          <span>{error}</span>
+          <AlertTriangle className="h-4 w-4 shrink-0" aria-hidden="true" />
+          <span>{saveError}</span>
+        </p>
+      )}
+      {justSaved && !saveError && (
+        <p className="mt-2.5 inline-flex items-center gap-1.5 text-[13px] font-semibold text-[#0b2d54]">
+          <Check className="h-4 w-4 text-[#cca125]" aria-hidden="true" />
+          Saved as {label} — one tap below checks it next month.
         </p>
       )}
       {chips.length > 0 ? (
-        <div className="flex flex-wrap gap-2">
+        <div className="mt-3 flex flex-wrap items-center gap-2">
+          <span className="text-xs font-bold uppercase tracking-[0.08em] text-ink-3">
+            Saved numbers
+          </span>
           {chips.map((chip) => {
             const p = PROVIDERS.find((x) => x.id === chip.providerId);
             return (
               <span
                 key={`${chip.providerId}-${chip.referenceNumber}`}
-                className="inline-flex items-center gap-1.5 rounded-full border border-line bg-surface-2 pl-3 pr-1.5 py-1.5 text-xs"
+                className="inline-flex items-center gap-1.5 rounded-[4px] border border-[#dbe3ee] bg-[#f4f7fb] py-1.5 pl-3 pr-1.5 text-xs"
               >
                 <button
                   type="button"
                   onClick={() =>
                     onOpenProvider(chip.providerId, chip.referenceNumber)
                   }
-                  className="inline-flex items-center gap-1.5 font-medium text-ink hover:text-oneui-text"
+                  className="inline-flex items-center gap-1.5 font-medium text-ink hover:text-[#0b2d54]"
                   aria-label={`Check ${chip.label} bill, ${p?.name ?? chip.providerId} ${chip.referenceNumber}`}
                 >
-                  <span className="text-oneui-text font-semibold">{chip.label}</span>
+                  <span className="font-semibold text-[#0b2d54]">{chip.label}</span>
                   <span className="text-ink-2">{p?.name ?? chip.providerId}</span>
                   <span className="font-mono-tabular font-semibold">
                     {chip.referenceNumber}
@@ -564,7 +563,7 @@ function SavedRefsBar({
                     type="button"
                     onClick={() => removeSaved(chip)}
                     aria-label={`Remove saved number ${chip.label}`}
-                    className="w-6 h-6 inline-flex items-center justify-center rounded-full text-ink-3 hover:text-oneui-red-text hover:bg-oneui-red-soft text-sm leading-none"
+                    className="inline-flex h-6 w-6 items-center justify-center rounded-[4px] text-sm leading-none text-ink-3 hover:bg-oneui-red-soft hover:text-oneui-red-text"
                   >
                     ×
                   </button>
@@ -574,12 +573,14 @@ function SavedRefsBar({
           })}
         </div>
       ) : (
-        <p className="text-xs text-ink-3">
-          No numbers saved yet — save your home, shop or office number above
-          and it will appear here for one-tap checks.
-        </p>
+        cleanedRef.length === 0 && (
+          <p className="text-xs text-ink-3">
+            Type your reference number above and you can save it here —
+            Home, Shop or Office — for one-tap checks next month.
+          </p>
+        )
       )}
-    </section>
+    </div>
   );
 }
 
@@ -1113,10 +1114,13 @@ export function HomeView({
               </p>
             )}
           </form>
+          <SavedRefsInline
+            trackedBills={visibleTrackedBills}
+            onOpenProvider={onOpenProvider}
+            lookupProvider={lookupProvider}
+            lookupRef={lookupRef}
+          />
         </section>
-
-      {/* Saved reference numbers — label a number once, one-tap lookup after */}
-      <SavedRefsBar trackedBills={visibleTrackedBills} onOpenProvider={onOpenProvider} />
 
       {/* 2. DISCOs — instant search + filter tabs above the grid; all
           other companies live in the tabs below the grid */}
