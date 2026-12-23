@@ -29,6 +29,7 @@ import { useRouteLocation } from "../router/router";
 import { BillCheckerView } from "./BillCheckerView";
 import { ContentBlocks } from "./ContentBlocks";
 import { DISCO_UNIQUE } from "../data/routes/discoUnique";
+import { OfficialAppSection } from "./OfficialAppSection";
 
 export function DiscoPage({
   providerId,
@@ -123,6 +124,9 @@ export function DiscoPage({
           <ContentBlocks blocks={content} />
         </section>
       )}
+
+      {/* Verified official mobile app (renders only when one exists). */}
+      <OfficialAppSection providerId={provider.id} />
 
       {/* FAQs — the same questions as the page's FAQPage JSON-LD. */}
       {faq.length > 0 && (

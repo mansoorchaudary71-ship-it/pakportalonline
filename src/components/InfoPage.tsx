@@ -26,6 +26,7 @@ import { PortalHandoff } from "./PortalHandoff";
 import { getRoute } from "../router/routes";
 import { useRouteLocation } from "../router/router";
 import { getProviderById } from "../utils/providers";
+import { OfficialAppSection } from "./OfficialAppSection";
 
 const H1_CLASS =
   "text-2xl sm:text-3xl font-semibold tracking-[-0.01em] text-ink";
@@ -87,6 +88,7 @@ export function InfoPage(): ReactElement {
             <ContentBlocks blocks={article} />
           </section>
         ) : null}
+        <OfficialAppSection providerId={handoff.provider} />
         {links ? (
           <section className="space-y-3">
             <h2 className="text-lg font-semibold text-ink">

@@ -22,6 +22,7 @@ import {
   categoryLabel,
 } from "../../data/hub/hubTypes";
 import { SEARCH_INDEX } from "../../data/hub/search-index";
+import { OfficialAppSection } from "../OfficialAppSection";
 
 /**
  * Related services (internal-link depth fix, 2026-12-15): institution
@@ -219,6 +220,9 @@ export function InstitutionPage(): ReactElement {
         </section>
       )}
 
+
+      {/* Verified official mobile app (renders only when one exists). */}
+      <OfficialAppSection institutionPath={path.endsWith("/") ? path : `${path}/`} />
 
       {/* FAQs */}
       {faq.length > 0 && (
