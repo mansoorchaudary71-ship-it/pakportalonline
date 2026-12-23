@@ -963,7 +963,9 @@ export function HomeView({
           bar, quick chips, rectangular stats table. */}
       <section id="bill-checker" className="relative w-full overflow-hidden bg-[#071c36] text-white">
         <img
-          src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Ali_Mujtaba_WLM2021_FAISAL_MOSQUE_4.jpg/1920px-Ali_Mujtaba_WLM2021_FAISAL_MOSQUE_4.jpg"
+          src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Ali_Mujtaba_WLM2021_FAISAL_MOSQUE_4.jpg/1280px-Ali_Mujtaba_WLM2021_FAISAL_MOSQUE_4.jpg"
+          srcSet="https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Ali_Mujtaba_WLM2021_FAISAL_MOSQUE_4.jpg/640px-Ali_Mujtaba_WLM2021_FAISAL_MOSQUE_4.jpg 640w, https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Ali_Mujtaba_WLM2021_FAISAL_MOSQUE_4.jpg/960px-Ali_Mujtaba_WLM2021_FAISAL_MOSQUE_4.jpg 960w, https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Ali_Mujtaba_WLM2021_FAISAL_MOSQUE_4.jpg/1280px-Ali_Mujtaba_WLM2021_FAISAL_MOSQUE_4.jpg 1280w, https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Ali_Mujtaba_WLM2021_FAISAL_MOSQUE_4.jpg/1920px-Ali_Mujtaba_WLM2021_FAISAL_MOSQUE_4.jpg 1920w"
+          sizes="100vw"
           alt=""
           aria-hidden="true"
           className="absolute inset-0 h-full w-full object-cover object-center"

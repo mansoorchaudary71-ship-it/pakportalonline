@@ -1,18 +1,30 @@
 {
-  "background_color": "#F8FAFC",
-  "description": "Pakistan utility and public-services portal directory — duplicate bill checks, calculators, guides and official portal links.",
+  "background_color": "#071C36",
+  "description": "Pakistan utility and public-services portal directory \u2014 duplicate bill checks, calculators, guides and official portal links.",
   "display": "standalone",
   "icons": [
     {
       "purpose": "any",
+      "sizes": "192x192",
+      "src": "icon-192.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "any",
+      "sizes": "512x512",
+      "src": "icon-512.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "any",
       "sizes": "any",
-      "src": "/favicon.svg",
+      "src": "favicon.svg",
       "type": "image/svg+xml"
     }
   ],
   "name": "PakPortalOnline",
-  "scope": "/",
+  "scope": ".",
   "short_name": "PakPortalOnline",
-  "start_url": "/",
+  "start_url": ".",
   "theme_color": "#0B2D54"
 }
