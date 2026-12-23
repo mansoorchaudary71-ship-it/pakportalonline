@@ -60,12 +60,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       "Search by your roll number.",
       "Open the Gazette for the full result list if you need it.",
     ],
-    stepsUr: [
-      "KPBTE result page kpbte.edu.pk/Pages/Result.aspx kholein.",
-      "List mein apna examination talash karein — masalan DAE Annual Examination 2026.",
-      "Apne roll number se talash karein.",
-      "Mukammal result list ke liye Gazette kholein.",
-    ],
     inputs: [
       "Roll number",
     ],
@@ -143,12 +137,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       "Find your roll number in the list to see your name, marks and Pass/Fail.",
       "For DIT registration and results, contact your institute.",
     ],
-    stepsUr: [
-      "KP Trade Testing Board results page kpttb.gov.pk/results/ kholein.",
-      "Apne institute ki result list talash karein.",
-      "List mein apna roll number talash karke apna naam, marks aur Pass/Fail dekhein.",
-      "DIT registration aur results ke liye apne institute se rabta karein.",
-    ],
     inputs: [
       "Institute name (to find the right list)",
       "Roll number (to find your result in the list)",
@@ -225,7 +213,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "KP-RETP grant rejected or pending — what to do first" },
       {
         type: "paragraph",
-        text: "Start by separating a true rejection from silence. The official portal page read for this guide publishes eligibility criteria, but it does not publish a public status-check tool, a closing date, or a notice saying whether a current round is open or closed. So do not treat a third-party \"status check\" site, a forwarded list, or an institute notice as your result. Roman Urdu mein: pehle apni ahliyat dobara check karein, phir shikayat karein — agar shartein poori nahi theen to appeal se nateeja nahi badlega. Re-check domicile, CNIC validity, qualification type, completion year and age band exactly as written below. If every condition is met and your case is still stuck, use the project's own grievance channel rather than an agent: the KP-RETP Grievance Redress Mechanism lists phone 091-9217957/59 and email grm@kpretp.gov.pk, with complaints also accepted by post or in person at the PMU, PDA Building, Block-A, 4th Floor, Phase-5, Hayatabad, Peshawar. Keep your registration details and documents ready when you contact them so your case can be identified.",
+        text: "Start by separating a true rejection from silence. The official portal page read for this guide publishes eligibility criteria, but it does not publish a public status-check tool, a closing date, or a notice saying whether a current round is open or closed. So do not treat a third-party \"status check\" site, a forwarded list, or an institute notice as your result. If every condition is met and your case is still stuck, use the project's own grievance channel rather than an agent: the KP-RETP Grievance Redress Mechanism lists phone 091-9217957/59 and email grm@kpretp.gov.pk, with complaints also accepted by post or in person at the PMU, PDA Building, Block-A, 4th Floor, Phase-5, Hayatabad, Peshawar. Keep your registration details and documents ready when you contact them so your case can be identified.",
       },
       { type: "heading", level: 2, text: "Eligibility check before you reapply" },
       {
@@ -287,7 +275,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "KP-RETP Grievance Redress Mechanism", href: "https://kpretp.gov.pk/grievance-redress-mechanism-grm/" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     helpline: "091-9217957/59",
@@ -407,11 +394,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
         type: "paragraph",
         text: "The department's published head office is Benevolent Fund Building, Peshawar Cantt, phone 091-9211937, email complaint.socialwelfare@gmail.com. Use those for a written complaint if the local route fails, including the widow's name, CNIC, district, committee and submission date. No separate Sahara helpline or SMS code was verified. Check the official portal for the latest figure before using any advertised number.",
       },
-      { type: "heading", level: 2, text: "Roman Urdu mein mukhtasar rehnumai" },
-      {
-        type: "paragraph",
-        text: "Sahara Card ki registration online nahi hoti. Bewa ko muft registration form apni Local Zakat Committee se lena hota hai, ya department ki website se download karna hota hai. Form ke sath apne computerised CNIC ki copy, tasdeeq shuda NADRA Family Registration Certificate aur marhoom shohar ka death certificate lazmi lagana hai. Form Local Zakat Committee ke chairman ko jama karayein. Jama karane ki aakhri tareekh ke taqreeban ek maah baad ZMIS ki widow search par apna record check karein. Agar record nazar na aaye to pehle chairman se, phir District Zakat Committee se rabta karein. Form par raqam darj nahi hai, is liye kisi ghair-mustanad number ya agent par bharosa na karein.",
-      },
       { type: "heading", level: 2, text: "اردو میں مختصر رہنمائی", lang: "ur" },
       {
         type: "paragraph",
@@ -443,7 +425,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "KP Information Department — fresh scrutiny of Sahara, Roshan and Umeed beneficiaries", href: "http://dgipr.kp.gov.pk/maulana-tayyab-qureshi-directs-scrutiny-of-beneficiaries-under-flagship-program-in-zakat-and-ushr-department/" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [
@@ -501,7 +482,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "Who is covered — every CNIC holder of the province" },
       {
         type: "paragraph",
-        text: "Unlike poverty-targeted schemes, Sehat Card Plus is presented by the KP government as a facility for every CNIC holder of Khyber Pakhtunkhwa. The same official statement adds that KP extends free healthcare services beyond its own citizens in some circumstances, mentioning residents of Gilgit-Baltistan and patients from Punjab benefiting at KP hospitals; treat that as a ministerial statement of reach, not as a personal entitlement you can assume at any desk. For a KP family, the practical foundation is identity and family record: a valid CNIC, children documented through the family's NADRA record, and permanent-residence details that match the province. If a marriage, birth, death or divorce has changed the family since the CNIC was issued, update the record before an emergency forces the issue. Roman Urdu mein: CNIC aur khandan ka NADRA record durust rakhein, hospital mein sab se pehle yahi check hota hai.",
+        text: "Unlike poverty-targeted schemes, Sehat Card Plus is presented by the KP government as a facility for every CNIC holder of Khyber Pakhtunkhwa. The same official statement adds that KP extends free healthcare services beyond its own citizens in some circumstances, mentioning residents of Gilgit-Baltistan and patients from Punjab benefiting at KP hospitals; treat that as a ministerial statement of reach, not as a personal entitlement you can assume at any desk. For a KP family, the practical foundation is identity and family record: a valid CNIC, children documented through the family's NADRA record, and permanent-residence details that match the province. If a marriage, birth, death or divorce has changed the family since the CNIC was issued, update the record before an emergency forces the issue.",
       },
       { type: "heading", level: 2, text: "Sehat Card check by CNIC — confirm the current route first" },
       {
@@ -559,7 +540,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "DGIPR Khyber Pakhtunkhwa, Health Minister statement on Sehat Card Plus", href: "https://dgipr.kp.gov.pk/health-5-1-26-2/" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [
@@ -616,7 +596,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "Who runs KP e-Stamping — Board of Revenue with KPITB" },
       {
         type: "paragraph",
-        text: "E-Stamping is a Board of Revenue, Khyber Pakhtunkhwa initiative, with the system jointly developed by KPITB — the Khyber Pakhtunkhwa Information Technology Board — and the Board's technical team. A service level agreement among KPITB, the Board of Revenue and Bank of Khyber was signed on 9 September 2024, making Bank of Khyber the authorised banking channel for end-to-end digital issuance of stamp papers. The Revenue Department describes the system as province-wide, with transactions stored in a centralised database for auditability and real-time revenue monitoring, and with e-Stamping integrated into e-Registry so stamps can be used during deed registration without manual verification. Roman Urdu mein: stamp paper ab online challan aur bank payment se banta hai, purani back-date wali parchi ka daur khatam ho raha hai.",
+        text: "E-Stamping is a Board of Revenue, Khyber Pakhtunkhwa initiative, with the system jointly developed by KPITB — the Khyber Pakhtunkhwa Information Technology Board — and the Board's technical team. A service level agreement among KPITB, the Board of Revenue and Bank of Khyber was signed on 9 September 2024, making Bank of Khyber the authorised banking channel for end-to-end digital issuance of stamp papers. The Revenue Department describes the system as province-wide, with transactions stored in a centralised database for auditability and real-time revenue monitoring, and with e-Stamping integrated into e-Registry so stamps can be used during deed registration without manual verification.",
       },
       { type: "heading", level: 2, text: "What an e-stamp legally is" },
       {
@@ -681,7 +661,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "KP e-Stamping official portal", href: "https://estamping.kp.gov.pk" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [
@@ -818,16 +797,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
         type: "paragraph",
         text: "Use the contact route published on the Directorate of Youth Affairs official website, and keep your application reference, partner name and submission date ready. If your application was taken by a partner, raise the issue with that partner first and keep the response in writing; escalate to the Directorate with that record if it is not resolved. Check the official portal for the latest figure and contact details.",
       },
-      { type: "heading", level: 2, text: "Roman Urdu summary" },
-      {
-        type: "paragraph",
-        text: "Ehsaas Naujawan Programme Khyber Pakhtunkhwa ke naujawanon ke liye bila-sood qarz ki scheme hai, jo Directorate of Youth Affairs chalata hai. Sarkari maloomat ke mutabiq ye 18 se 35 saal ke naujawanon ke liye hai aur Bank of Khyber aur Akhuwat is ke partner hain. Qarz ki raqam, muddat aur apply karne ka sahi tareeqa sirf sarkari website kpyouthaffairs.gov.pk se confirm karein — kisi agent ko paisay na dein aur blog par likhi raqam par bharosa na karein.",
-      },
-      { type: "heading", level: 2, text: "Roman Urdu mein mukhtasar rehnumai" },
-      {
-        type: "paragraph",
-        text: "Ehsaas Naujawan Programme Khyber Pakhtunkhwa ke naujawanon ke liye bila-sood qarz ki scheme hai, jo Directorate of Youth Affairs chalata hai. Sarkari maloomat ke mutabiq ye 18 se 35 saal ke naujawanon ke liye hai aur Bank of Khyber aur Akhuwat is ke partner hain. Qarz ki raqam, muddat aur apply karne ka sahi tareeqa sirf sarkari website kpyouthaffairs.gov.pk se confirm karein — kisi agent ko paisay na dein aur blog par likhi raqam par bharosa na karein.",
-      },
     ],
     afterFaq: [
       { type: "heading", level: 2, text: "Compare other youth and business loans" },
@@ -851,7 +820,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "Directorate of Youth Affairs KP — official website (root domain of the publication above)", href: "https://kpyouthaffairs.gov.pk/" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [
@@ -905,13 +873,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       "Pay through One Bill, Easypaisa or a bank app, then download your learner permit.",
       "Licence verification: open Driving Licence, enter your licence number and CNIC.",
       "For renewal, duplicate or tracking, use the Driving Licence section of the portal.",
-    ],
-    stepsUr: [
-      "Dastak KP portal ecitizen.kp.gov.pk kholein (ya Dastak App).",
-      "Learner permit: apne CNIC aur mobile se register karein, CNIC ki copy upload karein, aur challan ya Pak ID app biometric se NADRA verification mukammal karein.",
-      "One Bill, Easypaisa ya bank app se payment karein, phir learner permit download karein.",
-      "Licence verification: Driving Licence kholein, apna licence number aur CNIC darj karein.",
-      "Renewal, duplicate ya tracking ke liye portal ke Driving Licence section ka istemal karein.",
     ],
     inputs: [
       "CNIC and mobile number (registration)",
@@ -997,7 +958,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "The un-approved (illegal) list — and the warning that matters most" },
       {
         type: "paragraph",
-        text: "PDA's un-approved list names schemes within its jurisdiction that do not have a valid NOC and are classified as illegal; the page read today names Peshawar Garden and Omal-Qura at Muza Rasheeda on G.T. Road, and Madina Residencia on G.T. Road. The more important sentence sits beneath the lists: only the approved societies listed are registered with PDA, and any other housing society — including the un-approved schemes named — is not registered. PDA asks buyers to verify with its office before making any investment, warning that investing in unregistered societies may result in financial loss and legal complications. Read that correctly: absence from the short illegal list does not make a scheme legal. If the society being marketed to you is not on the approved list, PDA's position is that it is not registered, whatever the sales office claims about approval being \"in process\". Roman Urdu mein: jo society PDA ki approved list mein nahi, usay registered na samjhein — payment se pehle daftar se tasdeeq karein.",
+        text: "PDA's un-approved list names schemes within its jurisdiction that do not have a valid NOC and are classified as illegal; the page read today names Peshawar Garden and Omal-Qura at Muza Rasheeda on G.T. Road, and Madina Residencia on G.T. Road. The more important sentence sits beneath the lists: only the approved societies listed are registered with PDA, and any other housing society — including the un-approved schemes named — is not registered. PDA asks buyers to verify with its office before making any investment, warning that investing in unregistered societies may result in financial loss and legal complications. Read that correctly: absence from the short illegal list does not make a scheme legal. If the society being marketed to you is not on the approved list, PDA's position is that it is not registered, whatever the sales office claims about approval being \"in process\".",
       },
       { type: "heading", level: 2, text: "How to verify a scheme — PDA's four steps" },
       {
@@ -1053,7 +1014,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "PDA rules & regulations", href: "https://pda.kp.gov.pk/rules" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     helpline: "091-9217026",
@@ -1121,7 +1081,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "Rates, reduced rates and exemptions" },
       {
         type: "paragraph",
-        text: "KPRA's FAQs give the standard rate as 15 percent, except telecommunication at 19.5 percent on the value of taxable services, and note there are other services on which a reduced rate applies. Read that as an anchor, not a universal answer: your exact service may sit at a reduced rate with conditions, may be exempt, or may carry input-tax restrictions that change your pricing. Map the service to the current Second Schedule and notifications on the KPRA website before quoting a client, and re-check when a finance act changes the schedule. Show sales tax separately on invoices so clients, withholding agents and auditors can see the tax element, and keep the classification reasoning on file. Roman Urdu mein: client ko rate batane se pehle KPRA schedule mein apni service ka rate lazmi confirm karein, andaza rate baad mein nuqsan deta hai. Where a client insists your service is exempt, ask for the notification relied on and verify it on the official portal rather than accepting a verbal assurance.",
+        text: "KPRA's FAQs give the standard rate as 15 percent, except telecommunication at 19.5 percent on the value of taxable services, and note there are other services on which a reduced rate applies. Read that as an anchor, not a universal answer: your exact service may sit at a reduced rate with conditions, may be exempt, or may carry input-tax restrictions that change your pricing. Map the service to the current Second Schedule and notifications on the KPRA website before quoting a client, and re-check when a finance act changes the schedule. Show sales tax separately on invoices so clients, withholding agents and auditors can see the tax element, and keep the classification reasoning on file. Where a client insists your service is exempt, ask for the notification relied on and verify it on the official portal rather than accepting a verbal assurance.",
       },
       { type: "heading", level: 2, text: "Monthly e-filing and challan payment" },
       {
@@ -1172,7 +1132,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "Collectorate of Appeals", href: "https://kpra.gov.pk/about/collectorate-of-appeals/" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [

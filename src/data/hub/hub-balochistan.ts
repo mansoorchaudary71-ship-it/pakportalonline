@@ -67,12 +67,6 @@ const INSTITUTIONS: HubInstitution[] = [
       "Choose Generate Bill or View Bill.",
       "Enter your consumer details from the bill and submit.",
     ],
-    stepsUr: [
-      "Q-WASA ki website qwasa.gob.pk kholein.",
-      "Citizen Services mein jayein aur \"Find my bill\" muntakhib karein — online billing portal khul jaye ga.",
-      "Generate Bill ya View Bill muntakhib karein.",
-      "Bill se apne consumer details darj karein aur submit karein.",
-    ],
     inputs: [
       "Consumer or account details from the bill (\"use your consumer details\")",
       "The exact field labels could not be read — the portal was not directly fetchable",
@@ -151,7 +145,7 @@ const INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "What a fard proves — and what it does not" },
       {
         type: "paragraph",
-        text: "A fard is an extract of the revenue record for a piece of land: the recorded owner or owners, the share, the area and identifiers such as mouza, khewat and khasra, and entries that affect the holding. Buyers ask for it because a sale deed alone only shows what a seller claimed; the fard shows what the revenue record currently says. Read it as a snapshot, not a guarantee. A fard can be genuine yet old, genuine yet for a different khasra, or genuine while a dispute, a pending mutation or a charge sits elsewhere in the file. That is why the practical rule in every province applies with extra force where records are partly paper: get a fresh fard close to payment, match every identifier against the deed and the plot on the ground, and ask what entries have been made since the copy in the seller's hand was issued. Roman Urdu mein: purani fard par paisa na dein, taza fard lein aur khasra number zameen se milayein.",
+        text: "A fard is an extract of the revenue record for a piece of land: the recorded owner or owners, the share, the area and identifiers such as mouza, khewat and khasra, and entries that affect the holding. Buyers ask for it because a sale deed alone only shows what a seller claimed; the fard shows what the revenue record currently says. Read it as a snapshot, not a guarantee. A fard can be genuine yet old, genuine yet for a different khasra, or genuine while a dispute, a pending mutation or a charge sits elsewhere in the file. That is why the practical rule in every province applies with extra force where records are partly paper: get a fresh fard close to payment, match every identifier against the deed and the plot on the ground, and ask what entries have been made since the copy in the seller's hand was issued.",
       },
       { type: "heading", level: 2, text: "BLRMIS status: digitisation is a programme, not a switch" },
       {
@@ -181,7 +175,7 @@ const INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "Buying safely in Balochistan — a short checklist" },
       {
         type: "paragraph",
-        text: "Before paying for land anywhere in Balochistan: obtain a fresh fard yourself or watch it being issued; match mouza, khasra, area and owner name against the deed and the physical plot; ask whether the mouza is computerised or manual and where the register sits; confirm registry charges and stamp duty officially on the day; complete mutation after registry and pull a post-mutation fard; and keep every challan and receipt. In Gwadar, also check the scheme side with the Gwadar Development Authority, because a revenue record and a development-authority approval answer different questions. If a seller resists any of these steps, that resistance is information. Roman Urdu mein: jo bechne wala taza fard aur mutation se katraye, us deal se ruk kar pehle record mukammal check karein.",
+        text: "Before paying for land anywhere in Balochistan: obtain a fresh fard yourself or watch it being issued; match mouza, khasra, area and owner name against the deed and the physical plot; ask whether the mouza is computerised or manual and where the register sits; confirm registry charges and stamp duty officially on the day; complete mutation after registry and pull a post-mutation fard; and keep every challan and receipt. In Gwadar, also check the scheme side with the Gwadar Development Authority, because a revenue record and a development-authority approval answer different questions. If a seller resists any of these steps, that resistance is information.",
       },
       {
         type: "paragraph",
@@ -211,7 +205,6 @@ const INSTITUTIONS: HubInstitution[] = [
       { label: "Board of Revenue Balochistan", href: "https://bor.balochistan.gov.pk" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     helpline: "(081) 9202667",
@@ -274,7 +267,7 @@ const INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "How to verify a vehicle by registration number" },
       {
         type: "paragraph",
-        text: "Reach the verification service through the department's own website, excise.balochistan.gov.pk, rather than through a forwarded link or a search advertisement, because unofficial sites borrow provincial names to look official. The department's own newsletter confirms that web-based online vehicle verification has been launched, alongside smart cards replacing traditional registration books. Enter the registration number exactly as it appears on the plate and registration book or smart card, and select the registration district if the form asks for it — a vehicle registered in Hub, Gwadar, Khuzdar or Turbat is not a Quetta record, and searching the wrong district can return nothing. Then compare what the record shows with the vehicle in front of you and the seller's documents: owner name, make and model, chassis and engine numbers, and registration district should all agree. If no record appears, or details conflict, do not pay and have the district Excise office check the file. Roman Urdu mein: number plate aur registration book ka number bilkul waisa hi likhein jaisa darj hai, aur district bhi sahi chunein.",
+        text: "Reach the verification service through the department's own website, excise.balochistan.gov.pk, rather than through a forwarded link or a search advertisement, because unofficial sites borrow provincial names to look official. The department's own newsletter confirms that web-based online vehicle verification has been launched, alongside smart cards replacing traditional registration books. Enter the registration number exactly as it appears on the plate and registration book or smart card, and select the registration district if the form asks for it — a vehicle registered in Hub, Gwadar, Khuzdar or Turbat is not a Quetta record, and searching the wrong district can return nothing. Then compare what the record shows with the vehicle in front of you and the seller's documents: owner name, make and model, chassis and engine numbers, and registration district should all agree. If no record appears, or details conflict, do not pay and have the district Excise office check the file.",
       },
       { type: "heading", level: 2, text: "Token tax, road tax and lifetime payment" },
       {
@@ -329,7 +322,6 @@ const INSTITUTIONS: HubInstitution[] = [
       { label: "Excise Balochistan newsletter Jul–Sep 2025", href: "https://excise.balochistan.gov.pk/wp-content/uploads/2025/11/EXC-NEWSLETTER-JULY-SEP-2025.pdf" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [
@@ -391,7 +383,7 @@ const INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "How to verify a licence by CNIC" },
       {
         type: "paragraph",
-        text: "Open qtp.gob.pk yourself by typing the address, rather than following a forwarded link, and choose the licence verification service. Enter the holder's CNIC number exactly as printed on the CNIC, complete any security check the form presents, and submit. Then compare every field returned against the physical card: name spelling, licence type, vehicle category and validity dates where shown. A match on name alone is not enough — a motorcycle-only category does not authorise driving a car, and an expired permanent licence is not made valid by appearing online. Save a dated screenshot for your own records, but never share a CNIC screenshot publicly; it is an identity document number, not a receipt. Roman Urdu mein: CNIC number sirf official qtp.gob.pk par likhein, kisi agent ya ghair-rasmi website ko na dein.",
+        text: "Open qtp.gob.pk yourself by typing the address, rather than following a forwarded link, and choose the licence verification service. Enter the holder's CNIC number exactly as printed on the CNIC, complete any security check the form presents, and submit. Then compare every field returned against the physical card: name spelling, licence type, vehicle category and validity dates where shown. A match on name alone is not enough — a motorcycle-only category does not authorise driving a car, and an expired permanent licence is not made valid by appearing online. Save a dated screenshot for your own records, but never share a CNIC screenshot publicly; it is an identity document number, not a receipt.",
       },
       { type: "heading", level: 2, text: "Learner permit to permanent licence" },
       {
@@ -416,7 +408,7 @@ const INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "Complaints and safe contact" },
       {
         type: "paragraph",
-        text: "No helpline number was verified on the official Quetta Traffic Police page read for this guide, so take contact details only from qtp.gob.pk itself and check the official portal for the latest figure or contact route. Avoid phone numbers in forwarded messages, comments and look-alike pages, especially any that ask for payment to \"activate\" verification. For a complaint, write down the date, office, service sought and documents submitted, and keep the verification screenshot and receipts together. Browse the Balochistan portal hub for related vehicle and challan services, and verify the vehicle separately from the licence — a genuine licence does not prove a vehicle's registration or tax record is clean.  Keep the verification result with your CNIC copy and licence copy in one folder, and re-verify after any renewal, duplicate issue or correction so the record you rely on is the record the department holds today, not the one you remember from an older card.",
+        text: "No helpline number was verified on the official Quetta Traffic Police page read for this guide, so take contact details only from qtp.gob.pk itself and check the official portal for the latest figure or contact route. Avoid phone numbers in forwarded messages, comments and look-alike pages, especially any that ask for payment to \"activate\" verification. For a complaint, write down the date, office, service sought and documents submitted, and keep the verification screenshot and receipts together. Browse the Balochistan portal hub for related vehicle and challan services, and verify the vehicle separately from the licence — a genuine licence does not prove a vehicle's registration or tax record is clean. Keep the verification result with your CNIC copy and licence copy in one folder, and re-verify after any renewal, duplicate issue or correction so the record you rely on is the record the department holds today, not the one you remember from an older card.",
       },
       {
         type: "paragraph",
@@ -445,7 +437,6 @@ const INSTITUTIONS: HubInstitution[] = [
       { label: "Quetta Traffic Police home", href: "https://qtp.gob.pk" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [
@@ -517,7 +508,7 @@ const INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "How to apply online and pay the Rs 800 fee" },
       {
         type: "paragraph",
-        text: "Complete your BPSC profile first, entering educational data and uploading images of degrees, detailed marks certificates and related documents before applying, as the commission advises on its homepage. Then submit the online application for the exact post at bpsc.gob.pk before 12 January 2027; no extra time is allowed for postal transit and applications after the due date are not accepted. Deposit Rs 800 for BPS-16 and BPS-17 posts online through the generic PSID via 1Link channels, including mobile banking such as EasyPaisa and JazzCash and banking apps, ATMs, internet banking, or over the counter at a 1Link member bank branch, following the guidelines under the Jobs tab. Roman Urdu mein: fees sirf PSID aur 1Link se jama karein, kisi shakhs ko naqad na dein. Keep payment proof and application details safe, and do not send a bank challan or treasury receipt to BPSC unless instructed; the commission says preserve it and produce it when appearing in the exam where applicable.",
+        text: "Complete your BPSC profile first, entering educational data and uploading images of degrees, detailed marks certificates and related documents before applying, as the commission advises on its homepage. Then submit the online application for the exact post at bpsc.gob.pk before 12 January 2027; no extra time is allowed for postal transit and applications after the due date are not accepted. Deposit Rs 800 for BPS-16 and BPS-17 posts online through the generic PSID via 1Link channels, including mobile banking such as EasyPaisa and JazzCash and banking apps, ATMs, internet banking, or over the counter at a 1Link member bank branch, following the guidelines under the Jobs tab. Keep payment proof and application details safe, and do not send a bank challan or treasury receipt to BPSC unless instructed; the commission says preserve it and produce it when appearing in the exam where applicable.",
       },
       { type: "heading", level: 2, text: "Test, roll number slip, viva voce and documents" },
       {
@@ -561,7 +552,6 @@ const INSTITUTIONS: HubInstitution[] = [
       { label: "BPSC Consolidated Advertisement No 10/2026", href: "https://bpsc.gob.pk/uploads/Jobs/1796814893.pdf" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     helpline: "081-9201601",
@@ -621,13 +611,6 @@ const INSTITUTIONS: HubInstitution[] = [
       "Choose SSC or HSSC.",
       "Enter your roll number (digits only), year, session and class, then Search Result.",
       "Gazette copies are on the Notifications page.",
-    ],
-    stepsUr: [
-      "Board ki website bbise.edu.pk kholein.",
-      "Results par jayein — result portal bbise.edu.pk/Result par hai.",
-      "SSC ya HSSC muntakhib karein.",
-      "Apna roll number (sirf digits), saal, session aur class darj karein, phir Search Result par click karein.",
-      "Gazette ki copies Notifications page par hain.",
     ],
     inputs: [
       "Level: SSC or HSSC",

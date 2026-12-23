@@ -65,7 +65,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "After you apply: where your file actually goes" },
       {
         type: "paragraph",
-        text: "Submitting the online form is the start of a bank process, not the end of one. Your application through the Prime Minister's Youth Programme portal is routed to a participating bank, which appraises the business, verifies documents and decides under the scheme rules set by the State Bank of Pakistan. That division of labour explains most confusion: the Youth Programme owns the scheme, the State Bank writes the terms, and the bank owns your file. Status questions therefore belong first to the portal account you applied from and then to the bank handling your case. Roman Urdu mein: form bharna pehla qadam hai, manzoori bank deta hai — koi darmiyani banda is faislay ko nahi badal sakta. Keep your CNIC, registered mobile and application details together, because every follow-up starts with them.",
+        text: "Submitting the online form is the start of a bank process, not the end of one. Your application through the Prime Minister's Youth Programme portal is routed to a participating bank, which appraises the business, verifies documents and decides under the scheme rules set by the State Bank of Pakistan. That division of labour explains most confusion: the Youth Programme owns the scheme, the State Bank writes the terms, and the bank owns your file. Status questions therefore belong first to the portal account you applied from and then to the bank handling your case. Keep your CNIC, registered mobile and application details together, because every follow-up starts with them.",
       },
       { type: "heading", level: 2, text: "The four tiers, including the new Rs 25 million tier" },
       {
@@ -131,7 +131,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "Press Information Department — Tier 4 announcement", href: "https://pid.gov.pk/site/press_detail/34717" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [
@@ -291,11 +290,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
         { label: "Punjab government services portal guide", href: "/punjab-portal/" },
         { text: "." },
       ] },
-      { type: "heading", level: 2, text: "Roman Urdu mein mukhtasar rehnumai" },
-      {
-        type: "paragraph",
-        text: "Akhuwat aik ghair-sarkari, not-for-profit idara (NGO) hai — yeh na government scheme hai, na bank. Is ke qarzay Qarz-e-Hasna hain: jitni raqam li, utni hi wapas karni hai, sood ya munafa shaamil nahi. Sab se zaroori baat yeh hai ke Akhuwat online qarz nahi deta; darkhwast sirf qareebi branch mein ja kar di jati hai, aur rehnumai ke liye number 042-111-448-464 hai. Jo website ya WhatsApp number online qarz ka wada karay, woh official nahi hai. Sharaait yeh hain: valid CNIC, umar 18 se 62 saal, karobar shuru ya barhane ki salahiyat, koi criminal saza na ho, muhallay mein achi saakh, do zamanat-daar jo khandan se na hon, aur branch ke ilaqay (taqreeban 5 km) mein rehaish. Kagzat mein apna aur dono zamanat-daaron ka taza utility bill, apni tasaveer aur nikahnama ki copy shaamil hai. Branch janay se pehle zamanat-daar tay kar lein, kyunke aksar darkhwastein yahin rukti hain.",
-      },
     ],
     afterFaq: [
       { type: "heading", level: 2, text: "Compare grants and other loan routes" },
@@ -323,7 +317,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "NGO/not-for-profit status corroborated via Akhuwat's own education site listing (registered non-profit, approved NGO)", href: "https://akhuwat.edu.pk/home/" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     helpline: "042-111-448-464",
@@ -381,7 +374,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "What EOBI covers — pension after insurable employment" },
       {
         type: "paragraph",
-        text: "EOBI's own homepage frames benefits around insured persons and insurable employment: contributions paid during working life build entitlement that is claimed at retirement, on invalidity, or by survivors after a death. That structure is why the record matters long before pension age. If an employer never insured a worker, insured them under a wrong name or CNIC, or stopped paying contributions, the gap may only surface when the family needs the pension. Checking early, while the employer still exists and payslips survive, is far easier than reconstructing a record decades later. Keep your EOBI or insured-person number if you have one, appointment letters, salary slips and any contribution evidence together, and treat the CNIC as the key that ties the record to you. Roman Urdu mein: pension ka record naukri ke dauran hi check kar lein, retirement ke baad purani ghalti theek karna mushkil ho jata hai.",
+        text: "EOBI's own homepage frames benefits around insured persons and insurable employment: contributions paid during working life build entitlement that is claimed at retirement, on invalidity, or by survivors after a death. That structure is why the record matters long before pension age. If an employer never insured a worker, insured them under a wrong name or CNIC, or stopped paying contributions, the gap may only surface when the family needs the pension. Checking early, while the employer still exists and payslips survive, is far easier than reconstructing a record decades later. Keep your EOBI or insured-person number if you have one, appointment letters, salary slips and any contribution evidence together, and treat the CNIC as the key that ties the record to you.",
       },
       { type: "heading", level: 2, text: "Old-age pension — ages and the six-month retroactivity limit" },
       {
@@ -440,7 +433,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "Employees' Old-Age Benefits Institution homepage", href: "https://eobi.gov.pk" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [
@@ -553,11 +545,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
         type: "paragraph",
         text: "PBM also runs E-Kachehri sessions where the Managing Director hears public grievances, including medical treatment assistance, educational stipends and financial support cases, as announced on the official website. Watch pbm.gov.pk for the next session announcement if office-level follow-up fails, and keep your application number, CNIC and file copy ready for it. Never pay an agent to represent a grievance that PBM hears directly.",
       },
-      { type: "heading", level: 2, text: "Roman Urdu mein mukhtasar rehnumai" },
-      {
-        type: "paragraph",
-        text: "Pakistan Bait-ul-Mal wafaqi idara hai, Punjab Bait-ul-Maal se alag hai — dono ki darkhwast aur sharaait aik jaisi nahi hain. Ilaaj ke liye sarkari hospital ke Social Welfare Officer se Bait-ul-Mal ka form aur kharch ka takhmeena mukammal karwayen; taleem ke liye apne sarkari school, college ya university se bonafide certificate aur fee slip ke saath form jama karwayen. Har file ke saath CNIC ki copy (bachay ke liye B-Form) lazmi lagayen aur jama karte waqt application number lazmi len. Raqam aur aamdani ki had ke liye official portal pbm.gov.pk hi check karen, aur kisi agent ko paisay na den. 8171 BISP ka code hai, Bait-ul-Mal ki status service nahi.",
-      },
     ],
     afterFaq: [
       { type: "heading", level: 2, text: "Related federal and provincial assistance" },
@@ -583,7 +570,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "Federal vs provincial distinction", href: "https://pakera.pk/punjab-bait-ul-maal-online-registration-bm-punjab-grants/" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [
@@ -672,7 +658,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       },
       {
         type: "paragraph",
-        text: "Roman Urdu mein: apply sirf NAVTTC ke NSIS portal se karein, registration ya seat ke naam par kisi ko paisay na dein. After submitting, keep your login details and application record safe and watch the portal and your registered contact details for test and selection updates. If the portal will not accept a document or you cannot complete registration, call the NAVTTC helpline 0800-88866 during its published hours, Monday to Friday 8 AM to 4 PM, instead of handing your CNIC and password to a shop or agent.",
+        text: " After submitting, keep your login details and application record safe and watch the portal and your registered contact details for test and selection updates. If the portal will not accept a document or you cannot complete registration, call the NAVTTC helpline 0800-88866 during its published hours, Monday to Friday 8 AM to 4 PM, instead of handing your CNIC and password to a shop or agent.",
       },
       { type: "heading", level: 2, text: "NTS test, training, assessment and NVQF certificate" },
       {
@@ -729,7 +715,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "NAVTTC home", href: "https://navttc.gov.pk/" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     helpline: "0800-88866",
@@ -807,7 +792,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "How to apply online without losing your application" },
       {
         type: "paragraph",
-        text: "Open the scheme announcement first and write down four things: eligibility, portal address, fee method and deadline. Then create your profile with identity details exactly as they appear on your CNIC and academic documents, because mismatched names and numbers create verification problems later. Complete every field, upload clear documents where the scheme asks for them, and review the whole form before final submission; HEC scheme pages repeatedly warn that submitted forms cannot be corrected. If a processing fee applies, pay only through the channel named in the announcement, such as 1Link where HEC specifies it, and keep the payment proof with your application reference. Roman Urdu mein: form submit karnay se pehle har field dobara check kar lein, baad mein tabdeeli nahi hoti. Finally, remember that a scholarship application is not university admission; secure admission separately under the institution rules.",
+        text: "Open the scheme announcement first and write down four things: eligibility, portal address, fee method and deadline. Then create your profile with identity details exactly as they appear on your CNIC and academic documents, because mismatched names and numbers create verification problems later. Complete every field, upload clear documents where the scheme asks for them, and review the whole form before final submission; HEC scheme pages repeatedly warn that submitted forms cannot be corrected. If a processing fee applies, pay only through the channel named in the announcement, such as 1Link where HEC specifies it, and keep the payment proof with your application reference. Finally, remember that a scholarship application is not university admission; secure admission separately under the institution rules.",
       },
       { type: "heading", level: 2, text: "Mistakes, troubleshooting and limitations" },
       {
@@ -848,7 +833,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "HEC Overseas How to Apply", href: "https://www.hec.gov.pk/english/scholarshipsgrants/OSSPhase-III/Pages/How-to-Apply.aspx" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [
@@ -927,7 +911,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       },
       {
         type: "paragraph",
-        text: "Never enter your CNIC, password or one-time code on a page sent through a messaging group, and never pay anyone to change a status. No fee, helpline or SMS code for status was verified on an official page read today, so any number or code circulating socially should be treated as unverified until it appears on the official portal. Roman Urdu mein: status sirf laptop.pmyp.gov.pk par login karke check karein, kisi link par CNIC na dein.",
+        text: "Never enter your CNIC, password or one-time code on a page sent through a messaging group, and never pay anyone to change a status. No fee, helpline or SMS code for status was verified on an official page read today, so any number or code circulating socially should be treated as unverified until it appears on the official portal.",
       },
       { type: "heading", level: 2, text: "Merit list — why your university record decides" },
       {
@@ -993,7 +977,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "Official laptop portal (did not load when read today)", href: "https://laptop.pmyp.gov.pk" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [
@@ -1071,7 +1054,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       },
       {
         type: "paragraph",
-        text: "Use an email address and mobile number that belong to you and that you check daily, because activation, password reset and batch notifications all depend on them. Roman Urdu mein: registration aur course enrolment dono sirf digiskills.pk par karein, kisi ko seat ke paisay na dein. If you registered but cannot activate, sign in with your registered email and current password and regenerate the activation email, exactly as the official FAQ directs. Keep a screenshot of your enrolled courses once enrolment is confirmed.",
+        text: "Use an email address and mobile number that belong to you and that you check daily, because activation, password reset and batch notifications all depend on them. If you registered but cannot activate, sign in with your registered email and current password and regenerate the activation email, exactly as the official FAQ directs. Keep a screenshot of your enrolled courses once enrolment is confirmed.",
       },
       { type: "heading", level: 2, text: "Studying on the DigiSkills LMS, week by week" },
       {
@@ -1128,7 +1111,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "DigiSkills home", href: "https://digiskills.pk" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     helpline: "0304-111-1570",
@@ -1187,13 +1169,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       "Enter the tracking ID and the security code shown on the page.",
       "Submit it to see where your parcel is.",
       "For a complaint about a parcel, use ep.gov.pk/complaints.asp or call the helpline.",
-    ],
-    stepsUr: [
-      "Apni Pakistan Post receipt par tracking ID (article number, 3–16 characters) talash karein.",
-      "Tracking page ep.gov.pk kholein.",
-      "Tracking ID aur page par nazar aane wala security code darj karein.",
-      "Submit karein aur dekhein ke aapka parcel kahan hai.",
-      "Parcel ki shikayat ke liye ep.gov.pk/complaints.asp istemal karein ya helpline par call karein.",
     ],
     inputs: [
       "Tracking ID / article number from the receipt (3–16 characters)",
@@ -1273,7 +1248,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "DISCO first: build the record NEPRA will ask for" },
       {
         type: "paragraph",
-        text: "Start with the company named on your bill. Register the complaint through its official channel or sub-division office and insist on a complaint number, date and the name or designation of the receiving officer where you deal in person. State the problem in one clear sentence — wrong reading, detection bill, meter stopped or running fast, voltage damage, new connection delay, or load shedding beyond schedule — and attach the bill, a dated meter photograph showing the reading, and previous bills that prove the pattern. Keep copies of everything; a complaint without a number is only a conversation. Give the company the time its consumer service process allows, follow up quoting the number, and record each response. Roman Urdu mein: pehle apni DISCO ko complaint number ke saath darkhwast dein, baghair record ke NEPRA mein case kamzor hota hai. If the company corrects the bill or replaces the meter, get the correction in writing and check the next bill actually reflects it.",
+        text: "Start with the company named on your bill. Register the complaint through its official channel or sub-division office and insist on a complaint number, date and the name or designation of the receiving officer where you deal in person. State the problem in one clear sentence — wrong reading, detection bill, meter stopped or running fast, voltage damage, new connection delay, or load shedding beyond schedule — and attach the bill, a dated meter photograph showing the reading, and previous bills that prove the pattern. Keep copies of everything; a complaint without a number is only a conversation. Give the company the time its consumer service process allows, follow up quoting the number, and record each response. If the company corrects the bill or replaces the meter, get the correction in writing and check the next bill actually reflects it.",
       },
       { type: "heading", level: 2, text: "When to escalate to NEPRA" },
       {
@@ -1332,7 +1307,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "NEPRA home and Asaan Approach notice", href: "https://nepra.org.pk" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [
@@ -1388,13 +1362,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       "Fill in the complaint form with your CNIC, gas bill, gas supply application and the review-committee decision where one exists.",
       "Submit the complaint and keep the Tracking ID it gives you (format OGRA-000047).",
       "Track the complaint at complaint.ogra.org.pk/track with your Tracking ID.",
-    ],
-    stepsUr: [
-      "Pehle apni gas company ko shikayat karein — SNGPL ke customers sngpl.com.pk par Lodge/Track Complaint istemal karein (11-digit consumer number); SSGC ke customers SSGC ka complaint route istemal karein.",
-      "Agar company masla hal na kare to masle ke 90 din ke andar complaint.ogra.org.pk kholein.",
-      "Complaint form mein apna CNIC, gas bill, gas supply application aur review-committee decision (agar ho) darj karein.",
-      "Shikayat submit karein aur milne wala Tracking ID mehfooz rakhein (format OGRA-000047).",
-      "Shikayat ko complaint.ogra.org.pk/track par apne Tracking ID se track karein.",
     ],
     inputs: [
       "CNIC",
@@ -1518,7 +1485,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       },
       {
         type: "paragraph",
-        text: "Third, upload the scholarship claim: the fee bill or invoice, the previous class or semester result, and the exact location of the educational institution and residence. WWF says the worker is informed through SMS or email about any discrepancy and about approval status at different stages. Payment is made to schools directly, while uniform, books, stationery and transport payments go to the worker through online transfer. Roman Urdu mein: pehle worker register karein, phir bacha, phir claim — kisi agent ko paisay na dein.",
+        text: "Third, upload the scholarship claim: the fee bill or invoice, the previous class or semester result, and the exact location of the educational institution and residence. WWF says the worker is informed through SMS or email about any discrepancy and about approval status at different stages. Payment is made to schools directly, while uniform, books, stationery and transport payments go to the worker through online transfer.",
       },
       { type: "heading", level: 2, text: "Mistakes, troubleshooting and limitations" },
       {
@@ -1567,7 +1534,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "WWF MIS portal", href: "https://mis.wwf.gov.pk" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     helpline: "051-9106325",
@@ -1629,7 +1595,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "Tracking your Apna Ghar application comes first" },
       {
         type: "paragraph",
-        text: "Most applicants do not need another advertisement for this scheme; they need to know where their file has reached. The official portal at apnaghar.gov.pk is built for exactly that: you can check eligibility, submit an application and track its status online, and the programme publishes weekly progress figures there. If you applied through a bank branch instead, that bank holds your file, so status questions go to the branch or the bank's own channels. For programme-level help, the portal lists UAN 051-111-742-111 and the email info@pha.gov.pk. Keep your CNIC and application reference ready before you call, because no officer can trace a case from a name alone. Roman Urdu mein seedha matlab yeh hai: darkhwast jama karane ke baad status sirf portal ya apne bank se milega, kisi agent se nahi.",
+        text: "Most applicants do not need another advertisement for this scheme; they need to know where their file has reached. The official portal at apnaghar.gov.pk is built for exactly that: you can check eligibility, submit an application and track its status online, and the programme publishes weekly progress figures there. If you applied through a bank branch instead, that bank holds your file, so status questions go to the branch or the bank's own channels. For programme-level help, the portal lists UAN 051-111-742-111 and the email info@pha.gov.pk. Keep your CNIC and application reference ready before you call, because no officer can trace a case from a name alone.",
       },
       { type: "heading", level: 2, text: "Which \"Apna Ghar\" is this? Clearing up three similar names" },
       {
@@ -1696,7 +1662,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "Apna Ghar Programme — loan details", href: "https://www.apnaghar.gov.pk/loan-details" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     helpline: "051-111-742-111",

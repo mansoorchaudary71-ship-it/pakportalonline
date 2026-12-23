@@ -988,8 +988,6 @@ export interface HubInstitution extends HubCard {
   };
   /** Verified how-to steps, English. Empty when no steps exist. */
   stepsEn: string[];
-  /** Same steps in Roman Urdu. Empty when no steps exist. */
-  stepsUr: string[];
   /** Verified required inputs / documents checklist. */
   inputs: string[];
   /** Verified warnings / caveats (scams, limits, conflicts). */
@@ -1178,14 +1176,6 @@ export function buildInstitutionBlocks(inst: HubInstitution): ContentBlock[] {
       text: `How to use the official ${inst.shortName} portal`,
     });
     blocks.push({ type: "list", ordered: true, items: inst.stepsEn });
-  }
-  if (inst.stepsUr.length > 0) {
-    blocks.push({
-      type: "heading",
-      level: 2,
-      text: "Tariqa — Roman Urdu mein",
-    });
-    blocks.push({ type: "list", ordered: true, items: inst.stepsUr });
   }
   for (const w of inst.warnings) {
     blocks.push({ type: "callout", tone: "warning", text: w });

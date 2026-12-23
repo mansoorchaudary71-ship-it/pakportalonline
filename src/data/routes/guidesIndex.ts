@@ -116,8 +116,8 @@ const GUIDES: Array<{ href: string; title: string; text: string; lang?: "ur" }> 
   },
   {
     href: "/guides/bijli-ka-bill-check-karne-ka-tarika/",
-    title: "Bijli Ka Bill Check Karne Ka Tarika",
-    text: "Roman Urdu mein: 14-digit reference number se LESCO, MEPCO, IESCO aur tamam DISCOs ka bill check karne ka tarika.",
+    title: "How to Check Your Electricity Bill",
+    text: "How to check a LESCO, MEPCO, IESCO or any DISCO electricity bill with the 14-digit reference number — free, with no login.",
   },
   {
     href: "/bijli-ka-bill-check-karne-ka-tariqa/",

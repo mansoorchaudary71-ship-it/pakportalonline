@@ -940,14 +940,14 @@ export function HomeView({
               Pakistan Online Portals &amp; Services
             </p>
             <h1 className="font-heading mt-[13px] text-[40px] font-extrabold leading-[1.08] tracking-[-0.025em] text-white sm:text-[55px] lg:text-[64px]">
-              Pakistan ke tamam portals,
+              All of Pakistan’s portals,
               <br />
-              aik hi jagah.
+              in one place.
             </h1>
             <p className="mt-[13px] max-w-[620px] text-[15.5px] leading-[1.55] text-white/95">
-              Bijli, gas, pani, telecom aur government online services —
-              official portal search karein, bill check karein aur seedha
-              sahi service tak pohanchain.
+              Electricity, gas, water, telecom and government online
+              services — search official portals, check your bill and go
+              straight to the right service.
             </p>
           </div>
 
@@ -1023,7 +1023,7 @@ export function HomeView({
             Check your electricity bill
           </h2>
           <p className="mt-1 text-[13.5px] text-ink-3">
-            Company chunein, reference number likhein — bill yahin nazar aayega.
+            Choose your company and enter the reference number — your bill will appear here.
           </p>
           <form onSubmit={handleLookupSubmit} className="mt-5">
             <div className="flex flex-col gap-2 rounded-[4px] border border-[#dbe3ee] bg-[#f4f7fb] p-2 sm:flex-row sm:items-center">

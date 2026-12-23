@@ -492,7 +492,7 @@ const electricityContent: ContentBlock[] = [
       { label: "Pay your electricity bill in installments", href: "/guides/electricity-bill-installment-plan/" },
       { label: "Check your electricity bill from abroad", href: "/guides/check-electricity-bill-from-abroad/" },
       { label: "How to reduce your electricity bill", href: "/guides/how-to-reduce-electricity-bill/" },
-      { label: "Bill check karne ka tarika (Roman Urdu)", href: "/guides/bijli-ka-bill-check-karne-ka-tarika/" },
+      { label: "How to check your electricity bill", href: "/guides/bijli-ka-bill-check-karne-ka-tarika/" },
       { label: "Apply for net metering with LESCO", href: "/guides/net-metering-apply-lesco/" },
       { label: "Check a bill on the official PITC portal", href: "https://bill.pitc.com.pk" },
     ],

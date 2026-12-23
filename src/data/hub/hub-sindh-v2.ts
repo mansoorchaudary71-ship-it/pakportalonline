@@ -54,12 +54,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       "Enter your roll number as the page asks.",
       "Open the result PDF announcement to see your result.",
     ],
-    stepsUr: [
-      "SBTE results page sbte.edu.pk/results kholein.",
-      "Apna programme aur saal talash karein — masalan DAE 3rd Year Annual 2026 ya DIT Semester-II.",
-      "Apna roll number darj karein jaisa page poochta hai.",
-      "Natija dekhne ke liye result ki PDF announcement kholein.",
-    ],
     inputs: [
       "Roll number",
       "Programme and year (for example DAE, DIT, D.Com)",
@@ -136,13 +130,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       "Choose your centre and trade, then open the gazette PDF.",
       "Find your roll number in the gazette to see your result.",
       "For STEVTA admissions, download the admission form, attach attested documents and submit it in person at the institute.",
-    ],
-    stepsUr: [
-      "Sindh Trade Testing Board ki website sindhttb.gov.pk kholein.",
-      "Result gazettes ka section talash karein.",
-      "Apna centre aur trade muntakhib karein, phir gazette ki PDF kholein.",
-      "Gazette mein apna roll number talash karke natija dekhein.",
-      "STEVTA admission ke liye admission form download karein, attested documents lagayein aur institute mein khud jama karwayein.",
     ],
     inputs: [
       "Centre and trade (to find the right gazette)",
@@ -232,7 +219,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "How to apply online for SSESP" },
       {
         type: "paragraph",
-        text: "SEF directs applicants to apply at sef.org.pk/ssesp/apply, and lists scholarship@sef.org.pk for queries related to filling up the application form. The apply page itself returned a lost-page error when read today, so treat the link as SEF's published route and retry from SEF's news or scholarship page if it does not load, rather than paying any third-party site that mirrors the form. Before starting, gather the student's identity and school record details exactly as they appear in school documents, because name, father name, date of birth and class mismatches are the usual cause of application queries. Fill the form in one sitting where possible, review every field before submitting, and save the confirmation, application reference and a copy of what you submitted. Roman Urdu mein: form sirf SEF ki official website se bharein, kisi agent ko paisay na dein. If the form rejects a document or field, email the scholarship address with the exact error instead of submitting duplicate applications.",
+        text: "SEF directs applicants to apply at sef.org.pk/ssesp/apply, and lists scholarship@sef.org.pk for queries related to filling up the application form. The apply page itself returned a lost-page error when read today, so treat the link as SEF's published route and retry from SEF's news or scholarship page if it does not load, rather than paying any third-party site that mirrors the form. Before starting, gather the student's identity and school record details exactly as they appear in school documents, because name, father name, date of birth and class mismatches are the usual cause of application queries. Fill the form in one sitting where possible, review every field before submitting, and save the confirmation, application reference and a copy of what you submitted. If the form rejects a document or field, email the scholarship address with the exact error instead of submitting duplicate applications.",
       },
       { type: "heading", level: 2, text: "What the scholarship covers — and the stipend question" },
       {
@@ -278,7 +265,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "SEF News and Updates", href: "https://www.sef.org.pk/news_and_updates" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [
@@ -328,7 +314,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "Entitlement", value: "Istehqaq (entitlement) decided by the local committee" },
     ],
     intro: [
-      "The Guzara Allowance is Sindh's Zakat-funded monthly support for people whose means do not cover basic subsistence. It is run by the Auqaf, Religious Affairs, Zakat & Ushr Department, Government of Sindh, and the department told the Provincial Assembly of Sindh in August 2025 that the allowance is paid through Sindh Bank ATM cards at Rs 1,000 per month to registered beneficiaries, with an additional Rs 2,000 Eid grant every year. Roman Urdu mein: ye Sindh Zakat ka mahana guzara allowance hai — Rs 1,000 mahana, Sindh Bank ATM card par, aur saal mein Rs 2,000 Eid grant alag. There is no online application and no SMS code for it: you apply in person through the Local Zakat & Ushr Committee of your area, which decides your istehqaq — your entitlement. This guide puts the rejected-or-pending fix first, then eligibility, documents, payment and escalation.",
+      "The Guzara Allowance is Sindh's Zakat-funded monthly support for people whose means do not cover basic subsistence. It is run by the Auqaf, Religious Affairs, Zakat & Ushr Department, Government of Sindh, and the department told the Provincial Assembly of Sindh in August 2025 that the allowance is paid through Sindh Bank ATM cards at Rs 1,000 per month to registered beneficiaries, with an additional Rs 2,000 Eid grant every year. There is no online application and no SMS code for it: you apply in person through the Local Zakat & Ushr Committee of your area, which decides your istehqaq — your entitlement. This guide puts the rejected-or-pending fix first, then eligibility, documents, payment and escalation.",
     ],
     sections: [
       { type: "heading", level: 2, text: "Sindh Zakat rejected or pending — what to do" },
@@ -339,7 +325,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "Eligibility check before you reapply" },
       {
         type: "paragraph",
-        text: "The department's disbursement procedure describes the Guzara beneficiary — the mustahiq — as an adult Muslim living below the poverty line, with greater preference to widows and disabled persons, who is unemployed and poor and not a habitual beggar. The declaration adds the practical test: no financial assistance from another government poverty programme, and no source of income or employment. Read those tests honestly before applying. A household already receiving another poverty-alleviation payment, or an applicant with regular employment, is likely to be refused, and a false declaration risks removal and trouble beyond this one allowance. Preference for widows and persons with disabilities means those applicants should state that circumstance clearly in the written application, with any supporting paper they already have, so the committee deciding istehqaq sees the full picture first time. Roman Urdu: darkhwast se pehle apni haalat saaf likhein — bewa, mazoor, be-rozgar — taake committee ko istehqaq ka faisla asaan ho.",
+        text: "The department's disbursement procedure describes the Guzara beneficiary — the mustahiq — as an adult Muslim living below the poverty line, with greater preference to widows and disabled persons, who is unemployed and poor and not a habitual beggar. The declaration adds the practical test: no financial assistance from another government poverty programme, and no source of income or employment. Read those tests honestly before applying. A household already receiving another poverty-alleviation payment, or an applicant with regular employment, is likely to be refused, and a false declaration risks removal and trouble beyond this one allowance. Preference for widows and persons with disabilities means those applicants should state that circumstance clearly in the written application, with any supporting paper they already have, so the committee deciding istehqaq sees the full picture first time.",
       },
       { type: "heading", level: 2, text: "How to apply — Local Zakat & Ushr Committee, in person" },
       {
@@ -391,7 +377,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "Auqaf, Religious Affairs, Zakat & Ushr Department Sindh", href: "https://arazud.sindh.gov.pk" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [
@@ -443,7 +428,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "Helpline", value: "Helpline 0311-1646111, Mon–Fri 9am–5pm per official portal" },
     ],
     intro: [
-      "The Benazir Hari Card is the Sindh Agriculture Department's card for small farmers and growers. According to the official portal, it gives access to subsidies on seeds and fertilisers and to interest-free loans, together with a bank account, an ATM card, biometric identification and beneficiary verification. The department's stated goal is registering 1.4 million farmers across Sindh, and it says the online registration portal is now live so eligible farmers can enrol themselves. Roman Urdu mein: ye Sindh ke chhote kashtkaron ka card hai — beej aur khaad par subsidy, baghair sood qarz, aur ATM card, sab ek hi registration se. This guide explains how to register online, how the card is used once issued, what to do if it is lost or blocked, and — just as importantly — what this card is not, so you do not apply at the wrong door.",
+      "The Benazir Hari Card is the Sindh Agriculture Department's card for small farmers and growers. According to the official portal, it gives access to subsidies on seeds and fertilisers and to interest-free loans, together with a bank account, an ATM card, biometric identification and beneficiary verification. The department's stated goal is registering 1.4 million farmers across Sindh, and it says the online registration portal is now live so eligible farmers can enrol themselves. This guide explains how to register online, how the card is used once issued, what to do if it is lost or blocked, and — just as importantly — what this card is not, so you do not apply at the wrong door.",
     ],
     sections: [
       { type: "heading", level: 2, text: "Using the Benazir Hari Card — activation, PIN and where it works" },
@@ -454,7 +439,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "Benazir Hari Card subsidy and loan status — how to check" },
       {
         type: "paragraph",
-        text: "Farmers most often search for a Benazir Hari Card status check by CNIC. The official portal read for this guide does not publish a public CNIC-only status page, so do not enter your CNIC on look-alike websites that promise one. The official routes the portal itself lists are its registration process, its call centre, its Android/iOS app and contacting your District Officer. For a status question, call the helpline 0311-1646111 during the portal's stated office hours, Monday to Friday 9am to 5pm, and keep your CNIC and any registration reference ready so the operator can find your record. If your details have changed — mobile number, bank branch, landholding — say so clearly, because a mismatch between your registration record, your CNIC and your bank account is a common reason a verified farmer still sees no payment. Roman Urdu: status ke liye kisi ghair-rasmi website par CNIC na dein; helpline ya District Officer se rabta karein.",
+        text: "Farmers most often search for a Benazir Hari Card status check by CNIC. The official portal read for this guide does not publish a public CNIC-only status page, so do not enter your CNIC on look-alike websites that promise one. The official routes the portal itself lists are its registration process, its call centre, its Android/iOS app and contacting your District Officer. For a status question, call the helpline 0311-1646111 during the portal's stated office hours, Monday to Friday 9am to 5pm, and keep your CNIC and any registration reference ready so the operator can find your record. If your details have changed — mobile number, bank branch, landholding — say so clearly, because a mismatch between your registration record, your CNIC and your bank account is a common reason a verified farmer still sees no payment.",
       },
       { type: "heading", level: 2, text: "Who is eligible — and the acreage question" },
       {
@@ -469,7 +454,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "Lost card, blocked card and replacement" },
       {
         type: "paragraph",
-        text: "The official portal read for this guide does not publish a step-by-step lost-card or blocked-card replacement procedure, fee or timeline, so check the official portal for the latest figure and process rather than trusting a quoted charge. The safe sequence is: first, protect the money — if the card is lost or stolen, contact the helpline 0311-1646111 in office hours and ask for the card to be blocked and for the replacement route through the issuing bank; second, keep your CNIC ready, because biometric identification and beneficiary verification are built into this programme and any reissue will need to prove you are the registered grower; third, never pay a third party who promises a faster replacement. If the card is blocked after wrong PIN attempts, do not keep guessing the PIN — ask the helpline or the bank branch how the block is cleared. Roman Urdu: card gum ho jaye to pehle helpline par block karwayein, phir replacement ka rasmi tareeqa poochein; kisi ko fees na dein.",
+        text: "The official portal read for this guide does not publish a step-by-step lost-card or blocked-card replacement procedure, fee or timeline, so check the official portal for the latest figure and process rather than trusting a quoted charge. The safe sequence is: first, protect the money — if the card is lost or stolen, contact the helpline 0311-1646111 in office hours and ask for the card to be blocked and for the replacement route through the issuing bank; second, keep your CNIC ready, because biometric identification and beneficiary verification are built into this programme and any reissue will need to prove you are the registered grower; third, never pay a third party who promises a faster replacement. If the card is blocked after wrong PIN attempts, do not keep guessing the PIN — ask the helpline or the bank branch how the block is cleared.",
       },
       { type: "heading", level: 2, text: "Fees, limits and fraud warnings" },
       {
@@ -505,7 +490,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "Benazir Hari Card official portal (Agriculture Department Sindh)", href: "https://benazirharicard.gos.pk" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     helpline: "0311-1646111",
@@ -562,7 +546,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "Using Sindh Peoples Housing — status first, then the stage" },
       {
         type: "paragraph",
-        text: "SPHF is not a general housing scheme you apply to for a plot or a loan; it is a flood-reconstruction programme for validated flood-affected households, and everything about your case — eligibility, bank account, instalment stage — hangs off that validated record. The company's own description of its beneficiary platform says it is designed to enable beneficiaries to check their status by entering their CNIC number, with the system validating the CNIC format and displaying the beneficiary name and status where a match is found. Start from the official SPHF website, sphf.gos.pk, or the beneficiary platform at platform.sphf.gos.pk, and enter the CNIC of the beneficiary exactly as recorded. Read the result as a stage, not just a yes or no: which instalment you have received tells you which construction stage has been certified, and therefore what must happen next before more money moves. Roman Urdu mein: CNIC daal kar pehle apna stage dekhein, phir agla qadam uthayein — qist stage se judi hai, tareekh se nahi.",
+        text: "SPHF is not a general housing scheme you apply to for a plot or a loan; it is a flood-reconstruction programme for validated flood-affected households, and everything about your case — eligibility, bank account, instalment stage — hangs off that validated record. The company's own description of its beneficiary platform says it is designed to enable beneficiaries to check their status by entering their CNIC number, with the system validating the CNIC format and displaying the beneficiary name and status where a match is found. Start from the official SPHF website, sphf.gos.pk, or the beneficiary platform at platform.sphf.gos.pk, and enter the CNIC of the beneficiary exactly as recorded. Read the result as a stage, not just a yes or no: which instalment you have received tells you which construction stage has been certified, and therefore what must happen next before more money moves.",
       },
       { type: "heading", level: 2, text: "The Rs 300,000 grant and its four instalments" },
       {
@@ -621,7 +605,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "SPHF beneficiary platform", href: "https://platform.sphf.gos.pk/#/" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [
@@ -683,7 +666,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "Invoicing, rate and input tax adjustment" },
       {
         type: "paragraph",
-        text: "Show Sindh sales tax separately on the invoice or bill on the taxable value of the service, especially if you want the input credit scheme — SRB states this expressly. Do not quote a rate from memory or from another province: the applicable rate depends on the service and current notifications, so check the official portal for the latest figure for your tariff heading. Input adjustment is provided for in section 15 and the rules where services are used in providing taxable services, subject to restrictions and the adjustment mechanism; SRB points registered persons to Rules 21 to 23, Chapter V, for continuing input tax adjustments. In practice that means keeping supplier invoices that separately show tax, matching them to the period in which you claim adjustment, and not treating every business expense as adjustable. SRB also notes no zero rating is provided in services. Roman Urdu mein: invoice par tax alag likhna zaroori hai, warna input adjustment mein masla ho sakta hai.",
+        text: "Show Sindh sales tax separately on the invoice or bill on the taxable value of the service, especially if you want the input credit scheme — SRB states this expressly. Do not quote a rate from memory or from another province: the applicable rate depends on the service and current notifications, so check the official portal for the latest figure for your tariff heading. Input adjustment is provided for in section 15 and the rules where services are used in providing taxable services, subject to restrictions and the adjustment mechanism; SRB points registered persons to Rules 21 to 23, Chapter V, for continuing input tax adjustments. In practice that means keeping supplier invoices that separately show tax, matching them to the period in which you claim adjustment, and not treating every business expense as adjustable. SRB also notes no zero rating is provided in services.",
       },
       { type: "heading", level: 2, text: "How to e-file the SRB return" },
       {
@@ -739,7 +722,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "SRB e-Payment Guide", href: "https://www.srb.gos.pk/srb/wp-content/uploads/2020/07/1.e-Payment_Instructions_existing_procedure_SMA_version_21.pdf" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     helpline: "(+92) 21-99217800",
@@ -802,7 +784,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "How to file a KDA complaint online" },
       {
         type: "paragraph",
-        text: "Start from the official Complaint Cell address, cc.kda.gos.pk, rather than a link forwarded on social media, and check the address bar shows the gos.pk domain before typing personal details. Prepare three things before you begin: your CNIC, an active mobile number in your own use, and a clear written account of the issue — scheme name, sector or block, plot number if there is one, what happened, when it happened, and what outcome you are asking KDA to provide. Officers can only act on what you write, so put dates, file references and previous visit details in plain order instead of a long emotional narrative. Submit the complaint through the portal's own fields and save any reference or tracking number it returns, together with the date of filing, in a note you will still have months later. Roman Urdu mein: shikayat likhne se pehle plot number, scheme ka naam aur purani darkhwast ki tafseel aik jagah likh lein, phir portal par darj karein.",
+        text: "Start from the official Complaint Cell address, cc.kda.gos.pk, rather than a link forwarded on social media, and check the address bar shows the gos.pk domain before typing personal details. Prepare three things before you begin: your CNIC, an active mobile number in your own use, and a clear written account of the issue — scheme name, sector or block, plot number if there is one, what happened, when it happened, and what outcome you are asking KDA to provide. Officers can only act on what you write, so put dates, file references and previous visit details in plain order instead of a long emotional narrative. Submit the complaint through the portal's own fields and save any reference or tracking number it returns, together with the date of filing, in a note you will still have months later.",
       },
       { type: "heading", level: 2, text: "Tracking your complaint and following up" },
       {
@@ -857,7 +839,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "KDA Complaint Cell", href: "https://cc.kda.gos.pk" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     helpline: "021-99232401-99232402",
@@ -915,7 +896,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "Documents needed for Sindh Worker Welfare Card (WWCS)" },
       {
         type: "paragraph",
-        text: "Start with identity and employment, because every worker-welfare claim stands on those two records. Keep your CNIC ready and make sure the name, date of birth and CNIC number match across your workplace record and any social-security registration you hold. Keep your establishment details — employer name and workplace — exactly as your employer records them, since a mismatch between what you type and what the establishment has on file is the most common reason a verification stalls. For family benefits, the paperwork follows the event: a marriage grant claim will need proof of the marriage, a death grant claim will need proof of death and of who the legal heirs are, and a scholarship claim will need the child's identity and education record. The Board publishes forms for its welfare schemes on its official website, wwbs.gos.pk, so download the current form for the scheme you are claiming rather than using a photocopied form from a shop, which may be an old version. Roman Urdu mein: pehle CNIC aur factory record aik jaisa karein, phir form bharein — record ka farq hi sab se bari rukawat banta hai.",
+        text: "Start with identity and employment, because every worker-welfare claim stands on those two records. Keep your CNIC ready and make sure the name, date of birth and CNIC number match across your workplace record and any social-security registration you hold. Keep your establishment details — employer name and workplace — exactly as your employer records them, since a mismatch between what you type and what the establishment has on file is the most common reason a verification stalls. For family benefits, the paperwork follows the event: a marriage grant claim will need proof of the marriage, a death grant claim will need proof of death and of who the legal heirs are, and a scholarship claim will need the child's identity and education record. The Board publishes forms for its welfare schemes on its official website, wwbs.gos.pk, so download the current form for the scheme you are claiming rather than using a photocopied form from a shop, which may be an old version.",
       },
       { type: "heading", level: 2, text: "Eligibility criteria explained" },
       {
@@ -967,7 +948,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "SESSI — employer/employee registration", href: "https://www.sessi.gov.pk/registration-of-employers-and-employeesemployees.php" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [
@@ -1033,7 +1013,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "The worker's part — biometrics and family validation" },
       {
         type: "paragraph",
-        text: "The worker's own step is giving biometrics and having family details validated against NADRA at a SESSI field office counter. Treat this as identity proofing, not a formality: the card, the medical record and future cash-benefit claims all hang off this registration. Carry your original CNIC, make sure your family record at NADRA is current — spouse and children correctly recorded — and keep any receipt or slip the counter gives you. Roman Urdu mein: card employer ke zariye banta hai, lekin biometrics aur khandan ki tasdeeq aap ko khud SESSI office mein karwani hoti hai. If weeks pass without a card, check the chain backwards: biometrics given, worker registered by the employer, business registered. A break at any link stalls the card, and the employer is usually the link a worker can influence fastest.",
+        text: "The worker's own step is giving biometrics and having family details validated against NADRA at a SESSI field office counter. Treat this as identity proofing, not a formality: the card, the medical record and future cash-benefit claims all hang off this registration. Carry your original CNIC, make sure your family record at NADRA is current — spouse and children correctly recorded — and keep any receipt or slip the counter gives you. If weeks pass without a card, check the chain backwards: biometrics given, worker registered by the employer, business registered. A break at any link stalls the card, and the employer is usually the link a worker can influence fastest.",
       },
       { type: "heading", level: 2, text: "Medical care through SESSI" },
       {
@@ -1094,7 +1074,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "SESSI maternity benefit", href: "https://www.sessi.gov.pk/maternity-benefit.php" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     helpline: "0800 337 72",
@@ -1152,7 +1131,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "What the Sindh Youth Card gives you — benefits and registration in Sindh" },
       {
         type: "paragraph",
-        text: "The portal lists six benefit areas. Scholarships: apply for scholarship programmes through the platform. Jobs and internships: find job and internship opportunities. Discounts and offers: merchant discounts, which the registration page also promises as immediate access after signup. Transport benefits: transport concessions. Health and sports: access to health and sports benefits. Digital wallet: secure payments and practical transactions, with the registration page naming Raast access alongside discounts, jobs and trainings. Around those sit wider themes the portal highlights — entrepreneurship, sports, education and smart spending — and a partner ecosystem that names the Sindh Enterprise Development Fund, Sindh Enterprise Incubation Center, Transport & Mass Transit Department, Higher Education Commission Sindh, Science & IT Department and corporate partners, with Sapphire Consulting Services and Zindigi by JS Bank shown among the partners. Read that list correctly: it is a platform connecting you to opportunities and services, not a promise that every benefit is approved automatically the moment your card activates. Each scholarship, job, discount or concession will have its own criteria inside the app. Roman Urdu mein: card milna pehla qadam hai, har sahulat ki apni shartein hongi — app ke andar har offer ko parh kar apply karein.",
+        text: "The portal lists six benefit areas. Scholarships: apply for scholarship programmes through the platform. Jobs and internships: find job and internship opportunities. Discounts and offers: merchant discounts, which the registration page also promises as immediate access after signup. Transport benefits: transport concessions. Health and sports: access to health and sports benefits. Digital wallet: secure payments and practical transactions, with the registration page naming Raast access alongside discounts, jobs and trainings. Around those sit wider themes the portal highlights — entrepreneurship, sports, education and smart spending — and a partner ecosystem that names the Sindh Enterprise Development Fund, Sindh Enterprise Incubation Center, Transport & Mass Transit Department, Higher Education Commission Sindh, Science & IT Department and corporate partners, with Sapphire Consulting Services and Zindigi by JS Bank shown among the partners. Read that list correctly: it is a platform connecting you to opportunities and services, not a promise that every benefit is approved automatically the moment your card activates. Each scholarship, job, discount or concession will have its own criteria inside the app.",
       },
       { type: "heading", level: 2, text: "Who is eligible and who is not" },
       {
@@ -1203,7 +1182,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "Sindh Youth Card — youth registration", href: "https://sindhyouthcard.gos.pk/register/youth" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [

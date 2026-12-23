@@ -66,12 +66,6 @@ const INSTITUTIONS: HubInstitution[] = [
       "Enter your consumer code or account number from the bill.",
       "Submit to generate and view your water, conservancy and sewerage bill.",
     ],
-    stepsUr: [
-      "WSSP ki website wsspeshawar.org.pk kholein.",
-      "Billing section mein duplicate bill generator par jayein.",
-      "Apne bill se consumer code ya account number darj karein.",
-      "Submit karein — aapka water, conservancy aur sewerage bill ban jaye ga.",
-    ],
     inputs: ["Consumer code or account number from the bill"],
     warnings: [
       "WSSP Peshawar is the only KP water company with an online bill generator — the other divisional WSSCs have none (see the WSSC KPK page).",
@@ -143,11 +137,6 @@ const INSTITUTIONS: HubInstitution[] = [
       "For an online water bill in KP, use the WSSP Peshawar page on this portal — it is the only company with a bill generator.",
       "For a WSSC Swat matter, use wsscswat.org.pk. For WSSC Mardan, use wsscm.org.pk.",
       "For complaints or a new connection with any divisional WSSC, call the helpline 1334.",
-    ],
-    stepsUr: [
-      "KP mein online water bill ke liye is portal par WSSP Peshawar page istemal karein — sirf usi ke paas bill generator hai.",
-      "WSSC Swat ke mamle ke liye wsscswat.org.pk, aur WSSC Mardan ke liye wsscm.org.pk istemal karein.",
-      "Kisi bhi divisional WSSC se shikayat ya naye connection ke liye helpline 1334 par call karein.",
     ],
     inputs: [
       "No online bill lookup exists on any WSSC site",
@@ -273,11 +262,6 @@ const INSTITUTIONS: HubInstitution[] = [
         type: "paragraph",
         text: "Nobody from the Excise Department needs your OTP, your app PIN or your bank password to \"update\" your token tax. Fake challans and lookalike payment links circulate every tax season; the safe pattern is always the same — generate the PSID inside the genuine app yourself, then pay it inside your own bank app. Be equally wary of sellers who show a screenshot of a clean verification instead of letting you run the check: screenshots are edited in minutes, while the live record is not.",
       },
-      { type: "heading", level: 2, text: "Roman Urdu mein mukhtasar rehnumai" },
-      {
-        type: "paragraph",
-        text: "Zama KP Khyber Pakhtunkhwa ke Excise Department ki sarkari app hai. Is se aap apni gaari ki registration verify kar sakte hain, token tax ke wajib-ul-ada raqam dekh sakte hain aur PSID bana kar bank app ya ATM se adaigi kar sakte hain. App download karte waqt publisher ka naam zaroor check karein, apna OTP aur PIN kisi ko na dein, aur adaigi ki raseed sambhal kar rakhein. Record ghalat ho ya app jawab na de to mutaliqa zila excise office se rabta karein.",
-      },
     ],
     afterFaq: [
       { type: "heading", level: 2, text: "More KP vehicle and licence services" },
@@ -303,7 +287,6 @@ const INSTITUTIONS: HubInstitution[] = [
       { label: "KP Excise, Taxation & Narcotics Control Department (official site)", href: "https://www.kpexcise.gov.pk/" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [
@@ -366,7 +349,7 @@ const INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "The nine steps to get your eFard online" },
       {
         type: "paragraph",
-        text: "The portal lists the process plainly. First, create your account with your name, father's name, CNIC, mobile number and email address. Second, generate a biometric tracking ID for NADRA biometric verification. Third, visit the nearest NADRA e-Sahulat centre and complete biometric verification using that tracking ID. Fourth, log in again and confirm your biometric status shows as verified. Fifth, submit a new e-Fard application from your dashboard. Sixth, the system searches the land ownership record using your registered name, father's name and CNIC. Seventh, review the results, select the correct ownership record and proceed. Eighth, generate your Payment Slip ID (PSID) and pay the required fee. Ninth, once payment is confirmed, download your digitally generated e-Fard in PDF format from the dashboard. The portal warns that your name, father's name and CNIC must match the land record exactly, or the record cannot be found — most failed searches are spelling or father's-name mismatches, not missing land. Roman Urdu mein: naam, walid ka naam aur CNIC record se bilkul milta hona chahiye, warna system aapki zameen talash nahi karega.",
+        text: "The portal lists the process plainly. First, create your account with your name, father's name, CNIC, mobile number and email address. Second, generate a biometric tracking ID for NADRA biometric verification. Third, visit the nearest NADRA e-Sahulat centre and complete biometric verification using that tracking ID. Fourth, log in again and confirm your biometric status shows as verified. Fifth, submit a new e-Fard application from your dashboard. Sixth, the system searches the land ownership record using your registered name, father's name and CNIC. Seventh, review the results, select the correct ownership record and proceed. Eighth, generate your Payment Slip ID (PSID) and pay the required fee. Ninth, once payment is confirmed, download your digitally generated e-Fard in PDF format from the dashboard. The portal warns that your name, father's name and CNIC must match the land record exactly, or the record cannot be found — most failed searches are spelling or father's-name mismatches, not missing land.",
       },
       { type: "heading", level: 2, text: "Why the NADRA biometric step exists" },
       {
@@ -420,7 +403,6 @@ const INSTITUTIONS: HubInstitution[] = [
       { label: "KP eFard portal (Board of Revenue)", href: "https://efard.kplr.gkp.pk" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [
@@ -482,7 +464,7 @@ const INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "Checking the record by registration number" },
       {
         type: "paragraph",
-        text: "Start with the registration number exactly as printed on the number plate and registration book or smart card, and know which district registered the vehicle, because KP records are organised around the registering district. Follow the vehicle verification route currently offered on kpexcise.gov.pk or in the official Zama KP app; if the online route does not answer, take the documents to the district Excise office rather than paying a private site. Enter details only on official channels — registration and owner data are exactly what fraud pages collect. Roman Urdu mein: gaari khareedne se pehle KP Excise ka record registration number se lazmi check karein, seller ke screenshot par bharosa na karein. Save a dated copy of the result for the purchase file.",
+        text: "Start with the registration number exactly as printed on the number plate and registration book or smart card, and know which district registered the vehicle, because KP records are organised around the registering district. Follow the vehicle verification route currently offered on kpexcise.gov.pk or in the official Zama KP app; if the online route does not answer, take the documents to the district Excise office rather than paying a private site. Enter details only on official channels — registration and owner data are exactly what fraud pages collect.",
       },
       { type: "heading", level: 2, text: "Reading the result like a buyer" },
       {
@@ -507,7 +489,7 @@ const INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "Correction, complaints and other provinces" },
       {
         type: "paragraph",
-        text: "Wrong owner spelling, engine or chassis entries and tax postings are corrected by the registering Excise office on documentary proof, not by a dealer. Put the request in writing, keep copies and reference numbers, and re-verify the record after correction. The department's official office phone is 091-9212260; take any other contact details only from kpexcise.gov.pk. A vehicle registered in Punjab, Sindh, Balochistan or Islamabad must be verified in that province's Excise system — a KP check returning nothing for a Lahore-registered car proves nothing. KP traffic challans and driving licences are separate records again, covered in the sibling guides below, and clearing one does not clear the others.  Buyers should also verify again immediately before transfer is submitted, not only at first viewing, because tax postings and record corrections can change between the viewing and the Excise office visit, and the final check is the one that protects the payment.",
+        text: "Wrong owner spelling, engine or chassis entries and tax postings are corrected by the registering Excise office on documentary proof, not by a dealer. Put the request in writing, keep copies and reference numbers, and re-verify the record after correction. The department's official office phone is 091-9212260; take any other contact details only from kpexcise.gov.pk. A vehicle registered in Punjab, Sindh, Balochistan or Islamabad must be verified in that province's Excise system — a KP check returning nothing for a Lahore-registered car proves nothing. KP traffic challans and driving licences are separate records again, covered in the sibling guides below, and clearing one does not clear the others. Buyers should also verify again immediately before transfer is submitted, not only at first viewing, because tax postings and record corrections can change between the viewing and the Excise office visit, and the final check is the one that protects the payment.",
       },
       {
         type: "paragraph",
@@ -537,7 +519,6 @@ const INSTITUTIONS: HubInstitution[] = [
       { label: "Motor vehicle tax and registration fee", href: "https://www.kpexcise.gov.pk/new/mvtax/" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     helpline: "091-9212260",
@@ -595,7 +576,7 @@ const INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "The challan number is the key" },
       {
         type: "paragraph",
-        text: "Many drivers search for a KP e-challan by vehicle number or by CNIC, because other provinces work that way. On the official form read for this guide, neither field appears — the challan number printed on your slip is the search key. Keep the slip, or a clear photograph of it, until the fine is cleared and the online status confirms it. Type the number exactly as printed, including any letters, and re-check a single wrong digit before assuming no record exists. If you have lost the slip entirely, the online form cannot reconstruct it from your plate; you will need the issuing traffic office to help identify the challan from its own record. Roman Urdu mein: KP challan check karne ke liye challan number lazmi hai, sirf gaari ke number se online record nahi khulta.",
+        text: "Many drivers search for a KP e-challan by vehicle number or by CNIC, because other provinces work that way. On the official form read for this guide, neither field appears — the challan number printed on your slip is the search key. Keep the slip, or a clear photograph of it, until the fine is cleared and the online status confirms it. Type the number exactly as printed, including any letters, and re-check a single wrong digit before assuming no record exists. If you have lost the slip entirely, the online form cannot reconstruct it from your plate; you will need the issuing traffic office to help identify the challan from its own record.",
       },
       { type: "heading", level: 2, text: "Reading the verification result" },
       {
@@ -625,7 +606,7 @@ const INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "Complaints and records to keep" },
       {
         type: "paragraph",
-        text: "No helpline number was verified on the official Peshawar Traffic Police pages read for this guide, so take contact details only from ptpkp.gov.pk and check the official portal for the latest figure or contact route. Keep a single file for each challan: slip photograph, verification screenshot, payment receipt and any dispute correspondence with dates and reference numbers. That file settles most later questions — a repeated demand, a transfer objection or an employer query — without another office visit. Browse the KPK portal hub for related licence and vehicle services, and remember that paying a challan does not correct an expired licence, fitness certificate or route permit; each must be renewed in its own system.  Drivers who use Peshawar roads daily should verify each new slip promptly while the journey is still fresh in memory, because details that are obvious this week — who was driving, where the vehicle was, whether a signal was working — become hard to prove months later when a dispute finally reaches an office.",
+        text: "No helpline number was verified on the official Peshawar Traffic Police pages read for this guide, so take contact details only from ptpkp.gov.pk and check the official portal for the latest figure or contact route. Keep a single file for each challan: slip photograph, verification screenshot, payment receipt and any dispute correspondence with dates and reference numbers. That file settles most later questions — a repeated demand, a transfer objection or an employer query — without another office visit. Browse the KPK portal hub for related licence and vehicle services, and remember that paying a challan does not correct an expired licence, fitness certificate or route permit; each must be renewed in its own system. Drivers who use Peshawar roads daily should verify each new slip promptly while the journey is still fresh in memory, because details that are obvious this week — who was driving, where the vehicle was, whether a signal was working — become hard to prove months later when a dispute finally reaches an office.",
       },
       {
         type: "paragraph",
@@ -656,7 +637,6 @@ const INSTITUTIONS: HubInstitution[] = [
       { label: "Peshawar Traffic Police home", href: "https://ptpkp.gov.pk/" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [
@@ -757,11 +737,6 @@ const INSTITUTIONS: HubInstitution[] = [
         type: "paragraph",
         text: "The province's licence fees are published, modest and paid by voucher or One Bill — any offer of a licence without a test, without biometrics or for cash to a personal account is an offer of a fake document, and driving on it compounds the offence. Imitation verification websites harvest CNIC numbers; the genuine doors are ptpkp.gov.pk for checking and the KP Dastak app for applying. Guard the trio of CNIC, licence number and date of birth as you would a bank credential, because together they unlock your e-Licence copy.",
       },
-      { type: "heading", level: 2, text: "Roman Urdu mein mukhtasar rehnumai" },
-      {
-        type: "paragraph",
-        text: "KP ka driving licence check karne ke liye Peshawar Traffic Police ki website ptpkp.gov.pk istemal karein; e-Licence copy ke liye CNIC, licence number aur tareekh-e-paidaish darkar hoti hai. Learner permit, naya licence, renewal aur duplicate ke liye KP ki Dastak app hai, jo Punjab wali Dastak se mukhtalif hai. Fees voucher ya One Bill se ada karein, cash kisi ko na dein. Rehnumai ke liye helpline 1915 aur licence branch ke number 091-9225365/66 hain.",
-      },
     ],
     afterFaq: [
       { type: "heading", level: 2, text: "More KP and licence services" },
@@ -791,7 +766,6 @@ const INSTITUTIONS: HubInstitution[] = [
       { label: "Peshawar Traffic Police — contact and helplines", href: "https://ptpkp.gov.pk/contact-us/" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     helpline: "1915",
@@ -1020,7 +994,6 @@ const INSTITUTIONS: HubInstitution[] = [
       },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     helpline: "091-9214131",
@@ -1116,11 +1089,6 @@ const INSTITUTIONS: HubInstitution[] = [
       "Go to the Results page.",
       "Enter your BISE Peshawar roll number and submit to see your result.",
     ],
-    stepsUr: [
-      "Board ki website bisep.edu.pk kholein.",
-      "Results page par jayein.",
-      "Apna BISE Peshawar roll number darj karein aur submit karein — natija nazar aaye ga.",
-    ],
     inputs: ["Roll number"],
     warnings: [
       "bisep.com.pk is NOT verified — use bisep.edu.pk only.",
@@ -1189,11 +1157,6 @@ const INSTITUTIONS: HubInstitution[] = [
       "Go to the Results page.",
       "Enter your roll number and submit to see your result and e-DMC.",
     ],
-    stepsUr: [
-      "Board ki website biseatd.edu.pk kholein.",
-      "Results page par jayein.",
-      "Apna roll number darj karein aur submit karein — natija aur e-DMC nazar aayein ge.",
-    ],
     inputs: ["Roll number"],
     warnings: [
     ],
@@ -1261,11 +1224,6 @@ const INSTITUTIONS: HubInstitution[] = [
       "Open the board's website at bisemdn.edu.pk.",
       "Use the result link on the board's website for the current exam.",
       "Enter your BISE Mardan roll number and submit to see your result.",
-    ],
-    stepsUr: [
-      "Board ki website bisemdn.edu.pk kholein.",
-      "Maujooda exam ke liye board ki website par result link istemal karein.",
-      "Apna BISE Mardan roll number darj karein aur submit karein — natija nazar aaye ga.",
     ],
     inputs: ["Roll number"],
     warnings: [
@@ -1336,11 +1294,6 @@ const INSTITUTIONS: HubInstitution[] = [
       "Go to the Results page.",
       "Enter your roll number with the class, exam and year, and submit to see your result.",
     ],
-    stepsUr: [
-      "Board ki website bisess.edu.pk kholein.",
-      "Results page par jayein.",
-      "Apna roll number class, exam aur saal ke saath darj karein aur submit karein — natija nazar aaye ga.",
-    ],
     inputs: ["Roll number, class, exam and year"],
     warnings: [
       "bisesswat.edu.pk is NOT verified — use bisess.edu.pk only.",
@@ -1410,11 +1363,6 @@ const INSTITUTIONS: HubInstitution[] = [
       "Go to the Results page.",
       "Enter your roll number — or your name and father's name — and submit to see your result and DMC.",
     ],
-    stepsUr: [
-      "Board ki website biseb.edu.pk kholein.",
-      "Results page par jayein.",
-      "Apna roll number — ya naam aur walid ka naam — darj karein aur submit karein — natija aur DMC nazar aayein ge.",
-    ],
     inputs: ["Roll number, or name and father's name"],
     warnings: [
     ],
@@ -1481,11 +1429,6 @@ const INSTITUTIONS: HubInstitution[] = [
       "Open the board's website at bisekt.edu.pk.",
       "Go to the Results page.",
       "Enter your roll number, complete the captcha, and submit to see your result.",
-    ],
-    stepsUr: [
-      "Board ki website bisekt.edu.pk kholein.",
-      "Results page par jayein.",
-      "Apna roll number darj karein, captcha mukammal karein aur submit karein — natija nazar aaye ga.",
     ],
     inputs: ["Roll number and captcha"],
     warnings: [
@@ -1554,11 +1497,6 @@ const INSTITUTIONS: HubInstitution[] = [
       "Go to the Results page.",
       "Enter your roll number and submit to see your result and eDMC.",
     ],
-    stepsUr: [
-      "Board ki website bisemalakand.edu.pk kholein.",
-      "Results page par jayein.",
-      "Apna roll number darj karein aur submit karein — natija aur eDMC nazar aayein ge.",
-    ],
     inputs: ["Roll number"],
     warnings: [
     ],
@@ -1625,11 +1563,6 @@ const INSTITUTIONS: HubInstitution[] = [
       "Open the board's website at bisedik.edu.pk.",
       "Go to the current result page.",
       "Enter your BISE DI Khan roll number and submit to see your result.",
-    ],
-    stepsUr: [
-      "Board ki website bisedik.edu.pk kholein.",
-      "Maujooda result page par jayein.",
-      "Apna BISE DI Khan roll number darj karein aur submit karein — natija nazar aaye ga.",
     ],
     inputs: ["Roll number"],
     warnings: [

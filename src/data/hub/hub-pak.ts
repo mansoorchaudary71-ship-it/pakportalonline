@@ -96,7 +96,7 @@ const INSTITUTIONS: HubInstitution[] = [
       },
       {
         type: "paragraph",
-        text: "Roman Urdu mein: phone khareedne se pehle har IMEI khud official system par check karein. Enter each IMEI exactly as shown on the device, one at a time, and keep the result for your record. Do the check in the shop or before paying a private seller, not after you reach home.",
+        text: " Enter each IMEI exactly as shown on the device, one at a time, and keep the result for your record. Do the check in the shop or before paying a private seller, not after you reach home.",
       },
       {
         type: "paragraph",
@@ -170,7 +170,6 @@ const INSTITUTIONS: HubInstitution[] = [
       { label: "PTA DIRBS Regulations 2018", href: "https://www.tipp.gov.pk/site/display/151" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [
@@ -227,13 +226,6 @@ const INSTITUTIONS: HubInstitution[] = [
       "Choose the department your complaint or suggestion is about.",
       "Write the complaint clearly and attach any supporting documents.",
       "Submit it and keep the tracking details to follow the department's response.",
-    ],
-    stepsUr: [
-      "citizenportal.gov.pk kholein (ya Pakistan Citizen Portal app) aur apne CNIC aur mobile number se register karein.",
-      "SMS OTP se apna mobile number verify karein.",
-      "Woh department muntakhib karein jis se aapki shikayat ya tajweez ka talluq hai.",
-      "Shikayat wazeh tor par likhein aur mutaliqa documents attach karein.",
-      "Submit karein aur department ke jawab ko track karne ke liye tracking details mehfooz rakhein.",
     ],
     inputs: [
       "CNIC number",
@@ -312,13 +304,6 @@ const INSTITUTIONS: HubInstitution[] = [
       "Fill in your details and attach a copy of your CNIC, your address and phone number, and any reply the agency already gave you.",
       "Submit the complaint within 3 months of the matter you are complaining about.",
       "Keep the complaint reference and follow the case as the Mohtasib's office processes it.",
-    ],
-    stepsUr: [
-      "Official website mohtasib.gov.pk kholein aur online complaint form par jayein.",
-      "OTP se apna mobile number ya email verify karein.",
-      "Apni maloomat darj karein aur CNIC ki copy, pata aur phone number, aur agency ka pehle se mila hua jawab attach karein.",
-      "Shikayat us mamle ke 3 mah ke andar submit karein jis ki shikayat kar rahe hain.",
-      "Shikayat ka reference mehfooz rakhein aur case ki peervi karein.",
     ],
     inputs: [
       "Mobile number or email (OTP verification)",
@@ -683,7 +668,6 @@ const INSTITUTIONS: HubInstitution[] = [
     }
   ],
   stepsEn: [],
-  stepsUr: [],
   inputs: [],
   warnings: [],
   helpline: "051-111-772-772",
@@ -774,7 +758,7 @@ const INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "Search the name first — what the result does and does not prove" },
       {
         type: "paragraph",
-        text: "Use the SECP name search facility to test your proposed name and close variants before you print letterheads, buy a domain or sign a lease in that name. A clear search result only means no identical barrier showed in that check; it does not reserve the name for you, and a similar existing name, a prohibited or restricted word, or the Registrar's reading of the Companies Act, 2017 can still stop it. Search spelling variants, singular and plural forms, and names in the same line of business, because confusion with an existing company is exactly what name control exists to prevent. Keep two or three genuine alternatives ready — SECP's process asks for proposed names with their significance, company kind and principal line of business. Roman Urdu mein: name search mein available ana manzoori nahi hai, asal faisla Registrar ka hota hai.",
+        text: "Use the SECP name search facility to test your proposed name and close variants before you print letterheads, buy a domain or sign a lease in that name. A clear search result only means no identical barrier showed in that check; it does not reserve the name for you, and a similar existing name, a prohibited or restricted word, or the Registrar's reading of the Companies Act, 2017 can still stop it. Search spelling variants, singular and plural forms, and names in the same line of business, because confusion with an existing company is exactly what name control exists to prevent. Keep two or three genuine alternatives ready — SECP's process asks for proposed names with their significance, company kind and principal line of business.",
       },
       { type: "heading", level: 2, text: "Reserve the name on eServices — PIN, form and challan" },
       {
@@ -834,7 +818,6 @@ const INSTITUTIONS: HubInstitution[] = [
       { label: "Reserve a company name using eServices", href: "https://www.secp.gov.pk/faq/how-can-we-reserve-name-for-a-new-company-by-using-eservices/" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     helpline: "UAN 111-117-327",
@@ -891,12 +874,6 @@ const INSTITUTIONS: HubInstitution[] = [
       "Find the Raast section inside the app and create your Raast ID by linking your mobile number to your IBAN.",
       "To receive money, share your Raast ID (your mobile number). To send, enter the other person's Raast ID and the amount.",
       "Read the State Bank's information page at sbp.org.pk/raast if you want the official details first.",
-    ],
-    stepsUr: [
-      "Apne bank ki mobile app ya apni wallet app kholein — alag se koi RAAST app nahi hai.",
-      "App ke andar Raast section mein apna mobile number apne IBAN se link karke apni Raast ID banayein.",
-      "Paise hasil karne ke liye apni Raast ID (apna mobile number) share karein; bhejne ke liye dosre shakhs ki Raast ID aur raqam darj karein.",
-      "Official maloomat ke liye State Bank ka page sbp.org.pk/raast parh lein.",
     ],
     inputs: [
       "Your own bank or wallet app (RAAST lives inside it)",
@@ -991,10 +968,6 @@ const INSTITUTIONS: HubInstitution[] = [
       },
       {
         type: "paragraph",
-        text: "Roman Urdu mein: account sirf official portal se kholein, kisi ko apna code ya password na dein. Fill the form in one sitting on a private connection where possible, review every field before submitting, and save the confirmation, reference and screenshots of what you submitted.",
-      },
-      {
-        type: "paragraph",
         text: "If the portal asks for a document upload, use a clear image of the correct document and check it is readable before sending. If a step fails, note the exact error message and retry from the official portal; do not move to a lookalike site or pay a person who offers to open the account for you.",
       },
       { type: "heading", level: 2, text: "Digital account or National Savings Centre?" },
@@ -1078,7 +1051,6 @@ const INSTITUTIONS: HubInstitution[] = [
       { label: "Pensioners Benefit Account example", href: "https://savings.gov.pk/pensioners-benefit-account/" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [
@@ -1148,10 +1120,6 @@ INSTITUTIONS.push(
       {
         type: "paragraph",
         text: "Open savings.gov.pk and follow the prize bond or draw section shown on the official site. Select the denomination that matches your bond, then open the draw date you want to check. If the site offers a number search box, enter the full number there; if it offers a downloadable list, open that list and use find-in-page on your phone or computer.",
-      },
-      {
-        type: "paragraph",
-        text: "Roman Urdu mein: number hamesha official list mein check karein, screenshot par bharosa na karein. Search every prize level in the list, not only the first prize. Official lists are arranged by prize level, with first, second and then the long third-prize list, as the example official list in our sources shows.",
       },
       {
         type: "paragraph",
@@ -1241,7 +1209,6 @@ INSTITUTIONS.push(
       { label: "Example official draw result list", href: "https://savings.gov.pk/wp-content/uploads/2024/11/15-03-2022-Rs-200.txt" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [
@@ -1302,7 +1269,7 @@ INSTITUTIONS.push(
       { type: "heading", level: 2, text: "Emergency help and travel advisory before you set off" },
       {
         type: "paragraph",
-        text: "Treat the official travel advisory as part of trip planning, especially in winter fog, heavy rain or holiday rush. Check nhmp.gov.pk before departure for closures, diversions and weather warnings on your exact route, and re-check if your departure slips by hours, because fog closures can change section by section. Save the helpline exactly as shown on the official site in your phone before you leave, and note your route, direction and vehicle number so you can describe your location calmly. If you break down or witness a crash, move to the safest available place off the running lanes where possible, switch on hazard lights, warn approaching traffic without standing in danger, and give the operator road, direction, nearest interchange or marker, vehicle description and whether anyone is injured. Roman Urdu mein: safar se pehle advisory lazmi check karein, dhund mein motorway band ho sakti hai.",
+        text: "Treat the official travel advisory as part of trip planning, especially in winter fog, heavy rain or holiday rush. Check nhmp.gov.pk before departure for closures, diversions and weather warnings on your exact route, and re-check if your departure slips by hours, because fog closures can change section by section. Save the helpline exactly as shown on the official site in your phone before you leave, and note your route, direction and vehicle number so you can describe your location calmly. If you break down or witness a crash, move to the safest available place off the running lanes where possible, switch on hazard lights, warn approaching traffic without standing in danger, and give the operator road, direction, nearest interchange or marker, vehicle description and whether anyone is injured.",
       },
       { type: "heading", level: 2, text: "Challan and fine payment — pay only the official record" },
       {
@@ -1356,7 +1323,6 @@ INSTITUTIONS.push(
       { label: "NHMP official site (unreachable from our check today — see facts file)", href: "https://nhmp.gov.pk" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [
@@ -1413,13 +1379,6 @@ INSTITUTIONS.push(
       "Create an account with your name, CNIC, mobile number and email.",
       "Choose your train and seats, then pay by JazzCash, Easypaisa or card.",
       "Check train status on pakrail.gov.pk before travelling.",
-    ],
-    stepsUr: [
-      "Official website www.pakrail.gov.pk kholein.",
-      "Official site par maujood e-ticketing / booking link istemal karein.",
-      "Apna naam, CNIC, mobile number aur email de kar account banayein.",
-      "Train aur seats muntakhib karein, phir JazzCash, Easypaisa ya card se adaigi karein.",
-      "Safar se pehle pakrail.gov.pk par train ki status check karein.",
     ],
     inputs: [
       "Booking account: name, CNIC, mobile number, email",
@@ -1515,7 +1474,7 @@ INSTITUTIONS.push(
       },
       {
         type: "paragraph",
-        text: "Roman Urdu mein: flight ki maloomat hamesha airline aur official website se confirm karein. If paa.gov.pk does not load, retry later from the official address and check your airline for flight-specific information in the meantime. Do not pay a lookalike site for a PAA job application, tender document or airport pass.",
+        text: " If paa.gov.pk does not load, retry later from the official address and check your airline for flight-specific information in the meantime. Do not pay a lookalike site for a PAA job application, tender document or airport pass.",
       },
       {
         type: "paragraph",
@@ -1604,7 +1563,6 @@ INSTITUTIONS.push(
       { label: "PAA aeronautical publication main page", href: "https://paawebadmin.paa.gov.pk/media/eaip/02-25/eAIP/main.html" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [
@@ -1661,13 +1619,6 @@ INSTITUTIONS.push(
       "Pay the fee through the 16-digit PSID challan as the advertisement directs.",
       "Download your roll number slip with your CNIC and tracking ID before the test.",
       "Check results on fpsc.gov.pk — results are published as roll-number PDF lists.",
-    ],
-    stepsUr: [
-      "Official FPSC website fpsc.gov.pk kholein aur us post ka ishtehar parhein jis ke liye darkhwast deni hai.",
-      "Apne CNIC se online darkhwast dein — har darkhwast par tracking ID jari hoti hai (koi mustaqil account nahi hota).",
-      "Fee 16-digit PSID challan se ada karein, jaisa ishtehar mein likha ho.",
-      "Test se pehle apna roll number slip CNIC aur tracking ID se download karein.",
-      "Natija fpsc.gov.pk par check karein — natai roll number PDF lists ki shakal mein shaya hote hain.",
     ],
     inputs: [
       "Application: CNIC for each post (tracking ID is issued)",
@@ -1750,13 +1701,6 @@ INSTITUTIONS.push(
       "Pay the fee of Rs 3,000 per document through 1-Link/1Bill.",
       "Download the e-Attestation Certificate (blockchain-secured) from your account when it is issued.",
     ],
-    stepsUr: [
-      "eservices.hec.gov.pk kholein aur CNIC ya passport se account banayein.",
-      "Degree ki maloomat darj karein: level, title, session aur registration ya roll number.",
-      "Apna CNIC aur documents ke scans PDF mein upload karein.",
-      "Har document ki Rs 3,000 fee 1-Link/1Bill se ada karein.",
-      "Jab jari ho to apne account se e-Attestation Certificate (blockchain-secured) download karein.",
-    ],
     inputs: [
       "Account signup: CNIC or passport",
       "Degree details: level, title, session, registration or roll number",
@@ -1835,13 +1779,6 @@ INSTITUTIONS.push(
       "To renew, log in with the email and password from the old portal.",
       "Submit the renewal with your PEC number and documents, and pay the fee (Registered Engineer Rs 1,000 per year, plus Rs 500 per year of arrears).",
       "Your PEC e-Card (which replaced plastic cards on 1 December 2026) is also available in the NADRA Pak ID app.",
-    ],
-    stepsUr: [
-      "Naya Smart PEC portal my.pec.org.pk kholein.",
-      "Verification ke liye my.pec.org.pk/verification par ja kar naam ya registration number se talash karein.",
-      "Renewal ke liye purane portal wali email aur password se login karein.",
-      "Apna PEC number aur documents ke sath renewal submit karein aur fee ada karein (Registered Engineer Rs 1,000 salana, aur baqaya har saal ke Rs 500).",
-      "Aapka PEC e-Card (jo 1 December 2026 se plastic card ki jagah hai) NADRA Pak ID app mein bhi dastiyab hai.",
     ],
     inputs: [
       "Login: email and password from the old portal",
@@ -1922,13 +1859,6 @@ INSTITUTIONS.push(
       "Submit and read the result: licence validity (\"License Valid Upto\") and registered qualifications.",
       "Practitioners renew through the practitioner login at portal.pmdc.pk.",
     ],
-    stepsUr: [
-      "Official PMDC website pmdc.pk kholein.",
-      "Public licence search par jayein.",
-      "PMDC registration number, doctor ka pura naam, ya walid ka naam darj karein.",
-      "Submit karein — natije mein licence ki validity (\"License Valid Upto\") aur registered qualifications nazar aayen gi.",
-      "Practitioners renewal ke liye portal.pmdc.pk par practitioner login istemal karein.",
-    ],
     inputs: [
       "Public search: PMDC registration number, full name, or father's name — no login, free",
       "Practitioner login (renewal): portal.pmdc.pk",
@@ -2006,12 +1936,6 @@ INSTITUTIONS.push(
       "Enter the CNIC or passport number and submit — the check is free and needs no login.",
       "For a formal verification letter, use the application form on the PNMC site with the registration card and diplomas (Rs 1,000 local / Rs 10,000 foreign).",
     ],
-    stepsUr: [
-      "Official PNMC website pnmc.gov.pk kholein.",
-      "Public licence check (\"Track Nursing Professionals\") par jayein.",
-      "CNIC ya passport number darj karke submit karein — check muft hai aur login ki zaroorat nahi.",
-      "Formal verification letter ke liye PNMC site par application form, registration card aur diplomas ke sath darkhwast dein (Rs 1,000 local / Rs 10,000 foreign).",
-    ],
     inputs: [
       "Public licence check: CNIC or passport number — free, no login",
       "Formal verification letter: application form + Rs 1,000 (local) / Rs 10,000 (foreign) + registration card + diplomas",
@@ -2087,12 +2011,6 @@ INSTITUTIONS.push(
       "Use the advocate name search to check a Supreme Court advocate.",
       "For a Punjab advocate, use the Punjab Bar Council portal at portal.pbbarcouncil.com (search by CNIC or mobile).",
       "For an Islamabad advocate, use ibc.org.pk (search by name). For a Sindh advocate, use advocates.sindhbarcouncil.org.",
-    ],
-    stepsUr: [
-      "Pakistan Bar Council ki website pakistanbarcouncil.org kholein.",
-      "Supreme Court advocate ko check karne ke liye advocate name search istemal karein.",
-      "Punjab ke advocate ke liye Punjab Bar Council portal portal.pbbarcouncil.com istemal karein (CNIC ya mobile se search).",
-      "Islamabad ke advocate ke liye ibc.org.pk (naam se), aur Sindh ke advocate ke liye advocates.sindhbarcouncil.org istemal karein.",
     ],
     inputs: [
       "Supreme Court advocates: name search on pakistanbarcouncil.org",
@@ -2255,11 +2173,6 @@ INSTITUTIONS.push(
           "No agent can raise your PMT-based result or increase the Rs 14,500 instalment for a fee.",
         ],
       },
-      { type: "heading", level: 2, text: "Roman Urdu mein rehnumai" },
-      {
-        type: "paragraph",
-        text: "Eligibility jaanchne ke liye sirf 8171.bisp.gov.pk kholein ya apna CNIC SMS karke 8171 par bhejein; kisi aur number se aane wala message jaali samjhein. Kafalat ki sah-mahi qist ab Rs 14,500 hai aur raqam muft Benazir SIM se jure digital wallet mein aati hai. SIM sirf BISP office se asal CNIC aur apne mobile ke saath lein, phone agent ko hargiz na dein, aur katoti ho to foran 0800-26477 par shikayat karein.",
-      },
     ],
     afterFaq: [
       { type: "heading", level: 2, text: "Related federal and provincial support" },
@@ -2288,7 +2201,6 @@ INSTITUTIONS.push(
       { label: "Official 8171 eligibility portal", href: "https://8171.bisp.gov.pk" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     helpline: "0800-26477",
@@ -2454,11 +2366,6 @@ INSTITUTIONS.push(
           { text: "." },
         ],
       },
-      { type: "heading", level: 2, text: "Roman Urdu guide — sehat card check karne ka tareeqa" },
-      {
-        type: "paragraph",
-        text: "Agar aapke CNIC par mustaqil pata Islamabad, Azad Kashmir ya Gilgit-Baltistan ka hai to aap wafaqi Sehat Sahulat programme ke tehat aate hain: apna 13-digit CNIC baghair dash ke SMS karke 8500 par bhej dein aur jawab ka intezar karein. KP ke rehne walon ke liye code 9780 hai, 8500 nahi. Hospital jate waqt mareez ka asal CNIC aur bachon ke liye B-Form lazmi saath rakhein, aur pehle tasdeeq kar lein ke hospital programme ke panel par hai. Kisi agent ko card banwane ya activate karwane ke paise hargiz na dein.",
-      },
       { type: "heading", level: 3, text: "صحت سہولت اہلیت کی جانچ", lang: "ur" },
       {
         type: "paragraph",
@@ -2491,13 +2398,6 @@ INSTITUTIONS.push(
       "Choose a hospital empanelled for the federal programme and confirm it before a planned admission.",
       "At the hospital counter, present the original CNIC (B-Form for children) for the live eligibility lookup and pre-authorisation.",
       "If refused, call 0800-09009 from the hospital and record the reason given.",
-    ],
-    stepsUr: [
-      "Pehle tasdeeq karein ke mustaqil pata ICT, AJK ya Gilgit-Baltistan ka hai (KP ke liye 9780, Balochistan ka apna card hai).",
-      "Mareez ka 13-digit CNIC baghair dash ke 8500 par SMS karein aur jawab parhein.",
-      "Wafaqi programme ke panel hospital ka intikhab karein aur dakhlay se pehle tasdeeq kar lein.",
-      "Hospital counter par asal CNIC (bachon ke liye B-Form) dikhayein taake eligibility aur pre-authorisation ho sake.",
-      "Inkaar ki surat mein hospital se hi 0800-09009 par call karein aur wajah note kar lein.",
     ],
     inputs: [
       "Patient's original CNIC (13 digits, no dashes for the SMS)",

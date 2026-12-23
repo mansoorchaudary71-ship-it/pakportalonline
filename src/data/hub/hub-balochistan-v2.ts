@@ -61,12 +61,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       "Submit to verify your examination result.",
       "For departmental or institutional verification, use the board's Contact Us page.",
     ],
-    stepsUr: [
-      "BBTE results page bbte.edu.pk/results kholein.",
-      "“Enter Roll No.” field mein apna roll number darj karein.",
-      "Apne examination result ki verification ke liye submit karein.",
-      "Departmental ya institutional verification ke liye board ke Contact Us page ka istemal karein.",
-    ],
     inputs: [
       "Roll number",
     ],
@@ -202,11 +196,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
         type: "paragraph",
         text: "NAVTTC is the federal commission for technical and vocational training; B-TEVTA is Balochistan's provincial authority that actually runs institutes in the province. Mauqa Plus is where the two meet: a joint NAVTTC and B-TEVTA initiative delivering courses in Balochistan through B-TEVTA. In practice, a Balochistan resident applies through the B-TEVTA candidate portal and sits the Mauqa Plus test, whatever logo heads the advertisement. NAVTTC's own national programmes, advertised separately, are a different application again — read which portal an advertisement sends you to before creating duplicate accounts.",
       },
-      { type: "heading", level: 2, text: "Roman Urdu mein mukhtasar rehnumai" },
-      {
-        type: "paragraph",
-        text: "B-TEVTA Balochistan ki sarkari technical taleem ki authority hai. Muft short courses ke liye registration.btevta.gob.pk par apne CNIC ya B-Form se candidate account banayein, apne zila aur trade ka intikhab karein, aur darkhwast jama karein. Dakhla computer-based test se hota hai, jis ki roll number slip assessment.btevta.gob.pk se CNIC aur mobile number se download hoti hai. Merit list online lagti hai. Kisi agent ko seat ya stipend ke naam par paisay na dein; masla ho to helpline 081-2088942 par rabta karein.",
-      },
     ],
     afterFaq: [
       { type: "heading", level: 2, text: "More Balochistan courses, results and jobs" },
@@ -236,7 +225,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "Mauqa Plus assessment portal (NAVTTC + B-TEVTA)", href: "https://assessment.btevta.gob.pk/" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     helpline: "081-2088942",
@@ -309,7 +297,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "How enrolment usually works for parents" },
       {
         type: "paragraph",
-        text: "No online parent application form was shown on the BEF homepage read today, so do not pay a website or agent claiming to submit a BEF school application for you. Start locally: visit the nearest government or community school and ask whether it is BEF-supported and whether enrolment is open for your child age and class. If that school cannot take the child, ask the district education office which nearby school can, and whether an out-of-school children drive is active in your area. Roman Urdu mein: bachay ka dakhla qareebi school ya zila taleem daftar se confirm karein, kisi agent ko paisay na dein. Once enrolled, follow attendance and transition to the next class, because BEF stated goals include retention, completion and transition, not admission alone. For foundation-level queries, BEF publishes its Quetta address at Shalimar Town, Airport Road, adjacent to the NADRA verification centre, with phone 92-81-2301812-15 and email info@bef.org.pk.",
+        text: "No online parent application form was shown on the BEF homepage read today, so do not pay a website or agent claiming to submit a BEF school application for you. Start locally: visit the nearest government or community school and ask whether it is BEF-supported and whether enrolment is open for your child age and class. If that school cannot take the child, ask the district education office which nearby school can, and whether an out-of-school children drive is active in your area. Once enrolled, follow attendance and transition to the next class, because BEF stated goals include retention, completion and transition, not admission alone. For foundation-level queries, BEF publishes its Quetta address at Shalimar Town, Airport Road, adjacent to the NADRA verification centre, with phone 92-81-2301812-15 and email info@bef.org.pk.",
       },
       { type: "heading", level: 2, text: "Girls education, retention and transition" },
       {
@@ -353,7 +341,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "School Education Department Balochistan About", href: "https://www.sed.gob.pk/about.html" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     helpline: "92-81-2301812-15",
@@ -442,7 +429,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       },
       {
         type: "paragraph",
-        text: "Attach the documents BEEF lists for the out-of-province scheme: copy of required transcript or annual result, copy of local or domicile certificate, copy of student CNIC or B-Form, and two passport-size photographs. Keep a complete copy of the submitted file and note the name of the officer who received it. Roman Urdu mein: form apni university ke focal person ke zariye jama karein, akelay BEEF ko na bhejein.",
+        text: "Attach the documents BEEF lists for the out-of-province scheme: copy of required transcript or annual result, copy of local or domicile certificate, copy of student CNIC or B-Form, and two passport-size photographs. Keep a complete copy of the submitted file and note the name of the officer who received it.",
       },
       { type: "heading", level: 2, text: "Special quota, attendance and annual stipend" },
       {
@@ -499,7 +486,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "BEEF partially funded schemes within Balochistan", href: "https://beef.org.pk/partially-funded-annual-scholarship-schemes-within-balochistan/" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [
@@ -549,7 +535,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "How to start", value: "No online KUMAK application portal found — start at the Social Welfare office" },
     ],
     intro: [
-      "If someone in your family in Balochistan lives with a disability and you have heard the name KUMAK, this page explains what the programme is, what support was announced under it, and where to start. KUMAK is a Balochistan provincial programme run through the Social Welfare Department for persons with disabilities. At its launch, reported by the Associated Press of Pakistan (APP), officials described scholarships, vocational-training support, assistive devices, marriage assistance and interest-free loans. Roman Urdu mein seedha matlab yeh hai: yeh Balochistan ki apni scheme hai, mazoor afraad ke liye — darkhwast ka pehla qadam Social Welfare ke daftar se shuru hota hai, kisi agent se nahi.",
+      "If someone in your family in Balochistan lives with a disability and you have heard the name KUMAK, this page explains what the programme is, what support was announced under it, and where to start. KUMAK is a Balochistan provincial programme run through the Social Welfare Department for persons with disabilities. At its launch, reported by the Associated Press of Pakistan (APP), officials described scholarships, vocational-training support, assistive devices, marriage assistance and interest-free loans.",
     ],
     sections: [
       { type: "heading", level: 2, text: "KUMAK rejected, pending or not registered — what to do first" },
@@ -565,7 +551,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "Eligibility check before you reapply" },
       {
         type: "paragraph",
-        text: "KUMAK is for persons with disabilities in Balochistan, administered by the provincial Social Welfare Department. The detailed eligibility rules for each support type — age, disability category, income, education level, prior benefits — were not published on an official page we could read today, so this page does not invent them. Check the official portal for the latest figure and criteria, or ask the district Social Welfare office to confirm the current rules for the exact support you want: scholarship, device, training, marriage help, loan or monthly assistance. Before reapplying after a refusal, fix the specific reason given rather than submitting the same record again. If the reason was never explained, ask for it first. Roman Urdu: dobara darkhwast se pehle wajah poochhein — baghair wajah jaane wohi kagaz dobara jama karana waqt zaya hai.",
+        text: "KUMAK is for persons with disabilities in Balochistan, administered by the provincial Social Welfare Department. The detailed eligibility rules for each support type — age, disability category, income, education level, prior benefits — were not published on an official page we could read today, so this page does not invent them. Check the official portal for the latest figure and criteria, or ask the district Social Welfare office to confirm the current rules for the exact support you want: scholarship, device, training, marriage help, loan or monthly assistance. Before reapplying after a refusal, fix the specific reason given rather than submitting the same record again. If the reason was never explained, ask for it first.",
       },
       { type: "heading", level: 2, text: "How to apply for KUMAK — registration and status check channels" },
       {
@@ -590,7 +576,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "District office and complaint escalation" },
       {
         type: "paragraph",
-        text: "Escalate in order. First, the office where you registered, with your papers and dates. Second, the district Social Welfare office if the local office cannot resolve it. Third, the Directorate General / Secretary Social Welfare at provincial level in Quetta, through the department website's contact route. Put complaints in writing where possible and keep a copy; a written complaint with a registration reference is far harder to lose than a verbal one. For skills alongside KUMAK support, [B-TEVTA Balochistan courses](/institution/b-tevta-balochistan-courses/) are the provincial training route. Roman Urdu: pehle apna daftar, phir zila daftar, phir Quetta — har qadam par kagaz ki copy apne paas rakhein.",
+        text: "Escalate in order. First, the office where you registered, with your papers and dates. Second, the district Social Welfare office if the local office cannot resolve it. Third, the Directorate General / Secretary Social Welfare at provincial level in Quetta, through the department website's contact route. Put complaints in writing where possible and keep a copy; a written complaint with a registration reference is far harder to lose than a verbal one. For skills alongside KUMAK support, [B-TEVTA Balochistan courses](/institution/b-tevta-balochistan-courses/) are the provincial training route.",
       },
     ],
     afterFaq: [
@@ -617,7 +603,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "Social Welfare Department, Balochistan", href: "https://swd.balochistan.gov.pk" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [
@@ -668,7 +653,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "Complaints", value: "Complaints followed with a secure tracking ID" },
     ],
     intro: [
-      "If you are an industrial or mine worker in Balochistan — or applying for a worker in your family — the Balochistan Workers Welfare Fund (BWWF) now takes applications online. Its portal at bwwf.gob.pk/portal, headed \"Worker Welfare Board Services — Apply for worker welfare grants and track your application securely\", lists six services: Education Scholarship, Marriage Grant, Death Grant, Industrial Worker Housing, Mine Worker Housing and the Hajj Application Form 2027, each with its own \"Start Application\" step, plus Apply Scholarship, Track Status and Public Complaint. Roman Urdu mein: ab Quetta ke chakkar ki bajaye darkhwast online jama karein aur tracking ID se apna case khud check karein.",
+      "If you are an industrial or mine worker in Balochistan — or applying for a worker in your family — the Balochistan Workers Welfare Fund (BWWF) now takes applications online. Its portal at bwwf.gob.pk/portal, headed \"Worker Welfare Board Services — Apply for worker welfare grants and track your application securely\", lists six services: Education Scholarship, Marriage Grant, Death Grant, Industrial Worker Housing, Mine Worker Housing and the Hajj Application Form 2027, each with its own \"Start Application\" step, plus Apply Scholarship, Track Status and Public Complaint.",
     ],
     sections: [
       { type: "heading", level: 2, text: "Apply for Balochistan Workers Welfare Fund grants step by step" },
@@ -694,7 +679,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "Common rejection reasons and how to avoid them" },
       {
         type: "paragraph",
-        text: "Most avoidable failures are record problems. Names spelled differently across documents, a CNIC number typed with one digit wrong, applying for the wrong grant heading, unclear document scans, and losing the tracking ID so the case cannot even be followed. A second group is eligibility mismatch: applying as a worker category the service does not cover, for example mixing up industrial-worker and mine-worker housing. Before submitting, read the form's own eligibility wording once, slowly, and match it against the worker's actual employment. Roman Urdu: darkhwast bhejne se pehle naam, CNIC number aur grant ki qisam do martaba check karein — chhoti ghalti mahino ki der ban jati hai. If a case is refused, use the portal's complaint route to ask for the specific reason rather than reapplying blindly.",
+        text: "Most avoidable failures are record problems. Names spelled differently across documents, a CNIC number typed with one digit wrong, applying for the wrong grant heading, unclear document scans, and losing the tracking ID so the case cannot even be followed. A second group is eligibility mismatch: applying as a worker category the service does not cover, for example mixing up industrial-worker and mine-worker housing. Before submitting, read the form's own eligibility wording once, slowly, and match it against the worker's actual employment. If a case is refused, use the portal's complaint route to ask for the specific reason rather than reapplying blindly.",
       },
       { type: "heading", level: 2, text: "Complaint and appeal route" },
       {
@@ -731,7 +716,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "Balochistan Workers Welfare Fund Act, 2022 (official EBRA host)", href: "https://ebra.com.pk/storage/uploads/downloads/1756187181.pdf" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [
@@ -793,7 +777,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "Who is meant to be covered" },
       {
         type: "paragraph",
-        text: "Health-cover programmes of this type are built around the NADRA family record and the permanent address on the CNIC, rather than around a paper card collected from an office. That is why two neighbours can get different answers: one family's record is complete and clearly Balochistan-based, while another has an outdated address, a missing family member, or a marital-status change that was never updated at NADRA. If your check comes back negative and you believe you are a permanent resident of Balochistan, the record itself is the first thing to examine. Roman Urdu mein: pehle apna NADRA record aur mustaqil pata durust karein, phir eligibility dobara check karein. Do not pay an agent to \"activate\" a health card; no genuine programme needs a stranger to hold your CNIC number and family details.",
+        text: "Health-cover programmes of this type are built around the NADRA family record and the permanent address on the CNIC, rather than around a paper card collected from an office. That is why two neighbours can get different answers: one family's record is complete and clearly Balochistan-based, while another has an outdated address, a missing family member, or a marital-status change that was never updated at NADRA. If your check comes back negative and you believe you are a permanent resident of Balochistan, the record itself is the first thing to examine. Do not pay an agent to \"activate\" a health card; no genuine programme needs a stranger to hold your CNIC number and family details.",
       },
       { type: "heading", level: 2, text: "How to check eligibility before admission" },
       {
@@ -852,7 +836,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "Balochistan Health Card Program (official programme site, attempted today)", href: "https://balochistanhealthcard.gov.pk" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [
@@ -919,7 +902,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "Stamp duty and DC valuation: where the amount comes from" },
       {
         type: "paragraph",
-        text: "For property, duty is normally worked out on a value, and that value is not simply whatever price the parties write down. District valuation tables — the DC rates — set floor values by area and category, and the registering side compares the deed value against them. The official portal links a Tax Calculator and Fee Schedules precisely because several charges can sit beside stamp duty on a transfer, and each has its own basis. Rates, percentages and valuation coverage were not confirmed on an official page read today, and this page deliberately prints no percentage: a wrong rate in a guide becomes a short-paid challan in real life. Instead, get the calculation for your exact document and mouza from the official calculator or the Sub-Registrar's office, ask which valuation table was applied, and check the official portal for the latest figure on the day the deed is executed. Roman Urdu mein: duty ka rate kisi purani registry se na lein, usi din official calculator ya Sub-Registrar se confirm karein.",
+        text: "For property, duty is normally worked out on a value, and that value is not simply whatever price the parties write down. District valuation tables — the DC rates — set floor values by area and category, and the registering side compares the deed value against them. The official portal links a Tax Calculator and Fee Schedules precisely because several charges can sit beside stamp duty on a transfer, and each has its own basis. Rates, percentages and valuation coverage were not confirmed on an official page read today, and this page deliberately prints no percentage: a wrong rate in a guide becomes a short-paid challan in real life. Instead, get the calculation for your exact document and mouza from the official calculator or the Sub-Registrar's office, ask which valuation table was applied, and check the official portal for the latest figure on the day the deed is executed.",
       },
       { type: "heading", level: 2, text: "Verification, reprint and tracking: protect the other party" },
       {
@@ -969,7 +952,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "Board of Revenue Balochistan", href: "https://bor.balochistan.gov.pk" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     helpline: "(081) 9202667",
@@ -1037,7 +1019,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "Rates and taxable services — read the schedule, not a screenshot" },
       {
         type: "paragraph",
-        text: "BRA's FAQs state the rate of sales tax on services is 15 percent, except telecommunication where it is 19.5 percent on the value of taxable services. Treat that as the standard-rate anchor, not a promise for every service: reduced rates, exemptions and special procedures are set service by service, all services outside the Second Schedule are exempt on BRA's wording, and no zero rating is provided. Section-based exemption or reduced-rate treatment can apply case by case, and input tax adjustment is available under the rules where services are used in providing taxable services, subject to restrictions. Before your first invoice, map your exact service to the current schedule and any special-procedure rules on the BRA website, decide whether input adjustment is available to you, and show the tax amount separately on the invoice or bill — BRA requires separate indication, especially where input credit is claimed. Roman Urdu mein: har service par aik hi rate farz na karein, pehle Second Schedule mein apni service check karein.",
+        text: "BRA's FAQs state the rate of sales tax on services is 15 percent, except telecommunication where it is 19.5 percent on the value of taxable services. Treat that as the standard-rate anchor, not a promise for every service: reduced rates, exemptions and special procedures are set service by service, all services outside the Second Schedule are exempt on BRA's wording, and no zero rating is provided. Section-based exemption or reduced-rate treatment can apply case by case, and input tax adjustment is available under the rules where services are used in providing taxable services, subject to restrictions. Before your first invoice, map your exact service to the current schedule and any special-procedure rules on the BRA website, decide whether input adjustment is available to you, and show the tax amount separately on the invoice or bill — BRA requires separate indication, especially where input credit is claimed.",
       },
       { type: "heading", level: 2, text: "Monthly e-filing and challan payment through PSID/CPR" },
       {
@@ -1088,7 +1070,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "BRA official site", href: "https://www.ebra.com.pk/" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     helpline: "081-2452073",
@@ -1155,7 +1136,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "Approved, under process and illegal — the only safe reading" },
       {
         type: "paragraph",
-        text: "Approved, with an NOC issued for that scheme and phase, is the only status a buyer should rely on. Under process means the scheme has applied but approval is incomplete: conditions may be outstanding, the layout may change, and paying as if approval were guaranteed transfers the developer's risk to you. Illegal means QDA does not recognise the scheme as approved, regardless of boundary walls, a site office, sold plots or a resale market. Even an approved entry deserves a careful read, because QDA's own remarks can show outstanding conditions against a scheme, and you should ask the developer how those conditions affect your plot. Marketing language such as NOC applied, approval in process or QDA area is not approval. Ask for the NOC with its number and date and verify it with QDA, and re-check status before each major instalment if you booked while a scheme was under process. Roman Urdu mein: under process ka matlab manzoor shuda nahi, paisay se pehle approved list mein naam aur NOC dono dekhein.",
+        text: "Approved, with an NOC issued for that scheme and phase, is the only status a buyer should rely on. Under process means the scheme has applied but approval is incomplete: conditions may be outstanding, the layout may change, and paying as if approval were guaranteed transfers the developer's risk to you. Illegal means QDA does not recognise the scheme as approved, regardless of boundary walls, a site office, sold plots or a resale market. Even an approved entry deserves a careful read, because QDA's own remarks can show outstanding conditions against a scheme, and you should ask the developer how those conditions affect your plot. Marketing language such as NOC applied, approval in process or QDA area is not approval. Ask for the NOC with its number and date and verify it with QDA, and re-check status before each major instalment if you booked while a scheme was under process.",
       },
       { type: "heading", level: 2, text: "Verify the plot — allotment, transfer, NOC and dues" },
       {
@@ -1204,7 +1185,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "QDA home", href: "https://qda.gob.pk" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [
@@ -1270,7 +1250,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "Plot verification and transfer" },
       {
         type: "paragraph",
-        text: "Verification before transfer is where Gwadar purchases are won or lost. Establish, through Land Management and the Front Office, that the plot exists in the authority's record, that the seller is the recorded allottee or transferee, that dues are clear, and that no dispute or cancellation affects it. The authority's FAQ page describes transfer of a plot or house through a prescribed application at the Front Office / One Window Operation, with documents such as the original allotment letter, identity copies, photographs and clearance certificates — but the same page contains references to another authority and fee figures that do not sit consistently together, so this guide states no transfer fee as fact. Confirm the current form, document list and charges at the Front Office, and check the official portal for the latest figure before paying. Complete the transfer into your own name and keep the transfer letter; an un-transferred plot bought on a private agreement leaves you dependent on the seller's cooperation forever. Roman Urdu mein: plot ki verification aur transfer GDA ke record se confirm kiye baghair raqam na dein.",
+        text: "Verification before transfer is where Gwadar purchases are won or lost. Establish, through Land Management and the Front Office, that the plot exists in the authority's record, that the seller is the recorded allottee or transferee, that dues are clear, and that no dispute or cancellation affects it. The authority's FAQ page describes transfer of a plot or house through a prescribed application at the Front Office / One Window Operation, with documents such as the original allotment letter, identity copies, photographs and clearance certificates — but the same page contains references to another authority and fee figures that do not sit consistently together, so this guide states no transfer fee as fact. Confirm the current form, document list and charges at the Front Office, and check the official portal for the latest figure before paying. Complete the transfer into your own name and keep the transfer letter; an un-transferred plot bought on a private agreement leaves you dependent on the seller's cooperation forever.",
       },
       { type: "heading", level: 2, text: "Building plan approval and completion" },
       {
@@ -1322,7 +1302,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "GDA projects", href: "https://www.gda.gov.pk/GDA-Projects" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     helpline: "+92-86-9201018",
@@ -1434,11 +1413,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
         type: "paragraph",
         text: "Most problems are record problems, not eligibility verdicts. Work in this order: search your CNIC again carefully; compare the registered name, CNIC and mobile number against your CNIC card; ask the district office to correct any mismatch at source; and only then escalate through the portal complaint route or the official helpline, quoting your CNIC, district and registration date. Keep copies of everything you submitted. If a specific subsidy refuses you, ask which condition failed — land proof, tenancy document, district coverage or scheme budget — because fixing that condition for the next offer is usually more useful than re-registering a second time, which can create a duplicate record.",
       },
-      { type: "heading", level: 2, text: "Roman Urdu mein mukhtasar rehnumai" },
-      {
-        type: "paragraph",
-        text: "Agar aap Balochistan mein kheti, maweshi ya zaraat se mutaliq kaam karte hain to Benazir Kissan Card ki registration aap ke liye pehla qadam hai. Official portal balochistankissan.gob.pk par Farmer Registration mein apna CNIC number, zameen ki tafseel aur mobile number bilkul CNIC ke mutabiq darj karen, ya apne zila ke Agriculture (Extension) daftar se registration karwayen. Registration ke baad Status page par CNIC likh kar lazmi check karen ke aap ka record maujood hai. Kisi ghair-sarkari shakhs ko registration ke paisay na den; koi masla ho to portal par di gayi helpline +92-311-1333294 par rabta karen. Har subsidy ki raqam aur tareekh ke liye official portal hi check karen.",
-      },
     ],
     afterFaq: [
       { type: "heading", level: 2, text: "Related Balochistan farmer and welfare support" },
@@ -1465,7 +1439,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "The Express Tribune — proposed Balochistan direct-subsidy policy for small farmers (proposal only)", href: "https://tribune.com.pk/story/2643279/balochistan-to-introduce-kissan-card-for-farmers" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     helpline: "+92-311-1333294",

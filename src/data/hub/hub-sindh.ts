@@ -78,7 +78,7 @@ const INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "How to search Sindh land records by name or CNIC" },
       {
         type: "paragraph",
-        text: "Search on the portal is by owner name or by CNIC — confirm the current search options on the portal itself, as layouts change. A name search follows the structure of the revenue record itself — district, then taluka, then deh, then the owner name as recorded — so choosing the correct deh matters as much as spelling the name correctly; a record that exists can be missed entirely under the wrong deh. A CNIC search suits owners checking entries linked to their own identity card. Whichever route you use, treat spelling variations seriously: revenue records were written over decades, and a name recorded with a different spelling, a father's name included, or an older CNIC reference may not surface on the first attempt. Try the name as it appears in family documents, check neighbouring dehs where boundaries are uncertain, and if the record still does not appear, that is a service-centre question rather than proof the land has no record. Roman Urdu mein: pehle sahi deh muntakhib karein, phir naam record wali spelling se likhein — ghalat deh mein sahi record bhi nahi milega.",
+        text: "Search on the portal is by owner name or by CNIC — confirm the current search options on the portal itself, as layouts change. A name search follows the structure of the revenue record itself — district, then taluka, then deh, then the owner name as recorded — so choosing the correct deh matters as much as spelling the name correctly; a record that exists can be missed entirely under the wrong deh. A CNIC search suits owners checking entries linked to their own identity card. Whichever route you use, treat spelling variations seriously: revenue records were written over decades, and a name recorded with a different spelling, a father's name included, or an older CNIC reference may not surface on the first attempt. Try the name as it appears in family documents, check neighbouring dehs where boundaries are uncertain, and if the record still does not appear, that is a service-centre question rather than proof the land has no record.",
       },
       { type: "heading", level: 2, text: "The online result is a preview — certified copy is the legal document" },
       {
@@ -128,7 +128,6 @@ const INSTITUTIONS: HubInstitution[] = [
       { label: "Sindh Land Revenue (Amendment) Act 2013 (service centres)", href: "https://sindhzameen.gos.pk/demo_Registries/pdf/SLA1967.pdf" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [
@@ -287,17 +286,6 @@ const INSTITUTIONS: HubInstitution[] = [
           { text: "." },
         ],
       },
-      { type: "heading", level: 2, text: "Roman Urdu guide: Sindh mein e-stamp kaisay banayein" },
-      {
-        type: "list",
-        items: [
-          "Rs 500 ya is se zyada ka stamp Sindh mein dukaan se nahi milta; pehle estamps.gos.pk par laptop ya PC se Challan Form 32-A banayein, kyun ke portal mobile par istemal ki sifarish nahi karta.",
-          "Challan mein kharidar, farokht kunanda aur darkhwast guzar ke naam aur CNIC bilkul durust likhein, aur zila, taluka aur deed ki qisam bhi sahi muntakhib karein.",
-          "Challan print kar ke sign karein aur National Bank of Pakistan ya Sindh Bank ki designated branch mein duty jama karwayein; bank peele security kagaz par e-stamp certificate print kar ke de ga.",
-          "Dastakhat karne se pehle usi portal par 'Verify your e-Stamps' se stamp lazmi check karein ke naam, CNIC aur raqam aap ke saude se milti hai.",
-          "Ghalti ho jaye to ada-shuda challan tabdeel nahi hota; refund ke liye asal e-stamp ke saath Chief Inspector of Stamps ya Collector ko darkhwast deni hoti hai. Sawal ho to 0800-77000 par call karein.",
-        ],
-      },
     ],
     afterFaq: [
       { type: "heading", level: 2, text: "Related Sindh and e-stamping services" },
@@ -327,7 +315,6 @@ const INSTITUTIONS: HubInstitution[] = [
       { label: "e-Stamping portal — Verify Stamp", href: "https://estamps.gos.pk/eStampCitizenPortal/ChallanFormView/VerifyStamp" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     helpline: "0800-77000",
@@ -425,7 +412,7 @@ const INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "Start on the official TRACS domain" },
       {
         type: "paragraph",
-        text: "Type tracs.sindhpolice.gov.pk yourself and follow the e-ticket check link the portal currently presents. E-challan scams work by sending a message with a payment link for a ticket that may not exist, so the domain is your first check: it must end in sindhpolice.gov.pk. Enter only the details the official form asks for — vehicle and owner identifiers are exactly what fraud pages harvest — and never pay from a link in a text message, WhatsApp forward or social-media advertisement. If the portal does not load, retry later or reach it through official Sindh Police channels; an outage is not a reason to use a look-alike site. Roman Urdu mein: e-challan sirf TRACS ki official website par check karein, message mein aye link se payment na karein.",
+        text: "Type tracs.sindhpolice.gov.pk yourself and follow the e-ticket check link the portal currently presents. E-challan scams work by sending a message with a payment link for a ticket that may not exist, so the domain is your first check: it must end in sindhpolice.gov.pk. Enter only the details the official form asks for — vehicle and owner identifiers are exactly what fraud pages harvest — and never pay from a link in a text message, WhatsApp forward or social-media advertisement. If the portal does not load, retry later or reach it through official Sindh Police channels; an outage is not a reason to use a look-alike site.",
       },
       { type: "heading", level: 2, text: "Checking tickets against your vehicle" },
       {
@@ -489,7 +476,6 @@ const INSTITUTIONS: HubInstitution[] = [
       { label: "Sindh Police TRACS portal", href: "https://tracs.sindhpolice.gov.pk" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [
@@ -546,7 +532,7 @@ const INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "Start on the official DLS domain" },
       {
         type: "paragraph",
-        text: "Type dls.sindhpolice.gov.pk yourself and follow the verification or application links the site currently presents. Licence verification is a classic target for look-alike pages that harvest CNIC numbers or charge for a free check, so the domain is your first safety test: it must end in sindhpolice.gov.pk. Enter only the details the official form asks for, on that domain, and never send CNIC scans to a social-media page or agent promising a licence without a test. If the site is slow or a page does not load, retry later or use the contact route published on the official domain; a temporary outage is not a reason to pay a private site. Roman Urdu mein: Sindh licence sirf DLS ki official website par check karein, CNIC kisi ghair-rasmi page par na likhein.",
+        text: "Type dls.sindhpolice.gov.pk yourself and follow the verification or application links the site currently presents. Licence verification is a classic target for look-alike pages that harvest CNIC numbers or charge for a free check, so the domain is your first safety test: it must end in sindhpolice.gov.pk. Enter only the details the official form asks for, on that domain, and never send CNIC scans to a social-media page or agent promising a licence without a test. If the site is slow or a page does not load, retry later or use the contact route published on the official domain; a temporary outage is not a reason to pay a private site.",
       },
       { type: "heading", level: 2, text: "Reading a verification result" },
       {
@@ -576,7 +562,7 @@ const INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "Sindh DLS versus Punjab DLIMS and other provinces" },
       {
         type: "paragraph",
-        text: "Initials cause expensive confusion. DLS is Sindh, DLIMS is Punjab's licence system, KP licences sit with Khyber Pakhtunkhwa traffic police, and Quetta licences with Quetta Traffic Police. A \"no record\" result usually means the wrong province was searched, not that the licence is fake — and a genuine-looking card from another province still needs checking in its home system. Drivers moving to Sindh should ask DLS what route applies to an out-of-province licence instead of assuming it transfers automatically. Sindh e-challans are a separate TRACS record again: a clean licence check does not clear camera tickets against your vehicle, so use the Sindh e-challan guide linked below as well.  Keep the verification screenshot, application receipts and card copies together, and re-verify after renewal, duplicate issue or any correction, so the record you show an employer or traffic officer is the current DLS record rather than an old printout from a previous year.",
+        text: "Initials cause expensive confusion. DLS is Sindh, DLIMS is Punjab's licence system, KP licences sit with Khyber Pakhtunkhwa traffic police, and Quetta licences with Quetta Traffic Police. A \"no record\" result usually means the wrong province was searched, not that the licence is fake — and a genuine-looking card from another province still needs checking in its home system. Drivers moving to Sindh should ask DLS what route applies to an out-of-province licence instead of assuming it transfers automatically. Sindh e-challans are a separate TRACS record again: a clean licence check does not clear camera tickets against your vehicle, so use the Sindh e-challan guide linked below as well. Keep the verification screenshot, application receipts and card copies together, and re-verify after renewal, duplicate issue or any correction, so the record you show an employer or traffic officer is the current DLS record rather than an old printout from a previous year.",
       },
       {
         type: "paragraph",
@@ -605,7 +591,6 @@ const INSTITUTIONS: HubInstitution[] = [
       { label: "Driving License Sindh", href: "https://dls.sindhpolice.gov.pk" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [
@@ -667,7 +652,7 @@ const INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "Which departments and payments are covered" },
       {
         type: "paragraph",
-        text: "Coverage is the question to verify before relying on the platform for a specific due. Provincial platforms typically onboard departments in phases, so a tax or fee payable online this year may have been counter-only earlier, and another department may still be joining. Because epay.gos.pk could not be loaded in today's check, this page does not print a department list as fact: check the official portal for the latest figure and the current services menu for your exact payment — vehicle-related taxes, property or professional taxes, registration or licence fees, traffic challans or other provincial receipts — and confirm the department itself directs you to e-Pay Sindh for that head. If a department's own portal generates its own challan or PSID, follow that department's instruction rather than forcing the payment through a different route. Roman Urdu mein: pehle portal par apna department aur fee check karein, phir challan banayein.",
+        text: "Coverage is the question to verify before relying on the platform for a specific due. Provincial platforms typically onboard departments in phases, so a tax or fee payable online this year may have been counter-only earlier, and another department may still be joining. Because epay.gos.pk could not be loaded in today's check, this page does not print a department list as fact: check the official portal for the latest figure and the current services menu for your exact payment — vehicle-related taxes, property or professional taxes, registration or licence fees, traffic challans or other provincial receipts — and confirm the department itself directs you to e-Pay Sindh for that head. If a department's own portal generates its own challan or PSID, follow that department's instruction rather than forcing the payment through a different route.",
       },
       { type: "heading", level: 2, text: "Generate the challan and pay — the safe routine" },
       {
@@ -717,7 +702,6 @@ const INSTITUTIONS: HubInstitution[] = [
       { label: "e-Pay Sindh portal (unreachable from our check today — see facts file)", href: "https://epay.gos.pk" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [
@@ -796,7 +780,7 @@ const INSTITUTIONS: HubInstitution[] = [
       },
       {
         type: "paragraph",
-        text: "Roman Urdu mein: apply sirf spsc.gov.pk se karein aur documents pehle upload kar lein, akhri din ka intizar na karein. Pay only the fee and through only the channel printed in your advertisement, and keep the payment record and submitted application copy together. SPSC also offers a mobile app to submit applications online and stay informed about updates, linked from its official website — install it only through that official link, not through a forwarded file. If the portal rejects a document, replace it with a clearer scan of the same document; do not upload a different person's certificate or an edited image.",
+        text: " Pay only the fee and through only the channel printed in your advertisement, and keep the payment record and submitted application copy together. SPSC also offers a mobile app to submit applications online and stay informed about updates, linked from its official website — install it only through that official link, not through a forwarded file. If the portal rejects a document, replace it with a clearer scan of the same document; do not upload a different person's certificate or an edited image.",
       },
       { type: "heading", level: 2, text: "Editing, locking and missing documents" },
       {
@@ -853,7 +837,6 @@ const INSTITUTIONS: HubInstitution[] = [
       { label: "SPSC document management press release", href: "https://spsc.gov.pk/recent-announcements/Aug2026/PR_IDMS.pdf" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     helpline: "022-9200694",
@@ -913,12 +896,6 @@ INSTITUTIONS.push(
       "Go to Result Declaration and choose your class, group and year to open the gazette PDF.",
       "Find your seat (roll) number in the BIEK gazette.",
       "Alternatively, use the online-result portal with your roll number, name, mobile number and the maths check.",
-    ],
-    stepsUr: [
-      "Official BIEK website biek.edu.pk kholein.",
-      "Result Declaration mein apni class, group aur year muntakhib karke gazette PDF kholein.",
-      "BIEK ki gazette mein apna seat (roll) number talash karein.",
-      "Mutabadil ke tor par online-result portal par roll number, naam, mobile number aur maths check se natija dekhein.",
     ],
     inputs: [
       "Gazette: class, group and year — then find your seat (roll) number",
@@ -996,11 +973,6 @@ INSTITUTIONS.push(
       "Go to the result section on the board's own website and select the exam (Matric) and session.",
       "Enter your BSEK roll number and submit to see your Matric result.",
     ],
-    stepsUr: [
-      "Official BSEK website bsek.edu.pk kholein.",
-      "Board ki apni website par result section mein exam (Matric) aur session muntakhib karein.",
-      "Roll number darj karke submit karein — natija nazar aaye ga.",
-    ],
     inputs: [
       "Roll number (select exam and session)",
     ],
@@ -1076,11 +1048,6 @@ INSTITUTIONS.push(
       "In the Important Updates box, follow the RESULT link for your exam.",
       "Open the gazette PDF and find your seat (roll) number with Find-in-page.",
     ],
-    stepsUr: [
-      "Official BISE Hyderabad website biseh.edu.pk kholein.",
-      "Important Updates box mein apne exam ka RESULT link kholein.",
-      "Gazette PDF kholein aur Find-in-page se apna seat (roll) number talash karein.",
-    ],
     inputs: ["Seat (roll) number — result is a gazette PDF, Find-in-page"],
     warnings: [
       "Use biseh.edu.pk only — bisehyd.edu.pk appears in one directory but is not the verified address.",
@@ -1152,11 +1119,6 @@ INSTITUTIONS.push(
       "Open the official BISE Sukkur website at bisesuksindh.edu.pk.",
       "Open the result gazette PDF for your exam (also split by district).",
       "Find your seat (roll) number in the BISE Sukkur gazette.",
-    ],
-    stepsUr: [
-      "Official BISE Sukkur website bisesuksindh.edu.pk kholein.",
-      "Apne exam ki result gazette PDF kholein (zila ke hisab se bhi taqseem hai).",
-      "BISE Sukkur ki gazette mein apna seat (roll) number talash karein.",
     ],
     inputs: ["Seat (roll) number — result is a gazette PDF (also split by district)"],
     warnings: [
@@ -1230,11 +1192,6 @@ INSTITUTIONS.push(
       "Go to the result search form on biselrk.edu.pk.",
       "Enter your seat (roll) number on the BISE Larkana form and submit to see your result.",
     ],
-    stepsUr: [
-      "Official BISE Larkana website biselrk.edu.pk kholein.",
-      "biselrk.edu.pk par result search form par jayein.",
-      "Apna BISE Larkana seat (roll) number darj karke submit karein — natija nazar aaye ga.",
-    ],
     inputs: ["Seat (roll) number, via the BISE Larkana result search form"],
     warnings: [
       "Use biselrk.edu.pk only — biselrk.com appears in two directories but is not the verified address.",
@@ -1306,11 +1263,6 @@ INSTITUTIONS.push(
       "Open the official BISE Mirpurkhas website at bisempk.edu.pk.",
       "Go to the result search form on bisempk.edu.pk.",
       "Enter your seat (roll) number on the BISE Mirpurkhas form and submit to see your result.",
-    ],
-    stepsUr: [
-      "Official BISE Mirpurkhas website bisempk.edu.pk kholein.",
-      "bisempk.edu.pk par result search form par jayein.",
-      "Apna BISE Mirpurkhas seat (roll) number darj karke submit karein — natija nazar aaye ga.",
     ],
     inputs: ["Seat (roll) number, via the BISE Mirpurkhas result search form"],
     warnings: [

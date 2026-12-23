@@ -64,12 +64,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       "Enter your roll number as printed on your roll number slip.",
       "Submit it to see your PBTE result.",
     ],
-    stepsUr: [
-      "PBTE results page pbte.edu.pk/result.aspx kholein.",
-      "Apna programme (DAE, D.Com, DIT, DBA, DDM, DSE ya Matric Tech/Vocational) aur examination muntakhib karein.",
-      "Apna roll number darj karein jaisa aapki roll number slip par chhapa hai.",
-      "Submit karein aur apna PBTE result dekhein.",
-    ],
     inputs: [
       "Roll number (from your roll number slip)",
       "Programme and examination (DAE, D.Com, DIT, DBA, DDM, DSE, Matric Tech/Vocational)",
@@ -150,7 +144,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "Two products, one name: read the terms before choosing" },
       {
         type: "paragraph",
-        text: "\"Asaan Karobar\" is not one loan but two Punjab products sharing a brand, and picking the wrong door is the most common mistake applicants make. The Asaan Karobar Card is a digital SME card carrying an interest-free limit of up to Rs 1 million for existing or prospective small entrepreneurs. Asaan Karobar Finance is the larger facility: interest-free loans from Rs 1 million to Rs 30 million for small and medium enterprises. Both are Punjab government schemes, both are interest-free for the borrower because the province subsidises the markup, and loans are given through the Bank of Punjab. Roman Urdu mein asaan baat: chhota karobar hai to Card, bara setup ya expansion hai to Finance — dono par sood nahi, lekin fees aur shartein mukhtalif hain.",
+        text: "\"Asaan Karobar\" is not one loan but two Punjab products sharing a brand, and picking the wrong door is the most common mistake applicants make. The Asaan Karobar Card is a digital SME card carrying an interest-free limit of up to Rs 1 million for existing or prospective small entrepreneurs. Asaan Karobar Finance is the larger facility: interest-free loans from Rs 1 million to Rs 30 million for small and medium enterprises. Both are Punjab government schemes, both are interest-free for the borrower because the province subsidises the markup, and loans are given through the Bank of Punjab.",
       },
       { type: "heading", level: 2, text: "What the Card gives you, and what it quietly costs" },
       {
@@ -212,7 +206,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "Punjab Portal helplines list", href: "https://www.punjab.gov.pk/node/1890" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     helpline: "1786",
@@ -384,16 +377,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
         type: "paragraph",
         text: "No separate appeal form, appeal deadline or SMS code for ACAG could be confirmed on an official page for this guide, so none is published here. Check the official portal for the latest figure if you are told an appeal window exists, and never send your CNIC to an unofficial number claiming to check your status.",
       },
-      { type: "heading", level: 2, text: "Roman Urdu summary" },
-      {
-        type: "paragraph",
-        text: "Apni Chhat Apna Ghar Punjab hukumat ka bila-sood qarz hai un khandanon ke liye jin ke paas apna chhota plot hai lekin ghar banane ke paisay nahi. Naya ghar banane ke liye zyada se zyada 15 lakh rupay mil sakte hain, shehar mein plot 5 marla tak aur gaon mein 10 marla tak hona chahiye. Darkhwast sirf sarkari portal acag.punjab.gov.pk par dein, aur kisi agent ko paisay na dein. Rehnumai ke liye helpline 0800-09100 par call karein.",
-      },
-      { type: "heading", level: 2, text: "Roman Urdu mein mukhtasar rehnumai" },
-      {
-        type: "paragraph",
-        text: "Apni Chhat Apna Ghar Punjab hukumat ka bila-sood qarz hai un khandanon ke liye jin ke paas apna chhota plot hai lekin ghar banane ke paisay nahi. Naya ghar banane ke liye zyada se zyada 15 lakh rupay mil sakte hain, shehar mein plot 5 marla tak aur gaon mein 10 marla tak hona chahiye. Darkhwast sirf sarkari portal acag.punjab.gov.pk par dein, aur kisi agent ko paisay na dein. Rehnumai ke liye helpline 0800-09100 par call karein.",
-      },
     ],
     afterFaq: [
       { type: "heading", level: 2, text: "Compare Punjab housing and finance schemes" },
@@ -419,7 +402,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "Official application portal (as linked by PHATA)", href: "https://acag.punjab.gov.pk/" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     helpline: "0800-09100",
@@ -482,7 +464,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "Start with your documents, not with a form" },
       {
         type: "paragraph",
-        text: "Apni Zameen Apna Ghar rewards families whose paperwork is already in order, because verification — not speed of clicking — decides who survives to the ballot. Keep these ready before any registration window opens: your CNIC showing Punjab residence, your spouse's CNIC, NADRA family registration details showing you as head of your nucleus family, a mobile number registered in your own name, and your socio-economic registry record. If your household survey record is missing or outdated, update it through the Punjab Socio-Economic Registry route first; a family the system cannot see is a family the ballot cannot pick. Roman Urdu mein: kagaz mukammal hon to balloting tak pohanchna asaan hota hai, warna darkhwast pehle marhalay mein hi ruk jati hai. Exact upload lists are set by the portal when registration opens, so check the official portal for the latest requirement instead of photocopying whatever a shopkeeper suggests.",
+        text: "Apni Zameen Apna Ghar rewards families whose paperwork is already in order, because verification — not speed of clicking — decides who survives to the ballot. Keep these ready before any registration window opens: your CNIC showing Punjab residence, your spouse's CNIC, NADRA family registration details showing you as head of your nucleus family, a mobile number registered in your own name, and your socio-economic registry record. If your household survey record is missing or outdated, update it through the Punjab Socio-Economic Registry route first; a family the system cannot see is a family the ballot cannot pick.",
       },
       { type: "heading", level: 2, text: "What AZAG gives — and what it does not" },
       {
@@ -543,7 +525,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "Punjab SMU — Apni Chhat Apna Ghar programme", href: "https://smu.punjab.gov.pk/apni-chhat-apna-ghar-program" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     helpline: "0800-09100",
@@ -695,11 +676,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
         { label: "Punjab government services portal guide", href: "/punjab-portal/" },
         { text: "." },
       ] },
-      { type: "heading", level: 2, text: "Roman Urdu mein mukhtasar rehnumai" },
-      {
-        type: "paragraph",
-        text: "Punjab Bait-ul-Maal soobai idara hai, jo Social Welfare & Bait-ul-Maal Department Punjab ke tehat kaam karta hai. Yeh wafaqi Pakistan Bait-ul-Mal se alag hai — dono ki darkhwast, daftar aur usool alag hain, is liye pehle tay karein ke aap ka case kis idaray ka hai. Darkhwast bm.punjab.gov.pk par online di ja sakti hai, ya apne zila Bait-ul-Maal committee office aur e-Khidmat centre se bhi jama karwayi ja sakti hai. Registration ka matlab manzoori nahi hai: faisla aap ke mustaqil rehaish walay zila ki committee karti hai aur raqam funds ki dastiyabi par munhasir hai. Mukhtalif sources mein raqam ki had mukhtalif likhi hai, is liye kisi fix rakam par bharosa na karein — taaza figure official portal par check karein ya helpline 1312 par pooch lein. Jo shakhs form bharne ya raqam \"release\" karne ke badlay paisay, PIN ya bank code mangay, us se bachein aur 1312 par report karein.",
-      },
     ],
     afterFaq: [
       { type: "heading", level: 2, text: "Related Punjab and federal assistance" },
@@ -725,7 +701,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "District service listings naming Bait-ul-Maal financial assistance / marriage grants / medical treatment (e.g. Vehari)", href: "https://vehari.punjab.gov.pk/services" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     helpline: "1312",
@@ -941,20 +916,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
           "If someone demands payment in the department's name, report it on the helpline 1312.",
         ],
       },
-      { type: "heading", level: 2, text: "Roman Urdu guide" },
-      {
-        type: "list",
-        ordered: true,
-        items: [
-          "Himmat Card sirf Punjab ke un mazoor afraad ke liye hai jo \"Not Fit to Work\" qarar diye gaye hon.",
-          "Disability certificate aur Punjab ka CNIC (disability logo wala) tayyar rakhein.",
-          "dpmis.punjab.gov.pk/register par record register karein — koi form nahi, registration muft hai.",
-          "Mobile number aur maloomat durust rakhein — shortlisting isi record se hoti hai.",
-          "Status ke liye dpmis.punjab.gov.pk/himmatcard-verification par 13 hindsay wala CNIC darj karein.",
-          "Her teen mah baad Rs 10,500 BOP ATM card mein aate hain; SMS bhi aati hai.",
-          "Koi shakhs fees mange to hargiz na dein — madad ke liye helpline 1312 par call karein.",
-        ],
-      },
       {
         type: "heading",
         level: 2,
@@ -1022,7 +983,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     helpline: "1312",
@@ -1129,7 +1089,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "Guzara allowance and Zakat Rashan Card — Rs 2,000 a month" },
       {
         type: "paragraph",
-        text: "The Zakat Rashan Card is a monthly grant meant for the chronic poor, described by the department as safeguarding them from hunger. Its current monthly rate on the official programme page is Rs 2,000 per mustahiq, and istehqaq is determined by the Administrator or Local Zakat & Ushr Committee of the area of residence. Since October 2014 it has been paid through branchless banking after biometric verification, so collection happens at the concerned branchless banking franchise, shop or outlet rather than by queueing at a government office. Preference is given to orphans, widows, divorced women, the handicapped and disabled, persons in old age, and the poorest of the poor, with preference also for widows or divorced women with small children. Only one mustahiq is selected from one household for the Rashan Card, so a family should decide whose name carries the application instead of filing several and confusing the committee record. Roman Urdu mein: guzara allowance ke liye pehle apne ilaqay ki Local Zakat Committee ke chairman se milein, online form ke peechay waqt zaya na karein.",
+        text: "The Zakat Rashan Card is a monthly grant meant for the chronic poor, described by the department as safeguarding them from hunger. Its current monthly rate on the official programme page is Rs 2,000 per mustahiq, and istehqaq is determined by the Administrator or Local Zakat & Ushr Committee of the area of residence. Since October 2014 it has been paid through branchless banking after biometric verification, so collection happens at the concerned branchless banking franchise, shop or outlet rather than by queueing at a government office. Preference is given to orphans, widows, divorced women, the handicapped and disabled, persons in old age, and the poorest of the poor, with preference also for widows or divorced women with small children. Only one mustahiq is selected from one household for the Rashan Card, so a family should decide whose name carries the application instead of filing several and confusing the committee record.",
       },
       { type: "heading", level: 2, text: "Marriage grant, stipends and Talif-e-Qalab — the other programmes" },
       {
@@ -1199,7 +1159,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "Zakat & Ushr Department Punjab — Rahmat Card note", href: "https://zakat.punjab.gov.pk/node/429" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [
@@ -1316,11 +1275,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
         type: "paragraph",
         text: "Until phase 2 is announced, the safest preparation costs nothing: update the CNIC to show widow status, make sure every child's B-Form is available and matches the family record, keep the mobile number used for registration active, and check only zakat.punjab.gov.pk and rahmatcard.punjab.gov.pk for the announcement. Registration through unofficial sites risks both money and identity documents, and no unofficial site can open a phase the department has not announced.",
       },
-      { type: "heading", level: 2, text: "Roman Urdu mein mukhtasar rehnumai" },
-      {
-        type: "paragraph",
-        text: "Rehmat Card ka pehla phase band ho chuka hai. Zakat & Ushr Department ke official page par likha hai ke payment 18 September 2026 ko rok di gayi thi aur dusra phase jald shuru honay ka imkaan hai, lekin abhi tak koi tareekh nahi di gayi. Is liye kisi ghair-mustanad website ya agent ko apna CNIC aur paisay na dein. Bewa apna CNIC widow status ke sath update karwa lein, bachon ke B-Form tayyar rakhein, aur sirf official portal ya helpline 1077 se maloomat lein. Official page ke mutabiq bewa ko aik lakh rupay aur har yateem bachay ko bhi aik lakh rupay diye gaye.",
-      },
       { type: "heading", level: 2, text: "اردو میں مختصر رہنمائی", lang: "ur" },
       {
         type: "paragraph",
@@ -1353,7 +1307,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "CM Punjab Rahmat Card web portal", href: "https://www.rahmatcard.punjab.gov.pk/" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     helpline: "1077",
@@ -1493,11 +1446,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
         type: "paragraph",
         text: "Identify the exact mismatch (name/CNIC vs record; recorded acreage vs your 5- or 7-acre rule), take that specific problem to the relevant district revenue/agriculture office, ask what correction entry is required and how long it takes, and keep copies of everything submitted. Told it is impossible, or asked for unofficial payment? Verify via 0800-17000 before paying. No correction/appeal procedure is published on the programme page — check the official portal for the latest figure and process.",
       },
-      { type: "heading", level: 2, text: "Roman Urdu mein mukhtasar rehnumai" },
-      {
-        type: "paragraph",
-        text: "Do phase hain aur zameen ki shart mukhtalif hai. Phase-IV (Low Power): 50–65 hp ke 10,000 tractor, kam az kam 5 acre, subsidy Rs 7.5 lakh. Phase-V (Hi Power): 75–125 hp ke 9,500 tractor, kam az kam 7 acre, subsidy Rs 10 lakh. Tractor muft nahi — baqi qeemat kisan khud deta hai, is liye ballot se pehle budget bana lein. CNIC aur zameen ka record mila lein; naam ya acre mein farq ho to pehle correction karwayen. Selection balloting se hoti hai aur department ki website par \"Balloting Result HI-Power Green Tractor\" page hai — result wahin check karein, agent ke message par nahi. Agar aap ne 080017000 search kiya tha, yehi number hai: 0800-17000. Koi registration ya confirmation ke paisay mange to pehle is number par tasdeeq karein. Aakhri tareekh aur documents ki final list sirf agripunjab.gov.pk se dekhein.",
-      },
     ],
     afterFaq: [
       { type: "heading", level: 2, text: "More support for Punjab farmers" },
@@ -1526,7 +1474,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "Punjab Portal, Helplines directory", href: "https://www.punjab.gov.pk/node/1890" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     helpline: "0800-17000",
@@ -1587,7 +1534,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "Rejected or pending? Fix the record before reapplying" },
       {
         type: "paragraph",
-        text: "Most Livestock Card disappointments are record problems, not luck. The scheme verifies you against the SPMS-9211 livestock system, your CNIC, your mobile registration and your credit history, so a mismatch in any one of them can leave an application pending or rejected while neighbours with identical animals sail through. Before reapplying in any new window, work through the checks in this guide: Punjab residence on your CNIC, a phone number active and registered under your own CNIC, animals registered in SPMS-9211, 5 to 10 male calves or young stock, and no prior default or disqualification under government loan schemes. Roman Urdu mein: pehle record durust karein, phir dobara darkhwast dein — ghalat record ke saath har dafa wohi jawab milega. For case-specific guidance, the Punjab Portal lists 08000-9211 for the scheme, described as 24/7, and the department helpline 0800-09211.",
+        text: "Most Livestock Card disappointments are record problems, not luck. The scheme verifies you against the SPMS-9211 livestock system, your CNIC, your mobile registration and your credit history, so a mismatch in any one of them can leave an application pending or rejected while neighbours with identical animals sail through. Before reapplying in any new window, work through the checks in this guide: Punjab residence on your CNIC, a phone number active and registered under your own CNIC, animals registered in SPMS-9211, 5 to 10 male calves or young stock, and no prior default or disqualification under government loan schemes. For case-specific guidance, the Punjab Portal lists 08000-9211 for the scheme, described as 24/7, and the department helpline 0800-09211.",
       },
       { type: "heading", level: 2, text: "What the card actually finances" },
       {
@@ -1648,7 +1595,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "Punjab Portal helplines list", href: "https://www.punjab.gov.pk/node/1890" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     helpline: "08000-9211",
@@ -1707,13 +1653,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       "Enter your roll number (or search by name).",
       "Submit it to see your PEC Grade 5 or 8 result.",
       "By SMS instead: send your roll number to 800222.",
-    ],
-    stepsUr: [
-      "schools.punjab.gov.pk/results kholein.",
-      "Apni class (5th ya 8th) aur apna zila muntakhib karein.",
-      "Apna roll number darj karein (ya naam se talash karein).",
-      "Submit karein aur apna PEC Grade 5 ya 8 ka result dekhein.",
-      "SMS se: apna roll number 800222 par bhej dein.",
     ],
     inputs: [
       "Class (5th or 8th)",
@@ -1883,11 +1822,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
           { text: "." },
         ],
       },
-      { type: "heading", level: 2, text: "Roman Urdu mein mukhtasar rehnumai" },
-      {
-        type: "paragraph",
-        text: "Honhaar Scholarship Punjab ke un talib ilmon ke liye hai jin ka domicile Punjab ka ho aur jo muntakhib university ya college mein muntakhib degree parh rahe hon. Naye talib ilmon ka merit 30% Matric aur 70% Intermediate marks se banta hai, aur scholarship poori tuition fee ada karti hai. Phase IV ki darkhwastein band ho chuki hain; apna status sirf official portal honhaarscholarship.punjabhec.gov.pk par check karein aur kisi agent ko paise na dein. Roman Urdu is liye shamil hai ke aksar talib ilm scholarship ki maloomat isi zuban mein talash karte hain.",
-      },
     ],
     afterFaq: [
       { type: "heading", level: 2, text: "More Punjab student support" },
@@ -1915,13 +1849,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       "Keep domicile, result cards, CNIC/B-Form, enrolment proof and income affidavit ready.",
       "When a phase opens, apply online only on the official portal before its last date and save the record.",
       "Track status and merit announcements on the portal and answer your institution's verification call in time.",
-    ],
-    stepsUr: [
-      "Naye phase ke elan ya Phase IV status ke liye honhaarscholarship.punjabhec.gov.pk check karein.",
-      "Punjab domicile, muntakhib idara aur discipline, aur apne group ke marks aur income limit ki tasdeeq karein.",
-      "Domicile, result cards, CNIC/B-Form, dakhlay ka saboot aur income affidavit tayyar rakhein.",
-      "Phase khulne par sirf official portal par online apply karein aur record mehfooz kar lein.",
-      "Portal par status aur merit announcements dekhtay rahein aur idaray ki verification call ka waqt par jawab dein.",
     ],
     inputs: [
       "Punjab domicile certificate",
@@ -2071,7 +1998,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       },
       {
         type: "paragraph",
-        text: "For other levels the institution or university focal person plays the same gatekeeping role. Keep your admission proof, result card and income documents consistent across every form, because the institution that forwards your name also verifies it. Roman Urdu mein: form sirf board, university ya PEEF ki official hidayat par bharein, kisi ko paisay na dein.",
+        text: "For other levels the institution or university focal person plays the same gatekeeping role. Keep your admission proof, result card and income documents consistent across every form, because the institution that forwards your name also verifies it.",
       },
       { type: "heading", level: 2, text: "Status check, mistakes and limitations" },
       {
@@ -2120,7 +2047,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "PEEF PBTE quota and eligibility 2025-26", href: "https://www.peef.org.pk/pbte" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [
@@ -2189,7 +2115,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       },
       {
         type: "paragraph",
-        text: "For most parents the practical step is to visit nearby EVS partner schools, ask whether voucher seats exist for the child's class, and ask the head to nominate the child. Take the child's B-Form and the parent's CNIC, and answer household questions honestly. If a survey team visits your area, be available and give correct details; a wrong address or age can delay registration. Roman Urdu mein: voucher school ki nomination ya PEF survey se milta hai, online form ya agent se nahi.",
+        text: "For most parents the practical step is to visit nearby EVS partner schools, ask whether voucher seats exist for the child's class, and ask the head to nominate the child. Take the child's B-Form and the parent's CNIC, and answer household questions honestly. If a survey team visits your area, be available and give correct details; a wrong address or age can delay registration.",
       },
       { type: "heading", level: 2, text: "Voucher amounts — what PEF pays the school" },
       {
@@ -2265,7 +2191,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "PEF home", href: "https://pef.edu.pk" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     helpline: "Centralized Complaint Cell 042-99230127 and 042-99230113",
@@ -2410,11 +2335,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
         type: "paragraph",
         text: "A different helpline quoted in older circulating guidance does not appear in that directory — use the number above. If anyone asks for money to release or install a free system, verify through the helpline first: the scheme page describes systems as free of cost.",
       },
-      { type: "heading", level: 2, text: "Roman Urdu mein mukhtasar rehnumai" },
-      {
-        type: "paragraph",
-        text: "Ye scheme kam bijli istemal karne walay gharon ke liye hai. Agar June 2024 ke bill mein 0 se 200 units thay, sanctioned load 2 kW ya kam hai aur connection domestic hai, to aap eligible pool mein aate hain. Takreeban 100 units walon ko 550-watt aur 200 units tak walon ko 1,100-watt system muft dene ka elan hua tha; size aap select nahi karte. Registration ke do official tareeqay publish hue: cmsolarscheme.punjab.gov.pk, ya bill reference number, space, CNIC likh kar 8800 par SMS. Aakhri tareekh 5 January 2025 thi, is liye nai window sirf official portal se confirm karein. Selection computerised balloting se hoti hai — koi agent paisay le kar naam ballot mein nahi dal sakta. Aik se zyada meter, defective meter, bijli chori, ya 12 mahinon mein 3 se zyada late payment ho to aap eligible nahi. Helpline: 042-99030204; call par bill reference aur CNIC samne rakhein.",
-      },
     ],
     afterFaq: [
       { type: "heading", level: 2, text: "More Punjab household and farmer support" },
@@ -2441,7 +2361,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "Energy Department, Government of Punjab", href: "http://energy.punjab.gov.pk/" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     helpline: "042-99030204",
@@ -2587,11 +2506,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
           "Check the address before typing a CNIC anywhere: the registry portal is pser.punjab.gov.pk.",
         ],
       },
-      { type: "heading", level: 2, text: "Roman Urdu mein mukhtasar rehnumai" },
-      {
-        type: "paragraph",
-        text: "Ye card Punjab ke registered workers se jura hua hai, is liye sab se pehle apne employer se poochhein ke aap social security mein registered hain ya nahi. Ghar ka record PSER portal par durust rakhein, aur Union Council se bhi madad li ja sakti hai. Card gum ho jaye, payment na aaye ya number badal jaye to 1105 par call karein. Purana 8123 wala code is card ke liye nahi hai, aur kisi ko fees, PIN ya OTP hargiz na dein.",
-      },
     ],
     afterFaq: [
       { type: "heading", level: 2, text: "More Punjab and federal support routes" },
@@ -2619,7 +2533,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "Radio Pakistan — Ration Card Programme launch", href: "https://radio.gov.pk/29-04-2025/punjab-govt-launches-ration-card-program-worth-rs40b" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     helpline: "1105",
@@ -2691,7 +2604,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "How to apply online and how selection works" },
       {
         type: "paragraph",
-        text: "Apply on the official programme page and choose a trade that matches your education and interests; the form begins with basic information including name, father name, CNIC, CNIC issuance date, gender and email. PSDF selection then runs in five steps: apply online, screening and shortlisting, entry test, interview, and merit list with enrolment. Only shortlisted candidates are contacted, so a submitted form alone does not confirm a seat. The entry test covers aptitude including Math and Analytical Reasoning, English and trade-specific knowledge, with a minimum score of 50 percent required to qualify, and final merit is half entry test and half interview, with seats filled strictly in merit order. Roman Urdu mein: darkhwast sirf psdf.org.pk se dein aur entry test ki tayyari pehle se karein. Keep your CNIC, degree and contact details consistent across the form and documents.",
+        text: "Apply on the official programme page and choose a trade that matches your education and interests; the form begins with basic information including name, father name, CNIC, CNIC issuance date, gender and email. PSDF selection then runs in five steps: apply online, screening and shortlisting, entry test, interview, and merit list with enrolment. Only shortlisted candidates are contacted, so a submitted form alone does not confirm a seat. The entry test covers aptitude including Math and Analytical Reasoning, English and trade-specific knowledge, with a minimum score of 50 percent required to qualify, and final merit is half entry test and half interview, with seats filled strictly in merit order. Keep your CNIC, degree and contact details consistent across the form and documents.",
       },
       { type: "heading", level: 2, text: "Other PSDF programmes and choosing between them" },
       {
@@ -2735,7 +2648,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "PSDF Advance Tech", href: "https://psdf.org.pk/advance-tech" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     helpline: "0800-HUNAR",
@@ -2802,7 +2714,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "How to apply online step by step" },
       {
         type: "paragraph",
-        text: "Open the official admission form only from the TEVTA address above or through tevta.gop.pk, and avoid look-alike forms shared in groups. Complete the application with your own identity and education details exactly as they appear on your documents, choose the institute and course carefully, and review every selection before submitting, because changing institute or trade later may not be simple. Save or screenshot the submitted application record, application number if shown, and the exact institute and course choices. Roman Urdu mein: form sirf official TEVTA portal se bharein aur application number sambhal kar rakhein. If the portal does not open, wait and retry from the main TEVTA site, try a stable connection, and contact the chosen institute for the current admission route instead of submitting your CNIC and documents to an unofficial page. Never pay an agent to fill a government admission form.",
+        text: "Open the official admission form only from the TEVTA address above or through tevta.gop.pk, and avoid look-alike forms shared in groups. Complete the application with your own identity and education details exactly as they appear on your documents, choose the institute and course carefully, and review every selection before submitting, because changing institute or trade later may not be simple. Save or screenshot the submitted application record, application number if shown, and the exact institute and course choices. If the portal does not open, wait and retry from the main TEVTA site, try a stable connection, and contact the chosen institute for the current admission route instead of submitting your CNIC and documents to an unofficial page. Never pay an agent to fill a government admission form.",
       },
       { type: "heading", level: 2, text: "Documents and fees to confirm" },
       {
@@ -2851,7 +2763,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "TEVTA Fee Structure", href: "https://tevta.gop.pk/fee-structure/" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [
@@ -2908,7 +2819,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "Who PESSI serves — registered workers in Punjab" },
       {
         type: "paragraph",
-        text: "PESSI is a provincial institution for Punjab's workforce, distinct from federal old-age pension and from province-wide health cards. The official homepage's news and statements repeatedly centre on registered workers, Social Security hospitals in cities such as Faisalabad and Lahore, and medical facilities for workers and their families. That registered-worker focus defines both the strength and the limit of the scheme: a worker whose establishment has registered them and paid contributions has an institution to turn to, while a worker who was never registered may discover the gap only at a hospital desk. Daily-wage, contract and factory workers should therefore ask early, while employed and healthy, whether they are registered, under what name and CNIC, and which Social Security facility serves their area. Roman Urdu mein: apne employer se apna social security number aur registration ki tasdeeq zaroor lein, bemari ke waqt ye sawal mushkil ho jata hai.",
+        text: "PESSI is a provincial institution for Punjab's workforce, distinct from federal old-age pension and from province-wide health cards. The official homepage's news and statements repeatedly centre on registered workers, Social Security hospitals in cities such as Faisalabad and Lahore, and medical facilities for workers and their families. That registered-worker focus defines both the strength and the limit of the scheme: a worker whose establishment has registered them and paid contributions has an institution to turn to, while a worker who was never registered may discover the gap only at a hospital desk. Daily-wage, contract and factory workers should therefore ask early, while employed and healthy, whether they are registered, under what name and CNIC, and which Social Security facility serves their area.",
       },
       { type: "heading", level: 2, text: "Registration — the employer's duty, the worker's check" },
       {
@@ -2966,7 +2877,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "Punjab Employees Social Security Institution homepage", href: "https://pessi.punjab.gov.pk" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [
@@ -3063,11 +2973,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
         type: "paragraph",
         text: "PFA's writ runs in Punjab. A complaint about a restaurant in Karachi, Peshawar or Quetta belongs to that province's food authority, and sending it to 1223 wastes the hours when evidence is freshest. The same boundary applies in reverse to packaged goods: a product manufactured elsewhere but sold in Punjab can still be complained about where you bought it, because the Punjab seller is within PFA's reach.",
       },
-      { type: "heading", level: 2, text: "Roman Urdu mein mukhtasar rehnumai" },
-      {
-        type: "paragraph",
-        text: "Punjab mein ghair mayari ya milawat shuda khana ki shikayat Punjab Food Authority ko ki jati hai. Fori shikayat ke liye 24 ghantay ki helpline 1223 par call karein, tasaveer ke sath shikayat WhatsApp number 0333 1017300 par bhejein, ya PFA ki official app aur website pfa.gop.pk istemal karein. Shikayat mein dukaan ka naam, mukammal pata, tareekh aur raseed ki tafseel zaroor likhein. Kisi ko inspection rukwane ya licence ke naam par paisay na dein.",
-      },
     ],
     afterFaq: [
       { type: "heading", level: 2, text: "More Punjab complaint and citizen services" },
@@ -3095,7 +3000,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "PFA licensing portal (cell.pfa.gop.pk)", href: "https://cell.pfa.gop.pk/" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     helpline: "1223",
@@ -3158,7 +3062,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "Registration and licensing — Section 13 and what the terms mean" },
       {
         type: "paragraph",
-        text: "The legal starting point is stated on the official site: under Section 13 of the Punjab Healthcare Commission Act 2010, a healthcare service provider shall not provide healthcare services without being registered with PHC. Registration and licensing are related but not identical steps. A provisional licence is issued when a complete licence application with required documents and fee is received, and PHC is explicit that a provisional licence is not proof of compliance with the relevant standards. Inspection then assesses how far an establishment complies with the Minimum Service Delivery Standards, and a full licence is granted on successful compliance, submission of the licensing fee and approval through the Commission's process; that licence permits the establishment to provide healthcare services. For a patient, the practical lesson is to ask which stage a facility has reached rather than accepting a framed certificate at face value. Roman Urdu mein: ilaaj se pehle hospital ya clinic ki PHC registration zaroor check karein, sirf board par likha naam kafi nahi hota.",
+        text: "The legal starting point is stated on the official site: under Section 13 of the Punjab Healthcare Commission Act 2010, a healthcare service provider shall not provide healthcare services without being registered with PHC. Registration and licensing are related but not identical steps. A provisional licence is issued when a complete licence application with required documents and fee is received, and PHC is explicit that a provisional licence is not proof of compliance with the relevant standards. Inspection then assesses how far an establishment complies with the Minimum Service Delivery Standards, and a full licence is granted on successful compliance, submission of the licensing fee and approval through the Commission's process; that licence permits the establishment to provide healthcare services. For a patient, the practical lesson is to ask which stage a facility has reached rather than accepting a framed certificate at face value.",
       },
       { type: "heading", level: 2, text: "How to check a hospital, clinic or lab is registered" },
       {
@@ -3212,7 +3116,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "Punjab Healthcare Commission homepage", href: "https://www.phc.org.pk/" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [
@@ -3284,7 +3187,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "Filing the PRA return for each tax period" },
       {
         type: "paragraph",
-        text: "File for the correct tax period and keep the period's working papers with the return: sales invoices, input invoices, withholding evidence and the payment challan. PRA's terms confirm the portal exists to facilitate electronic filing of tax returns and that secrecy provisions protect return information, with disclosure restrictions not applying to PRA employees who facilitate e-filing. Return frequency, form names and due dates are set by current PRA law and notifications and were not confirmed on an official page readable today, so check the official portal for the latest figure and deadline for your registration category before the period closes — do not copy a due date from another province or an old article. Even a quiet period needs a deliberate decision: if PRA requires a return for that period, file it rather than leaving a gap that later reads as non-filing. Roman Urdu mein: har period ki return, challan aur invoices aik saath sambhal kar rakhein, baad mein yehi record kaam aata hai.",
+        text: "File for the correct tax period and keep the period's working papers with the return: sales invoices, input invoices, withholding evidence and the payment challan. PRA's terms confirm the portal exists to facilitate electronic filing of tax returns and that secrecy provisions protect return information, with disclosure restrictions not applying to PRA employees who facilitate e-filing. Return frequency, form names and due dates are set by current PRA law and notifications and were not confirmed on an official page readable today, so check the official portal for the latest figure and deadline for your registration category before the period closes — do not copy a due date from another province or an old article. Even a quiet period needs a deliberate decision: if PRA requires a return for that period, file it rather than leaving a gap that later reads as non-filing.",
       },
       { type: "heading", level: 2, text: "Challan and payment — match the return" },
       {
@@ -3328,7 +3231,6 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { label: "PRA portal terms and e-enrolment", href: "https://reg.pra.punjab.gov.pk/ptms/TermsAndCondition.aspx" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [

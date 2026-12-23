@@ -2539,10 +2539,6 @@ export const routes: RouteRecord[] = [
         a: "The challan carries a PSID (Payment Slip ID). Pay it through the e-Pay Punjab app, internet or mobile banking, an ATM, JazzCash or Easypaisa — any of these accepts a PSID. Do not pay a challan from a link in a text message; genuine PSCA messages come only from 9915 and never include a payment link.",
       },
       {
-        q: "Punjab e-challan kaise check karein?",
-        a: "Plate number aur malik ka CNIC ya chassis number tayyar rakhein, phir oopar wale form mein plate likhein — button aap ko PSCA ke official portal par le jayega, jahan number paste kar ke captcha mukammal karein aur challan dekhein.",
-      },
-      {
         q: "I got a challan for a vehicle I sold. What do I do?",
         a: "Dispute it on the PSCA portal's review section with your proof (sale deed or transfer papers). PSCA says a wrong challan is cancelled within 24 hours of the review. If the vehicle is still registered in your name, transfer it at the Excise office so future challans stop coming to you.",
       },
@@ -2688,10 +2684,6 @@ export const routes: RouteRecord[] = [
       {
         q: "My challan is from Rawalpindi. Is it on this portal?",
         a: "No. Rawalpindi is in Punjab, so its challans are issued by the Punjab Safe Cities Authority and checked on the PSCA portal — use the Punjab e-Challan page on this site instead.",
-      },
-      {
-        q: "Islamabad e-challan check karne ka tarika kya hai?",
-        a: "Plate number ya malik ka CNIC tayyar rakhein, oopar wale form mein likhein — button aap ko Islamabad Traffic Police ke official portal par le jayega, jahan number paste kar ke captcha mukammal karein aur challan dekhein.",
       },
       {
         q: "How do I pay an Islamabad e-challan?",
@@ -3023,10 +3015,6 @@ export const routes: RouteRecord[] = [
       {
         q: "Does it work for Karachi plates?",
         a: "Yes. Karachi, Hyderabad and all other Sindh registrations are checked on the same Excise Sindh portal.",
-      },
-      {
-        q: "Sindh vehicle verification kaise karein?",
-        a: "Registration number tayyar rakhein, oopar wale form mein likhein — button aap ko Excise Sindh ke official portal par le jayega, jahan category chunein, number paste karein aur security check mukammal karein.",
       },
       {
         q: "How do I check if a Sindh vehicle is stolen?",

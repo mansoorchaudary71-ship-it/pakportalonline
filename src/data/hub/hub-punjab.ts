@@ -164,17 +164,6 @@ const INSTITUTIONS: HubInstitution[] = [
           { text: "." },
         ],
       },
-      { type: "heading", level: 2, text: "Roman Urdu guide: fard kaisay hasil karein" },
-      {
-        type: "list",
-        items: [
-          "Fard sirf record check karne ke liye chahiye to PLRA ki website punjab-zameen.gov.pk par Fard Online service ya Punjab Zameen app istemal karein, jahan login kar ke apni malkiat ki tafseel verify karni hoti hai.",
-          "Zameen bechni hai to sale fard ke liye qareebi Arazi Record Centre jayein; asal CNIC aur khewat, khasra ya registry ki tafseel saath rakhein, kyun ke biometric verification hoti hai.",
-          "Kisi aur ko apni jagah bhejna hai to Sub-Registrar se verified Mukhtarnama Aam zaroor dein, warna fard issue nahi hoga.",
-          "Fee aam tor par Rs 50 fi khatoni, zyada se zyada Rs 150 fi khewat hai, is ke ilawa PLRA service charges lagte hain — payment se pehle screen ya centre par likhi hui kul raqam khud check karein.",
-          "Koi shakhs WhatsApp par fard bhejne ya ghair-rasmi website se fard dilwane ka dawa kare to us par bharosa na karein; shak ho to helpline 042-111-22-22-77 par call karein.",
-        ],
-      },
     ],
     afterFaq: [
       { type: "heading", level: 2, text: "Related Punjab land services" },
@@ -206,7 +195,6 @@ const INSTITUTIONS: HubInstitution[] = [
       { label: "PLRA — Green Property Certificate", href: "https://punjab-zameen.gov.pk/greenCertificateInfo" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     helpline: "042-111-22-22-77",
@@ -325,7 +313,7 @@ const INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "Verify ownership before buying urban land in Punjab" },
       {
         type: "paragraph",
-        text: "A sensible pre-purchase routine runs in layers. First, confirm the housing scheme is approved by its development authority — MDA for Multan, FDA for Faisalabad, LDA for Lahore and so on. Second, trace the deed chain in the RoD archives and match every transfer to the seller. Third, locate the parcel on the PULSE map and compare mauza, society and boundaries with the approved layout. Fourth, obtain the PLRA record or Fard where applicable and check names and shares. Finally, confirm dues, transfer requirements and any NOC with the society or authority, and visit the plot. Roman Urdu mein: sirf registry ya sirf naqsha kaafi nahi, dono ko Fard aur scheme ki manzoori se mila kar dekhein. Keep dated copies of each check with your purchase file so a later dispute starts from evidence, not memory.",
+        text: "A sensible pre-purchase routine runs in layers. First, confirm the housing scheme is approved by its development authority — MDA for Multan, FDA for Faisalabad, LDA for Lahore and so on. Second, trace the deed chain in the RoD archives and match every transfer to the seller. Third, locate the parcel on the PULSE map and compare mauza, society and boundaries with the approved layout. Fourth, obtain the PLRA record or Fard where applicable and check names and shares. Finally, confirm dues, transfer requirements and any NOC with the society or authority, and visit the plot. Keep dated copies of each check with your purchase file so a later dispute starts from evidence, not memory.",
       },
       { type: "heading", level: 2, text: "Limits, corrections and complaints" },
       {
@@ -362,7 +350,6 @@ const INSTITUTIONS: HubInstitution[] = [
       { label: "PULSE project brief, Punjab P&D", href: "https://pnd.punjab.gov.pk/system/files/Pulse%20brief%2010072024.pdf" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     helpline: "+92 42 37882072",
@@ -429,7 +416,7 @@ const INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "Fard and land record belong to PLRA, not the Board counter" },
       {
         type: "paragraph",
-        text: "The single most common confusion is treating the Board of Revenue as the fard office. Computerised land record in Punjab is served through the Punjab Land Records Authority, PLRA, and its arazi record centres and related service points. If you need a fard for a sale, a loan, a court case or your own verification, start with the PLRA land record guide linked below rather than queuing at the Board. The distinction is not a technicality: PLRA holds the computerised record interface, while the Board supervises the wider revenue system within which that record sits. If the computerised record itself is wrong, the correction route depends on the kind of error and usually runs through the revenue field staff and competent revenue officer for the area. Roman Urdu mein: fard ke liye PLRA jayein, Board of Revenue policy aur appeal ka idara hai, roz-marra ka record counter nahi.",
+        text: "The single most common confusion is treating the Board of Revenue as the fard office. Computerised land record in Punjab is served through the Punjab Land Records Authority, PLRA, and its arazi record centres and related service points. If you need a fard for a sale, a loan, a court case or your own verification, start with the PLRA land record guide linked below rather than queuing at the Board. The distinction is not a technicality: PLRA holds the computerised record interface, while the Board supervises the wider revenue system within which that record sits. If the computerised record itself is wrong, the correction route depends on the kind of error and usually runs through the revenue field staff and competent revenue officer for the area.",
       },
       { type: "heading", level: 2, text: "e-Stamping, registry and where PULSE fits" },
       {
@@ -478,7 +465,6 @@ const INSTITUTIONS: HubInstitution[] = [
       { label: "Board of Revenue home", href: "https://bor.punjab.gov.pk" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [
@@ -540,7 +526,7 @@ const INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "How to generate Challan 32-A online" },
       {
         type: "paragraph",
-        text: "PLRA states that no account is required — anyone can generate, print and pay a Challan 32-A directly online. Start at the official e-Stamp portal linked from PLRA, choose Generate Challan 32-A, accept the disclaimer, and fill in the required information step by step. Challan 32-A is the online payment form generated through the portal for paying stamp duty, Capital Value Tax (CVT), registration fees and other related charges, and the system automatically calculates the stamp duty, CVT and other charges based on the property type and location. Once the details are entered, the system generates the challan with a reference number, the amount due and the applicant details, which can be printed or saved digitally. Enter party names, CNICs and property details exactly as they will appear in the deed, because the issued stamp repeats the applicant's name and CNIC, the paid amount and the transaction type — a spelling mismatch here follows the document. Roman Urdu mein: challan banate waqt naam aur CNIC bilkul waisay likhein jaisay registry mein aayenge, warna stamp par ghalti reh jayegi.",
+        text: "PLRA states that no account is required — anyone can generate, print and pay a Challan 32-A directly online. Start at the official e-Stamp portal linked from PLRA, choose Generate Challan 32-A, accept the disclaimer, and fill in the required information step by step. Challan 32-A is the online payment form generated through the portal for paying stamp duty, Capital Value Tax (CVT), registration fees and other related charges, and the system automatically calculates the stamp duty, CVT and other charges based on the property type and location. Once the details are entered, the system generates the challan with a reference number, the amount due and the applicant details, which can be printed or saved digitally. Enter party names, CNICs and property details exactly as they will appear in the deed, because the issued stamp repeats the applicant's name and CNIC, the paid amount and the transaction type — a spelling mismatch here follows the document.",
       },
       { type: "heading", level: 2, text: "Paying the challan and getting your e-stamp" },
       {
@@ -550,7 +536,7 @@ const INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "How to verify an e-stamp before you sign" },
       {
         type: "paragraph",
-        text: "Verification is the step that makes e-stamping safer than the old paper, and it costs you only a minute. PLRA states the e-stamp carries a QR code for verification alongside its unique stamp number, so scan the code or check the stamp number through the official portal's verification route before you sign, pay a token, or accept a deed written on someone else's stamp. Match what comes back against the paper in front of you: the parties' names and CNICs, the amount, and the transaction type should all agree, and the stamp should not already have been used for another document. A seller or agent who discourages verification, or who offers a stamp at a discount below the duty the portal calculates, is giving you the clearest possible warning. Roman Urdu mein: dastakhat se pehle stamp ka number aur QR code lazmi check karein — jo verify na ho, us par bharosa na karein.",
+        text: "Verification is the step that makes e-stamping safer than the old paper, and it costs you only a minute. PLRA states the e-stamp carries a QR code for verification alongside its unique stamp number, so scan the code or check the stamp number through the official portal's verification route before you sign, pay a token, or accept a deed written on someone else's stamp. Match what comes back against the paper in front of you: the parties' names and CNICs, the amount, and the transaction type should all agree, and the stamp should not already have been used for another document. A seller or agent who discourages verification, or who offers a stamp at a discount below the duty the portal calculates, is giving you the clearest possible warning.",
       },
       { type: "heading", level: 2, text: "Fake stamp warning signs" },
       {
@@ -594,7 +580,6 @@ const INSTITUTIONS: HubInstitution[] = [
       { label: "PLRA e-Stamping information", href: "https://www.punjab-zameen.gov.pk/estampInfo" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [
@@ -660,7 +645,7 @@ const INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "Illegal, under process and approved — reading status honestly" },
       {
         type: "paragraph",
-        text: "Only approved status should be relied on when buying. A scheme LDA has declared illegal is not made legal by boundary walls, a site office, sold plots, a resale market or a dealer's assurance that approval is coming. Wording such as approval applied, NOC in process, LDA area or file submitted describes an unfinished process, not an approval, and paying at that stage transfers the developer's risk to you. If you booked while a scheme was under process, re-check its status before each major instalment and keep every receipt. Where a seller claims approval, the proof is a verifiable approval document for that scheme and phase, confirmed with LDA — not a photocopied letter for a different phase, an approval from another city's authority, or a screenshot forwarded on WhatsApp. Roman Urdu mein: illegal list mein naam aa jaye to ruk jayein, aur under process ko approved samajh kar paisay na dein.",
+        text: "Only approved status should be relied on when buying. A scheme LDA has declared illegal is not made legal by boundary walls, a site office, sold plots, a resale market or a dealer's assurance that approval is coming. Wording such as approval applied, NOC in process, LDA area or file submitted describes an unfinished process, not an approval, and paying at that stage transfers the developer's risk to you. If you booked while a scheme was under process, re-check its status before each major instalment and keep every receipt. Where a seller claims approval, the proof is a verifiable approval document for that scheme and phase, confirmed with LDA — not a photocopied letter for a different phase, an approval from another city's authority, or a screenshot forwarded on WhatsApp.",
       },
       { type: "heading", level: 2, text: "Verify the plot — allotment, transfer, dues and land record" },
       {
@@ -711,7 +696,6 @@ const INSTITUTIONS: HubInstitution[] = [
       { label: "LDA illegal schemes", href: "https://lda.gop.pk/illegal-schemes?page=1&q=Haven%20Farms" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [
@@ -777,7 +761,7 @@ const INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "Approved, under process and illegal — the only safe reading" },
       {
         type: "paragraph",
-        text: "Approved is the only status a buyer should rely on. Under process means the scheme has not completed approval: a file may be moving, conditions may be outstanding, and the layout or status can still change, so paying as if approval were guaranteed transfers the developer's risk to you. Illegal means FDA does not recognise the scheme as approved, regardless of boundary walls, a site office, sold plots or a resale market. Marketing language such as \"approval applied\", \"NOC in process\" or \"FDA area\" is not approval. Ask the developer for the approval letter with its number and date and verify it with FDA, and re-check status on the day you pay each major instalment if you booked while a scheme was under process. Roman Urdu mein: under process ka matlab manzoor shuda nahi hota, paisay dene se pehle FDA ki list mein approved hona lazmi dekhein.",
+        text: "Approved is the only status a buyer should rely on. Under process means the scheme has not completed approval: a file may be moving, conditions may be outstanding, and the layout or status can still change, so paying as if approval were guaranteed transfers the developer's risk to you. Illegal means FDA does not recognise the scheme as approved, regardless of boundary walls, a site office, sold plots or a resale market. Marketing language such as \"approval applied\", \"NOC in process\" or \"FDA area\" is not approval. Ask the developer for the approval letter with its number and date and verify it with FDA, and re-check status on the day you pay each major instalment if you booked while a scheme was under process.",
       },
       { type: "heading", level: 2, text: "Verify the plot — lease, transfer, mutation and dues" },
       {
@@ -827,7 +811,6 @@ const INSTITUTIONS: HubInstitution[] = [
       { label: "About FDA", href: "https://fda.gov.pk/about-fda" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [
@@ -893,7 +876,7 @@ const INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "Illegal, unapproved and under process — reading status honestly" },
       {
         type: "paragraph",
-        text: "Only an approval that covers your phase and plot area should be relied on. A scheme RDA treats as illegal or unapproved is not made legal by boundary walls, a site office, sold plots, a resale market or heavy advertising; Rawalpindi has widely marketed projects whose approval position has been publicly disputed, which is exactly why the official list check comes first. Wording such as file submitted, under scrutiny, under process or approval applied describes an unfinished process, not an approval, and paying at that stage transfers the developer's risk to you. Show-cause notices and warnings about unauthorised marketing are also stop signals until RDA's position is clear. If you booked while a scheme was under process, re-check its status before each major instalment and keep every receipt. Roman Urdu mein: sirf naam approved list mein hona kafi nahi, phase, mouza aur NOC ki stage lazmi parhein.",
+        text: "Only an approval that covers your phase and plot area should be relied on. A scheme RDA treats as illegal or unapproved is not made legal by boundary walls, a site office, sold plots, a resale market or heavy advertising; Rawalpindi has widely marketed projects whose approval position has been publicly disputed, which is exactly why the official list check comes first. Wording such as file submitted, under scrutiny, under process or approval applied describes an unfinished process, not an approval, and paying at that stage transfers the developer's risk to you. Show-cause notices and warnings about unauthorised marketing are also stop signals until RDA's position is clear. If you booked while a scheme was under process, re-check its status before each major instalment and keep every receipt.",
       },
       { type: "heading", level: 2, text: "Allotment, balloting, possession and transfer" },
       {
@@ -942,7 +925,6 @@ const INSTITUTIONS: HubInstitution[] = [
       { label: "RDA home", href: "https://rda.gop.pk" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [
@@ -1003,7 +985,7 @@ const INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "How to check a Multan scheme step by step" },
       {
         type: "paragraph",
-        text: "Start with the seller's own documents: society name exactly as written, mouza, road or location, phase or block, and plot number. Open the MDA Private Housing page and work through the approved list first, looking for that full identity. Then read the illegal list and the under-approval categories for the same name, because finding a name only in an under-process or provisional list changes the decision completely. If the lists are scanned documents, read them slowly and compare spelling letter by letter; a near-match is not a match. Save a dated copy or screenshot of the entry you relied on with your plot papers. Roman Urdu mein: sirf society ka naam na dekhein, mouza aur road bhi milayein, warna aik hi naam ki doosri scheme aap ko dhoka de sakti hai. If you cannot find the scheme anywhere, that absence is not approval — ask MDA directly before paying.",
+        text: "Start with the seller's own documents: society name exactly as written, mouza, road or location, phase or block, and plot number. Open the MDA Private Housing page and work through the approved list first, looking for that full identity. Then read the illegal list and the under-approval categories for the same name, because finding a name only in an under-process or provisional list changes the decision completely. If the lists are scanned documents, read them slowly and compare spelling letter by letter; a near-match is not a match. Save a dated copy or screenshot of the entry you relied on with your plot papers. If you cannot find the scheme anywhere, that absence is not approval — ask MDA directly before paying.",
       },
       { type: "heading", level: 2, text: "Approved, provisionally approved and illegal — what each means for a buyer" },
       {
@@ -1058,7 +1040,6 @@ const INSTITUTIONS: HubInstitution[] = [
       { label: "MDA Private Housing / Land Sub Division", href: "https://mda.punjab.gov.pk/private-housing-and-land-sub-division" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [
@@ -1114,7 +1095,7 @@ const INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "How to check a scheme on the approved list" },
       {
         type: "paragraph",
-        text: "Start with the exact name as the seller writes it on the booking form, including phase and extension wording, and search the official approved list for it. Then match four things against your papers: the developer name, the mouza and road, the approved LOP area, and the status line showing who approved it. Entries on the list read today show approvals by bodies such as the former TMA or District Council as well as GDA itself, so an older sanction is not automatically a problem — but it must be the sanction for this scheme, this land and this layout. Open the sanction letter and LOP files linked in the entry where available and compare the plot's block or phase with the approved plan. If the seller cannot point to the entry, or the entry describes different land, treat the scheme as unverified and pause. Roman Urdu mein: sirf society ka naam na dekhein, mouza, road aur approved area apni file se milayein.",
+        text: "Start with the exact name as the seller writes it on the booking form, including phase and extension wording, and search the official approved list for it. Then match four things against your papers: the developer name, the mouza and road, the approved LOP area, and the status line showing who approved it. Entries on the list read today show approvals by bodies such as the former TMA or District Council as well as GDA itself, so an older sanction is not automatically a problem — but it must be the sanction for this scheme, this land and this layout. Open the sanction letter and LOP files linked in the entry where available and compare the plot's block or phase with the approved plan. If the seller cannot point to the entry, or the entry describes different land, treat the scheme as unverified and pause.",
       },
       { type: "heading", level: 2, text: "Approved name, illegal extension: the trap inside the list" },
       {
@@ -1174,7 +1155,6 @@ const INSTITUTIONS: HubInstitution[] = [
       { label: "GDA approved private housing schemes", href: "https://gda.punjab.gov.pk/approved-private-housing-scheme" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [
@@ -1235,7 +1215,7 @@ const INSTITUTIONS: HubInstitution[] = [
       { type: "heading", level: 2, text: "Citizen portal vs staff CRM — the address mistake" },
       {
         type: "paragraph",
-        text: "Citizens apply at ebiz.punjab.gov.pk. The similar-looking crm-ebiz.punjab.gov.pk address is the staff side where approving officers — including building inspectors who examine and approve maps — work on submitted cases. Applicants who land on the CRM side cannot file there and often conclude the system is broken, while officers cannot accept a citizen application through their staff login. Roman Urdu mein: darkhwast hamesha ebiz.punjab.gov.pk se dein; crm wala pata afsaron ke liye hai, shehriyon ke liye nahi. Bookmark the citizen portal, and be wary of look-alike sites charging a fee to \"submit\" your plan; the official portal and the Punjab helpline directory are the safe references.",
+        text: "Citizens apply at ebiz.punjab.gov.pk. The similar-looking crm-ebiz.punjab.gov.pk address is the staff side where approving officers — including building inspectors who examine and approve maps — work on submitted cases. Applicants who land on the CRM side cannot file there and often conclude the system is broken, while officers cannot accept a citizen application through their staff login.",
       },
       { type: "heading", level: 2, text: "Before you apply — title, plan and identity" },
       {
@@ -1300,7 +1280,6 @@ const INSTITUTIONS: HubInstitution[] = [
       { label: "LG&CD Business Facilitation Center processing times", href: "https://lgcd.punjab.gov.pk/node/805" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     helpline: "1284",
@@ -1371,7 +1350,7 @@ INSTITUTIONS.push(
       { type: "heading", level: 2, text: "Pay the PSID by bank, ATM or wallet" },
       {
         type: "paragraph",
-        text: "The official site says you pay taxes with the 17-digit PSID at any ATM, through internet or mobile banking, through telco network agents, mobile wallets, or over the counter. In a bank or wallet app, look for bill payment or government payments, enter the PSID exactly, and confirm the returned details — service, payer or vehicle detail and amount — match your challan before confirming. Do not edit the amount to a round figure or pay part of a challan unless the service itself allows it; the PSID identifies one exact liability. Pay from an account you control so the debit record is yours if a dispute arises. Roman Urdu mein: PSID generate karna payment nahi hai, asal payment bank ya wallet se PSID par raqam bhejne se hoti hai. Keep the channel's confirmation, transaction reference and SMS or email receipt until the department record shows the payment.",
+        text: "The official site says you pay taxes with the 17-digit PSID at any ATM, through internet or mobile banking, through telco network agents, mobile wallets, or over the counter. In a bank or wallet app, look for bill payment or government payments, enter the PSID exactly, and confirm the returned details — service, payer or vehicle detail and amount — match your challan before confirming. Do not edit the amount to a round figure or pay part of a challan unless the service itself allows it; the PSID identifies one exact liability. Pay from an account you control so the debit record is yours if a dispute arises. Keep the channel's confirmation, transaction reference and SMS or email receipt until the department record shows the payment.",
       },
       { type: "heading", level: 2, text: "Receipt, verification and the department record" },
       {
@@ -1415,7 +1394,6 @@ INSTITUTIONS.push(
       { label: "e-Pay Punjab official site", href: "https://epay.punjab.gov.pk/public-eabiana-details" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [
@@ -1685,15 +1663,6 @@ INSTITUTIONS.push(
         }
       ]
     },
-    {
-      type: "heading",
-      level: 2,
-      text: "Roman Urdu mein mukhtasar rehnumai"
-    },
-    {
-      type: "paragraph",
-      text: "Punjab ka driving licence check karna bilkul muft hai. dlims.punjab.gov.pk/verify kholein, pehle licence ki qisam (Regular, International ya Juvenile) muntakhib karein, phir baghair dash ke 13 hindson wala CNIC aur card par likha licence number darj karein, captcha ka jawab dein aur Verify dabayein. Ghalat qisam chunna sab se aam ghalti hai. e-Licence ke liye CNIC aur tareekh-e-paidaish chahiye. Naya licence, renewal aur duplicate ab Dastak se hota hai: learner permit ki fee apply karte waqt portal par nazar aati hai — maujooda raqam official portal par check karein, 6 maah valid rehta hai, aur test 42 din ke baad hota hai. Kisi agent ko paisay na dein — jo licence DLIMS par verify na ho, woh check post par nahi chalta. Madad ke liye helpline 042-99202892 hai."
-    }
   ],
   afterFaq: [
     {
@@ -1749,7 +1718,6 @@ INSTITUTIONS.push(
     }
   ],
   stepsEn: [],
-  stepsUr: [],
   inputs: [],
   warnings: [],
   helpline: "042-99202892",
@@ -1897,11 +1865,6 @@ INSTITUTIONS.push(
         type: "paragraph",
         text: "Watch for lookalike portals and agents selling \"guaranteed\" permits without fitness: type the portal address yourself, pay only against a challan or PSID generated in your application, and scan your issued permit's QR code once to confirm where it leads.",
       },
-      { type: "heading", level: 2, text: "Roman Urdu mein mukhtasar rehnumai" },
-      {
-        type: "paragraph",
-        text: "Punjab mein bus, taxi, rickshaw ya goods vehicle chalane ke liye route permit lazmi hai. Air-conditioned gaari ka permit Lahore se PTA deta hai, baqi gaariyon ka permit mutaliqa zila ki DRTA se milta hai. Darkhwast ke liye CNIC, registration book, token tax ki raseed, fitness certificate aur third-party insurance chahiye. Renewal expiry se aik maah pehle karwayein; fee Rs 650 hai aur dair par har maah Rs 300 late fee lagti hai. Ab darkhwast online bhi di ja sakti hai.",
-      },
     ],
     afterFaq: [
       { type: "heading", level: 2, text: "More Punjab transport services" },
@@ -1929,7 +1892,6 @@ INSTITUTIONS.push(
       { label: "Punjab Transport Department — route permit procedure", href: "https://transport.punjab.gov.pk/node/56" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     helpline: "042-111-678-711",
@@ -2005,7 +1967,7 @@ INSTITUTIONS.push(
       },
       {
         type: "paragraph",
-        text: "Roman Urdu mein: fee aur documents pehle official portal par confirm karein, phir apply karein. Apply only through the route the official portal directs you to, whether that is an online application, a facilitation centre visit, or another Punjab government channel named there. Do not use a private website that promises a domicile for a higher fee; it cannot issue an official certificate.",
+        text: " Apply only through the route the official portal directs you to, whether that is an online application, a facilitation centre visit, or another Punjab government channel named there. Do not use a private website that promises a domicile for a higher fee; it cannot issue an official certificate.",
       },
       {
         type: "paragraph",
@@ -2090,7 +2052,6 @@ INSTITUTIONS.push(
       { label: "e-Khidmat Punjab portal", href: "https://ekhidmat.punjab.gov.pk" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [
@@ -2146,13 +2107,6 @@ INSTITUTIONS.push(
       "Upload the service-specific documents the portal asks for.",
       "Pay the government fee plus the doorstep fee (Rs 950) and the Rs 15 platform fee.",
       "A facilitator visits your doorstep to complete the service.",
-    ],
-    stepsUr: [
-      "dastak.punjab.gov.pk kholein aur mobile number, CNIC, email aur password se register karein.",
-      "430 services mein se apni darkar service muntakhib karein.",
-      "Woh documents upload karein jo service mange.",
-      "Government fee ke sath doorstep fee (Rs 950) aur Rs 15 platform fee ada karein.",
-      "Facilitator aapke darwaze par aa kar service mukammal kare ga.",
     ],
     inputs: [
       "Register: mobile number, CNIC, email, password",
@@ -2254,7 +2208,7 @@ INSTITUTIONS.push(
       },
       {
         type: "paragraph",
-        text: "Roman Urdu mein: apply sirf ppsc.gop.pk se karein aur fee sirf apnay PSID par jama karwayein, kisi agent ko paisay na dein. Paying the fee is not the same as submitting: return to the application, complete every section, submit, and save your application number and the submitted copy. Keep the PSID payment record with it. If a payment does not reflect, use the official fee guidance and PPSC contact routes from the website rather than paying a second time to a different account or person.",
+        text: " Keep the PSID payment record with it. If a payment does not reflect, use the official fee guidance and PPSC contact routes from the website rather than paying a second time to a different account or person.",
       },
       { type: "heading", level: 2, text: "After applying — scrutiny, test, interview and results" },
       {
@@ -2311,7 +2265,6 @@ INSTITUTIONS.push(
       { label: "PPSC Final Results Complete Merit List", href: "https://www.ppsc.gop.pk/FinalResultMeritList.aspx" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [
@@ -2499,24 +2452,6 @@ INSTITUTIONS.push(
         type: "paragraph",
         text: "Fake result websites copy the board's name each season and harvest roll numbers, phone numbers and payment for a 'detailed marksheet' the board publishes free. Use only biselahore.com and its subdomains, typed by you. Checking never requires a fee, OTP or CNIC.",
       },
-      {
-        type: "heading",
-        level: 2,
-        text: "Roman Urdu: walidain aur talib ilmon ke liye",
-      },
-      {
-        type: "list",
-        ordered: true,
-        items: [
-          "BISE Lahore ka result sirf Lahore, Kasur, Sheikhupura aur Nankana Sahib ke talib ilmon ka hota hai — apni roll number slip par likha board hi check karein.",
-          "biselahore.com kholein, apna class (9th, 10th, 11th ya 12th) aur First Annual ya Second Annual durust muntakhib karein.",
-          "Usi imtihan ki slip wala roll number likhein — purani slip ka number kaam nahi karega.",
-          "Result card online mil jata hai; gazette sirf notice hai, certificate nahi.",
-          "Paper rechecking ke liye result ke elan ke 15 din ke andar board ki website par online darkhwast dein.",
-          "Kisi ghair-rasmi website ko roll number, CNIC ya fees na dein — result check karna bilkul muft hai.",
-          "Masla ho to board ko +92 42 99200192-197 par call karein.",
-        ],
-      },
     ],
     afterFaq: [
       { type: "heading", level: 2, text: "Other Punjab boards and next steps" },
@@ -2571,7 +2506,6 @@ INSTITUTIONS.push(
       { label: "BISE Lahore — Complaints (phone and online portal)", href: "https://biselahore.com/complaints" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     helpline: "+92 42 99200192-197",
@@ -2667,12 +2601,6 @@ INSTITUTIONS.push(
       "Enter your BISE Rawalpindi roll number and the captcha, then submit to see your result.",
       "Alternatively, send your roll number by SMS to 800296.",
     ],
-    stepsUr: [
-      "Official BISE Rawalpindi website biserawalpindi.edu.pk kholein.",
-      "BISE Rawalpindi ki website par result section mein exam aur session muntakhib karein.",
-      "Apna BISE Rawalpindi roll number aur captcha darj karke submit karein — natija nazar aaye ga.",
-      "Mutabadil ke tor par apna roll number SMS karke 800296 par bhej dein.",
-    ],
     inputs: [
       "BISE Rawalpindi roll number, plus captcha (select exam and session)",
       "SMS: roll number to 800296",
@@ -2749,12 +2677,6 @@ INSTITUTIONS.push(
       "Enter your BISE Multan roll number and the captcha, then submit to see your result.",
       "Alternatively, send your roll number by SMS to 800293.",
     ],
-    stepsUr: [
-      "Official BISE Multan website bisemultan.edu.pk kholein.",
-      "bisemultan.edu.pk par result section mein exam aur session muntakhib karein.",
-      "Apna BISE Multan roll number aur captcha darj karke submit karein — natija nazar aaye ga.",
-      "Mutabadil ke tor par apna roll number SMS karke 800293 par bhej dein.",
-    ],
     inputs: [
       "BISE Multan roll number, plus captcha (select exam and session)",
       "SMS: roll number to 800293",
@@ -2830,12 +2752,6 @@ INSTITUTIONS.push(
       "On bisefsd.edu.pk, go to the result section and select the exam and session.",
       "Enter your BISE Faisalabad roll number and the captcha, then submit to see your result.",
       "Alternatively, send your roll number by SMS to 800240.",
-    ],
-    stepsUr: [
-      "Official BISE Faisalabad website bisefsd.edu.pk kholein.",
-      "BISE Faisalabad ki website par result section mein exam aur session muntakhib karein.",
-      "Apna BISE Faisalabad roll number aur captcha darj karke submit karein — natija nazar aaye ga.",
-      "Mutabadil ke tor par apna roll number SMS karke 800240 par bhej dein.",
     ],
     inputs: [
       "BISE Faisalabad roll number, plus captcha (select exam and session)",
@@ -2916,12 +2832,6 @@ INSTITUTIONS.push(
       "Enter your BISE Gujranwala roll number and the captcha, then submit to see your result.",
       "Alternatively, send your roll number by SMS to 800299.",
     ],
-    stepsUr: [
-      "Official BISE Gujranwala website bisegrw.edu.pk kholein.",
-      "BISE Gujranwala ki website par result section mein exam aur session muntakhib karein.",
-      "Apna BISE Gujranwala roll number aur captcha darj karke submit karein — natija nazar aaye ga.",
-      "Mutabadil ke tor par apna roll number SMS karke 800299 par bhej dein.",
-    ],
     inputs: [
       "BISE Gujranwala roll number, plus captcha (select exam and session)",
       "SMS: roll number to 800299",
@@ -2997,12 +2907,6 @@ INSTITUTIONS.push(
       "On bisebwp.edu.pk, go to the result section and select the exam and session.",
       "Enter your BISE Bahawalpur roll number and the captcha, then submit to see your result.",
       "Alternatively, send your roll number by SMS to 800298.",
-    ],
-    stepsUr: [
-      "Official BISE Bahawalpur website bisebwp.edu.pk kholein.",
-      "BISE Bahawalpur ki website par result section mein exam aur session muntakhib karein.",
-      "Apna BISE Bahawalpur roll number aur captcha darj karke submit karein — natija nazar aaye ga.",
-      "Mutabadil ke tor par apna roll number SMS karke 800298 par bhej dein.",
     ],
     inputs: [
       "BISE Bahawalpur roll number, plus captcha (select exam and session)",
@@ -3080,12 +2984,6 @@ INSTITUTIONS.push(
       "Enter your BISE Sargodha roll number and the captcha, then submit to see your result.",
       "Alternatively, send your roll number by SMS to 800290.",
     ],
-    stepsUr: [
-      "Official BISE Sargodha website bisesargodha.edu.pk kholein.",
-      "bisesargodha.edu.pk par result section mein exam aur session muntakhib karein.",
-      "Apna BISE Sargodha roll number aur captcha darj karke submit karein — natija nazar aaye ga.",
-      "Mutabadil ke tor par apna roll number SMS karke 800290 par bhej dein.",
-    ],
     inputs: [
       "BISE Sargodha roll number, plus captcha (select exam and session)",
       "SMS: roll number to 800290",
@@ -3162,12 +3060,6 @@ INSTITUTIONS.push(
       "Enter your BISE Sahiwal roll number and the captcha, then submit to see your result.",
       "Alternatively, send your roll number by SMS to 800292.",
     ],
-    stepsUr: [
-      "Official BISE Sahiwal website bisesahiwal.edu.pk kholein.",
-      "BISE Sahiwal ki website par result section mein exam aur session muntakhib karein.",
-      "Apna BISE Sahiwal roll number aur captcha darj karke submit karein — natija nazar aaye ga.",
-      "Mutabadil ke tor par apna roll number SMS karke 800292 par bhej dein.",
-    ],
     inputs: [
       "BISE Sahiwal roll number, plus captcha (select exam and session)",
       "SMS: roll number to 800292",
@@ -3243,12 +3135,6 @@ INSTITUTIONS.push(
       "On bisedgkhan.edu.pk, go to the result section and select the exam and session.",
       "Enter your BISE DG Khan roll number and the captcha, then submit to see your result.",
       "Alternatively, send your roll number by SMS to 800295.",
-    ],
-    stepsUr: [
-      "Official BISE DG Khan website bisedgkhan.edu.pk kholein.",
-      "BISE DG Khan ki website par result section mein exam aur session muntakhib karein.",
-      "Apna BISE DG Khan roll number aur captcha darj karke submit karein — natija nazar aaye ga.",
-      "Mutabadil ke tor par apna roll number SMS karke 800295 par bhej dein.",
     ],
     inputs: [
       "BISE DG Khan roll number, plus captcha (select exam and session)",
@@ -3360,7 +3246,7 @@ INSTITUTIONS.push(
       { type: "heading", level: 2, text: "Wrong data in SIS — correction before it blocks you" },
       {
         type: "paragraph",
-        text: "Because SIS data is self-reported by schools and teachers and then verified, corrections follow the department's verification chain rather than a public edit button. Start by identifying the exact wrong field and the document that proves the correct value, such as your appointment or posting order, qualification certificate or service record. Roman Urdu mein: ghalat data ki correction apnay school head aur district office ke zariye karwayein, kisi agent ko paisay na dein. Ask the school head to process or forward the correction through the official channel and keep a copy of your written request with its date.",
+        text: "Because SIS data is self-reported by schools and teachers and then verified, corrections follow the department's verification chain rather than a public edit button. Start by identifying the exact wrong field and the document that proves the correct value, such as your appointment or posting order, qualification certificate or service record. Ask the school head to process or forward the correction through the official channel and keep a copy of your written request with its date.",
       },
       {
         type: "paragraph",
@@ -3404,7 +3290,6 @@ INSTITUTIONS.push(
       { label: "School Information System", href: "https://sis.punjab.gov.pk" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [
@@ -3459,11 +3344,6 @@ INSTITUTIONS.push(
       "Open irrigation.punjab.gov.pk to read the daily canal discharge data.",
       "For a Warabandi dispute or other complaint, call the helpline 0800-11333 (9am–5pm) or WhatsApp 0318-4177270.",
       "Keep the complaint ID issued to you (WRMIS) and follow up with it.",
-    ],
-    stepsUr: [
-      "Rozana canal discharge data ke liye irrigation.punjab.gov.pk kholein.",
-      "Warabandi tanaza ya kisi aur shikayat ke liye helpline 0800-11333 (subah 9 se shaam 5) par call karein ya WhatsApp 0318-4177270 par rabta karein.",
-      "Apni complaint ID (WRMIS) mehfooz rakhein aur usi se peervi karein.",
     ],
     inputs: [
       "Canal discharges: no inputs — published daily on the department site",
@@ -3546,7 +3426,7 @@ INSTITUTIONS.push(
       { type: "heading", level: 2, text: "Who is eligible and who is not" },
       {
         type: "paragraph",
-        text: "Eligibility is checked against records, not decided at a counter. The official criteria are: land holding up to 12.5 acres, with the scheme page describing landholders owning between 1 and 12.5 acres; a mobile SIM registered against your own CNIC, PMD-verified; and land ownership whose record is available in PLRA, the Punjab Land Records Authority system. Behind the scenes, the farmer registration database built by PITB is interfaced with the PLRA record, and verification also runs through NADRA, PMD and eECIB before the Bank of Punjab issues the card. Each check can stop an application on its own. Land still in a father's or grandfather's name, a CNIC number that differs from the land record, or a SIM registered to a brother or shopkeeper are exactly the mismatches that leave a farmer pending while neighbours receive cards. Fix the record first — the PLRA land record is the foundation — then register. Roman Urdu mein: pehle zameen ka record aur SIM apne CNIC par durust karein, phir 8070 par message bhejein, warna darkhwast wahin ruk jayegi.",
+        text: "Eligibility is checked against records, not decided at a counter. The official criteria are: land holding up to 12.5 acres, with the scheme page describing landholders owning between 1 and 12.5 acres; a mobile SIM registered against your own CNIC, PMD-verified; and land ownership whose record is available in PLRA, the Punjab Land Records Authority system. Behind the scenes, the farmer registration database built by PITB is interfaced with the PLRA record, and verification also runs through NADRA, PMD and eECIB before the Bank of Punjab issues the card. Each check can stop an application on its own. Land still in a father's or grandfather's name, a CNIC number that differs from the land record, or a SIM registered to a brother or shopkeeper are exactly the mismatches that leave a farmer pending while neighbours receive cards. Fix the record first — the PLRA land record is the foundation — then register.",
       },
       { type: "heading", level: 2, text: "How to register or apply — pkc CNIC to 8070" },
       {
@@ -3608,7 +3488,6 @@ INSTITUTIONS.push(
       { label: "Agriculture Department Punjab — CM initiatives", href: "https://www.agripunjab.gov.pk/agri-adp-cminitiatives" },
     ],
     stepsEn: [],
-    stepsUr: [],
     inputs: [],
     warnings: [],
     faqs: [

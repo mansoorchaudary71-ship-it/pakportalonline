@@ -258,7 +258,7 @@ export interface RouteRecord {
    * emitted only for these routes, so other pages never download it.
    */
   usesUrdu?: boolean;
-  /** Page language (BCP-47) when not English, e.g. "ur" / "ur-Latn". */
+  /** Page language (BCP-47) when not English, e.g. "ur". */
   lang?: string;
   /** hreflang alternates for language variants of the same intent. */
   alternates?: Array<{ hreflang: string; href: string }>;

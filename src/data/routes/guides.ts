@@ -48,7 +48,7 @@ interface GuideDef {
    * block carries lang "ur" (see ContentBlocks). Title/meta are Urdu
    * script too. Only set for a fully-Urdu guide.
    */
-  lang?: "ur" | "ur-Latn";
+  lang?: "ur";
   /** Cover illustration (public/guides/*.svg) — also the Article image. */
   cover: string;
   /** First published date (defaults to 2026-12-02). */
@@ -229,12 +229,10 @@ function makeGuide(def: GuideDef, all: GuideDef[]): RouteRecord {
     lookup: "informational",
     ...(def.lang ? { lang: def.lang, usesUrdu: def.lang === "ur" } : {}),
     lastmod: def.modified ?? def.published ?? "2026-12-02",
-    ...(def.path === "/guides/bijli-ka-bill-check-karne-ka-tarika/" ||
-    def.path === "/bijli-ka-bill-check-karne-ka-tariqa/"
+    ...(def.path === "/bijli-ka-bill-check-karne-ka-tariqa/"
       ? {
           alternates: [
             { hreflang: "ur", href: `${SITE_URL}/bijli-ka-bill-check-karne-ka-tariqa/` },
-            { hreflang: "ur-Latn", href: `${SITE_URL}/guides/bijli-ka-bill-check-karne-ka-tarika/` },
             { hreflang: "en", href: `${SITE_URL}/guides/check-electricity-bill-online-pakistan/` },
             { hreflang: "x-default", href: `${SITE_URL}/guides/check-electricity-bill-online-pakistan/` },
           ],
@@ -244,7 +242,6 @@ function makeGuide(def: GuideDef, all: GuideDef[]): RouteRecord {
             alternates: [
               { hreflang: "en", href: `${SITE_URL}/guides/check-electricity-bill-online-pakistan/` },
               { hreflang: "ur", href: `${SITE_URL}/bijli-ka-bill-check-karne-ka-tariqa/` },
-              { hreflang: "ur-Latn", href: `${SITE_URL}/guides/bijli-ka-bill-check-karne-ka-tarika/` },
               { hreflang: "x-default", href: `${SITE_URL}/guides/check-electricity-bill-online-pakistan/` },
             ],
           }
@@ -711,7 +708,7 @@ const GUIDES: GuideDef[] = [
         items: [
           { label: "Check electricity bill by CNIC", href: "/guides/check-electricity-bill-by-cnic/" },
           { label: "Electricity meter name change", href: "/guides/electricity-meter-name-change/" },
-          { label: "Bill check karne ka tarika (Roman Urdu)", href: "/guides/bijli-ka-bill-check-karne-ka-tarika/" },
+          { label: "How to check your electricity bill", href: "/guides/bijli-ka-bill-check-karne-ka-tarika/" },
         ],
       },
       {
@@ -1135,7 +1132,7 @@ const GUIDES: GuideDef[] = [
     crumb: "Utility Helplines",
     title: "Utility Helpline Numbers 118, 1199, 1218, 1334 | PakPortalOnline",
     description:
-      "Bijli vibhag ka helpline number is 118 — plus all 11 DISCO direct lines, gas 1199, SNGPL, PTCL 1218, WASA 1334, NEPRA and Wafaqi Mohtasib.",
+      "The electricity helpline number is 118 — plus all 11 DISCO direct lines, gas 1199, SNGPL, PTCL 1218, WASA 1334, NEPRA and Wafaqi Mohtasib.",
     modified: "2026-12-08",
     heading: "Utility Helplines & Complaint Numbers",
     intro:
@@ -1265,10 +1262,6 @@ const GUIDES: GuideDef[] = [
       ],
     },
     faq: [
-      {
-        q: "Bijli vibhag ka helpline number kya hai?",
-        a: "118 — the toll-free electricity helpline for all 11 DISCOs, 24 hours a day. For your company's direct line, call IESCO 051-9252933, LESCO 042-99204811, MEPCO 061-9220313, FESCO 041-9220229, GEPCO 055-9200516, PESCO 091-9212010, HESCO 022-9260161, HAZECO 0992-9310124, SEPCO 071-9310801, QESCO 081-9202211 or TESCO 091-9217065. For gas call 1199, for PTCL 1218, and for WASA water complaints 1334.",
-      },
       {
         q: "What number do I call for any electricity complaint in Pakistan?",
         a: "Dial 118 — the universal, toll-free electricity helpline for all 11 distribution companies, available 24 hours a day. You can also complain by SMS to 8118 or online at ccms.pitc.com.pk. Always note the complaint reference number you are given.",
@@ -1718,7 +1711,7 @@ const GUIDES: GuideDef[] = [
           { label: "Find your reference number", href: "/guides/find-reference-number-consumer-id/" },
           { label: "Duplicate bill download guide", href: "/guides/duplicate-electricity-bill-download/" },
           { label: "Protected vs unprotected slabs", href: "/guides/protected-vs-unprotected-electricity-slabs/" },
-          { label: "Bill check karne ka tarika (Roman Urdu)", href: "/guides/bijli-ka-bill-check-karne-ka-tarika/" },
+          { label: "How to check your electricity bill", href: "/guides/bijli-ka-bill-check-karne-ka-tarika/" },
           { label: "Check your electricity bill from abroad", href: "/guides/check-electricity-bill-from-abroad/" },
           { label: "Electricity bill calculator", href: "/tools/electricity-bill-calculator/" },
         ],
@@ -2885,10 +2878,6 @@ const GUIDES: GuideDef[] = [
         q: "What does it cost to apply?",
         a: "For a system of 25 kW or less there is no NEPRA fee and no NEPRA approval step. Above 25 kW the NEPRA fee is Rs 1,000 per kW. The bidirectional meter and connection cost come through LESCO's own estimate (demand notice) — there is no fixed published meter price, so do not trust one quoted by a helper site.",
       },
-      {
-        q: "Net metering ke liye apply karne ke liye kam az kam kitne kW ka load chahiye?",
-        a: "Kam az kam 5 kW ka sanctioned load chahiye, aur connection three-phase hona chahiye. Solar system aap ke sanctioned load se bara nahi ho sakta — 5 kW load par zyada se zyada 5 kW ka system lag sakta hai.",
-      },
     ],
   },
   {
@@ -3031,10 +3020,6 @@ const GUIDES: GuideDef[] = [
         q: "Does the reference number change when the name changes?",
         a: "No. The reference number belongs to the connection, not the person, so the same meter keeps the same 14-digit reference number. Old bills and saved bill-payee entries keep working.",
       },
-      {
-        q: "Meter ka naam change karne ke liye kya documents chahiye?",
-        a: "Application form (Annex-I), malkiyat ka saboot jaise registry ya sale deed, aakhri paid bill, attested CNIC ki copy aur power supply contract. Waris hon to succession certificate bhi chahiye.",
-      },
     ],
   },
   {
@@ -3163,10 +3148,6 @@ const GUIDES: GuideDef[] = [
         q: "Do SNGPL and SSGC charge the same gas rates?",
         a: "Yes. Both companies bill homes on the same OGRA-notified domestic schedule — the same slabs, the same fixed charges and the same Rs 40 meter rent.",
       },
-      {
-        q: "SNGPL gas tariff kitne ka hai?",
-        a: "Protected gharon ke liye Rs 200 se Rs 350 per MMBTU aur Rs 600 fixed charge; non-protected ke liye Rs 500 se Rs 4,200 per MMBTU aur Rs 1,500 ya Rs 3,000 fixed charge. Meter rent Rs 40 mahina hai. Yeh rates 1 July 2025 se lagu hain aur 2026-27 ke liye wahi hain.",
-      },
     ],
   },
   {
@@ -3294,10 +3275,6 @@ const GUIDES: GuideDef[] = [
       {
         q: "Can I pay with JazzCash or Easypaisa from abroad?",
         a: "Check before relying on it. Easypaisa says its accounts operate only in Pakistan; JazzCash does not say. A Roshan Digital Account or a Pakistani bank app is the reliable route from abroad.",
-      },
-      {
-        q: "Bahir mulk se bijli ka bill kaise check karein?",
-        a: "Purane bill se 14-digit reference number lein — yeh kabhi nahi badalta — aur PakPortalOnline par apni company ka checker kholein. Official PITC portal bahir mulk se aksar nahi khulta, lekin PakPortalOnline ka checker Pakistan ke andar se bill fetch karta hai, is liye bahir se bhi chal jata hai.",
       },
     ],
   },
@@ -3435,10 +3412,6 @@ const GUIDES: GuideDef[] = [
         q: "Do power saver devices reduce the electricity bill?",
         a: "No. A plug-in “power saver” does not change what your meter records — the meter counts real units. Only using fewer units, or using them at a cheaper time on a time-of-use meter, changes the bill.",
       },
-      {
-        q: "Bijli ka bill kam karne ka sab se asaan tarika kya hai?",
-        a: "Har mahine 200 units se neeche rahein — is se protected status bachta hai aur bill aadha reh jata hai. Phir heater aur geyser ka istemal kam karein: 1,500 watt ka heater roz 4 ghante chalane se mahine ke 180 units ban jate hain.",
-      },
     ],
   },
   {
@@ -3556,41 +3529,36 @@ const GUIDES: GuideDef[] = [
         q: "How can I reduce my heater's electricity use?",
         a: "Heat one room with the doors closed, switch the heater off when you leave the room, and warm the room before the 5 PM peak window starts. Halving four hours a day to two cuts a 1,500-watt heater from 180 units a month to 90.",
       },
-      {
-        q: "Sardiyon mein bijli ka bill zyada kyun aata hai?",
-        a: "Heater aur geyser ghar ke sab se bhari load hain: 1,500 watt ka heater roz 4 ghante chale to mahine ke 180 units, aur 2,000 watt ka geyser roz 2 ghante chale to 120 units. Yeh dono mil kar bill ko 200 units se upar le jate hain aur protected status khatam ho jata hai.",
-      },
     ],
   },
   {
     path: "/guides/bijli-ka-bill-check-karne-ka-tarika/",
     cover: "/guides/bijli-ka-bill-roman-urdu.svg",
     source: { label: "PITC official bill portal", href: "https://bill.pitc.com.pk" },
-    crumb: "Bijli Ka Bill Check Karne Ka Tarika",
-    title: "Bijli Ka Bill Check Karne Ka Tarika | PakPortalOnline",
+    crumb: "How to Check Your Electricity Bill",
+    title: "How to Check Your Electricity Bill | PakPortalOnline",
     description:
-      "Bijli ka bill check karne ka tarika: 14-digit reference number se LESCO, MEPCO, IESCO aur tamam DISCOs ka bill check karein, free aur bina login ke.",
-    heading: "Bijli Ka Bill Check Karne Ka Tarika",
-    lang: "ur-Latn",
+      "How to check your electricity bill: use the 14-digit reference number to view a LESCO, MEPCO, IESCO or any DISCO bill free, with no login.",
+    heading: "How to Check Your Electricity Bill",
     intro:
-      "Bijli ka bill check karna bohat asaan hai: purane bill se 14-digit reference number lein, apni company ka checker kholein, 6 characters ka security code likhein, aur aap ka asli bill — raqam, due date aur units — foran screen par aa jayega. Yeh free hai, is ke liye koi account ya login nahi chahiye, aur yeh tamam 11 DISCOs ke liye kaam karta hai.",
+      "Checking your electricity bill is simple: take the 14-digit reference number from an old bill, open your company's checker, enter the 6-character security code, and your actual bill — amount, due date and units — appears on screen straight away. It is free, needs no account or login, and works for all 11 distribution companies.",
     published: "2026-12-06",
-    modified: "2026-12-06",
+    modified: "2026-12-23",
     content: [
-      { type: "heading", level: 2, text: "Mukhtasar jawab: bill 1 minute mein check karein" },
+      { type: "heading", level: 2, text: "The short answer: check your bill in about a minute" },
       {
         type: "paragraph",
-        text: "Aap ko sirf aik number chahiye: 14-digit reference number, jo har purane bill ke upar likha hota hai aur kabhi nahi badalta. PakPortalOnline par apni bijli company chunein — LESCO, MEPCO, IESCO, FESCO, GEPCO, PESCO, HESCO, HAZECO, SEPCO, QESCO ya TESCO — reference number likhein, security code likhein, aur bill dekh lein. Koi app download karne ki zaroorat nahi, koi paisa nahi, aur koi login nahi.",
+        text: "You need only one number: the 14-digit reference number printed at the top of every old bill, which never changes. On PakPortalOnline, choose your electricity company — LESCO, MEPCO, IESCO, FESCO, GEPCO, PESCO, HESCO, HAZECO, SEPCO, QESCO or TESCO — enter the reference number and the security code, and view the bill. No app download, no payment and no login are needed.",
       },
-      { type: "heading", level: 2, text: "Reference number kahan se milega?" },
+      { type: "heading", level: 2, text: "Where do you find the reference number?" },
       {
         type: "list",
         items: [
-          "Purana bill dekhein: reference number bill ke upar wale box mein pehli line par likha hota hai — 14 digits, baghair kisi space ya dash ke.",
-          "Consumer ID bhi wahin hota hai: reference number ke neeche 10-digit consumer ID likha hota hai, is se bhi bill khul jata hai.",
-          "Bank ya wallet ki purani receipt dekhein: JazzCash, Easypaisa ya bank ki payment receipt par bhi reference number likha hota hai.",
-          "Agar purane bill gum ho gaye hon to sub-division office ya customer service centre CNIC aur pata le kar jayein — wahan se duplicate bill mil jata hai.",
-          "Helpline 118 par call kar ke CNIC aur pata bata kar number pooch sakte hain.",
+          "Look at an old bill: the reference number is on the first line of the box at the top — 14 digits, with no spaces or dashes.",
+          "The consumer ID is there too: the 10-digit consumer ID below the reference number also opens the bill.",
+          "Check an old bank or wallet receipt: JazzCash, Easypaisa and bank payment receipts also show the reference number.",
+          "If your old bills are lost, take your CNIC and address to the sub-division office or customer service centre to get a duplicate bill.",
+          "You can also call helpline 118, give your CNIC and address, and ask for the number.",
         ],
       },
       {
@@ -3602,36 +3570,36 @@ const GUIDES: GuideDef[] = [
         height: 675,
         variant: "card",
       },
-      { type: "heading", level: 2, text: "Bill check karne ke steps" },
+      { type: "heading", level: 2, text: "Steps to check your bill" },
       {
         type: "list",
         ordered: true,
         items: [
-          "Apni company chunein: bill ke upar company ka naam likha hota hai — LESCO Lahore ke liye, MEPCO Multan ke liye, IESCO Islamabad aur Rawalpindi ke liye, aur isi tarah baqi.",
-          "14-digit reference number likhein: sirf digits likhein, koi space, dash ya harf nahi. Agar number ke baad U ya R likha ho to sirf 14 digits likhein.",
-          "Security code likhein: screen par 6 characters ka code nazar aayega, wahi likh kar Check Bill dabayein.",
-          "Bill dekhein aur save karein: raqam, due date aur units nazar aayenge. PDF download kar lein ya print kar lein, aur reference number phone mein save kar lein taake agle mahine dobara na dhoondna pare.",
+          "Choose your company: the company name is printed at the top of the bill — LESCO for Lahore, MEPCO for Multan, IESCO for Islamabad and Rawalpindi, and so on.",
+          "Enter the 14-digit reference number: digits only, with no spaces, dashes or letters. If a U or R follows the number, enter only the 14 digits.",
+          "Enter the security code: type the 6-character code shown on screen and press Check Bill.",
+          "View and save the bill: the amount, due date and units will appear. Download the PDF or print it, and save the reference number on your phone so you do not have to find it again next month.",
         ],
       },
-      { type: "heading", level: 2, text: "LESCO bill check karne ka tarika" },
+      { type: "heading", level: 2, text: "How to check a LESCO bill" },
       {
         type: "paragraph",
-        text: "LESCO ka bill check karne ke liye bhi wahi tarika hai: purane LESCO bill se 14-digit reference number lein aur PakPortalOnline par LESCO Bill kholein. LESCO Lahore, Kasur, Okara, Sheikhupura aur Nankana Sahib ko bijli deta hai. Bill mein raqam, due date, units aur pichle 12 mahine ki history nazar aati hai. Karachi ke liye LESCO nahi — wahan K-Electric hai, jis ka bill 13-digit account number se check hota hai.",
+        text: "A LESCO bill is checked the same way: take the 14-digit reference number from an old LESCO bill and open LESCO Bill on PakPortalOnline. LESCO supplies Lahore, Kasur, Okara, Sheikhupura and Nankana Sahib. The bill shows the amount, due date, units and the previous 12 months' history. Karachi is not served by LESCO — it has K-Electric, whose bill is checked with a 13-digit account number.",
       },
-      { type: "heading", level: 2, text: "Sui gas ka bill bhi isi tarah check hota hai" },
+      { type: "heading", level: 2, text: "Gas bills are checked in a similar way" },
       {
         type: "paragraph",
-        text: "SNGPL gas ka bill 11-digit consumer number se check hota hai aur SSGC ka bill 10-digit customer number se. Yeh number bhi gas ke purane bill par likha hota hai. Bijli ki tarah gas ka bill bhi free check hota hai aur is ke liye bhi koi login nahi chahiye.",
+        text: "An SNGPL gas bill is checked with an 11-digit consumer number and an SSGC bill with a 10-digit customer number. That number is also printed on an old gas bill. Like electricity bills, gas bills can be checked free and need no login.",
       },
-      { type: "heading", level: 2, text: "CNIC se bill check ho sakta hai?" },
+      { type: "heading", level: 2, text: "Can you check a bill with a CNIC?" },
       {
         type: "paragraph",
-        text: "Nahi. Official portal par bill sirf reference number ya consumer ID se khulta hai — CNIC, naam, pata, meter number ya mobile number se bill check karne ka koi tareeqa nahi hai. Jo website CNIC se bill check karne ka dawa kare, woh ghalat hai. Agar reference number gum ho gaya ho to purani receipt dekhein ya sub-division office jayein.",
+        text: "No. On the official portal, a bill opens only with the reference number or consumer ID — there is no way to check it with a CNIC, name, address, meter number or mobile number. Any website claiming to check a bill by CNIC is wrong. If the reference number is lost, check an old receipt or visit the sub-division office.",
       },
-      { type: "heading", level: 2, text: "Bahir mulk se bill check karna" },
+      { type: "heading", level: 2, text: "Checking a bill from outside Pakistan" },
       {
         type: "paragraph",
-        text: "Agar aap Pakistan se bahir rehte hain to official PITC portal aksar bahir mulk se nahi khulta. PakPortalOnline ka checker Pakistan ke andar se bill fetch karta hai, is liye woh bahir se bhi chal jata hai — wahi reference number aur wahi security code. Bill check karne ke baad Roshan Digital Account, Pakistani bank app ya Pakistan mein kisi rishtedar ke zariye bill pay kar sakte hain.",
+        text: "If you live outside Pakistan, the official PITC portal often does not open from abroad. The PakPortalOnline checker fetches the bill from inside Pakistan, so it works from abroad too — with the same reference number and security code. After checking, you can pay through a Roshan Digital Account, a Pakistani bank app, or a relative in Pakistan.",
       },
       {
         type: "links",
@@ -3641,55 +3609,55 @@ const GUIDES: GuideDef[] = [
           { label: "IESCO Bill", href: "/iesco-bill/" },
           { label: "K-Electric Bill", href: "/k-electric-bill/" },
           { label: "SNGPL Bill", href: "/sngpl-bill/" },
-          { label: "Bill bahir mulk se check karne ka tarika", href: "/guides/check-electricity-bill-from-abroad/" },
-          { label: "Reference number kahan se milega", href: "/guides/find-reference-number-consumer-id/" },
+          { label: "How to check an electricity bill from abroad", href: "/guides/check-electricity-bill-from-abroad/" },
+          { label: "Where to find your reference number", href: "/guides/find-reference-number-consumer-id/" },
           { label: "Help Center", href: "/help-center/" },
         ],
       },
     ],
     howTo: {
-      name: "Bill check karne ke steps",
+      name: "Steps to check your electricity bill",
       steps: [
-        "Apni company chunein: bill ke upar company ka naam likha hota hai — LESCO Lahore ke liye, MEPCO Multan ke liye, IESCO Islamabad aur Rawalpindi ke liye, aur isi tarah baqi.",
-        "14-digit reference number likhein: sirf digits likhein, koi space, dash ya harf nahi. Agar number ke baad U ya R likha ho to sirf 14 digits likhein.",
-        "Security code likhein: screen par 6 characters ka code nazar aayega, wahi likh kar Check Bill dabayein.",
-        "Bill dekhein aur save karein: raqam, due date aur units nazar aayenge. PDF download kar lein ya print kar lein, aur reference number phone mein save kar lein taake agle mahine dobara na dhoondna pare.",
+        "Choose your company: the company name is printed at the top of the bill — LESCO for Lahore, MEPCO for Multan, IESCO for Islamabad and Rawalpindi, and so on.",
+        "Enter the 14-digit reference number: digits only, with no spaces, dashes or letters. If a U or R follows the number, enter only the 14 digits.",
+        "Enter the security code: type the 6-character code shown on screen and press Check Bill.",
+        "View and save the bill: the amount, due date and units will appear. Download the PDF or print it, and save the reference number on your phone so you do not have to find it again next month.",
       ],
     },
     faq: [
       {
-        q: "Bijli ka bill online check karne ka tarika kya hai?",
-        a: "Purane bill se 14-digit reference number lein, PakPortalOnline par apni company ka checker kholein, number aur 6 characters ka security code likhein — bill foran aa jayega. Yeh free hai aur is ke liye koi login nahi chahiye.",
+        q: "How do I check my electricity bill online?",
+        a: "Take the 14-digit reference number from an old bill, open your company's checker on PakPortalOnline, and enter the number and the 6-character security code — the bill appears straight away. It is free and needs no login.",
       },
       {
-        q: "LESCO bill check karne ka tarika kya hai?",
-        a: "Purane LESCO bill se 14-digit reference number lein aur PakPortalOnline par LESCO Bill kholein. LESCO Lahore, Kasur, Okara, Sheikhupura aur Nankana Sahib ko bijli deta hai. Bill mein raqam, due date aur units nazar aate hain.",
+        q: "How do I check a LESCO bill?",
+        a: "Take the 14-digit reference number from an old LESCO bill and open LESCO Bill on PakPortalOnline. LESCO supplies Lahore, Kasur, Okara, Sheikhupura and Nankana Sahib. The bill shows the amount, due date and units.",
       },
       {
-        q: "Reference number kahan likha hota hai?",
-        a: "Bill ke upar wale box mein pehli line par — 14 digits. Is ke neeche 10-digit consumer ID likha hota hai, is se bhi bill khul jata hai. Yeh number kabhi nahi badalta.",
+        q: "Where is the reference number printed?",
+        a: "On the first line of the box at the top of the bill — 14 digits. The 10-digit consumer ID below it also opens the bill. The number never changes.",
       },
       {
-        q: "Kya CNIC se bijli ka bill check ho sakta hai?",
-        a: "Nahi. Official portal par bill sirf reference number ya consumer ID se khulta hai. CNIC, naam ya mobile number se bill check karne ka koi tareeqa nahi hai.",
+        q: "Can I check an electricity bill with my CNIC?",
+        a: "No. On the official portal, a bill opens only with the reference number or consumer ID. There is no way to check it with a CNIC, name or mobile number.",
       },
       {
-        q: "Bill check karne ke liye kya zaroori hai?",
-        a: "Sirf 14-digit reference number aur 6 characters ka security code. Koi account, koi app aur koi paisa nahi chahiye.",
+        q: "What do I need to check my bill?",
+        a: "Only the 14-digit reference number and the 6-character security code. No account, app or payment is needed.",
       },
       {
-        q: "Bahir mulk se bijli ka bill kaise check karein?",
-        a: "PakPortalOnline ka checker bahir mulk se bhi chal jata hai, kyun ke woh Pakistan ke andar se bill fetch karta hai. Wahi reference number aur wahi security code istemal hota hai.",
+        q: "How do I check an electricity bill from abroad?",
+        a: "The PakPortalOnline checker works from abroad because it fetches the bill from inside Pakistan. You use the same reference number and security code.",
       },
     ],
   },
   {
-    // Urdu-script guide: the same how-to as the Roman-Urdu guide above,
+    // Urdu-script guide: the same how-to as the English guide above,
     // written fully in Urdu script. The re-score (2026-12-08) found only
     // 3 results for بجلی کا بل چیک کرنے کا طریقہ, all small niche sites,
     // so a dedicated Urdu page can plausibly take #1. Slug is flat (not
     // /guides/...) because /guides/bijli-ka-bill-check-karne-ka-tarika/
-    // is already the Roman-Urdu guide; "tariqa" (ق) spelling further
+    // is already the English guide; "tariqa" (ق) spelling further
     // distinguishes it. URL is permanent once live.
     path: "/bijli-ka-bill-check-karne-ka-tariqa/",
     cover: "/guides/bijli-ka-bill-urdu.svg",
