@@ -5,8 +5,12 @@ import { publicAsset, toHref } from "../router/router";
  * Telecommunications Companies — separate company tabs/cards inside the
  * telecom tab (user 2026-12-16). Data comes only from the provider
  * registry: existing verified routes, real logos already in the repo,
- * helplines as registered. Wi-Tribe is excluded (licence revoked 2021,
- * no verified portal — see providers.ts).
+ * helplines as registered. Wi-Tribe (licence revoked 2021, no verified
+ * portal — see providers.ts) is included only where the caller asks
+ * for it: the homepage Telecommunications Companies tab, where every
+ * telecom card removed from the main grid must still be reachable
+ * (user 2026-12-23). Its card links to its own page, which explains
+ * there is no verified portal. The internet hub keeps the old list.
  */
 const GROUPS: Array<{ title: string; ids: string[] }> = [
   { title: "Mobile companies", ids: ["jazz", "ufone", "telenor", "zong"] },
@@ -16,8 +20,19 @@ const GROUPS: Array<{ title: string; ids: string[] }> = [
   },
 ];
 
-export function TelecomCompanies({ only }: { only?: "mobile" | "internet" } = {}) {
-  const groups = only === "mobile" ? GROUPS.slice(0, 1) : only === "internet" ? GROUPS.slice(1) : GROUPS;
+export function TelecomCompanies({
+  only,
+  includeWiTribe = false,
+}: { only?: "mobile" | "internet"; includeWiTribe?: boolean } = {}) {
+  const base =
+    only === "mobile" ? GROUPS.slice(0, 1) : only === "internet" ? GROUPS.slice(1) : GROUPS;
+  const groups = includeWiTribe
+    ? base.map((g) =>
+        g.title === "Internet & fibre companies"
+          ? { ...g, ids: [...g.ids, "wi-tribe"] }
+          : g,
+      )
+    : base;
   return (
     <div className="space-y-5">
       {groups.map((group) => (

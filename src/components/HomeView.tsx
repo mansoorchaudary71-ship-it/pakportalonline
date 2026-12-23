@@ -686,20 +686,24 @@ const PORTAL_CARDS: Array<{
  * Mapping uses only providers that already exist in the registry
  * (src/utils/providers.ts); no portal is invented for a tab.
  * - Electricity & Gas: category electricity or gas.
- * - Telecom & Water: category internet, cellular, water or sanitation.
- * - Federal: the capital's DISCO (IESCO, Islamabad), the Islamabad
- *   e-challan, plus the nationwide telecom providers whose registry
- *   region is "Pakistan".
+ * - Water & Sanitation: category water or sanitation.
+ * - Federal: the capital's DISCO (IESCO, Islamabad) and the Islamabad
+ *   e-challan.
  * - Provincial tabs: the DISCOs, gas company, WASA/KWSC, sanitation,
  *   vehicle and e-challan providers that actually serve that province,
- *   by provider id. Nationwide telecom stays under Federal instead of
- *   repeating in every province. SNGPL serves Punjab and KPK; SSGC
- *   serves Sindh and Balochistan, so each appears in both provinces.
+ *   by provider id. SNGPL serves Punjab and KPK; SSGC serves Sindh and
+ *   Balochistan, so each appears in both provinces.
+ * - Telecommunications companies (category internet or cellular:
+ *   PTCL, Nayatel, StormFiber, Transworld, WorldCall, Wi-Tribe, Jazz,
+ *   Zong, Telenor, Ufone) never appear as cards in this main grid —
+ *   not under All Portals, not under any filter, not via search. They
+ *   live only inside the Telecommunications Companies tab below the
+ *   grid (user 2026-12-23).
  */
 type PortalFilterKey =
   | "all"
   | "electricity-gas"
-  | "telecom-water"
+  | "water-sanitation"
   | "federal"
   | "punjab"
   | "sindh"
@@ -709,7 +713,7 @@ type PortalFilterKey =
 const PORTAL_FILTERS: Array<{ key: PortalFilterKey; label: string }> = [
   { key: "all", label: "All Portals" },
   { key: "electricity-gas", label: "Electricity & Gas" },
-  { key: "telecom-water", label: "Telecom & Water" },
+  { key: "water-sanitation", label: "Water & Sanitation" },
   { key: "federal", label: "Federal" },
   { key: "punjab", label: "Punjab" },
   { key: "sindh", label: "Sindh" },
@@ -717,15 +721,7 @@ const PORTAL_FILTERS: Array<{ key: PortalFilterKey; label: string }> = [
   { key: "balochistan", label: "Balochistan" },
 ];
 
-const FEDERAL_PROVIDER_IDS = new Set([
-  "iesco",
-  "islamabad-echallan",
-  "ptcl",
-  "jazz",
-  "zong",
-  "telenor",
-  "ufone",
-]);
+const FEDERAL_PROVIDER_IDS = new Set(["iesco", "islamabad-echallan"]);
 
 const PROVINCE_PROVIDER_IDS: Record<
   "punjab" | "sindh" | "kpk" | "balochistan",
@@ -755,18 +751,18 @@ function providerMatchesPortalFilter(
   provider: ProviderInfo,
   filter: PortalFilterKey,
 ): boolean {
+  // Telecom cards belong only in the Telecommunications Companies tab
+  // below the grid — exclude them from every main-grid filter/search.
+  if (provider.category === "internet" || provider.category === "cellular") {
+    return false;
+  }
   switch (filter) {
     case "all":
       return true;
     case "electricity-gas":
       return provider.category === "electricity" || provider.category === "gas";
-    case "telecom-water":
-      return (
-        provider.category === "internet" ||
-        provider.category === "cellular" ||
-        provider.category === "water" ||
-        provider.category === "sanitation"
-      );
+    case "water-sanitation":
+      return provider.category === "water" || provider.category === "sanitation";
     case "federal":
       return FEDERAL_PROVIDER_IDS.has(provider.id);
     default:
@@ -1135,7 +1131,7 @@ export function HomeView({
             type="search"
             value={providerQuery}
             onChange={(e) => setProviderQuery(e.target.value)}
-            placeholder="Search portals — LESCO, gas, water, Jazz…"
+            placeholder="Search portals — LESCO, gas, water…"
             autoComplete="off"
             className="w-full min-h-[52px] pl-12 pr-12 rounded-2xl bg-white border border-line text-[15px] font-medium text-ink placeholder:text-ink-3 shadow-oneui focus:outline-none focus:border-oneui"
           />
@@ -1197,8 +1193,10 @@ export function HomeView({
               in {activeFilterLabel}.
             </p>
             <p className="text-sm text-ink-2">
-              Try another name or category — for example LESCO, gas, water
-              or Jazz — or clear the search to see every portal again.
+              Try another name or category — for example LESCO, gas or
+              water — or clear the search to see every portal again.
+              Mobile and internet companies are in the
+              Telecommunications Companies tab below.
             </p>
             <button
               type="button"
@@ -1341,7 +1339,7 @@ export function HomeView({
         </button>
         {telecomOpen && (
           <div className="mt-4 rounded-[4px] border border-[#d7e0ec] border-t-[3px] border-t-[#0b2d54] bg-surface p-4 sm:p-5">
-            <TelecomCompanies />
+            <TelecomCompanies includeWiTribe />
             <a href={toHref("/internet-bills/")} className="mt-4 inline-flex text-[13px] font-bold text-[#0b2d54] underline decoration-[#cca125] decoration-2 underline-offset-4">Open Telecommunications Companies hub →</a>
           </div>
         )}
