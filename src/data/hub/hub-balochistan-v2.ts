@@ -34,6 +34,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://www.bbte.edu.pk/results",
     officialLabel: "bbte.edu.pk",
+    lastUpdated: "2026-12-23",
     blurb:
       "Verify your BBTE result by roll number — DAE, HND, Matric Tech and DIT.",
     title: "BBTE Quetta Result Verification by Roll Number",
@@ -90,6 +91,18 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
         q: "Is BBTE the same as SBTE or KPBTE?",
         a: "No — BBTE is the Balochistan board. SBTE is Sindh's board and KPBTE is Khyber Pakhtunkhwa's board.",
       },
+      {
+        q: "What do I need to verify a BBTE result online?",
+        a: "Only your roll number, entered in the \"Enter Roll No.\" field at bbte.edu.pk/results. The board's own wording limits individual verification to roll numbers, covering DAE, HND, Matric Tech and DIT.",
+      },
+      {
+        q: "Where should an employer or institution verify a BBTE result?",
+        a: "Through the board's Contact Us page — departmental and institutional verification is handled there, while the public results page is for individuals verifying their own result by roll number.",
+      },
+      {
+        q: "Why should I ignore the BBTE news list when checking a result?",
+        a: "The board's latest news item is stale, so the live result form at bbte.edu.pk/results is the reliable route. Also check you are on BBTE, the Balochistan board — not SBTE (Sindh) or KPBTE (Khyber Pakhtunkhwa).",
+      },
     ],
     related: [
       "b-tevta-balochistan-courses",
@@ -122,7 +135,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       "You are leaving PakPortalOnline for the B-TEVTA candidate portal. Create your candidate account there with your CNIC or B-Form — PakPortalOnline cannot apply for you.",
     hideCtaUrl: true,
     ogImage: "/og-jobs-courses.png",
-    lastUpdated: "2026-12-13",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "B-TEVTA admission questions applicants ask",
     quickFacts: [
@@ -240,6 +253,10 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { q: "What certificate do I get?", a: "B-TEVTA describes its programme certification as B-TEVTA and NVQF recognised. Check that wording on the certificate you are issued." },
       { q: "I forgot my candidate portal password. What now?", a: "Use account recovery on the portal: a six-digit code is sent to your registered email, after which you can reset the password and sign in with your CNIC or email." },
       { q: "What is the B-TEVTA helpline?", a: "081-2088942, with support at support.it@btevta.gob.pk, as published on the candidate portal." },
+      {
+        q: "Why check the B-TEVTA institute register before enrolling?",
+        a: "The free Youth Skills Development Programme short courses run through accredited institutes across Balochistan's districts, and an unregistered institute's name proves nothing. Confirm the institute on the B-TEVTA register, apply through registration.btevta.gob.pk with your CNIC or B-Form, and follow the Mauqa Plus assessment portal for admit slips, merit lists and results.",
+      },
     ],
     related: ["bbte-quetta-result", "beef-balochistan-scholarship", "bpsc-jobs"],
     keywords: "B-TEVTA Balochistan courses admission test Mauqa Plus NAVTTC",
@@ -264,7 +281,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
     ctaNote: "Leaving PakPortalOnline opens the official BEF website, where notices and foundation contact details are published.",
     hideCtaUrl: true,
     ogImage: "/og-scholarships.png",
-    lastUpdated: "2026-12-17",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "BEF Balochistan schools FAQs — community schools, enrolment and contact",
     quickFacts: [
@@ -355,6 +372,10 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { q: "Is there a BEF stipend or fee?", a: "No amount was verified on the official page today, so none is stated here." },
       { q: "Where is BEF located?", a: "House 1/10/11 Shalimar Town, Airport Road Quetta, adjacent to the NADRA verification centre, per bef.org.pk." },
       { q: "How do I contact BEF?", a: "Phone 92-81-2301812-15 and email info@bef.org.pk, as published on bef.org.pk." },
+      {
+        q: "Which foundation should I approach — BEF for a school seat or BEEF for a scholarship?",
+        a: "BEF, the Balochistan Education Foundation set up in 1994, supports community schools and school access up to secondary level through public-private partnership — enrolment is local, through schools and district channels, with no online parent form shown on bef.org.pk. Scholarships belong to BEEF, the separate endowment fund.",
+      },
     ],
     related: ["beef-balochistan-scholarship", "b-tevta-balochistan-courses", "bpsc-jobs", "hec-scholarships"],
     keywords: "balochistan education foundation bef, bef community schools enrolment, out of school children balochistan bef, bef.org.pk contact, girls education balochistan foundation, bef balochistan schools community schools",
@@ -380,7 +401,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
     ctaNote: "Leaving PakPortalOnline opens the Balochistan Education Endowment Fund scheme page, where eligibility, required results and documents are published by BEEF itself.",
     hideCtaUrl: true,
     ogImage: "/og-scholarships.png",
-    lastUpdated: "2026-12-17",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "BEEF scholarship FAQs — domicile, merit, out-of-province route, documents and status",
     quickFacts: [
@@ -499,6 +520,10 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { q: "How often is the stipend paid?", a: "BEEF provides the stipend on an annual basis under partially funded schemes; amount must be checked on the official portal." },
       { q: "How do I check status?", a: "Through your institution focal person and BEEF announcements; no personal tracking code was verified today." },
       { q: "What is the BEEF last date and helpline?", a: "Neither was verified on official pages today; check beef.org.pk for the latest date and contacts." },
+      {
+        q: "Where does a BEEF scholarship application actually go?",
+        a: "Through your institution's focal person or financial aid office — individual forms are not accepted for the out-of-province scheme. Applicants are local or domiciled Balochistan students meeting at least 60 percent marks or 3 GPA/CGPA generally, and holders of another scholarship are not eligible.",
+      },
     ],
     related: ["b-tevta-balochistan-courses", "benazir-kissan-card-balochistan", "balochistan-health-card", "peef-scholarship"],
     keywords: "balochistan education endowment fund, beef out of province scholarship, beef scholarship eligibility 60 percent 3 cgpa, beef special quota, beef scholarship documents focal person, beef balochistan scholarship apply",
@@ -523,7 +548,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
     ctaNote: "You are leaving PakPortalOnline for the Balochistan Social Welfare Department website. No online KUMAK application portal was found — registration starts at the Social Welfare office.",
     hideCtaUrl: true,
     ogImage: "/og-welfare-support.png",
-    lastUpdated: "2026-12-14",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "KUMAK Programme Balochistan — common questions",
     quickFacts: [
@@ -616,6 +641,10 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { q: "Is KUMAK the same as BISP or Bait-ul-Mal?", a: "No. KUMAK is Balochistan's provincial disability programme; BISP and Pakistan Bait-ul-Mal are separate federal systems with separate registration." },
       { q: "My KUMAK case is pending or rejected — what should I do?", a: "Return to the registering office, ask exactly what is missing or why it was refused, fix that specific point, and keep copies of everything you submit." },
       { q: "Does KUMAK registration cost anything?", a: "Never pay an agent for KUMAK registration or payment release. Deal directly with the Social Welfare office." },
+      {
+        q: "Where do I start a KUMAK application in Balochistan?",
+        a: "In person at your nearest Social Welfare Department office — no online KUMAK application or status portal was found. KUMAK supports persons with disabilities with scholarships from matriculation to PhD, assistive devices, vocational help, marriage assistance and interest-free loans up to Rs 500,000 as announced; ask the office which support types are currently open.",
+      },
     ],
     related: ["bwwf-balochistan-worker-grants", "balochistan-health-card", "bisp-8171-eligibility", "pakistan-bait-ul-mal-assistance"],
     keywords: "balochistan kumak programme, kumak program balochistan, disability support balochistan, social welfare department balochistan, persons with disabilities fund balochistan, balochistan kumak programme",
@@ -641,7 +670,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
     ctaNote: "You are leaving PakPortalOnline for the Balochistan Workers Welfare Fund online portal, where applications, status tracking and complaints are handled.",
     hideCtaUrl: true,
     ogImage: "/og-welfare-support.png",
-    lastUpdated: "2026-12-14",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "BWWF Balochistan grants — common questions",
     quickFacts: [
@@ -729,6 +758,10 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { q: "How do I complain about a BWWF application?", a: "Use Public Complaint on the portal with your tracking ID and supporting evidence; complaints are followed with a secure complaint tracking ID." },
       { q: "Is BWWF the same as the federal Workers Welfare Fund?", a: "No. BWWF is Balochistan's provincial fund under the Balochistan Worker's Welfare Fund Act, 2022; the federal WWF and Sindh's board are separate." },
       { q: "Should I pay anyone to apply for a BWWF grant?", a: "No. Apply and track directly on bwwf.gob.pk/portal and keep your tracking ID private." },
+      {
+        q: "Which BWWF services can I apply for on the portal?",
+        a: "Education Scholarship, Marriage Grant, Death Grant, Industrial Worker Housing, Mine Worker Housing and the Hajj Application Form 2027, all started at bwwf.gob.pk/portal with status tracked there by tracking ID. BWWF is Balochistan's provincial fund, not the federal Workers Welfare Fund, and grant amounts should be confirmed on the portal as rates are revised.",
+      },
     ],
     related: ["balochistan-social-welfare-kumak", "balochistan-health-card", "b-tevta-balochistan-courses", "beef-balochistan-scholarship"],
     keywords: "bwwf balochistan, balochistan workers welfare fund, worker marriage grant balochistan, worker death grant balochistan, bwwf scholarship apply online, bwwf balochistan worker grants",
@@ -754,7 +787,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
     ctaNote: "You are leaving PakPortalOnline for the official Balochistan Health Card programme site. Confirm eligibility, cover and empanelled hospitals there before admission; PakPortalOnline does not check your CNIC.",
     hideCtaUrl: true,
     ogImage: "/og-health-cover.png",
-    lastUpdated: "2026-12-15",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "Balochistan Health Card FAQs — eligibility, hospitals and cover",
     quickFacts: [
@@ -849,6 +882,10 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { q: "Is outpatient treatment covered?", a: "Sehat Sahulat-style cover is built around inpatient hospital care within packages; confirm your treatment's package with the hospital before admission." },
       { q: "Is this the same as the federal Sehat Sahulat programme?", a: "No — each province runs its own version; match instructions to Balochistan, not to another province or the federal programme." },
       { q: "What helpline should I call?", a: "None was verified on an official page read today; take contact details only from the official programme site or hospital counter." },
+      {
+        q: "Where should I confirm Balochistan Health Card cover before admission?",
+        a: "Through the official programme channels published by the Government of Balochistan or its administrator, and with the empanelled hospital itself before a planned admission — confirm the hospital is on the current list, not just that you hold cover. Carry your CNIC and family record; no SMS eligibility code was confirmed on an official page when checked.",
+      },
     ],
     related: ["sehat-sahulat-eligibility", "sessi-benazir-mazdoor-card", "pessi-social-security-card", "eobi-pension-check"],
     keywords: "balochistan health card, sehat sahulat balochistan, balochistan health card hospitals, health card balochistan check, sehat card balochistan, balochistan health card eligibility",
@@ -874,7 +911,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
     ctaNote: "Leaving PakPortalOnline takes you to the official Balochistan portal, where the live e-stamping link, duty calculation and challan status replace the general guidance on this page.",
     hideCtaUrl: true,
     ogImage: "/og-land-revenue.png",
-    lastUpdated: "2026-12-15",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "Balochistan e-Stamping FAQs — challan 32-A, duty and verification",
     quickFacts: [
@@ -966,6 +1003,10 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { q: "Can I get a refund for an unused stamp?", a: "No refund procedure was confirmed on an official page read today; apply in writing through the issuing office with the original challan and payment proof, and keep the diary number." },
       { q: "Can I use Punjab's e-stamp portal for Balochistan?", a: "No — stamp duty is provincial, and a Punjab or KP challan does not pay Balochistan duty; start from the official Balochistan portal." },
       { q: "What phone number does the BLRA publish?", a: "The portal homepage lists (081) 9202667 and the BLRA address at 2-Kilometer DHA Housing Society, Quetta." },
+      {
+        q: "Where do I confirm Balochistan stamp duty before paying a challan?",
+        a: "On the official portal at balochistan-zameen.gob.pk, which lists eStamping with the Registry of Deeds and Markaz-e-Sahooliyat projects plus tax calculator and fee schedule tools, or from the Sub-Registrar for your document and mouza. No duty rate is quoted here because none was confirmed on an official page when checked — and Punjab's e-stamp portal does not cover Balochistan documents.",
+      },
     ],
     related: ["balochistan-land-record", "gda-gwadar", "e-stamp-paper-punjab", "kp-e-stamping-eregistry"],
     keywords: "estamping balochistan, challan 32-a balochistan, stamp duty balochistan, e stamp verification balochistan, dc valuation quetta, balochistan stamp paper online, balochistan e-stamping challan 32-a",
@@ -991,7 +1032,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
     ctaNote: "Leaving PakPortalOnline opens the official Balochistan Revenue Authority website, with e-registration, e-filing and e-payment links to the BRA portal.",
     hideCtaUrl: true,
     ogImage: "/og-tax-business.png",
-    lastUpdated: "2026-12-16",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "BRA Balochistan sales tax FAQs — registration, e-filing, challan and appeals",
     quickFacts: [
@@ -1084,6 +1125,10 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { q: "How often is a BRA audit conducted?", a: "Ordinarily once in a year, and officers can ask for information beyond the return and invoices." },
       { q: "Where can I appeal a BRA assessment?", a: "Forums listed by BRA include Commissioner (Appeals), Appellate Tribunal and High Court on questions of law, plus ADR Committee and Tax Ombudsman." },
       { q: "What is the BRA helpline?", a: "081-2452073 and esupport@bra.gob.pk, as shown on the official BRA site read today." },
+      {
+        q: "Why register with BRA separately from FBR?",
+        a: "Sales tax on services in Balochistan is administered by the Balochistan Revenue Authority under the Balochistan Revenue Authority Act, 2015 — not the FBR, and not PRA, SRB or KPRA. Registration is form BST-01 online, returns are BST-03 electronic, and BRA's FAQs state a 15 percent standard rate with 19.5 percent for telecommunication.",
+      },
     ],
     related: ["kpra-sales-tax-efiling", "pra-sales-tax-efiling", "srb-sindh-sales-tax-efiling", "fbr-atl-filer-check"],
     keywords: "bra e-filing return, bst-01 registration balochistan, bra challan psid cpr, balochistan sales tax rate services, bra appeal audit, bra balochistan sales tax on services",
@@ -1108,7 +1153,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
     ctaNote: "Leaving PakPortalOnline opens the official Quetta Development Authority website, where approved, under-process and illegal scheme lists are published by QDA itself.",
     hideCtaUrl: true,
     ogImage: "/og-land-revenue.png",
-    lastUpdated: "2026-12-16",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "QDA Quetta scheme check FAQs — approved, under-process and illegal lists",
     quickFacts: [
@@ -1198,6 +1243,10 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { q: "What is the QDA Quetta helpline?", a: "No helpline was verified on an official QDA page read today; take contact details only from qda.gob.pk or the QDA office." },
       { q: "Is QDA the same as GDA?", a: "No — QDA is Quetta and GDA is Gwadar; each authority's approval covers only its own area." },
       { q: "Are QDA scheme counts fixed?", a: "No — the lists are updated, so check the official portal for the latest figure and status on the day you pay." },
+      {
+        q: "Why is \"under process\" not safe enough when buying a Quetta plot?",
+        a: "Under process means QDA approval is incomplete; only approved status with a QDA NOC should be relied on when buying. Check the exact scheme name and location against QDA's approved, under-process and illegal lists on qda.gob.pk, and verify the NOC, allotment, transfer record and dues with QDA before paying.",
+      },
     ],
     related: ["gda-gwadar", "balochistan-land-record", "balochistan-vehicle-verification", "lda-approval-check"],
     keywords: "qda illegal schemes quetta, quetta development authority noc, quetta housing society approval check, qda under process schemes, qda plot verification, qda approved housing schemes quetta",
@@ -1222,7 +1271,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
     ctaNote: "Leaving PakPortalOnline takes you to the Gwadar Development Authority's own site, where its departments, master plan and forms replace the general guidance on this page.",
     hideCtaUrl: true,
     ogImage: "/og-land-revenue.png",
-    lastUpdated: "2026-12-15",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "GDA Gwadar FAQs — plot transfer, building plan and verification",
     quickFacts: [
@@ -1316,6 +1365,10 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { q: "Can I apply to GDA Gwadar online?", a: "No online application or verification portal was confirmed on official pages read today; transactions are described through the Front Office / One Window Operation." },
       { q: "What is the GDA Gwadar contact number?", a: "The FAQ page lists +92-86-9201018 for further inquiries, and the departments page publishes section-wise phones and emails." },
       { q: "Where do I report encroachment or illegal construction?", a: "To the owning department — Land Management, Buildings Control or Town Planning — with location specifics, keeping a complaint reference number." },
+      {
+        q: "Why read the Gwadar Master Plan 2050 before pricing a plot?",
+        a: "GDA's Town Planning department controls land use, zoning and development-proposal approval under the Smart Port City Master Plan, published as the Gwadar Master Plan 2050 on gda.gov.pk. A plot's permitted use under that plan decides what can legally be built, so verify plot, recorded owner, dues and scheme layout through GDA Land Management and the Front Office before paying.",
+      },
     ],
     related: ["balochistan-land-record", "balochistan-e-stamping", "gda-approval-check", "sindh-zameen-land-record"],
     keywords: "gda gwadar, gwadar development authority plot transfer, gda building plan approval, gwadar master plan 2050, gda approved housing schemes gwadar, plot verification gwadar, gwadar development authority gda",
@@ -1341,7 +1394,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
     ctaNote: "You are leaving PakPortalOnline for the official Kissan Balochistan portal. Register or check your status there by CNIC, and verify any fee demand through the official helpline first.",
     hideCtaUrl: true,
     ogImage: "/og-welfare-support.png",
-    lastUpdated: "2026-12-13",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "Benazir Kissan Card Balochistan questions farmers ask",
     quickFacts: [
@@ -1455,6 +1508,10 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { q: "How are payments made?", a: "At launch the government finalised an HBL Konnect agreement so farmers' accounts could be opened through HBL for transparent disbursement. For any current offer's amount and date: Check the official portal for the latest figure." },
       { q: "What is the official helpline?", a: "The official portal shows +92-311-1333294." },
       { q: "I farm on lease. Can I register?", a: "Registration is reported as open to people in farming and related work, and scheme documents include tenancy proof. Keep your lease agreement ready and confirm scheme-specific rules at the district office." },
+      {
+        q: "Where can a Balochistan farmer register for the Benazir Kissan Card?",
+        a: "Through the official portal at balochistankissan.gob.pk, the Benazir Kissan Card mobile app, or the district Deputy Director Agriculture (Extension) office. Registration puts your CNIC, land and mobile details into the registry provincial subsidy schemes check — it is Balochistan's farmer registration card, not Punjab's input-credit Kissan Card.",
+      },
     ],
     related: ["bwwf-balochistan-worker-grants", "balochistan-social-welfare-kumak", "balochistan-health-card"],
     keywords: "Benazir Kissan Card Balochistan farmer registration CNIC HBL Konnect benazir kissan card balochistan registration",

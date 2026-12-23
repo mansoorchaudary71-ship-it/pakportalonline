@@ -46,7 +46,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       "You are leaving PakPortalOnline for the Prime Minister's Youth Programme loan portal. A participating bank appraises and approves the loan under State Bank scheme terms.",
     hideCtaUrl: true,
     ogImage: "/og-welfare-support.png",
-    lastUpdated: "2026-12-13",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "PM Youth Business Loan questions applicants ask",
     quickFacts: [
@@ -144,6 +144,10 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { q: "How long is repayment?", a: "Tier 1 up to 3 years (crop loans up to 1 year); Tiers 2–4 up to 8 years for long-term loans, with grace up to one year." },
       { q: "Is there a quota for women?", a: "Official announcements reserve 25% of the scheme for women." },
       { q: "Who approves my loan?", a: "The participating bank appraising your application, under State Bank scheme terms." },
+      {
+        q: "Why does the PM Youth loan tier matter before I apply?",
+        a: "The tier sets both the amount and the markup: Tier 1 up to Rs 0.5 million at 0%, Tier 2 Rs 0.5–1.5 million at 5%, Tier 3 Rs 1.5–7.5 million at 7%, and Tier 4 Rs 7.5–25 million at 8%, with equity and security conditions differing by tier. Banks execute the scheme, so the tier you fit decides what the bank appraises.",
+      },
     ],
     related: ["akhuwat-interest-free-loan", "apna-ghar-housing-loan", "bisp-8171-eligibility"],
     keywords: "PM Youth Business Loan PMYB&ALS Digital Youth Hub pmyp business loan agriculture loan pm youth business loan apply online",
@@ -169,7 +173,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
     ctaNote: "You are leaving PakPortalOnline for Akhuwat's official website to find your nearest branch. Akhuwat does not offer loans online — apply in person at the branch, or call 042-111-448-464.",
     hideCtaUrl: true,
     ogImage: "/og-welfare-support.png",
-    lastUpdated: "2026-12-13",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "Akhuwat interest-free loan questions borrowers ask",
     quickFacts: [
@@ -331,6 +335,10 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { q: "How long does approval take?", a: "Akhuwat does not publish a fixed timeline on its loan pages. The process runs through programme introduction, application, social and business appraisals, a second appraisal, guarantor enlistment and a Loan Approval Committee decision, so speed depends on your file and your branch." },
       { q: "Where is the nearest Akhuwat branch?", a: "Use the branch/GIS locator on the official site, akhuwat.org.pk, or call 042-111-448-464. Apply at the branch whose operational area covers your home — roughly a 5 km radius — because staff must visit you." },
       { q: "How do I complain about Akhuwat or report a fake agent?", a: "Akhuwat's contact page lists complaints@akhuwat.org.pk and phone 042-111-448-464; its office address is 19 Civic Center, Sector A2, Township, Lahore. Report anyone charging beyond the application fee or promising online approval." },
+      {
+        q: "Which Akhuwat loan product fits my need?",
+        a: "On Akhuwat's official products page, family enterprise and agriculture loans run Rs 10,000–50,000, while housing loans run Rs 100,000–1,500,000 — all interest-free Qarz-e-Hasna. You apply in person at your nearest branch with two non-family guarantors; Akhuwat does not offer loans online.",
+      },
     ],
     related: ["pm-youth-business-loan", "pakistan-bait-ul-mal-assistance", "bisp-8171-eligibility"],
     keywords: "Akhuwat interest free loan Qarz-e-Hasna branch guarantor akhuwat interest-free loan apply",
@@ -356,7 +364,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
     ctaNote: "Leaving PakPortalOnline takes you to EOBI's own website, where insured-person records and pension matters are handled by the institution itself.",
     hideCtaUrl: true,
     ogImage: "/og-health-cover.png",
-    lastUpdated: "2026-12-15",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "EOBI pension check FAQs — CNIC record, claim status and pension types",
     quickFacts: [
@@ -446,6 +454,10 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { q: "What is the EOBI minimum pension now?", a: "No amount was verified on the official page read today; check the official portal for the latest figure." },
       { q: "Can I check EOBI by SMS or app?", a: "No SMS or app channel was verified on the official page read today; use only channels published on the official EOBI website." },
       { q: "What is the EOBI helpline number?", a: "No helpline was verified on the official page read today; take contact details only from the official website." },
+      {
+        q: "Which EOBI benefit applies if pension itself is not payable?",
+        a: "EOBI also covers survivor pension, invalidity pension and an old-age grant in defined cases, alongside old-age pension at 60 for men and 55 for women on the official site. Which one fits depends on the insured person's record, checked through the individual-information route from eobi.gov.pk — and old-age pension cannot be backdated more than six months.",
+      },
     ],
     related: ["pessi-social-security-card", "sessi-benazir-mazdoor-card", "sehat-sahulat-eligibility", "bisp-8171-eligibility"],
     keywords: "eobi pension check, eobi check online by cnic, eobi insured person details, eobi pension claim status, eobi contribution check, employees old-age benefits institution, eobi pension check by cnic",
@@ -471,7 +483,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
     ctaNote: "You are leaving PakPortalOnline for Pakistan Bait-ul-Mal's official forms page. Download the form matching your category; do not pay an intermediary to submit your file.",
     hideCtaUrl: true,
     ogImage: "/og-welfare-support.png",
-    lastUpdated: "2026-12-13",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "Pakistan Bait-ul-Mal assistance questions families ask",
     quickFacts: [
@@ -585,6 +597,10 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { q: "What if my application is rejected or stuck?", a: "Ask the submitting office for the recorded reason quoting your application number, fix the missing document or eligibility issue, and watch pbm.gov.pk for E-Kachehri grievance sessions." },
       { q: "Can government employees or their children apply?", a: "Guides report government servants and their family members as ineligible for IFA. Confirm your category's current rule with the district office." },
       { q: "Where do I submit the file?", a: "As your form directs: the PBM district, regional or provincial office, head office, or through the treating hospital / educational institution channel for medical and education cases." },
+      {
+        q: "Which Bait-ul-Mal form matches my case?",
+        a: "The official forms page at pbm.gov.pk/Forms.html lists category forms — Disabled Persons / Special Friends, Hepatitis C, Surgical, Artificial Limbs, Cancer, Heart, Hearing Aids, General Medicine, education assistance and others. Download the form for your category, have it completed by the hospital or institution, and submit the paper file as directed; no general online application form was verified.",
+      },
     ],
     related: ["akhuwat-interest-free-loan", "bisp-8171-eligibility", "pakistan-citizen-portal"],
     keywords: "Pakistan Bait-ul-Mal financial assistance IFA forms case tracking pakistan bait-ul-mal individual financial assistance",
@@ -609,7 +625,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
     ctaNote: "Leaving PakPortalOnline opens the official NAVTTC student page, from where the NSIS portal application for trainings is started.",
     hideCtaUrl: true,
     ogImage: "/og-jobs-courses.png",
-    lastUpdated: "2026-12-17",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "NAVTTC free courses FAQs — NSIS apply, eligibility and certificate",
     quickFacts: [
@@ -729,6 +745,10 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { q: "Does NAVTTC guarantee a job?", a: "Programmes include placement support and industry linkages, but NAVTTC states employment is subject to performance and market demand." },
       { q: "I already have a skill but no certificate. What can I do?", a: "Look at Recognition of Prior Learning, where experience is assessed for an NVQF-recognised certificate without returning to class." },
       { q: "What is the NAVTTC helpline?", a: "0800-88866, published on the official website, Monday to Friday 8 AM to 4 PM." },
+      {
+        q: "Which NAVTTC programme should I apply under?",
+        a: "Training under PMYSDP and Hunarmand Pakistan is 100 percent free, and Skills of Tomorrow is the other named pathway — the NSIS portal listing for your trade and nearest institute decides which programme and conditions apply. The student pathway sets age 18 to 35 with Matric or above, followed by an NTS aptitude test before training.",
+      },
     ],
     related: ["digiskills-free-courses", "b-tevta-balochistan-courses", "kppsc-jobs", "spsc-jobs"],
     keywords: "navttc nsis portal registration, pmysdp free courses, navttc skills of tomorrow 2026, navttc eligibility age 18-35 matric, navttc helpline 0800-88866, navttc free courses apply online",
@@ -754,7 +774,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
     ctaNote: "Leaving PakPortalOnline opens the Higher Education Commission online portal; each scholarship announcement names the exact portal to use for that scheme.",
     hideCtaUrl: true,
     ogImage: "/og-scholarships.png",
-    lastUpdated: "2026-12-17",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "HEC scholarships FAQs — eligibility, portals, stipend and last dates",
     quickFacts: [
@@ -846,6 +866,10 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { q: "How is the overseas scholarship fee paid?", a: "HEC states Rs 3000 through 1Link payment services for that route, with no hard copy at application stage." },
       { q: "Can I correct my form after submitting?", a: "HEC scheme pages warn that changes and document replacement are not allowed after final submission." },
       { q: "What is the HEC helpline?", a: "No helpline was verified on an official page read today; take contact details only from hec.gov.pk." },
+      {
+        q: "Which HEC scholarship route fits my situation?",
+        a: "Need-based support is for undergraduates in financial need at HEC-selected public institutions (Rs 6000 per month plus university fee support, assessed by the Institutional Scholarship Award Committee); Balochistan and erstwhile FATA routes are regional undergraduate schemes; overseas schemes cover MS and PhD. Each has its own announcement, portal and deadline — there is no single form for all.",
+      },
     ],
     related: ["honhaar-scholarship", "sef-sindh-scholarship", "bef-balochistan-schools", "beef-balochistan-scholarship"],
     keywords: "hec need based scholarship eligibility, hec balochistan fata undergraduate scholarship, hec overseas scholarship ms phd, hec eportal login, hec scholarship last date, hec scholarship portal, hec scholarships pakistan apply online",
@@ -871,7 +895,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
     ctaNote: "Leaving PakPortalOnline opens the official laptop scheme portal under the Prime Minister Youth Programme, where registered students check application status.",
     hideCtaUrl: true,
     ogImage: "/og-scholarships.png",
-    lastUpdated: "2026-12-17",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "PM laptop scheme FAQs — status check, eligibility, merit list and closed registration",
     quickFacts: [
@@ -990,6 +1014,10 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { q: "Is there a status SMS code or helpline?", a: "None was verified on an official page today; use only the official portal." },
       { q: "Can someone else register for me?", a: "Register yourself with your own CNIC, mobile and email so status and password stay under your control." },
       { q: "How do selected students collect laptops?", a: "Through their university under the focal person's distribution notice, with identity and enrolment proof." },
+      {
+        q: "Why does my university record decide the PM laptop merit list?",
+        a: "The scheme is for talented students in public sector higher education, run by HEC under the Prime Minister's Youth Program, and selection follows merit from institutional records rather than order of registration. That is why a status discrepancy is fixed through your university record, and why no current CGPA threshold is quoted here — confirm the current phase figure on laptop.pmyp.gov.pk.",
+      },
     ],
     related: ["peef-scholarship", "wwf-scholarship-workers-children", "honhaar-scholarship", "bisp-8171-eligibility"],
     keywords: "prime minister youth laptop scheme, laptop.pmyp.gov.pk login, pm laptop scheme eligibility, pm laptop merit list, hec laptop scheme students, pm laptop scheme status check",
@@ -1014,7 +1042,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
     ctaNote: "Leaving PakPortalOnline opens the official DigiSkills registration page, where your account and course enrolment are handled by DigiSkills itself.",
     hideCtaUrl: true,
     ogImage: "/og-jobs-courses.png",
-    lastUpdated: "2026-12-17",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "DigiSkills free courses FAQs — enrolment, LMS and certificate",
     quickFacts: [
@@ -1125,6 +1153,10 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { q: "Will DigiSkills give me a job?", a: "No. It trains you in freelance-market skills and coaches help with profiles and bidding, but you find projects yourself." },
       { q: "How do I download my DigiSkills certificate?", a: "In the LMS, open My Results under Trainee Services, click View for the completed course, then Download or Print the VU e-certificate." },
       { q: "What is the DigiSkills coach contact number?", a: "0304-111-1570, then dial the extension for your course as listed on the official FAQ page." },
+      {
+        q: "Which two DigiSkills courses should I choose in one batch?",
+        a: "You may take a maximum of two courses in one batch from the 25 currently offered, so pair a core freelancing skill with the course that supports selling it, rather than two unrelated topics you cannot finish together. Enrolment is free and first come, first served — Batch-06 opens March 2027 per the programme — with study on the DigiSkills LMS and a Virtual University e-certificate.",
+      },
     ],
     related: ["navttc-free-courses", "kppsc-jobs", "b-tevta-balochistan-courses", "spsc-jobs"],
     keywords: "digiskills batch 06 enrollment 2027, digiskills courses list, digiskills lms login, digiskills certificate download, digiskills freelancing course, digiskills free courses apply online",
@@ -1141,6 +1173,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://ep.gov.pk",
     officialLabel: "ep.gov.pk",
+    lastUpdated: "2026-12-23",
     blurb:
       "Track your Pakistan Post parcel on ep.gov.pk with the tracking ID from your receipt and the security code — Pakistan Post never asks for online payment.",
     title: "Pakistan Post Parcel Tracking — PakPortalOnline",
@@ -1200,6 +1233,18 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
         q: "Is tracking free?",
         a: "Yes. Tracking a parcel on ep.gov.pk is free.",
       },
+      {
+        q: "What is EMTTS on the Pakistan Post tracking page?",
+        a: "EMTTS is Pakistan Post's parcel tracking service at ep.gov.pk. You enter the tracking ID (article number) from your receipt plus the security code shown on the page to see where the parcel is.",
+      },
+      {
+        q: "Can I track a parcel on pakpost.gov.pk instead?",
+        a: "pakpost.gov.pk is the department's homepage, not the tracking page — tracking itself is at ep.gov.pk. Starting from the homepage is fine, but the tracking ID and security code are entered on ep.gov.pk.",
+      },
+      {
+        q: "Why does the tracking page ask for a security code?",
+        a: "The security code shown on the page is entered alongside your 3–16 character tracking ID before the result is shown, so have the receipt in hand and type both exactly as printed and displayed.",
+      },
     ],
     related: [
       "pakistan-railways-ticket",
@@ -1230,7 +1275,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
     ctaNote: "Leaving PakPortalOnline opens the official National Electric Power Regulatory Authority website, including its Asaan Approach complaint app information and tariff decisions.",
     hideCtaUrl: true,
     ogImage: "/og-tax-business.png",
-    lastUpdated: "2026-12-16",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "NEPRA electricity complaint FAQs — overbilling, meters, tracking and tariff",
     quickFacts: [
@@ -1320,6 +1365,10 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { q: "What is fuel charges adjustment?", a: "A NEPRA decision adjusting electricity price for fuel-cost variation for a period; it sets rates, it does not fix a wrong meter reading." },
       { q: "Does NEPRA issue duplicate electricity bills?", a: "No — duplicate bills come from your DISCO or the PITC bill portal using your reference number." },
       { q: "What is the NEPRA helpline?", a: "No helpline was verified on the official NEPRA page read today; take contact details only from nepra.org.pk." },
+      {
+        q: "Why must I complain to my DISCO before escalating to NEPRA?",
+        a: "NEPRA escalates unresolved disputes, so it asks for the record your DISCO created: dated complaint numbers, bill and reference number, chronology, meter photos and company replies. Complain to your DISCO or K-Electric first, then use NEPRA's consumer complaint route or the Asaan Approach app if the company does not resolve it.",
+      },
     ],
     related: ["ogra-gas-complaint", "nhmp-motorway-police", "fbr-atl-filer-check", "epay-punjab"],
     keywords: "nepra complaint online, overbilling complaint pakistan, nepra asaan approach app, electricity meter complaint, nepra tariff fuel adjustment, nepra electricity complaint",
@@ -1336,6 +1385,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://complaint.ogra.org.pk",
     officialLabel: "complaint.ogra.org.pk",
+    lastUpdated: "2026-12-23",
     blurb:
       "Complain to OGRA about SNGPL or SSGC — only after your gas company has failed to resolve it, and within 90 days of the problem.",
     title: "OGRA Gas Complaint — PakPortalOnline",
@@ -1397,6 +1447,18 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
         q: "What is the OGRA helpline?",
         a: "0800-77733 is the toll-free number for CNG, LPG and oil matters.",
       },
+      {
+        q: "Can I complain to OGRA before contacting SNGPL or SSGC?",
+        a: "No — OGRA takes a consumer complaint only after your gas company has failed to resolve it. SNGPL customers first use the Lodge/Track Complaint route on sngpl.com.pk with their 11-digit consumer number; SSGC customers use the SSGC complaint route.",
+      },
+      {
+        q: "Which documents should I keep ready for an OGRA complaint?",
+        a: "Your CNIC, the gas bill, your gas supply application, and the review-committee decision where one exists. Filing at complaint.ogra.org.pk is free, and you keep the Tracking ID (format OGRA-000047) for follow-up.",
+      },
+      {
+        q: "Why is the 90-day filing window important?",
+        a: "An OGRA complaint must be filed within 90 days of the problem; a complaint filed later may not be accepted. Count the window from the problem itself, not from when you gave up on the gas company.",
+      },
     ],
     related: [
       "nepra-electricity-complaint",
@@ -1427,7 +1489,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
     ctaNote: "Leaving PakPortalOnline opens the Workers Welfare Fund Management Information System, where the worker registers and submits the educational claim.",
     hideCtaUrl: true,
     ogImage: "/og-scholarships.png",
-    lastUpdated: "2026-12-17",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "WWF scholarship FAQs — eligibility, stipend, MIS registration and claim status",
     quickFacts: [
@@ -1548,6 +1610,10 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { q: "Who receives the payment?", a: "School payment goes to the school directly; uniform, books, stationery and transport go to the worker online." },
       { q: "Can the student change discipline later?", a: "No — WWF says a student once registered in a course will not be allowed to change the selected discipline." },
       { q: "Does the federal section cover every province?", a: "Its page describes workers of Islamabad-based industries; check the official portal for which board handles your case." },
+      {
+        q: "Where does a worker register a child for the WWF scholarship?",
+        a: "On the official MIS portal at mis.wwf.gov.pk: the eligible industrial worker registers first, then registers the child and uploads the educational claim. The worker needs at least three years of cumulative service with EOBI or Social Security registration, and stipends run Rs 3,500 to Rs 5,500 per month by category.",
+      },
     ],
     related: ["eobi-pension-check", "bisp-8171-eligibility", "pm-laptop-scheme-status", "peef-scholarship"],
     keywords: "workers welfare fund scholarship, mis.wwf.gov.pk registration, wwf scholarship stipend 3500 4500 5500, workers children scholarship documents, wwf educational claim status, mis worker welfare fund, worker welfare fund application form online, wwf scholarship workers children apply",
@@ -1576,7 +1642,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       "You are leaving PakPortalOnline for the federal Apna Ghar portal, where eligibility, application and status tracking live. The loan itself is approved by your participating bank.",
     hideCtaUrl: true,
     ogImage: "/og-welfare-support.png",
-    lastUpdated: "2026-12-13",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "Apna Ghar housing loan questions applicants ask",
     quickFacts: [
@@ -1676,6 +1742,10 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { q: "What size property qualifies?", a: "A house up to 10 marla (2,720 sq ft) or an apartment up to 1,500 sq ft." },
       { q: "Who decides approval?", a: "The participating bank you apply through, under its credit policy and scheme guidelines." },
       { q: "How do I check my application status?", a: "Track it on apnaghar.gov.pk if you applied online, or ask your bank; programme help is on UAN 051-111-742-111." },
+      {
+        q: "Where do I apply for the Apna Ghar housing loan, and who approves it?",
+        a: "Through the programme portal at apnaghar.gov.pk and the bank route it names — the bank assesses your income and the property and decides approval. The loan runs up to Rs 10 million at 5% fixed for the first 10 years, with 90% bank financing and 10% borrower equity, and no processing fee or prepayment penalty per the official portal.",
+      },
     ],
     related: ["pm-youth-business-loan", "akhuwat-interest-free-loan", "national-savings-digital"],
     keywords: "Apna Ghar housing loan first time homeowner 5 percent 10 million",

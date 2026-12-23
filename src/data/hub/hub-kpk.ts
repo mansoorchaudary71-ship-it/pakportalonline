@@ -40,6 +40,7 @@ const INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://wsspeshawar.org.pk",
     officialLabel: "wsspeshawar.org.pk",
+    lastUpdated: "2026-12-23",
     indexVerified: true,
     blurb:
       "Generate your WSSP Peshawar water, conservancy and sewerage bill online with your consumer code — the only KP water company with a bill generator.",
@@ -94,6 +95,18 @@ const INSTITUTIONS: HubInstitution[] = [
         q: "What is the WSSP helpline?",
         a: "1334 is the published helpline.",
       },
+      {
+        q: "Where do I generate a duplicate WSSP Peshawar bill?",
+        a: "In the billing section of wsspeshawar.org.pk, using the duplicate bill generator with your consumer code or account number from an earlier bill.",
+      },
+      {
+        q: "Can I get my WSSP bill if the paper bill never arrived or was lost?",
+        a: "Yes — that is what the duplicate generator is for. The consumer code or account number from an earlier bill regenerates the water, conservancy and sewerage charges together, so keep an old bill or its photo safe.",
+      },
+      {
+        q: "Why is my WSSP bill the same amount every month?",
+        a: "WSSP charges are flat monthly rates set by plot size, not metered usage, so an unchanged bill is expected. For a wrong plot size or disputed charge, call helpline 1334 — the generator only reprints the bill as billed.",
+      },
     ],
     related: ["wssc-kpk", "kp-land-record-efard", "zama-kp"],
     keywords: "WSSP Peshawar water bill consumer code sewerage",
@@ -104,6 +117,7 @@ const INSTITUTIONS: HubInstitution[] = [
     path: "/institution/wssc-kpk/",
     portal: "kpk",
     name: "WSSCs KPK — Water & Sanitation Companies",
+    lastUpdated: "2026-12-23",
     shortName: "WSSC KPK",
     dept: "Water & Sanitation Services Companies (divisional HQs)",
     category: "utilities",
@@ -169,6 +183,18 @@ const INSTITUTIONS: HubInstitution[] = [
         q: "Where do I check a Peshawar water bill then?",
         a: "On the WSSP Peshawar page on this portal — WSSP is the Peshawar company with the online bill generator.",
       },
+      {
+        q: "How do I complain or get a new connection from a divisional WSSC?",
+        a: "Call the shared helpline 1334 for complaints or a new connection in Abbottabad, Kohat, Mardan, Bannu, DI Khan or Swat. Swat and Mardan matters can also start on wsscswat.org.pk and wsscm.org.pk.",
+      },
+      {
+        q: "Why is there no online WSSC bill check for my city?",
+        a: "Each divisional headquarters has a separate Section-42 water and sanitation company running complaints, new connections and tenders, and only WSSP Peshawar added an online bill generator. Third-party sites promising a WSSC bill check cannot deliver one.",
+      },
+      {
+        q: "What should a Mingora or Mardan resident use online?",
+        a: "Their own company's verified site — WSSC Swat at wsscswat.org.pk or WSSC Mardan at wsscm.org.pk — for company matters, and helpline 1334 for complaints or a new connection. Neither offers an online bill lookup.",
+      },
     ],
     related: ["wssp-peshawar-bill", "kp-land-record-efard", "zama-kp"],
     keywords: "WSSC KPK Swat Mardan Abbottabad Kohat Bannu DI Khan water",
@@ -196,7 +222,7 @@ const INSTITUTIONS: HubInstitution[] = [
       "Zama KP itself is a mobile app from the Excise, Taxation & Narcotics Control Department KP. This button opens the department's own website; token tax is paid inside the genuine app by PSID.",
     hideCtaUrl: true,
     ogImage: "/og-transport-vehicle.png",
-    lastUpdated: "2026-12-13",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "Zama KP questions vehicle owners ask",
     quickFacts: [
@@ -302,6 +328,9 @@ const INSTITUTIONS: HubInstitution[] = [
       { q: "Can I transfer ownership entirely in the app?", a: "Transfer was listed among the app's intended services, but current availability by district could not be confirmed officially. Check the official portal for the latest position; expect document and biometric steps at an office." },
       { q: "Is Zama KP the same as Dastak KP?", a: "No. Zama KP is the Excise Department's tax and vehicle app; Dastak KP is the wider citizen-services platform, used for things like driving licences." },
       { q: "Someone called asking for my OTP to clear my tax. Is that genuine?", a: "No. Department staff do not need your OTP or PIN. Generate the PSID yourself in the genuine app and pay it in your own bank app." },
+      { q: "Where do I pay a Zama KP token tax PSID?", a: "Through a banking channel — bank app, internet banking, ATM or mobile wallet — using the bill-payment option the app indicates, paying the exact PSID generated for your vehicle." },
+      { q: "Why verify a vehicle in Zama KP before buying it?", a: "The record shows owner name, maker, model, colour, engine capacity, chassis and engine numbers and token tax paid-up-to position. Read it against the physical vehicle character by character on the chassis number; a mismatch can mean a tampered record." },
+      { q: "Which publisher name proves the Zama KP app is genuine?", a: "The store listing should read as the Excise Taxation and Narcotics Control Department KPK. A similarly named app from any other developer is a clone risk — tax apps attract them." },
     ],
     related: ["kp-vehicle-verification", "kp-land-record-efard", "wssp-peshawar-bill"],
     keywords: "Zama KP app token tax vehicle property excise",
@@ -327,7 +356,7 @@ const INSTITUTIONS: HubInstitution[] = [
     ctaNote: "The button leaves PakPortalOnline for the official KP Board of Revenue eFard portal, where you register, verify biometrically and download your own Fard.",
     hideCtaUrl: true,
     ogImage: "/og-land-revenue.png",
-    lastUpdated: "2026-12-15",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "KP eFard FAQs — account, biometric verification and Fard download",
     quickFacts: [
@@ -417,6 +446,8 @@ const INSTITUTIONS: HubInstitution[] = [
       { q: "In what format do I receive the Fard?", a: "As a digitally generated PDF downloaded from your dashboard after payment confirmation." },
       { q: "Does eFard do mutation or correction?", a: "No — eFard issues a copy of the existing record; mutation and corrections are handled through Service Delivery Centres and revenue offices." },
       { q: "Is KP eFard the same as Punjab's PLRA Fard?", a: "No — each province runs its own system; KP land is on the Board of Revenue's eFard portal, Punjab land on PLRA's." },
+      { q: "Where do I complete the NADRA biometric step for eFard?", a: "At the nearest NADRA e-Sahulat centre, using the biometric tracking ID generated inside your eFard account first — then log in again and confirm your status shows verified before applying." },
+      { q: "Which payment channels does the eFard PSID accept?", a: "Supported digital banking channels, ATM, mobile banking, Easypaisa, JazzCash, UPaisa or internet banking. The Fard PDF becomes available in your dashboard once payment is confirmed; check the portal for the latest fee figure." },
     ],
     related: ["plra-land-record-fard", "sindh-zameen-land-record", "balochistan-land-record", "kp-e-stamping-eregistry"],
     keywords: "e-fard kpk, kp land record check, fard online kpk, efard.kplr.gkp.pk, kplr land record, fard download kp, kp efard land record online",
@@ -442,7 +473,7 @@ const INSTITUTIONS: HubInstitution[] = [
     ctaNote: "Leaving PakPortalOnline opens the official Excise, Taxation and Narcotics Control Department Khyber Pakhtunkhwa website; follow its current vehicle services.",
     hideCtaUrl: true,
     ogImage: "/og-transport-vehicle.png",
-    lastUpdated: "2026-12-16",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "KP vehicle verification FAQs — Excise record, token tax and transfer",
     quickFacts: [
@@ -534,6 +565,9 @@ const INSTITUTIONS: HubInstitution[] = [
       { q: "How do I get a duplicate registration book?", a: "Follow the duplicate route KP Excise currently publishes, with identity and ownership proof." },
       { q: "Can I pay KP Excise dues on Zama KP?", a: "Confirm on official channels that your specific due is payable there and posts against the correct registration number." },
       { q: "What is the KP Excise contact number?", a: "The official site shows the head office phone 091-9212260, Auqaf Plaza, Shami Road, Peshawar Cantt." },
+      { q: "Where is KP Excise's head office for vehicle matters?", a: "Auqaf Plaza, Shami Road, Peshawar Cantt, with office phone 091-9212260 on the official site kpexcise.gov.pk. District Excise offices handle local records when the online route does not answer." },
+      { q: "Why match chassis and engine numbers on the vehicle itself, not just the book?", a: "A clean check is a set of matches: owner against seller's CNIC, chassis and engine numbers stamped on the vehicle, and make, model and colour describing the vehicle in front of you. A chassis difference can mean a tampered or cloned vehicle." },
+      { q: "Which charges are separate from KP token tax?", a: "Traffic challans and the one-time registration fee. Token tax is the recurring provincial tax; treat any arrears as part of the purchase price when buying." },
     ],
     related: ["zama-kp", "kp-e-challan", "kp-driving-licence-verification", "balochistan-vehicle-verification"],
     keywords: "kpk vehicle verification by registration number, kp excise vehicle record check, mtmis kpk verification, kp token tax check, vehicle transfer kpk excise, kp vehicle verification online",
@@ -559,7 +593,7 @@ const INSTITUTIONS: HubInstitution[] = [
     ctaNote: "Leaving PakPortalOnline opens the official Peshawar Traffic Police challan verification page, where the form asks for the challan number.",
     hideCtaUrl: true,
     ogImage: "/og-transport-vehicle.png",
-    lastUpdated: "2026-12-16",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "KP e-challan FAQs — challan number check, payment and disputes",
     quickFacts: [
@@ -651,6 +685,9 @@ const INSTITUTIONS: HubInstitution[] = [
       { q: "Can a vehicle be impounded over a challan matter?", a: "The proposed fine table notes impounding for some serious entries such as heavy overloading or expired route permit/fitness; resolve the underlying issue too." },
       { q: "Will a Sindh TRACS ticket show on ptpkp.gov.pk?", a: "No — each province keeps its own challan record; check Sindh tickets on TRACS." },
       { q: "What is the KP traffic police helpline?", a: "No helpline was verified on the official pages read today; take contact details only from ptpkp.gov.pk." },
+      { q: "Where do I verify a KP traffic challan?", a: "On the official KP Traffic Challan Verification page at ptpkp.gov.pk/challan-verification, entering the challan number printed on your slip exactly as shown, including any letters." },
+      { q: "Why keep the challan slip or a photograph of it?", a: "The challan number on the slip is the search key — the official form has no vehicle-number or CNIC field. Keep the slip until the fine is cleared and the online status confirms payment." },
+      { q: "Which amount governs — my slip or the fine codes table?", a: "Your slip and the verification result. The ptpkp.gov.pk fine codes page is headed Proposed Traffic Violation Fines, so read it as a reference table, not a guarantee of your payable amount." },
     ],
     related: ["sindh-e-challan", "kp-vehicle-verification", "zama-kp", "kp-driving-licence-verification"],
     keywords: "peshawar traffic challan verification, kpk e challan by vehicle number, kp traffic fine codes, ptpkp challan verification, kp challan payment, kp e challan check online",
@@ -679,7 +716,7 @@ const INSTITUTIONS: HubInstitution[] = [
       "You are leaving PakPortalOnline for the Peshawar Traffic Police website, where licence verification and the e-Licence copy live. Applications and renewals run through Dastak KP.",
     hideCtaUrl: true,
     ogImage: "/og-transport-vehicle.png",
-    lastUpdated: "2026-12-13",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "KP driving licence questions drivers ask",
     quickFacts: [
@@ -782,6 +819,9 @@ const INSTITUTIONS: HubInstitution[] = [
       { q: "My licence does not verify. What should I do?", a: "Recheck the CNIC digits and that the licence was issued in KP, then take the card and CNIC to the licence branch at Traffic Headquarters Peshawar or call 091-9225365/66." },
       { q: "What is the KP traffic helpline?", a: "1915 for traffic and driving licence information, per the traffic police contact page." },
       { q: "Can overseas Pakistanis renew a KP licence?", a: "Yes, through the published overseas procedure: documents sent via the Pakistani embassy's official email to the Chief Traffic Officer's office, with a nominee for fee deposit and card collection." },
+      { q: "Where do I verify a KP licence versus apply for one?", a: "Verification and the e-Licence copy sit on Peshawar Traffic Police at ptpkp.gov.pk, while learner, new licence, renewal and duplicate applications run through Dastak KP under the Directorate of Transport. KP has no DLIMS." },
+      { q: "Why does the e-Licence page ask for date of birth as well as CNIC?", a: "The CNIC identifies you and the licence number identifies the record; date of birth stops a stranger who merely knows your CNIC from pulling your licence. Keep the download as a backup and carry the physical card." },
+      { q: "Which helpline covers KP licence questions?", a: "1915 is the traffic helpline, with 091-9225365/66 published for licence-related matters. Start from ptpkp.gov.pk itself rather than a search advertisement." },
     ],
     related: ["kp-e-challan", "kp-vehicle-verification", "zama-kp"],
     keywords: "KP driving licence verification CNIC e-License Dastak ecitizen",
@@ -810,7 +850,7 @@ const INSTITUTIONS: HubInstitution[] = [
       "You are leaving PakPortalOnline and opening the commission's own official website in a new tab. Applications are accepted there only.",
     hideCtaUrl: true,
     ogImage: "/og-jobs-courses.png",
-    lastUpdated: "2026-12-13",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last verified",
     faqHeading: "KPPSC application and merit questions candidates ask",
     quickFacts: [
@@ -1039,6 +1079,18 @@ const INSTITUTIONS: HubInstitution[] = [
         q: "How is KPPSC different from FPSC?",
         a: "KPPSC recruits for Khyber Pakhtunkhwa provincial departments and requires KP domicile; FPSC recruits for federal posts across Pakistan. Applying to the wrong commission for a post wastes the fee and the attempt.",
       },
+      {
+        q: "Can I hold two domiciles and still apply to KPPSC?",
+        a: "No — a candidate may hold only one domicile, and holding more makes you ineligible. The domicile produced is final, with no later alteration of its entries accepted.",
+      },
+      {
+        q: "Why does typed accuracy matter so much in a KPPSC application?",
+        a: "No documents are required at submission; they come at scrutiny. A wrong qualification, domicile district or date of birth surfaces there, where an ineligible candidate is not called for interview even after qualifying the test.",
+      },
+      {
+        q: "Which allocation row decides my KPPSC competition?",
+        a: "The row for your advertisement serial: posts split across open merit, Zones I to VI and female, minority and disabled quotas where shown. Your zone and quota decide the pool you compete in, so read that row before applying.",
+      },
     ],
     related: [
       "fpsc-apply-result",
@@ -1063,6 +1115,7 @@ const INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://www.bisep.edu.pk",
     officialLabel: "bisep.edu.pk",
+    lastUpdated: "2026-12-23",
     indexVerified: true,
     blurb:
       "Check BISE Peshawar results by roll number — Peshawar, Charsadda, Chitral, Khyber and Mohmand.",
@@ -1115,6 +1168,18 @@ const INSTITUTIONS: HubInstitution[] = [
         q: "What if my BISE Peshawar roll number shows no result?",
         a: "Re-check the roll number against your roll number slip, and confirm you are on bisep.edu.pk.",
       },
+      {
+        q: "Where are BISE Peshawar results published?",
+        a: "On the Results page of bisep.edu.pk, the board's verified site, checked by roll number. The similarly named bisep.com.pk is not verified.",
+      },
+      {
+        q: "Can I check my BISE Peshawar result free of charge?",
+        a: "Yes — checking on the board's own site is free. If it is slow at peak time, wait and retry on bisep.edu.pk rather than paying anyone offering the result by private message.",
+      },
+      {
+        q: "Why take the roll number from the slip itself?",
+        a: "A single transposed digit either fails or shows another student's result. Numbers from a class list, school notice or forwarded screenshot invite that error; the roll number slip is the source.",
+      },
     ],
     related: ["bise-mardan-result", "bise-swat-result", "kppsc-jobs"],
     keywords: "BISE Peshawar result roll number SSC HSSC",
@@ -1132,6 +1197,7 @@ const INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://www.biseatd.edu.pk",
     officialLabel: "biseatd.edu.pk",
+    lastUpdated: "2026-12-23",
     indexVerified: true,
     blurb:
       "Check BISE Abbottabad results by roll number, with e-DMC — Abbottabad, Haripur, Mansehra, Battagram, Torghar, Kohistan.",
@@ -1182,6 +1248,18 @@ const INSTITUTIONS: HubInstitution[] = [
         q: "What if my BISE Abbottabad roll number shows no result?",
         a: "Re-check the roll number against your roll number slip, and confirm you are on biseatd.edu.pk.",
       },
+      {
+        q: "Where do I check a BISE Abbottabad result and e-DMC?",
+        a: "On the Results page at biseatd.edu.pk, entering your roll number to see the result and electronic DMC for Abbottabad, Haripur, Mansehra, Battagram, Torghar and Kohistan candidates.",
+      },
+      {
+        q: "Why save the e-DMC as soon as the result appears?",
+        a: "It is a document-shaped record straight away, useful when a college, scholarship form or family record asks for marks before the printed certificate reaches you.",
+      },
+      {
+        q: "Can a Hazara student check the Abbottabad result from home?",
+        a: "Yes — the roll-number search on biseatd.edu.pk and the e-DMC mean many candidates check by phone instead of travelling. There is no fee, and no agent asking payment acts for the board.",
+      },
     ],
     related: ["bise-peshawar-result", "bise-mardan-result", "kppsc-jobs"],
     keywords: "BISE Abbottabad result roll number e-DMC SSC HSSC",
@@ -1199,6 +1277,7 @@ const INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://www.bisemdn.edu.pk",
     officialLabel: "bisemdn.edu.pk",
+    lastUpdated: "2026-12-23",
     indexVerified: true,
     blurb:
       "Check BISE Mardan results by roll number — Mardan, Nowshera and Swabi.",
@@ -1251,6 +1330,18 @@ const INSTITUTIONS: HubInstitution[] = [
         q: "What if my BISE Mardan roll number shows no result?",
         a: "Re-check the roll number against your roll number slip, and confirm you are on bisemdn.edu.pk.",
       },
+      {
+        q: "Where is the current BISE Mardan result shown?",
+        a: "Through the result link on bisemdn.edu.pk — a separate results site carries the current examination for Mardan, Nowshera and Swabi. The unverified bisemardan.edu.pk address should not be used.",
+      },
+      {
+        q: "Can anyone charge me to send my BISE Mardan result?",
+        a: "No — checking is free on the board's own site. Anyone charging to send a result is selling something the board already publishes.",
+      },
+      {
+        q: "Why does the main Mardan board site look quiet on result day?",
+        a: "Because a separate results site shows the current exam. Follow the result link for the current examination from bisemdn.edu.pk rather than concluding the result is unpublished.",
+      },
     ],
     related: ["bise-peshawar-result", "bise-swat-result", "kppsc-jobs"],
     keywords: "BISE Mardan result roll number SSC HSSC",
@@ -1268,6 +1359,7 @@ const INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://www.bisess.edu.pk",
     officialLabel: "bisess.edu.pk",
+    lastUpdated: "2026-12-23",
     indexVerified: true,
     blurb:
       "Check BISE Swat results by roll number — Swat, Shangla and Buner.",
@@ -1321,6 +1413,18 @@ const INSTITUTIONS: HubInstitution[] = [
         q: "What if my BISE Swat roll number shows no result?",
         a: "Re-check the roll number against your roll number slip, and confirm you are on bisess.edu.pk.",
       },
+      {
+        q: "Where do I enter my BISE Swat roll number?",
+        a: "On the Results page at bisess.edu.pk, with your class, exam and year alongside the roll number. The similar bisesswat.edu.pk is not verified.",
+      },
+      {
+        q: "Can I get my BISE Swat result by SMS?",
+        a: "No SMS result code is published here — a code reported for this board rests on thin evidence and is omitted. Treat SMS or fee-based offers as unverified and use bisess.edu.pk, where checking costs nothing.",
+      },
+      {
+        q: "Why does BISE Swat ask for class, exam and year too?",
+        a: "Those fields pin the search to one examination for Swat, Shangla and Buner candidates. Choosing the wrong class or year is the usual reason a correct roll number returns nothing.",
+      },
     ],
     related: ["bise-malakand-result", "bise-peshawar-result", "kppsc-jobs"],
     keywords: "BISE Swat result roll number SSC HSSC",
@@ -1338,6 +1442,7 @@ const INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://www.biseb.edu.pk",
     officialLabel: "biseb.edu.pk",
+    lastUpdated: "2026-12-23",
     indexVerified: true,
     blurb:
       "Check BISE Bannu results by roll number — or by name and father's name — Bannu, Lakki Marwat, North Waziristan.",
@@ -1388,6 +1493,18 @@ const INSTITUTIONS: HubInstitution[] = [
         q: "What if my BISE Bannu roll number shows no result?",
         a: "Re-check the roll number against your roll number slip, and confirm you are on biseb.edu.pk.",
       },
+      {
+        q: "Where is the BISE Bannu result and DMC search?",
+        a: "On the Results page at biseb.edu.pk, by roll number or by name and father's name, with an online DMC search on the same site for Bannu, Lakki Marwat and North Waziristan.",
+      },
+      {
+        q: "Why spell name and father's name exactly as registered for Bannu?",
+        a: "The name search matches the board's registration record, so a different spelling can hide the result. Copy both names as registered, just as a roll number is copied digit by digit from the slip.",
+      },
+      {
+        q: "What should I keep after finding my Bannu result?",
+        a: "The DMC or a screenshot, since college admissions repeatedly ask for the same marks. The board's issued documents through your institution remain the formal record.",
+      },
     ],
     related: ["bise-kohat-result", "bise-di-khan-result", "kppsc-jobs"],
     keywords: "BISE Bannu result roll number DMC SSC HSSC",
@@ -1405,6 +1522,7 @@ const INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://www.bisekt.edu.pk",
     officialLabel: "bisekt.edu.pk",
+    lastUpdated: "2026-12-23",
     indexVerified: true,
     blurb:
       "Check BISE Kohat results by roll number and captcha — Kohat, Karak, Hangu, Orakzai, Kurram.",
@@ -1455,6 +1573,18 @@ const INSTITUTIONS: HubInstitution[] = [
         q: "Where do I check a different KP board's result instead of Kohat's?",
         a: "On that board's page on the KPK portal — BISE Kohat and the other KP boards each have their own result page.",
       },
+      {
+        q: "Can a parent check a child's BISE Kohat result?",
+        a: "Yes — keep the roll number slip, enter the number on bisekt.edu.pk and complete the captcha. Keep the slip, not just the number, until admissions are settled.",
+      },
+      {
+        q: "Why does BISE Kohat ask for a captcha with the roll number?",
+        a: "It protects the result system from automated abuse for Kohat, Karak, Hangu, Orakzai and Kurram candidates. If the captcha is rejected, enter the new characters shown and submit again with the same roll number.",
+      },
+      {
+        q: "How do I avoid a false 'result not found' on Kohat's site?",
+        a: "Read the roll number from the slip digit by digit, confirm the candidate belongs to Kohat rather than Bannu or Peshawar, and retry after a short wait if result-day traffic slows the page. Checking is free.",
+      },
     ],
     related: ["bise-bannu-result", "bise-peshawar-result", "kppsc-jobs"],
     keywords: "BISE Kohat result roll number captcha SSC HSSC",
@@ -1472,6 +1602,7 @@ const INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://www.bisemalakand.edu.pk",
     officialLabel: "bisemalakand.edu.pk",
+    lastUpdated: "2026-12-23",
     indexVerified: true,
     blurb:
       "Check BISE Malakand results by roll number, with eDMC — Malakand, Lower Dir, Upper Dir, Bajaur.",
@@ -1522,6 +1653,18 @@ const INSTITUTIONS: HubInstitution[] = [
         q: "What if my BISE Malakand roll number shows no result?",
         a: "Re-check the roll number against your roll number slip, and confirm you are on bisemalakand.edu.pk.",
       },
+      {
+        q: "Where are Malakand eDMC, toppers and re-totalling found?",
+        a: "On the results page at bisemalakand.edu.pk, alongside the roll-number result for Malakand, Lower Dir, Upper Dir and Bajaur candidates.",
+      },
+      {
+        q: "Why does the eDMC matter for Bajaur and Dir families?",
+        a: "It removes a journey: a document copy at home serves admissions and scholarship applications that ask for the numbers repeatedly, while the issued certificate through your institution stays the authoritative record.",
+      },
+      {
+        q: "What if my Malakand marks total looks wrong?",
+        a: "Use the board's own re-totalling facility on the results page rather than an intermediary. First recheck your roll number digits and allow for result-day slowness.",
+      },
     ],
     related: ["bise-swat-result", "bise-peshawar-result", "kppsc-jobs"],
     keywords: "BISE Malakand result roll number eDMC SSC HSSC",
@@ -1539,6 +1682,7 @@ const INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://www.bisedik.edu.pk",
     officialLabel: "bisedik.edu.pk",
+    lastUpdated: "2026-12-23",
     indexVerified: true,
     blurb:
       "Check BISE DI Khan results by roll number — DI Khan, Tank, Upper and Lower South Waziristan.",
@@ -1588,6 +1732,18 @@ const INSTITUTIONS: HubInstitution[] = [
       {
         q: "Where do I check a different KP board's result instead of DI Khan's?",
         a: "On that board's page on the KPK portal — BISE DI Khan and the other KP boards each have their own result page.",
+      },
+      {
+        q: "Can a Tank or South Waziristan student check the DI Khan result without travelling?",
+        a: "Yes — the current result page at bisedik.edu.pk shows the same announcement at the same moment as in DI Khan city, using only the roll number from the slip. No intermediary or fee is needed.",
+      },
+      {
+        q: "Why confirm I am on the current result page for BISE DI Khan?",
+        a: "A correct roll number on the wrong examination's page returns nothing. Recheck the digits and the current result page before worrying, and retry after a few minutes if traffic slows it.",
+      },
+      {
+        q: "What copy should I keep of my DI Khan result?",
+        a: "Save the screen result for Tank or Waziristan admission visits, but rely on the documents your institution later issues as the authoritative record.",
       },
     ],
     related: ["bise-bannu-result", "bise-kohat-result", "kppsc-jobs"],

@@ -52,7 +52,7 @@ const INSTITUTIONS: HubInstitution[] = [
       "You are leaving PakPortalOnline and opening the Punjab Land Records Authority's own official website in a new tab.",
     hideCtaUrl: true,
     ogImage: "/og-land-revenue.png",
-    lastUpdated: "2026-12-13",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "PLRA fard questions, answered",
     quickFacts: [
@@ -240,6 +240,14 @@ const INSTITUTIONS: HubInstitution[] = [
         q: "How do I complain about a PLRA service or a franchise centre?",
         a: "Call the helpline 042-111-22-22-77, use the online complaint portal at punjab-zameen.gov.pk, or visit the nearest Arazi Record Center. Online complaints are logged and can be tracked; keep your complaint reference.",
       },
+      {
+        q: "Which PLRA route fits a sale rather than a simple ownership check?",
+        a: "For a sale, expect the Arazi Record Centre or an authorised Arazi Moawin, where biometric verification is part of issuance. The online Punjab Zameen route suits checking your own recorded ownership; confirm the purpose is entered as sale before the document is issued.",
+      },
+      {
+        q: "Why should a buyer insist on a freshly issued fard?",
+        a: "Land records change with every mutation, so an old printout or a dealer's screenshot may no longer match the current khewat, share or remarks. A fresh fard in the seller's name lets you read the present position yourself before money moves.",
+      },
     ],
     related: [
       "pulse-land-verification",
@@ -276,7 +284,7 @@ const INSTITUTIONS: HubInstitution[] = [
     ctaNote: "Leaving PakPortalOnline opens the official PULSE Punjab website, where registry archives and land-information services are provided by the project.",
     hideCtaUrl: true,
     ogImage: "/og-land-revenue.png",
-    lastUpdated: "2026-12-15",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "PULSE Punjab FAQs — RoD records, parcel maps and PLRA Fard difference",
     quickFacts: [
@@ -365,6 +373,10 @@ const INSTITUTIONS: HubInstitution[] = [
       { q: "What if my parcel does not appear on the map?", a: "Coverage is progressive; absence is not proof a plot is fake, but verify through the record office and development authority before paying." },
       { q: "What is the PULSE complaints number?", a: "The PULSE website lists +92 42 37882072 for complaints, alongside its other official numbers." },
       { q: "Which authorities does PULSE integrate?", a: "Its brief and map filters include development authorities such as LDA, MDA, FDA, RDA and GDA, plus cooperatives and PHATA." },
+      { q: "Where do RoD deeds and PULSE parcel maps each live?", a: "Registry archives are searched through rod.pulse.gop.pk after sign-in or registration, while parcel and khasra maps sit in the Land Information System at lis.pulse.gop.pk. The main project site, pulse.gop.pk, is the starting point for both." },
+      { q: "Why check PULSE records alongside a PLRA fard before buying?", a: "The fard speaks to the computerised ownership and share position; PULSE adds the deed history and the parcel's mapped location. If names, areas or parcel positions disagree between them, that disagreement should be resolved with the record offices before payment." },
+
+      { q: "Can a PULSE map replace a site visit and authority confirmation?", a: "No. The map is a verification aid for parcel location and boundaries; encroachment, overlapping claims and on-ground differences still need a site visit and confirmation from the development authority that approved the scheme." },
     ],
     related: ["plra-land-record-fard", "board-of-revenue-punjab", "mda-approval-check", "fda-approval-check"],
     keywords: "pulse.gop.pk, rod pulse registry download, pulse parcel map punjab, khasra map online punjab, pulse vs plra fard, urban land record punjab, pulse punjab land verification",
@@ -389,7 +401,7 @@ const INSTITUTIONS: HubInstitution[] = [
     ctaNote: "Leaving PakPortalOnline opens the official Board of Revenue Punjab website, where board members and revenue information are published by the Board itself.",
     hideCtaUrl: true,
     ogImage: "/og-land-revenue.png",
-    lastUpdated: "2026-12-16",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "Board of Revenue Punjab FAQs — role, districts, fard and appeals",
     quickFacts: [
@@ -479,6 +491,8 @@ const INSTITUTIONS: HubInstitution[] = [
       { q: "What is the Board of Revenue Punjab helpline?", a: "No helpline was verified on the official page read today; take contact details only from bor.punjab.gov.pk." },
       { q: "Where do I check stamp duty before registry?", a: "Through the official e-stamping channel; check the official portal for the latest figure on the day you transact." },
       { q: "How do I complain about a revenue office?", a: "In writing to the competent district or tehsil office first, keep the diary number, then escalate through the division to the Board with that record." },
+      { q: "Which revenue problems start in the district rather than at the Board?", a: "A wrong entry, pending mutation, demarcation request or possession report is first taken up where the land sits, through the tehsil and district revenue staff. The Board's role is direction, supervision and top-level appellate or revisional decisions." },
+      { q: "Why does filing a revenue appeal in the wrong forum matter?", a: "The correct forum and limitation period depend on the order challenged and the law it was passed under. Filing in the wrong place wastes that period, so obtain a certified copy of the order and take advice on the forum before time runs." },
     ],
     related: ["plra-land-record-fard", "pulse-land-verification", "e-stamp-paper-punjab", "lda-approval-check"],
     keywords: "bor punjab, senior member board of revenue, punjab revenue department, board of revenue appeal, plra vs board of revenue, board of revenue punjab",
@@ -504,7 +518,7 @@ const INSTITUTIONS: HubInstitution[] = [
     ctaNote: "The button leaves PakPortalOnline for the official PLRA e-Stamping portal, where you generate, pay for and verify the stamp yourself.",
     hideCtaUrl: true,
     ogImage: "/og-land-revenue.png",
-    lastUpdated: "2026-12-15",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "e-Stamp Punjab FAQs — Challan 32-A, payment and verification",
     quickFacts: [
@@ -594,6 +608,10 @@ const INSTITUTIONS: HubInstitution[] = [
       { q: "How can I spot a fake e-stamp?", a: "No QR code or stamp number, details that do not match the portal record, a stamp already used, or duty offered below the portal-calculated amount are all warning signs." },
       { q: "Can I get a refund for an unused e-stamp?", a: "Refund rules were not confirmed on an official page read today; check the official portal for the latest procedure and keep your challan and payment proof." },
       { q: "Can I use a KP or Sindh e-stamp for a Punjab deed?", a: "No — each province runs its own e-stamping system, so Punjab duty must be paid and verified through Punjab's PLRA system." },
+      { q: "Where can a Punjab e-stamp challan be paid?", a: "Payment is made through the official portal route or a Bank of Punjab e-Stamp counter, as PLRA directs. The stamp itself exists only after the Challan 32-A amount is paid; generating the challan alone does not create it." },
+      { q: "Which stamp type do property deeds need — Judicial or Non-Judicial?", a: "Non-Judicial stamps are for property and business deeds, while Judicial stamps are for court matters. Choosing the wrong type at the start is a common reason a challan has to be generated again, so settle the deed type before entering details." },
+
+      { q: "Why verify an e-stamp before signing rather than after?", a: "Verification against the stamp number and QR code confirms the parties, CNICs, amount and transaction type match the paper in front of you. Catching a mismatch before signing, paying a token or accepting a deed is far easier than correcting a paid stamp." },
     ],
     related: ["plra-land-record-fard", "kp-e-stamping-eregistry", "e-stamping-sindh", "balochistan-e-stamping"],
     keywords: "e-stamping punjab, challan 32-a online, e stamp verify punjab, stamp paper online punjab, plra e-stamp, e stamp paper price punjab, e stamp paper punjab challan 32-a",
@@ -618,7 +636,7 @@ const INSTITUTIONS: HubInstitution[] = [
     ctaNote: "Leaving PakPortalOnline opens the official Lahore Development Authority website, where illegal-scheme lists and application-status services are published by LDA itself.",
     hideCtaUrl: true,
     ogImage: "/og-land-revenue.png",
-    lastUpdated: "2026-12-16",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "LDA Lahore scheme check FAQs — approved, illegal, building and transfer",
     quickFacts: [
@@ -710,6 +728,10 @@ const INSTITUTIONS: HubInstitution[] = [
       { q: "What is the LDA Lahore helpline?", a: "No helpline was verified on an official LDA page read today; take contact details only from lda.gop.pk." },
       { q: "Is LDA the same as FDA or RDA?", a: "No — LDA is Lahore, FDA is Faisalabad and RDA is Rawalpindi; each list covers only its own city." },
       { q: "Are LDA scheme lists fixed?", a: "No — LDA updates its lists, so check the official portal for the latest figure and status on the day you pay." },
+      { q: "Where should a Lahore buyer verify a scheme beyond the dealer's file?", a: "On LDA's published lists at lda.gop.pk, matched against the exact scheme name, mouza, phase or block and plot number in the seller's documents. Absence from the illegal list alone is not proof of approval." },
+      { q: "Why is 'approval applied' not enough to pay a token in Lahore?", a: "That wording describes an unfinished process, not an approval. Paying while a scheme is under process transfers the developer's risk to the buyer, and boundary walls or a resale market do not make an illegal scheme legal." },
+
+      { q: "Which LDA wing handles housing schemes, and which handles traffic?", a: "Urban Development covers master planning, housing schemes and urban renewal for metropolitan Lahore, while TEPA is the traffic engineering and transport planning side. Scheme approval questions belong with the urban development side and LDA's published lists." },
     ],
     related: ["fda-approval-check", "rda-approval-check", "mda-approval-check", "pulse-land-verification"],
     keywords: "lda illegal schemes list, lda lahore scheme approval check, is this society lda approved, lda building approval, lda plot transfer, lda approved housing schemes lahore",
@@ -734,7 +756,7 @@ const INSTITUTIONS: HubInstitution[] = [
     ctaNote: "Leaving PakPortalOnline opens the official Faisalabad Development Authority website, where scheme status information is published by FDA itself.",
     hideCtaUrl: true,
     ogImage: "/og-land-revenue.png",
-    lastUpdated: "2026-12-15",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "FDA Faisalabad scheme check FAQs — approved, under-process and illegal lists",
     quickFacts: [
@@ -825,6 +847,10 @@ const INSTITUTIONS: HubInstitution[] = [
       { q: "What is the FDA Faisalabad helpline?", a: "No helpline was verified on an official FDA page read today; take contact details only from fda.gov.pk." },
       { q: "Is FDA the same as LDA or MDA?", a: "No — FDA is Faisalabad, LDA is Lahore and MDA is Multan; each list covers only its own city." },
       { q: "Are FDA scheme counts fixed?", a: "No — the register is updated, so check the official portal for the latest figure and status on the day you pay." },
+      { q: "Where does FDA publish Faisalabad scheme status?", a: "On fda.gov.pk, including a running list naming illegal schemes. Match the society name, chak number, phase and plot number from the seller's papers against that status information before any booking or instalment." },
+      { q: "Why must the chak number be checked, not just the society name?", a: "A familiar society name can cover different land, and phases can carry different statuses. The chak number, road and phase in your documents must match the approved identity, otherwise you may be buying outside the approved area." },
+
+      { q: "Which Faisalabad checks remain after FDA scheme approval?", a: "The individual plot: allotment record, chain of transfers to your seller, lease or tenure documents, development charges and dues, and any NOC the transfer requires. Scheme approval does not prove a single plot is clean." },
     ],
     related: ["mda-approval-check", "lda-approval-check", "rda-approval-check", "pulse-land-verification"],
     keywords: "fda illegal schemes faisalabad, fda approved societies list, faisalabad housing society approval check, fda under process schemes, fda plot verification, fda faisalabad approved housing schemes",
@@ -849,7 +875,7 @@ const INSTITUTIONS: HubInstitution[] = [
     ctaNote: "Leaving PakPortalOnline opens the official Rawalpindi Development Authority website, where approved and illegal housing scheme information is published by RDA itself.",
     hideCtaUrl: true,
     ogImage: "/og-land-revenue.png",
-    lastUpdated: "2026-12-16",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "RDA Rawalpindi scheme check FAQs — approved, illegal, transfer and NOC",
     quickFacts: [
@@ -939,6 +965,10 @@ const INSTITUTIONS: HubInstitution[] = [
       { q: "What is the RDA Rawalpindi helpline?", a: "No helpline was verified on an official RDA page read today; take contact details only from rda.gop.pk or the RDA office." },
       { q: "Does a CDA approval cover a Rawalpindi plot?", a: "No — CDA is Islamabad and RDA is Rawalpindi; match the authority to the plot's district first." },
       { q: "Are RDA scheme lists fixed?", a: "No — RDA updates its lists, so check the official portal for the latest figure and status on the day you pay." },
+      { q: "Where is a Rawalpindi scheme's real approval status found?", a: "In RDA's approved and illegal housing scheme information on rda.gop.pk and in the scheme's own approval documents — layout plan approval, final NOC, area covered and phase — not in a dealer's file or forwarded screenshot." },
+      { q: "Why can a heavily marketed Rawalpindi project still be unapproved?", a: "Advertising, boundary walls and sold plots do not create approval. Rawalpindi has widely marketed projects whose approval position has been publicly disputed, which is why the official RDA list check comes before a token." },
+
+      { q: "Which RDA approval stage is stronger — LOP or final NOC?", a: "A layout plan approval approves the scheme layout over a stated area; a final NOC is a further, stronger stage, and remarks may still record pending conditions such as transfer or mortgage deed formalities. Read which stage your phase has reached." },
     ],
     related: ["lda-approval-check", "fda-approval-check", "mda-approval-check", "pulse-land-verification"],
     keywords: "rda illegal housing societies, rawalpindi housing society approval check, is this society rda approved, rda plot transfer, rda noc check, rda approved housing schemes rawalpindi",
@@ -963,7 +993,7 @@ const INSTITUTIONS: HubInstitution[] = [
     ctaNote: "Leaving PakPortalOnline opens the official Multan Development Authority website, where its private housing and land sub-division lists are published.",
     hideCtaUrl: true,
     ogImage: "/og-land-revenue.png",
-    lastUpdated: "2026-12-15",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "MDA Multan scheme check FAQs — approved, illegal and under-approval lists",
     quickFacts: [
@@ -1054,6 +1084,10 @@ const INSTITUTIONS: HubInstitution[] = [
       { q: "What is the MDA Multan helpline?", a: "No helpline was verified on an official MDA page read today; take contact details only from mda.punjab.gov.pk." },
       { q: "Is MDA the same as LDA or FDA?", a: "No — MDA is Multan, LDA is Lahore and FDA is Faisalabad; each authority's list covers only its own city." },
       { q: "Are MDA scheme counts fixed?", a: "No — lists are revised, so check the official portal for the latest figure and status on the day you pay." },
+      { q: "Where does MDA publish Multan housing scheme categories?", a: "On the Private Housing and Land Sub Division page at mda.punjab.gov.pk, which lists approved, illegal, preliminary or under-process, technically approved and provisionally approved schemes. Read all the lists, not only the one a seller shows you." },
+      { q: "Why is a provisionally approved Multan scheme not yet a safe buy?", a: "Provisional and technical approvals are stages inside a process; the scheme can still stall, change layout or fail later conditions. Only the approved list should be treated as approval for a purchase decision." },
+
+      { q: "Which MDA list should a Multan buyer treat as approval?", a: "Only the approved private housing schemes and land sub-divisions list. Preliminary planning permission, technical approval and provisional approval are process stages, and the illegal list is a stop signal for that name and location." },
     ],
     related: ["fda-approval-check", "lda-approval-check", "gda-approval-check", "pulse-land-verification"],
     keywords: "mda illegal schemes multan, mda approved schemes list, multan housing society approval check, mda under approval schemes, mda multan plot verification, mda multan approved housing schemes",
@@ -1078,7 +1112,7 @@ const INSTITUTIONS: HubInstitution[] = [
     ctaNote: "Leaving PakPortalOnline takes you to the Gujranwala Development Authority's own list, where the live entry for a scheme replaces any summary on this page.",
     hideCtaUrl: true,
     ogImage: "/og-land-revenue.png",
-    lastUpdated: "2026-12-15",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "GDA Gujranwala FAQs — approved schemes, illegal extensions and NOC",
     quickFacts: [
@@ -1169,6 +1203,10 @@ const INSTITUTIONS: HubInstitution[] = [
       { q: "Does scheme approval guarantee my building plan?", a: "No — building approval is a separate step under GDA's building and zoning regulations, and fees should be confirmed on the official portal." },
       { q: "What else should I check besides GDA approval?", a: "The land record through PLRA, the society's rights over the approved area, and that your plot matches the approved layout plan." },
       { q: "Where do I check a Lahore scheme instead?", a: "On LDA's lists — each Punjab authority covers its own city, and a brand approved in one city is not approved in another." },
+      { q: "Can a Gujranwala plot be inside an approved scheme yet outside its approved layout?", a: "Yes — entries marked '& Illegal Extension' mean part of what is marketed under that name sits outside the approved layout. Confirm your specific plot, mouza and road fall inside the approved LOP area before paying." },
+      { q: "Why read the whole GDA list entry instead of only the scheme name?", a: "The entry shows the developer, approved layout-plan area in kanal, mouza, road and approving status. A familiar name with the wrong mouza or a larger marketed area than the approved area is exactly the trap the detail exposes." },
+
+      { q: "Which GDA office side handles transfers and loan NOCs?", a: "The Estate Management side lists plot allotment, transfers, sale agreements, construction-period extensions and NOCs for house-building loans. Building approval remains a separate step under GDA's building and zoning regulations." },
     ],
     related: ["lda-approval-check", "mda-approval-check", "fda-approval-check", "plra-land-record-fard"],
     keywords: "gda approved schemes gujranwala, gda illegal housing schemes, gujranwala development authority, housing society approval check gujranwala, wazirabad housing scheme approval, gda noc transfer, gda gujranwala approved housing schemes list",
@@ -1193,7 +1231,7 @@ const INSTITUTIONS: HubInstitution[] = [
     ctaNote: "Leaving PakPortalOnline takes you to the official eBiz Punjab portal where citizens file applications; PakPortalOnline does not approve building plans.",
     hideCtaUrl: true,
     ogImage: "/og-land-revenue.png",
-    lastUpdated: "2026-12-15",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "eBiz Punjab building plan FAQs — documents, time and portal warning",
     quickFacts: [
@@ -1295,13 +1333,14 @@ const INSTITUTIONS: HubInstitution[] = [
       { q: "Can a representative or facilitator apply for me?", a: "Help with preparation is common, but keep your login credentials and application number yourself and verify every submission." },
       { q: "What happens if I build differently from the approved plan?", a: "Deviations can bring notices and proceedings; seek revised approval before building a change." },
       { q: "What is the eBiz Punjab helpline?", a: "1284, as listed in the Punjab Portal helpline directory." },
+      { q: "Which eBiz address should a citizen use, and which one is for staff?", a: "Citizens apply at ebiz.punjab.gov.pk. The crm-ebiz.punjab.gov.pk address is the staff side where approving officers work on submitted cases; applicants cannot file there." },
+      { q: "Why does eBiz approval still depend on the local authority?", a: "eBiz is the online front door, but the competent authority for your plot — a development authority or local government — scrutinises the plan and decides the case. Incomplete documents or objections extend the listed processing time." },
     ],
     related: ["lda-approval-check", "plra-land-record-fard", "e-stamp-paper-punjab", "kp-e-stamping-eregistry"],
     keywords: "ebiz punjab, building plan approval punjab online, naqsha approval punjab, ebiz building construction, map approval punjab online, ebiz punjab building plan approval",
     evidence: "Content pack + facts 2026-12-15: content-batch-2026-12-15/content/ebiz-punjab-building-plan.md, facts/ebiz-punjab-building-plan.facts.md (verify-first; check-portal items worded as such; Last updated, not Last verified).",
   },
 ];
-
 INSTITUTIONS.push(
   {
     slug: "epay-punjab",
@@ -1323,7 +1362,7 @@ INSTITUTIONS.push(
     ctaNote: "Leaving PakPortalOnline opens e-Pay Punjab, the Government of Punjab payment platform where the PSID challan is generated.",
     hideCtaUrl: true,
     ogImage: "/og-tax-business.png",
-    lastUpdated: "2026-12-16",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "e-Pay Punjab FAQs — PSID, challan payment, receipt and failed payment",
     quickFacts: [
@@ -1408,6 +1447,8 @@ INSTITUTIONS.push(
       { q: "Can I get a refund for a duplicate payment?", a: "Refund or adjustment is decided by the department and channel; raise it with PSID and receipts through official support." },
       { q: "Is e-Pay Punjab the same as e-Pay Sindh?", a: "No — each pays its own province's levies; a Punjab PSID does not settle a Sindh liability." },
       { q: "What is the e-Pay Punjab helpline?", a: "No helpline was verified on the official page read today; take contact details only from epay.punjab.gov.pk." },
+      { q: "Which Punjab payments does e-Pay list among its popular services?", a: "Token tax, traffic challan fines, property tax, driving licence, vehicle transfer fee and eChallan are listed examples. Services are added department by department, so the levy shown for your identifier on the portal is what counts." },
+      { q: "Why should a debited-but-failed e-Pay payment not simply be paid again?", a: "The first debit may still settle or be reversed. Get the transaction status from your bank or wallet first and keep the challan and channel confirmation; paying twice creates a duplicate-payment refund problem." },
     ],
     related: ["sindh-e-payments", "pra-sales-tax-efiling", "srb-sindh-sales-tax-efiling", "secp-company-search"],
     keywords: "epay punjab token tax, epay punjab traffic challan pay, epay punjab property tax, generate psid punjab, epay punjab receipt verify, epay punjab psid challan",
@@ -1433,7 +1474,7 @@ INSTITUTIONS.push(
   ctaNote: "You are leaving PakPortalOnline and opening the Punjab government's own DLIMS portal in a new tab. Verification is free — never pay anyone for a licence check.",
   hideCtaUrl: true,
   ogImage: "/og-transport-vehicle.png",
-  lastUpdated: "2026-12-13",
+  lastUpdated: "2026-12-23",
   dateLabel: "Last updated",
   faqHeading: "DLIMS Punjab licence questions, answered",
   quickFacts: [
@@ -1762,8 +1803,16 @@ INSTITUTIONS.push(
     {
       q: "What is the DLIMS helpline?",
       a: "042-99202892, or email info@dlims.punjab.gov.pk. For emergencies the portal lists 15. Never pay anyone who offers a licence without a test or a paid verification."
-    }
-  ],
+    },
+    {
+      q: "Which DLIMS task needs the licence number, and which needs only CNIC details?",
+      a: "Verification needs both the holder's CNIC without dashes and the licence number. With CNIC alone you can track an application, and CNIC plus date of birth generates the e-Licence showing the licence details.",
+    },
+    {
+      q: "Why does DLIMS show no record for some genuine licences?",
+      a: "Common causes are the wrong licence-type tab, dashes left in the CNIC, a mistyped licence number, or a licence issued in another province — DLIMS holds Punjab records, so another province's licence will not appear.",
+    },
+    ],
   related: [
     "maryam-ki-dastak",
     "epay-punjab",
@@ -1794,7 +1843,7 @@ INSTITUTIONS.push(
       "You are leaving PakPortalOnline for the Punjab transport department's online route-permit portal. Confirm your DRTA or PTA office and current fee there before paying anything.",
     hideCtaUrl: true,
     ogImage: "/og-transport-vehicle.png",
-    lastUpdated: "2026-12-13",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "Punjab route permit questions operators ask",
     quickFacts: [
@@ -1908,6 +1957,8 @@ INSTITUTIONS.push(
       { q: "What does a new permit cost for my vehicle class?", a: "Category fees sit in the government fee notification linked by the department. Check the official portal for the latest figure for your vehicle and route class." },
       { q: "Is a route permit the same as vehicle registration?", a: "No. Registration records ownership; the permit authorises commercial use. A commercial vehicle needs registration, a licensed driver and a valid permit together." },
       { q: "My permit is lost or the vehicle is sold. What then?", a: "Apply to the issuing DRTA or PTA for a duplicate or transfer rather than running on a photocopy; check the official portal for the latest fee figure." },
+      { q: "Which authority issues a Punjab route permit for an air-conditioned vehicle?", a: "Air-conditioned vehicles go to the Provincial Transport Authority in Lahore. Other vehicles apply to the District Regional Transport Authority in their region, or online through the Punjab transport portal." },
+      { q: "Why is a driving licence alone not enough for a bus or goods truck?", a: "The licence belongs to the person; the route permit belongs to the vehicle's work. Section 44 of the Motor Vehicles Ordinance 1965 bars using a transport vehicle without a permit from the Provincial or District Regional Transport Authority." },
     ],
     related: ["epay-punjab", "dlims-driving-licence", "maryam-ki-dastak"],
     keywords: "Punjab route permit transport DRTA commercial vehicle",
@@ -1933,7 +1984,7 @@ INSTITUTIONS.push(
     ctaNote: "Leaving PakPortalOnline opens the Punjab e-Khidmat portal, where the current domicile service details and application route are published.",
     hideCtaUrl: true,
     ogImage: "/og-default.png",
-    lastUpdated: "2026-12-17",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "e-Khidmat domicile FAQs — applying in Punjab, documents, fee and tracking",
     quickFacts: [
@@ -2066,6 +2117,8 @@ INSTITUTIONS.push(
       { q: "What should I check on receiving the certificate?", a: "Name, parentage, district and dates; report any error immediately through the official route." },
       { q: "Can an agent get my domicile faster?", a: "Do not pay an agent promising an official certificate; apply only through the official route." },
       { q: "What is the e-Khidmat helpline?", a: "No helpline was verified today; use contact details from the official portal only." },
+      { q: "Which district's domicile should you apply for?", a: "That is set by the institution asking for it and the official service guidance for your case — a student may need a parent's district, while another applicant needs their own. Read the receiving institution's requirement before applying." },
+      { q: "Why check the official e-Khidmat portal before relying on a quoted fee or time?", a: "This guide verified no fee, document list or delivery time as fact because the portal was blocked by a firewall when read. The current service page at ekhidmat.punjab.gov.pk is the source to confirm before you apply or pay." },
     ],
     related: ["board-of-revenue-punjab", "epay-punjab", "plra-land-record-fard", "e-stamp-paper-punjab"],
     keywords: "punjab domicile certificate apply, domicile documents punjab, domicile fee punjab, ekhidmat.punjab.gov.pk domicile, domicile tracking punjab, e khidmat domicile tracking, ekhidmat punjab, domicile tracking id, e-khidmat domicile punjab",
@@ -2082,6 +2135,7 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://dastak.punjab.gov.pk",
     officialLabel: "dastak.punjab.gov.pk",
+    lastUpdated: "2026-12-23",
     blurb:
       "430 Punjab government services at your doorstep — including driving licences and domicile — on the Dastak portal.",
     title: "Maryam Ki Dastak — Doorstep Services Punjab — PakPortalOnline",
@@ -2140,6 +2194,18 @@ INSTITUTIONS.push(
         q: "Is Dastak a cash or loan scheme?",
         a: "No. Dastak is a government-services programme — anyone offering Dastak cash is running a scam.",
       },
+      {
+        q: "Where does a Dastak facilitator complete the service?",
+        a: "At your doorstep. After you register on dastak.punjab.gov.pk, choose the service, upload its documents and pay, a facilitator visits your home to complete it — the point of the programme for people who cannot easily travel to an office.",
+      },
+      {
+        q: "Which everyday services are among the 430 listed on Dastak?",
+        a: "Driving-licence applications, renewals and duplicates moved to Dastak from DLIMS in September 2026, and domicile is a route there too. The full list — 79 citizen and 351 business services across 40 districts — is on the portal.",
+      },
+      {
+        q: "Why is the Dastak total higher than the government fee alone?",
+        a: "The doorstep fee of Rs 950 and a Rs 15 platform fee are charged on top of the service's own government fee. Budget for all three parts, and treat anyone offering 'Dastak cash' as a scam — it is not a cash or loan scheme.",
+      },
     ],
     related: [
       "dlims-driving-licence",
@@ -2169,7 +2235,7 @@ INSTITUTIONS.push(
     ctaNote: "Leaving PakPortalOnline opens the official Punjab Public Service Commission website, where Apply Online, advertisements and merit lists are handled by PPSC itself.",
     hideCtaUrl: true,
     ogImage: "/og-jobs-courses.png",
-    lastUpdated: "2026-12-17",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "PPSC apply online and merit list FAQs — PSID fee, case number and revised lists",
     quickFacts: [
@@ -2279,6 +2345,8 @@ INSTITUTIONS.push(
       { q: "Can a PPSC merit list be withdrawn or corrected?", a: "Yes. PPSC states errors in eligibility, result or merit list will be corrected and the list withdrawn for review." },
       { q: "How do I avoid fake PPSC pages?", a: "Type ppsc.gop.pk yourself, note the gop.pk ending, and never pay outside the online application PSID flow; PPSC warns against fraudulent websites and social media pages." },
       { q: "What is the PPSC helpline?", a: "No helpline was verified on an official page today; use the Contact Details route on ppsc.gop.pk with your application number." },
+      { q: "Which PPSC status means selection is still not an appointment?", a: "A 'recommended' status. PPSC states its merit list is issued for information only and confers no absolute right to final selection; appointment follows the department's process, including document verification." },
+      { q: "Why save your PPSC application number and payment record?", a: "Paying the PSID fee does not by itself submit the application. Your application number and payment record are the proof you completed every section and submitted before the closing date if anything is questioned later." },
     ],
     related: ["spsc-jobs", "kppsc-jobs", "sed-punjab-sis", "honhaar-scholarship"],
     keywords: "punjab public service commission jobs, ppsc complete merit list case number, ppsc final recommendations, ppsc psid fee deposit online, ppsc important instructions candidates, ppsc apply online merit list",
@@ -2307,7 +2375,7 @@ INSTITUTIONS.push(
       "You are leaving PakPortalOnline and opening the board's own official website in a new tab. PakPortalOnline does not publish or change results.",
     hideCtaUrl: true,
     ogImage: "/og-board-results.png",
-    lastUpdated: "2026-12-13",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "BISE Lahore result questions parents and students ask",
     quickFacts: [
@@ -2551,6 +2619,10 @@ INSTITUTIONS.push(
         q: "Is there a fee to check the BISE Lahore result online?",
         a: "No. Checking by roll number, the gazette PDF and the online result card are free on biselahore.com. Any site charging for your result, or asking for an OTP or CNIC, is not the board.",
       },
+      {
+        q: "Can I apply for BISE Lahore paper rechecking after seeing my result?",
+        a: "Yes, within 15 days of the result declaration, online through the board's website, as printed in the result gazette. The fee is the amount shown on the form or challan for that session.",
+      },
     ],
     related: [
       "bise-faisalabad-result",
@@ -2575,6 +2647,7 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://biserawalpindi.edu.pk",
     officialLabel: "biserawalpindi.edu.pk",
+    lastUpdated: "2026-12-23",
     blurb:
       "Check BISE Rawalpindi Matric and Inter results by roll number — or by SMS to 800296 — on the official board website.",
     title: "BISE Rawalpindi Result Check by Roll Number — PakPortalOnline",
@@ -2630,6 +2703,14 @@ INSTITUTIONS.push(
         q: "What if my BISE Rawalpindi roll number shows no result?",
         a: "Check the roll number and the exam/session selection again, then try the SMS route to 800296. If it still shows nothing, contact the BISE Rawalpindi office through biserawalpindi.edu.pk.",
       },
+      {
+        q: "Why does the exam and session selection matter on the Rawalpindi result form?",
+        a: "Matric and Intermediate, and each annual session, are separate results on biserawalpindi.edu.pk. A correct roll number entered under the wrong exam or session can return nothing, so match the selection to the slip for the attempt you sat.",
+      },
+      {
+        q: "What details does the BISE Rawalpindi check ask for?",
+        a: "Your roll number from the Rawalpindi slip, the exam and session selection, and the captcha where the form asks for it. If the website route fails, the same roll number can be sent by SMS to 800296.",
+      },
     ],
     related: [
       "bise-lahore-result",
@@ -2651,6 +2732,7 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://bisemultan.edu.pk",
     officialLabel: "bisemultan.edu.pk",
+    lastUpdated: "2026-12-23",
     blurb:
       "Check BISE Multan Matric and Inter results by roll number — or by SMS to 800293 — on the official board website.",
     title: "BISE Multan Result Check by Roll Number — PakPortalOnline",
@@ -2706,6 +2788,14 @@ INSTITUTIONS.push(
         q: "What if my BISE Multan roll number shows no result?",
         a: "Check the roll number and the exam/session selection again, then try the SMS route to 800293. If it still shows nothing, contact the BISE Multan office through bisemultan.edu.pk.",
       },
+      {
+        q: "Where should a Multan student start if a result link looks unfamiliar?",
+        a: "At the main domain, bisemultan.edu.pk, following the result link on the board's own website. A link reached from the board's homepage is the board's own route, whatever subdomain it opens.",
+      },
+      {
+        q: "What should I keep beside me before checking a BISE Multan result?",
+        a: "The roll number slip for the exam and session you sat. The form asks for that roll number, the exam and session selection and a captcha; the SMS alternative is the roll number sent to 800293.",
+      },
     ],
     related: [
       "bise-bahawalpur-result",
@@ -2727,6 +2817,7 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://bisefsd.edu.pk",
     officialLabel: "bisefsd.edu.pk",
+    lastUpdated: "2026-12-23",
     blurb:
       "Check BISE Faisalabad Matric and Inter results by roll number — or by SMS to 800240 — on the official board website.",
     title: "BISE Faisalabad Result Check by Roll Number — PakPortalOnline",
@@ -2782,6 +2873,14 @@ INSTITUTIONS.push(
         q: "What if my BISE Faisalabad roll number shows no result?",
         a: "Check the roll number and the exam/session selection again, then try the SMS route to 800240. If it still shows nothing, contact the BISE Faisalabad office through bisefsd.edu.pk.",
       },
+      {
+        q: "Why is typing bisefsd.edu.pk exactly so important on result day?",
+        a: "Faisalabad's board uses that shortened domain, which students sometimes mistype. Lookalike result sites trade on hurried result-day searches, so reach the result section only through bisefsd.edu.pk itself.",
+      },
+      {
+        q: "What are the two official ways to see a BISE Faisalabad result?",
+        a: "Online at bisefsd.edu.pk by selecting the exam and session and entering your roll number and captcha, or by SMS, sending the roll number to 800240. Any other website claiming Faisalabad results is not the board.",
+      },
     ],
     related: [
       "bise-lahore-result",
@@ -2792,7 +2891,6 @@ INSTITUTIONS.push(
     evidence: `${EVIDENCE}, BISE Faisalabad row`,
   },
 );
-
 INSTITUTIONS.push(
   {
     slug: "bise-gujranwala-result",
@@ -2806,6 +2904,7 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://bisegrw.edu.pk",
     officialLabel: "bisegrw.edu.pk",
+    lastUpdated: "2026-12-23",
     blurb:
       "Check BISE Gujranwala Matric and Inter results by roll number — or by SMS to 800299 — on the official board website.",
     title: "BISE Gujranwala Result Check by Roll Number — PakPortalOnline",
@@ -2861,6 +2960,14 @@ INSTITUTIONS.push(
         q: "What if my BISE Gujranwala roll number shows no result?",
         a: "Check the roll number and the exam/session selection again, then try the SMS route to 800299. If it still shows nothing, contact the BISE Gujranwala office through bisegrw.edu.pk.",
       },
+      {
+        q: "Where is the Gujranwala board's result checked online?",
+        a: "At bisegrw.edu.pk — another shortened domain worth typing exactly, since result-day searches attract imitation sites. Open the result section, select the exam and session, and enter the roll number and captcha.",
+      },
+      {
+        q: "Why might a correct Gujranwala roll number still show no result?",
+        a: "Usually the exam or session selection does not match the attempt, or a digit was mistyped. Recheck both against your slip, then try the SMS route to 800299 before contacting the board through bisegrw.edu.pk.",
+      },
     ],
     related: [
       "bise-lahore-result",
@@ -2882,6 +2989,7 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://bisebwp.edu.pk",
     officialLabel: "bisebwp.edu.pk",
+    lastUpdated: "2026-12-23",
     blurb:
       "Check BISE Bahawalpur Matric and Inter results by roll number — or by SMS to 800298 — on the official board website.",
     title: "BISE Bahawalpur Result Check by Roll Number — PakPortalOnline",
@@ -2937,6 +3045,14 @@ INSTITUTIONS.push(
         q: "What if my BISE Bahawalpur roll number shows no result?",
         a: "Check the roll number and the exam/session selection again, then try the SMS route to 800298. If it still shows nothing, contact the BISE Bahawalpur office through bisebwp.edu.pk.",
       },
+      {
+        q: "Why do Bahawalpur students land on unofficial result sites?",
+        a: "The board's domain, bisebwp.edu.pk, is shortened, and typing a guessed longer address leads elsewhere. Start from bisebwp.edu.pk itself and use its result section for Matric and Intermediate results.",
+      },
+      {
+        q: "What does the Bahawalpur SMS check need?",
+        a: "Only your roll number, sent to 800298. Online, the same roll number goes into the result form at bisebwp.edu.pk after selecting the exam and session, with the captcha where asked.",
+      },
     ],
     related: [
       "bise-multan-result",
@@ -2958,6 +3074,7 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://bisesargodha.edu.pk",
     officialLabel: "bisesargodha.edu.pk",
+    lastUpdated: "2026-12-23",
     blurb:
       "Check BISE Sargodha Matric and Inter results by roll number — or by SMS to 800290 — on the official board website.",
     title: "BISE Sargodha Result Check by Roll Number — PakPortalOnline",
@@ -3013,6 +3130,14 @@ INSTITUTIONS.push(
         q: "What if my BISE Sargodha roll number shows no result?",
         a: "Check the roll number and the exam/session selection again, then try the SMS route to 800290. If it still shows nothing, contact the BISE Sargodha office through bisesargodha.edu.pk.",
       },
+      {
+        q: "Where does the Sargodha result search begin?",
+        a: "At the board's main domain, bisesargodha.edu.pk, using the result link on the board's own website, then selecting the exam and session and entering your roll number and captcha.",
+      },
+      {
+        q: "What is the SMS alternative for a BISE Sargodha result?",
+        a: "Send your roll number to 800290. Use the number printed on the slip for the exam and session you sat, and recheck the session selection if the online form returns nothing.",
+      },
     ],
     related: [
       "bise-rawalpindi-result",
@@ -3034,6 +3159,7 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://bisesahiwal.edu.pk",
     officialLabel: "bisesahiwal.edu.pk",
+    lastUpdated: "2026-12-23",
     blurb:
       "Check BISE Sahiwal Matric and Inter results by roll number — or by SMS to 800292 — on the official board website.",
     title: "BISE Sahiwal Result Check by Roll Number — PakPortalOnline",
@@ -3089,6 +3215,14 @@ INSTITUTIONS.push(
         q: "What if my BISE Sahiwal roll number shows no result?",
         a: "Check the roll number and the exam/session selection again, then try the SMS route to 800292. If it still shows nothing, contact the BISE Sahiwal office through bisesahiwal.edu.pk.",
       },
+      {
+        q: "Why should the roll number slip stay open while checking a Sahiwal result?",
+        a: "The number must be entered exactly as printed, digit for digit, under the correct exam and session on bisesahiwal.edu.pk. Checking from memory is how a correct result appears to be missing.",
+      },
+      {
+        q: "What can a Sahiwal student do if the website check returns nothing?",
+        a: "Recheck the roll number and exam/session selection, then send the roll number by SMS to 800292. If it still shows nothing, contact the board office through bisesahiwal.edu.pk.",
+      },
     ],
     related: [
       "bise-multan-result",
@@ -3110,6 +3244,7 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://bisedgkhan.edu.pk",
     officialLabel: "bisedgkhan.edu.pk",
+    lastUpdated: "2026-12-23",
     blurb:
       "Check BISE DG Khan Matric and Inter results by roll number — or by SMS to 800295 — on the official board website.",
     title: "BISE DG Khan Result Check by Roll Number — PakPortalOnline",
@@ -3165,6 +3300,14 @@ INSTITUTIONS.push(
         q: "What if my BISE DG Khan roll number shows no result?",
         a: "Check the roll number and the exam/session selection again, then try the SMS route to 800295. If it still shows nothing, contact the BISE DG Khan office through bisedgkhan.edu.pk.",
       },
+      {
+        q: "Why does session selection separate DG Khan results on the same site?",
+        a: "The board publishes Matric and Intermediate results together at bisedgkhan.edu.pk, so the exam and session you select decide which result the roll number is matched against. Match it to the slip you were issued.",
+      },
+      {
+        q: "What details go into the DG Khan result form?",
+        a: "Your roll number, the exam and session selection, and the captcha where the form asks. The alternative is an SMS of the roll number to 800295.",
+      },
     ],
     related: [
       "bise-multan-result",
@@ -3193,7 +3336,7 @@ INSTITUTIONS.push(
     ctaNote: "Leaving PakPortalOnline opens the official School Education Department Punjab website, from where SIS and related department systems are reached.",
     hideCtaUrl: true,
     ogImage: "/og-jobs-courses.png",
-    lastUpdated: "2026-12-17",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "SED Punjab SIS FAQs — login, e-transfer and data correction",
     quickFacts: [
@@ -3304,6 +3447,8 @@ INSTITUTIONS.push(
       { q: "Should I give my SIS password to someone to apply for me?", a: "Never. An application submitted from your account is treated as yours, including its school preferences." },
       { q: "Is SIS used for new teacher recruitment?", a: "No. SIS holds school and staff records and supports processes such as e-transfer; appointments follow the advertised recruitment process." },
       { q: "What is the SIS Punjab helpline?", a: "No helpline was verified on an official page today; use schools.punjab.gov.pk and your district education office only." },
+      { q: "Where should a teacher start if SIS login fails?", a: "Through the official route from schools.punjab.gov.pk or sis.punjab.gov.pk, then ask the school head or district education office to confirm the record. Avoid forwarded links and paid agents for account access." },
+      { q: "Which SIS data errors can block a transfer later?", a: "A wrong school, subject, qualification or service detail can hold up a transfer or promotion file, because enrolment, posting and sanctioned-post data in SIS feed transfer processing. Corrections go through the school head and district channel with the proving document." },
     ],
     related: ["ppsc-apply-merit-list", "honhaar-scholarship", "bise-lahore-result", "epay-punjab"],
     keywords: "sis punjab school information system, sis punjab e-transfer apply, sis punjab teacher data correction, schools punjab gov pk, sed punjab teacher transfer online, sed punjab sis login",
@@ -3320,6 +3465,7 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://irrigation.punjab.gov.pk",
     officialLabel: "irrigation.punjab.gov.pk",
+    lastUpdated: "2026-12-23",
     isInfoOnly: true,
     blurb:
       "Daily canal discharge data and the Warabandi complaint route on the Punjab Irrigation Department site — no individual lookup online.",
@@ -3376,6 +3522,14 @@ INSTITUTIONS.push(
         q: "What are the complaint hours?",
         a: "The helpline 0800-11333 works 9am–5pm.",
       },
+      {
+        q: "Which number handles a Warabandi dispute, and which page shows canal flows?",
+        a: "Warabandi disputes go to the complaint system — helpline 0800-11333 between 9am and 5pm, or WhatsApp 0318-4177270 — while daily canal discharge data is published on irrigation.punjab.gov.pk.",
+      },
+      {
+        q: "Why is no abiana figure quoted on this page?",
+        a: "Flat abiana rates reported in June 2026 could not be verified, so no figure is published here rather than risk a wrong one. Check the official department site for current figures, and keep your WRMIS complaint ID for follow-up.",
+      },
     ],
     related: [
       "punjab-kissan-card",
@@ -3404,7 +3558,7 @@ INSTITUTIONS.push(
     ctaNote: "You are leaving PakPortalOnline for the Agriculture Department Punjab Kissan Card page. Confirm the current phase and limit there before sending any SMS.",
     hideCtaUrl: true,
     ogImage: "/og-welfare-support.png",
-    lastUpdated: "2026-12-14",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "Punjab Kissan Card FAQs — 8070, balance check and loan limit",
     quickFacts: [
@@ -3502,13 +3656,13 @@ INSTITUTIONS.push(
       { q: "Is the loan interest-free?", a: "Yes, the scheme page describes interest-free loans from sowing to harvesting, but the amount spent must still be repaid." },
       { q: "Is Kisan Card the same as Kissan Card?", a: "Yes — both spellings are used for the same Chief Minister Punjab Kissan Card; registration is pkc plus CNIC to 8070 either way." },
       { q: "Why is my application pending?", a: "Commonly a record mismatch: land not in PLRA in your name, SIM not registered on your CNIC, or a failed identity or credit check." },
+      { q: "Where can Kissan Card inputs actually be bought?", a: "Through authorised vendors and the district-wise registered dealers listed by the Agriculture Department — the loan is for inputs such as fertiliser and seed, not cash spending anywhere." },
     ],
     related: ["punjab-livestock-card", "punjab-green-tractor-scheme", "plra-land-record-fard", "benazir-hari-card-sindh"],
     keywords: "punjab kissan card, kisan card registration punjab, kissan card balance check, pkc 8070, kissan card loan limit per acre, cm punjab kissan card, punjab kissan card registration 8070",
     evidence: "Content pack + facts 2026-12-14: content-batch-2026-12-14/content/punjab-kissan-card.md, facts/punjab-kissan-card.facts.md (GSC zero impressions 2026-12-14, queries from search phrasing; check-portal items worded as such; Last updated, not Last verified).",
   },
 );
-
 /** Already-live pages in this portal (linked, NOT rebuilt). */
 const LIVE_CARDS: HubCard[] = [
   {
@@ -3666,7 +3820,6 @@ const LIVE_CARDS: HubCard[] = [
     keywords: "Punjab e-challan PSCA traffic fine PSID",
   },
 ];
-
 export function buildHubRecords(): RouteRecord[] {
   const portal = getPortalMeta("punjab");
   const all: HubCard[] = [...INSTITUTIONS, ...V2_INSTITUTIONS, ...V3_INSTITUTIONS, ...LIVE_CARDS];

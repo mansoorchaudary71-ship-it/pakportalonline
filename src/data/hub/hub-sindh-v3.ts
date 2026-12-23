@@ -145,6 +145,18 @@ export const V3_INSTITUTIONS: HubInstitution[] = [
         q: "What is the difference between 15 and 1715?",
         a: "15 is the police emergency number for danger happening now. 1715 is the IGP complaint helpline for grievances about police conduct, such as a refused FIR or a bribe demand.",
       },
+      {
+        q: "Why are there two separate Sindh Police online systems?",
+        a: "They do different jobs: the IGP Complaint Management System handles grievances about police conduct, while PRVS issues character and residence verification certificates about you. Choosing the right door first is the most useful step.",
+      },
+      {
+        q: "Which portal do I use — igpcms or prvs.sindhpolice.gov.pk?",
+        a: "Use igpcms.sindhpolice.gov.pk for a conduct complaint such as non-registration of an FIR or a bribe demand, and prvs.sindhpolice.gov.pk for a character or residence certificate for visa, immigration, employment or general verification.",
+      },
+      {
+        q: "What should I keep ready before filing a Sindh Police complaint?",
+        a: "Your CNIC number, the police station and date involved, and copies of any FIR, application receipt or officer details you hold. Save the reference number the system gives you for tracking.",
+      },
     ],
     related: ["sindh-safe-cities-authority", "sindh-ombudsman-complaint", "pdma-sindh", "sindh-high-court-cause-list"],
     keywords: "Sindh Police complaint 1715 IGPCMS character certificate PRVS police verification FIR not registered",
@@ -285,6 +297,18 @@ export const V3_INSTITUTIONS: HubInstitution[] = [
         q: "My plot is in DHA Karachi. Do I need SBCA approval?",
         a: "No. DHA and cantonment areas have their own approving authorities. Confirm jurisdiction before preparing a file so you apply to the right office.",
       },
+      {
+        q: "Where is an SBCA building permit case submitted?",
+        a: "Through SBCA's Single Window Facility / e-permit route linked from sbca.gos.pk, after confirming SBCA jurisdiction for the plot and that the proposed use matches the approved layout plan.",
+      },
+      {
+        q: "Why does a licensed architect or engineer submit the SBCA case?",
+        a: "The owner or attorney acts through a licensed architect or engineer who prepares and submits the proposal, with ownership documents and CNIC, lessor forwarding where required, and assessed fees paid by e-payment.",
+      },
+      {
+        q: "Which details should a buyer match before booking an SBCA-approved project?",
+        a: "The plot or file number and NOC details, and the approved floors against what is actually being sold — keeping the issued permit with its QR code. DHA and cantonment areas sit under their own authorities, not SBCA.",
+      },
     ],
     related: ["kmc-karachi", "sindh-excise-property-tax", "sindh-ombudsman-complaint", "sswmb-garbage-complaint"],
     keywords: "SBCA e-permit building plan approval Karachi Single Window Facility approved project NOC verification",
@@ -424,6 +448,18 @@ export const V3_INSTITUTIONS: HubInstitution[] = [
         q: "What if my complaint is not resolved?",
         a: "Follow up with the ticket number, and escalate through the Speak with Mayor form on kmc.gos.pk quoting that number, rather than filing a duplicate complaint that splits the record.",
       },
+      {
+        q: "Can I escalate a KMC complaint if nothing moves?",
+        a: "Yes — escalate with your 1339 ticket number through KMC's Speak with Mayor form, quoting the same ticket instead of filing duplicates. The portal does not promise a resolution time.",
+      },
+      {
+        q: "Why identify the responsible body before filing a Karachi civic complaint?",
+        a: "Filing against the wrong body delays the fix: KMC and towns handle major roads, drains, parks and encroachment, while garbage belongs to SSWMB and water and sewerage to KWSC.",
+      },
+      {
+        q: "Which body handles garbage, water and roads in Karachi?",
+        a: "SSWMB for garbage collection, KWSC for water and sewerage, and KMC or your town for major roads, drains, parks, parking and encroachment control. Log KMC matters on 1339.gos.pk with council, town and union council.",
+      },
     ],
     related: ["sswmb-garbage-complaint", "sbca-e-permit", "sindh-excise-property-tax", "sindh-ombudsman-complaint"],
     keywords: "KMC Karachi Metropolitan Corporation 1339 complaint portal municipal services tenders parking encroachment",
@@ -560,6 +596,18 @@ export const V3_INSTITUTIONS: HubInstitution[] = [
         q: "What if SSWMB does not act on my complaint?",
         a: "Follow up quoting the reference number, then escalate with your dated record and photographs to the board's district or head office, or to the Sindh Ombudsman if the failure continues.",
       },
+      {
+        q: "How do I register a garbage complaint with SSWMB?",
+        a: "Call helpline 1128, or use the official SSWMB Complaints app or sswmb.gos.pk. State district, town or union council, street and landmark, leave your mobile number, and save the complaint reference.",
+      },
+      {
+        q: "Where should I install the SSWMB complaints app from?",
+        a: "Only from SSWMB's official channels linked at sswmb.gos.pk, verifying the publisher — no genuine complaint channel asks for bank details, passwords or one-time codes.",
+      },
+      {
+        q: "Can I report a water or sewerage problem to SSWMB?",
+        a: "No — water and sewerage belong to KWSC, and roads and drains to KMC or towns. SSWMB runs garbage collection and disposal in Karachi and several other Sindh cities, so report each problem to its owner.",
+      },
     ],
     related: ["kmc-karachi", "sindh-ombudsman-complaint", "pdma-sindh", "sbca-e-permit"],
     keywords: "SSWMB complaint 1128 garbage collection Karachi Sindh Solid Waste Management Board app",
@@ -691,6 +739,18 @@ export const V3_INSTITUTIONS: HubInstitution[] = [
       {
         q: "Someone offered to delete my camera record for money. Is that possible?",
         a: "No. That is a fraud pattern. Footage is evidence handled through investigating officers, and no genuine channel sells deletion or challan clearance.",
+      },
+      {
+        q: "How does camera footage reach an investigation in Karachi?",
+        a: "Report the incident at the police station, give the investigating officer the exact location, date, time window and vehicle or person details, and ask the officer to request footage through SSCA's evidence-search channel. There is no public footage portal.",
+      },
+      {
+        q: "Why act quickly if Safe City footage may matter?",
+        a: "Surveillance recordings are overwritten over time, so the investigating officer's request to SSCA should go promptly, before the relevant recording is lost.",
+      },
+      {
+        q: "Which portal checks a Karachi traffic challan — SSCA or TRACS?",
+        a: "Sindh Police TRACS, not SSCA. The Safe Cities Authority builds the camera network and command centre; it issues no challans and offers no citizen lookup.",
       },
     ],
     related: ["sindh-police-services", "pdma-sindh", "sindh-ombudsman-complaint", "sindh-high-court-cause-list"],
@@ -826,6 +886,18 @@ export const V3_INSTITUTIONS: HubInstitution[] = [
       {
         q: "What does PDMA publish besides emergency news?",
         a: "Disaster management plans, hazard risk atlases, GIS and assessment maps, training and awareness material, and annual and monsoon reports, all on its official website.",
+      },
+      {
+        q: "Can I call PDMA 1736 instead of Rescue 1122 in an emergency?",
+        a: "No — 1736 is for disaster reporting and provincial assistance. If life is in immediate danger call Sindh Emergency Rescue Service 1122 first; police emergency is 15.",
+      },
+      {
+        q: "Why verify viral flood or weather messages before acting?",
+        a: "PDMA Sindh publishes official advisories, situation reports and risk maps on pdma.gos.pk for floods, drought and heatwaves — check viral disaster material against those advisories before acting on it.",
+      },
+      {
+        q: "Which number do I call — 1736, 1122 or 15?",
+        a: "1122 for immediate rescue, 15 for police emergency, and PDMA helpline 1736 for disaster reporting and provincial assistance, alongside reporting to your district administration or District Disaster Management Authority.",
       },
     ],
     related: ["sindh-police-services", "sswmb-garbage-complaint", "kmc-karachi", "sindh-ombudsman-complaint"],
@@ -964,6 +1036,18 @@ export const V3_INSTITUTIONS: HubInstitution[] = [
       {
         q: "What documents should I attach?",
         a: "A copy of your CNIC, your written complaint or Form A, and relevant documents including recent correspondence with the agency, arranged in date order.",
+      },
+      {
+        q: "Where can I file a Sindh Ombudsman complaint?",
+        a: "Online at complaints.mohtasibsindh.gov.pk, by email, by post on Form A, or in person — ordinarily within 3 months of the grievance, and free of charge.",
+      },
+      {
+        q: "Why approach the department's higher authority before the Ombudsman?",
+        a: "Keep that correspondence in date order and attach it: the Ombudsman investigates maladministration by Sindh government departments and institutions, and your paper trail shows what the department did or failed to do.",
+      },
+      {
+        q: "Which complaints fall outside the Sindh Ombudsman?",
+        a: "Federal bodies belong to the Wafaqi Mohtasib, and court matters and employees' own service grievances are outside this office. Sindh departments, commissions, corporations and institutions are its field.",
       },
     ],
     related: ["sindh-information-commission", "sindh-police-services", "kmc-karachi", "sindh-food-authority"],
@@ -1104,6 +1188,18 @@ export const V3_INSTITUTIONS: HubInstitution[] = [
         q: "Is this the same as complaining to the Sindh Ombudsman?",
         a: "No. The Information Commission deals with access to records under the 2016 Act. The Ombudsman deals with maladministration and service failure by Sindh departments.",
       },
+      {
+        q: "What records can I request under Sindh's Right to Information Act?",
+        a: "Records held by Sindh public bodies, described precisely in a written request to the designated official of the body holding the record, under the Sindh Transparency and Right to Information Act, 2016.",
+      },
+      {
+        q: "Where do I complain if a Sindh department refuses information?",
+        a: "To the Sindh Information Commission through rti.sindh.gov.pk, free of charge under section 11, after seeking internal review from the head of the public body and attaching the full paper trail.",
+      },
+      {
+        q: "Why request the record from the department before the Commission?",
+        a: "The Commission enforces the right; it is not the first counter. The Act expects request first, proof of submission, then internal review, and only then a Commission complaint, which it must decide within 45 days.",
+      },
     ],
     related: ["sindh-ombudsman-complaint", "sindh-police-services", "sindh-high-court-cause-list", "kmc-karachi"],
     keywords: "Sindh Information Commission RTI right to information complaint designated official transparency act 2016",
@@ -1242,6 +1338,18 @@ export const V3_INSTITUTIONS: HubInstitution[] = [
       {
         q: "Can SFA get my money back for a bad meal?",
         a: "No. SFA inspects, samples and can fine, suspend or seal a business. A refund or damages claim belongs in consumer court or negotiation with the seller.",
+      },
+      {
+        q: "Where do I report unsafe food in Sindh?",
+        a: "On WhatsApp 0330-0116553, helpline 021-99336115, by email, or through the online Complaint Cell at sfa.gos.pk — giving the business name, address, date, time and what was wrong.",
+      },
+      {
+        q: "Why preserve the product, packaging and receipt before complaining?",
+        a: "SFA regulates through inspections, sampling, licensing and enforcement, so the preserved product and receipt, with photographs, are the evidence its officers can act on.",
+      },
+      {
+        q: "Which licence does not cover a food business — expired or a previous owner's?",
+        a: "Neither: SFA licences are time-bound and non-transferable, so an expired licence or the previous owner's licence does not cover you. Confirm the current fee with SFA and pay only through the official challan.",
       },
     ],
     related: ["sindh-ombudsman-complaint", "sswmb-garbage-complaint", "kmc-karachi", "sindh-information-commission"],
@@ -1385,6 +1493,18 @@ export const V3_INSTITUTIONS: HubInstitution[] = [
         q: "Who publishes STEVTA students' results?",
         a: "Diploma results come from the Sindh Board of Technical Education, and trade-testing results as gazettes from the Sindh Trade Testing Board by centre and trade.",
       },
+      {
+        q: "Where do I submit my STEVTA admission form?",
+        a: "In person at the institute you are applying to, before the closing date, with attested documents from the form's checklist. There is no paid online shortcut; STEVTA's head office is at ST-19, Block-6, Gulshan-e-Iqbal, Karachi.",
+      },
+      {
+        q: "Why do attested documents decide STEVTA admission acceptance?",
+        a: "Eligibility, trades and dates change by session, and the form's checklist — CNIC or B-form, mark sheets, domicile and PRC where required, photographs — is what the institute checks before the merit list.",
+      },
+      {
+        q: "What happens after the STEVTA merit list?",
+        a: "Check the merit list for your institute and trade and complete enrolment if selected, paying fees only through the specified challan or channel and keeping the slip.",
+      },
     ],
     related: ["sindh-hec", "sindh-ombudsman-complaint", "sindh-information-commission", "sindh-food-authority"],
     keywords: "STEVTA admission Sindh DAE Matric Technical diploma short courses form institute",
@@ -1521,6 +1641,18 @@ export const V3_INSTITUTIONS: HubInstitution[] = [
       {
         q: "Does Sindh HEC handle university admissions?",
         a: "No. Admissions, transcripts and fees belong to each university. Sindh HEC's work is institutional support, grants and provincial higher-education coordination.",
+      },
+      {
+        q: "Why route a Sindh HEC grant application through my university?",
+        a: "Where institutional endorsement is required, the application goes through your university with complete supporting documents, within the announced window, using the current financial year's form from sindhhec.gov.pk.",
+      },
+      {
+        q: "Which HEC handles degree attestation — Sindh HEC or federal HEC?",
+        a: "Degree attestation and equivalence belong to the federal HEC. Sindh HEC focuses on Sindh public universities and degree-awarding institutes, with grants, conference and travel support and its own job openings.",
+      },
+      {
+        q: "What form should I use for a Sindh HEC grant this year?",
+        a: "The current financial year's form downloaded from sindhhec.gov.pk — grant forms and deadlines are set per financial year, so do not reuse an old form.",
       },
     ],
     related: ["stevta-admissions", "sindh-information-commission", "sindh-ombudsman-complaint", "sindh-high-court-cause-list"],
@@ -1659,6 +1791,18 @@ export const V3_INSTITUTIONS: HubInstitution[] = [
       {
         q: "Is property tax the same as tax on buying or selling property?",
         a: "No. Annual property tax is a recurring provincial levy. Federal transaction taxes and stamp duty on transfer are separate levies with their own records.",
+      },
+      {
+        q: "Where do I pay Sindh property tax now — Excise or my local council?",
+        a: "Collection devolved to local councils from 1 July 2024, so your current demand may come from the council, while the Excise tax portal at taxportal.excise.gos.pk still offers an online property tax payment route. Follow your current demand.",
+      },
+      {
+        q: "Can I pay Sindh property tax online with my account number?",
+        a: "Yes — open taxportal.excise.gos.pk, choose online property tax payment, enter the property tax account number from your demand notice or challan, verify owner, property, period and amount, then pay and save the receipt.",
+      },
+      {
+        q: "Why verify the owner and property before paying on the Excise portal?",
+        a: "A wrong account number pays someone else's tax. Check the displayed owner, property, period and amount against your previous challans before paying, and approach the collecting local council or Excise office for wrong records.",
       },
     ],
     related: ["kmc-karachi", "sbca-e-permit", "sindh-ombudsman-complaint", "sindh-information-commission"],
@@ -1799,6 +1943,18 @@ export const V3_INSTITUTIONS: HubInstitution[] = [
       {
         q: "Is there an official Sindh High Court app?",
         a: "The court advises using the Sindh High Court Mobile App (new version) from the Play Store, alongside advance case search, advocate-wise search and the cause list. Install only the genuine listing.",
+      },
+      {
+        q: "Can a district court case appear in the Sindh High Court cause list?",
+        a: "No — district court cases do not appear in High Court lists. The High Court of Sindh publishes cause lists seat by seat for its own cases, with status search at cases.shc.gov.pk.",
+      },
+      {
+        q: "Why recheck the cause list before the hearing?",
+        a: "Lists can be revised, so recheck for a revised list before travelling and confirm with counsel rather than relying on a screenshot.",
+      },
+      {
+        q: "Which seat's cause list should I open?",
+        a: "The seat where your case is pending — Karachi (principal), Sukkur, Hyderabad, Larkana or Mirpurkhas. Each seat publishes its own list on sindhhighcourt.gov.pk, and the wrong seat's list will not show your case.",
       },
     ],
     related: ["sindh-ombudsman-complaint", "sindh-information-commission", "sindh-police-services", "sindh-safe-cities-authority"],

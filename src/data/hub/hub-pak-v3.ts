@@ -180,6 +180,18 @@ export const V3_INSTITUTIONS: HubInstitution[] = [
       { q: "Where do I create a Pak Identity account?", a: "Registration happens inside the official Pak Identity mobile app; the website then accepts the same login." },
       { q: "How do I know the app is genuine?", a: "Check the store publisher line: it must read National Database & Registration Authority. Anything else is a copy, however similar the icon looks." },
       { q: "What should I keep after paying?", a: "Save the tracking ID with your CNIC number. Status checks and any delivery follow-up start from that ID." },
+      {
+        q: "Why does this guide not list NADRA CNIC fees?",
+        a: "Fee tables for CNIC services change by notification and conflict across secondary sites, so the only reliable figure is the amount shown on the Pak Identity payment screen before you pay. Confirm it there rather than trusting a quoted table.",
+      },
+      {
+        q: "Which CNIC services can I do through Pak Identity?",
+        a: "Renewal, modification, reprint, Smart NIC, NICOP and family certificates are the online services on id.nadra.gov.pk and the Pak Identity app. A first-ever CNIC is the exception — enrolment and biometrics must be finished at a NADRA centre.",
+      },
+      {
+        q: "What do I need before starting a Pak Identity application?",
+        a: "Your existing CNIC details, a mobile number and email you personally control, supporting documents for any detail you want changed, and a payment method accepted on the portal or app payment screen.",
+      },
     ],
     related: ["dgip-online-passport-renewal", "ecp-voter-check-8300", "pta-sim-check-cnic"],
     keywords: "NADRA Pak Identity id.nadra.gov.pk CNIC renewal online Smart CNIC NICOP tracking PakID app",
@@ -265,6 +277,18 @@ export const V3_INSTITUTIONS: HubInstitution[] = [
       { q: "Where do I collect the new passport?", a: "Inland applicants collect from the passport office chosen in the application. Home delivery is an overseas facility." },
       { q: "Can I log in with my NADRA account?", a: "Yes. Existing Pak Identity users can log in to the DGIP portal with the same username and password." },
       { q: "Is the online fee refundable if I make a mistake?", a: "DGIP treats submitted online fees as non-refundable and non-transferable, so review every field before paying." },
+      {
+        q: "How do I renew a Pakistani passport online from inside Pakistan?",
+        a: "Register at onlinemrp.dgip.gov.pk (or log in with Pak Identity credentials), start a renewal, choose processing speed, pages, validity and collection office, upload the photograph and scans as specified, pay the total shown and save the tracking reference.",
+      },
+      {
+        q: "What makes a passport ineligible for online renewal?",
+        a: "A first passport, a lost-passport case, or any personal detail that needs to change belongs at a passport office, not in the online lane. Online renewal inside Pakistan is only for an expired passport or one with under a year left, details unchanged.",
+      },
+      {
+        q: "Why is the DGIP fee not stated on this page?",
+        a: "Published fee tables conflict between old machine-readable and newer e-passport schedules, so no figure is quoted here. Confirm the total on the DGIP payment screen — after submission the online fee is non-refundable and non-transferable.",
+      },
     ],
     related: ["nadra-pak-identity-cnic", "opf-membership-overseas-pakistanis", "pakistan-citizen-portal"],
     keywords: "DGIP online passport renewal onlinemrp.dgip.gov.pk e-passport Pakistan passport office",
@@ -347,6 +371,18 @@ export const V3_INSTITUTIONS: HubInstitution[] = [
       { q: "How do I transfer my vote to a new area?", a: "Submit Form 21 to the District Election Commissioner for your new area before the electoral rolls are frozen for an election." },
       { q: "Which form corrects a wrong detail?", a: "Form 23 corrects particulars; Form 22 covers objection or deletion of an entry; Form 21 covers new registration and transfer." },
       { q: "Does the 8300 reply show my polling station?", a: "It shows electoral area, block code and serial number, and is used for polling information near elections. Re-check shortly before polling day." },
+      {
+        q: "Why did my vote not move when my CNIC address changed?",
+        a: "The electoral roll does not follow a CNIC address change automatically. Transferring your vote requires Form 21 submitted to the District Election Commissioner for the new area before the rolls are frozen for an election.",
+      },
+      {
+        q: "Can I check my voter registration without internet?",
+        a: "Yes — the 8300 service works by ordinary SMS on any mobile phone, with no internet, account or visit needed. Send your 13-digit CNIC without dashes or spaces and save the reply showing electoral area, block code and serial number.",
+      },
+      {
+        q: "Where do I submit ECP correction forms?",
+        a: "At the District Election Commissioner office, with a copy of your CNIC — keep the receipt. Forms 21, 22 and 23 can be downloaded from ecp.gov.pk: 21 for registration and transfer, 22 for objection or deletion, 23 for correcting particulars.",
+      },
     ],
     related: ["nadra-pak-identity-cnic", "pakistan-citizen-portal", "supreme-court-cause-list"],
     keywords: "ECP voter check 8300 SMS CNIC electoral roll block code Form 21 vote transfer ecp.gov.pk",
@@ -428,6 +464,18 @@ export const V3_INSTITUTIONS: HubInstitution[] = [
       { q: "Which form does a salaried person use?", a: "Form 114(I) when salary is the main income; mixed or business income goes in the standard Form 114(1)." },
       { q: "Why will IRIS not submit my return?", a: "Common blockers are validation errors, an unrun calculation, or a wealth statement whose unreconciled amount is not zero." },
       { q: "How do I prove I filed?", a: "Keep the IRIS acknowledgement slip, and check your name appears on the Active Taxpayers List after it updates." },
+      {
+        q: "Can a consultant file my IRIS return for me?",
+        a: "A consultant can prepare it, but register IRIS with your own mobile number and email even then — otherwise you lose control of the account, including its password and verification codes. FBR never asks for that password by phone or email.",
+      },
+      {
+        q: "What is the Form 116 wealth statement in IRIS?",
+        a: "It records your assets and liabilities as at 30 June alongside the return, and it must reconcile to zero before IRIS will submit. An unreconciled wealth statement is a common reason a return will not go through.",
+      },
+      {
+        q: "Why does filing matter if my employer already deducted tax?",
+        a: "Filing is what places you on the Active Taxpayers List — the filer status that lowers withholding on banking, vehicle and property transactions. Employer deduction alone does not create that status; the submitted return and acknowledgement slip do.",
+      },
     ],
     related: ["fbr-atl-filer-check", "smeda-sme-registration", "competition-commission-pakistan-complaint"],
     keywords: "FBR IRIS iris.fbr.gov.pk income tax return filing 114 wealth statement ATL filer Tax Asaan",
@@ -509,6 +557,18 @@ export const V3_INSTITUTIONS: HubInstitution[] = [
       { q: "I found a SIM I do not recognise. What now?", a: "Visit that operator's service centre with your original CNIC, say the SIM was issued without your consent, and disown it through biometric verification." },
       { q: "Can I check someone else's SIMs?", a: "No. The system reports only the count against a CNIC, and no official public service identifies another person's number." },
       { q: "Is the check free?", a: "The website check is free and needs no account. The SMS route uses an ordinary text message to 668." },
+      {
+        q: "Why should I check how many SIMs are on my CNIC?",
+        a: "A SIM issued against your CNIC is legally your SIM, whoever holds the phone. PTA's December 2026 messaging urged users to validate their SIMs and remove any they do not recognise, which the free count at cnic.sims.pk or by SMS to 668 makes possible.",
+      },
+      {
+        q: "Where do I disown an unknown SIM registered on my CNIC?",
+        a: "At that operator's service centre, with your original CNIC, through biometric verification. Keep the operator reference, and escalate to PTA's complaint channels if the operator does not act.",
+      },
+      {
+        q: "Which identity numbers work in the PTA SIM check?",
+        a: "A 13-digit CNIC without dashes is the standard input; NICOP and POC holders are also covered, and foreign nationals use the Foreign ID tab. The result shows the count per operator, never the numbers themselves.",
+      },
     ],
     related: ["pta-dirbs-imei-check", "nadra-pak-identity-cnic", "fia-complaint-online"],
     keywords: "PTA SIM check CNIC 668 cnic.sims.pk SIM information system disown SIM Pakistan",
@@ -591,6 +651,18 @@ export const V3_INSTITUTIONS: HubInstitution[] = [
       { q: "How does the SMS result work?", a: "Type FB, a space, then your roll number, and send it to 5050 after the result is declared." },
       { q: "What is the second annual examination?", a: "It is the supplementary session, declared separately from the first annual result, with its own search and gazette." },
       { q: "Is the online result official?", a: "It is provisional. The result card issued through your institution is the final record." },
+      {
+        q: "Where else can I see the FBISE result besides the portal?",
+        a: "The board also publishes an official gazette at fbise.edu.pk and runs an SMS service — FB, a space, then your roll number to 5050. Results are free on the board's own channels; a site charging to reveal marks is copying public data.",
+      },
+      {
+        q: "Why is the online FBISE result called provisional?",
+        a: "The portal and SMS results are an early view of the declared result. The final record is the result card issued through your institution, so keep the provisional copy for reference but rely on the card for admissions and records.",
+      },
+      {
+        q: "Which session should I select when checking my result?",
+        a: "The session you actually sat — first annual or second annual (supplementary) — together with your class, SSC or HSSC part. Each session is declared separately with its own search and gazette, so the wrong session returns nothing.",
+      },
     ],
     related: ["ibcc-attestation-equivalence", "nts-result-roll-number-slip", "hec-degree-attestation"],
     keywords: "FBISE result fbise.edu.pk roll number SSC HSSC Federal Board gazette 5050",
@@ -673,6 +745,18 @@ export const V3_INSTITUTIONS: HubInstitution[] = [
       { q: "I did O and A Levels. What do I need?", a: "An IBCC equivalence certificate placing your qualification at SSC or HSSC level; attestation of the foreign documents follows after equivalence." },
       { q: "Does IBCC attest university degrees?", a: "No. Bachelor's and higher degrees are attested by the Higher Education Commission." },
       { q: "How can an embassy verify my attestation?", a: "IBCC attestations carry a QR code verifiable through IBCC's online verification facility." },
+      {
+        q: "Where do I apply for IBCC attestation?",
+        a: "On the IBCC attestation portal reached from ibcc.edu.pk, after your issuing board has verified the document and sent that verification to IBCC online. You then choose appointment, courier, express or e-attestation as offered in the application.",
+      },
+      {
+        q: "Why must the board verify my certificate before IBCC attests it?",
+        a: "IBCC attests only after the issuing board confirms the document online, so booking IBCC first wastes the appointment. The board verification is the proof IBCC relies on for SSC, HSSC, diploma certificates and mark sheets.",
+      },
+      {
+        q: "Which documents do I need for IBCC equivalence of a foreign qualification?",
+        a: "Foreign transcripts and proof of the awarding institution's recognition, alongside the usual originals and CNIC copies the application asks for. Equivalence places foreign and O/A Level qualifications up to HSSC level; degrees belong to HEC.",
+      },
     ],
     related: ["fbise-result-check", "hec-degree-attestation", "nts-result-roll-number-slip"],
     keywords: "IBCC attestation equivalence ibcc.edu.pk matric intermediate O Level A Level board verification",
@@ -756,6 +840,18 @@ export const V3_INSTITUTIONS: HubInstitution[] = [
       { q: "What are NAT and GAT for?", a: "NAT supports undergraduate admissions and GAT General supports MS and MPhil admissions at participating universities." },
       { q: "How long is my score valid?", a: "Validity is stated by NTS for each test, commonly one year for NAT and GAT; confirm on your project page before planning admissions." },
       { q: "I passed an NTS recruitment test. Am I hired?", a: "Not yet. NTS publishes the test result; the employer issues the merit list, interview calls and appointments." },
+      {
+        q: "Can I check my NTS result with my CNIC instead of roll number?",
+        a: "Yes — the project result page at nts.org.pk searches by roll number or CNIC, and the candidate portal at portal.nts.org.pk holds your result card after you sign in. Result cards are free on the NTS website.",
+      },
+      {
+        q: "Why is an NTS recruitment result not a job offer?",
+        a: "NTS runs the screening test and publishes a provisional result; the hiring organisation controls the merit list, interviews and appointment. Passing the test puts you in the employer's process, it does not appoint you.",
+      },
+      {
+        q: "Which details should I verify on my NTS roll number slip?",
+        a: "Your name, CNIC, test centre and reporting time, checked as soon as the e-slip is issued on portal.nts.org.pk. Carry the printed slip and original CNIC on test day.",
+      },
     ],
     related: ["fbise-result-check", "ibcc-attestation-equivalence", "hec-degree-attestation"],
     keywords: "NTS result roll number slip nts.org.pk NAT GAT portal.nts.org.pk candidate portal",
@@ -839,6 +935,18 @@ export const V3_INSTITUTIONS: HubInstitution[] = [
       { q: "What evidence should I attach?", a: "Copies of receipts, letters and screenshots showing numbers, dates and amounts, with a clear dated account of what happened." },
       { q: "Does filing a complaint cost anything?", a: "No. Filing is free; anyone charging to submit the form for you is not acting for the agency." },
       { q: "I just transferred money to a scammer. What first?", a: "Call your bank immediately to attempt a freeze, preserve all messages and receipts, then report the cybercrime to NCCIA." },
+      {
+        q: "How do I decide between FIA and NCCIA for my complaint?",
+        a: "Federal offences such as corruption, human trafficking, immigration offences and bank or corporate fraud go to FIA at complaint.fia.gov.pk. Cybercrime and online fraud go to the National Cyber Crime Investigation Agency (NCCIA) since the 2025 PECA amendment — the FIA form's categories do not include online fraud.",
+      },
+      {
+        q: "Can I track an FIA complaint after submitting it?",
+        a: "Yes — save the reference number issued at submission and use Check Complaint Status on complaint.fia.gov.pk. Filing is free, and no officer needs your PIN or one-time code to register the complaint.",
+      },
+      {
+        q: "Why are FIA helpline numbers not listed here?",
+        a: "Helpline numbers in older guides conflict after the cybercrime move to NCCIA, so none is quoted. Use the contact channels published on fia.gov.pk and the NCCIA website instead of a forwarded number.",
+      },
     ],
     related: ["pta-sim-check-cnic", "pakistan-citizen-portal", "pemra-complaint-tv-channel"],
     keywords: "FIA complaint online complaint.fia.gov.pk cybercrime NCCIA report fraud Pakistan",
@@ -922,6 +1030,18 @@ export const V3_INSTITUTIONS: HubInstitution[] = [
       { q: "How do I recharge my M-Tag?", a: "At M-Tag booths and through supported banking apps and mobile wallets; balance and deductions are visible in the One Network app." },
       { q: "What are the current motorway toll rates?", a: "Rates are notified by NHA by route and vehicle class and revised periodically. Check nha.gov.pk and the plaza board rather than copied tables." },
       { q: "What happens if my balance is too low?", a: "Surcharge arrangements have applied to untagged or low-balance vehicles and their status has been disputed; keep sufficient balance loaded to avoid the issue entirely." },
+      {
+        q: "Why must the vehicle be present for M-Tag registration?",
+        a: "The M-Tag is an RFID sticker fitted inside the windscreen at registration, linked to that vehicle's record and prepaid balance. A purely online M-Tag with no booth visit is not how issuance works, so bring the vehicle itself.",
+      },
+      {
+        q: "Which documents do I bring to an M-Tag booth?",
+        a: "Your original CNIC, the vehicle registration book or smart card, the vehicle, and a mobile number for the tag account and alerts. Before leaving, verify the recorded registration number matches your plate.",
+      },
+      {
+        q: "Why are M-Tag fees and toll rates not quoted here?",
+        a: "Tag fees, minimum balances, toll rates and surcharge percentages conflict across current reports, so confirm them at the booth and on nha.gov.pk. Keep the receipt for any disputed plaza charge — disputes are settled from records.",
+      },
     ],
     related: ["cda-islamabad-complaint-building-control", "ndma-disaster-alerts", "pakistan-citizen-portal"],
     keywords: "NHA M-Tag registration motorway toll nha.gov.pk One Network recharge balance",
@@ -1002,6 +1122,18 @@ export const V3_INSTITUTIONS: HubInstitution[] = [
       { q: "Where are WAPDA jobs and tenders announced?", a: "On wapda.gov.pk and in newspaper advertisements, each with its own eligibility, method and closing date." },
       { q: "Who sets electricity tariffs?", a: "Tariffs are determined through NEPRA and government policy, then applied by your DISCO on the bill." },
       { q: "Where do I check reservoir and release information?", a: "WAPDA publishes dam and reservoir updates through its official channels; evacuation and safety instructions come from disaster authorities and district administration. Checking the release for your nearest dam during high-flow weeks, alongside the river forecast, gives a household downstream a clearer picture than either source alone, especially before travelling near rivers." },
+      {
+        q: "Can WAPDA correct my electricity bill or meter problem?",
+        a: "No — WAPDA does not issue household electricity bills and cannot correct one. Meters, billing and supply complaints belong to your regional DISCO; take your DISCO reference number to the DISCO, not to WAPDA.",
+      },
+      {
+        q: "How do I apply for a WAPDA job or tender safely?",
+        a: "Start at wapda.gov.pk, open the careers or tender section, and follow the official advertisement's eligibility, method and closing date exactly. No payment to any individual secures a WAPDA job or tender.",
+      },
+      {
+        q: "Which dams is WAPDA building now?",
+        a: "Alongside operating Tarbela and Mangla, WAPDA's new projects include Diamer Basha, Mohmand and Dasu. Completion timelines change, so quote current WAPDA releases rather than old project boards or forwarded posts.",
+      },
     ],
     related: ["ndma-disaster-alerts", "pakistan-bureau-of-statistics", "pakistan-citizen-portal"],
     keywords: "WAPDA wapda.gov.pk dams Tarbela Mangla hydropower Diamer Basha Mohmand Dasu",
@@ -1081,6 +1213,18 @@ export const V3_INSTITUTIONS: HubInstitution[] = [
       { q: "What is NDMA's contact number?", a: "The website lists UAN 051-111-157-157, along with a WhatsApp number and email. Local rescue remains the first call in immediate danger." },
       { q: "Who handles relief in my district?", a: "Provincial disaster authorities and district administration assess losses and distribute relief, coordinated and supported federally by NDMA." },
       { q: "Can earthquakes be predicted by NDMA?", a: "No authority can reliably predict an earthquake's date and magnitude. Preparedness, not prediction, is the protection: secure heavy furniture, agree a family meeting point, keep torches and medicines reachable, and teach children the drop, cover and hold response before any tremor tests it." },
+      {
+        q: "How do I read an NDMA advisory before acting on it?",
+        a: "Open the alerts or advisories section at ndma.gov.pk, check the advisory date and the period it covers, then read the affected districts, severity and protective actions for your hazard. Old advisories recirculate during new weather spells.",
+      },
+      {
+        q: "Why does NDMA not forecast the weather itself?",
+        a: "Forecasting is the Pakistan Meteorological Department's job; NDMA turns hazard information into national alerts, early-warning coordination and relief support. Follow PMD for the forecast and your PDMA and district administration for local instructions.",
+      },
+      {
+        q: "Which authority should I call first in immediate danger?",
+        a: "Local rescue first. NDMA's UAN 051-111-157-157, shown on ndma.gov.pk, is for information and coordination, while provincial PDMAs, district administration and rescue services act on the ground.",
+      },
     ],
     related: ["wapda-dams-hydropower", "nha-m-tag-registration", "pakistan-citizen-portal"],
     keywords: "NDMA alerts advisories ndma.gov.pk disaster early warning flood heatwave Pakistan",
@@ -1161,6 +1305,18 @@ export const V3_INSTITUTIONS: HubInstitution[] = [
       { q: "Who conducts Pakistan's census?", a: "The Pakistan Bureau of Statistics conducts the population and housing census and publishes its results in stages." },
       { q: "What is the SPI?", a: "The Sensitive Price Indicator is a weekly PBS measure of essential items, weighted toward lower-income households." },
       { q: "How should I cite a PBS figure?", a: "Name the indicator, reference period, release date and whether it is year-on-year, month-on-month or an average. That single habit separates a citable statistic from a number that cannot be checked, and it protects your own argument when the next month's release revises the story." },
+      {
+        q: "Can I download PBS data without an account?",
+        a: "Yes — public releases and tables at pbs.gov.pk need no account. Choose the subject area (prices, census, trade, labour), open the dated release for your period and download the full tables, including the methodology note for research use.",
+      },
+      {
+        q: "Why must CPI, SPI and WPI not be swapped for each other?",
+        a: "They measure different baskets: CPI is the monthly consumer inflation headline with national, urban and rural values, SPI is a weekly essential-items measure weighted to lower-income households, and WPI tracks wholesale prices. Quoting one as another misstates the release.",
+      },
+      {
+        q: "Which PBS population figure should I quote?",
+        a: "Check whether the number is an estimate, a provisional count or a final census result, and cite the year and table with it. PBS conducts the population and housing census and publishes results in stages, so the stage matters as much as the figure.",
+      },
     ],
     related: ["fbr-iris-return-filing", "smeda-sme-registration", "competition-commission-pakistan-complaint"],
     keywords: "Pakistan Bureau of Statistics pbs.gov.pk CPI inflation census population SPI WPI",
@@ -1242,6 +1398,18 @@ export const V3_INSTITUTIONS: HubInstitution[] = [
       { q: "My case is registered but has no date. Why?", a: "Registration and fixation are separate stages. The case status shows the stage; only the cause list shows a hearing date once fixed." },
       { q: "Why did my constitutional case disappear from the lists?", a: "Constitutional matters transferred to the Federal Constitutional Court after the 27th Amendment in November 2025; check that court's services." },
       { q: "Are future hearing dates final?", a: "Dates beyond the current week are provisional. Recheck the final and supplementary lists before travelling." },
+      {
+        q: "What do I need to search Supreme Court case status?",
+        a: "The case type, number and year plus the registry where it was filed — Islamabad, Lahore, Karachi, Peshawar or Quetta. If the number is unknown, advanced search by party name is the alternative route on the court's website.",
+      },
+      {
+        q: "Can I rely on a Supreme Court hearing date next month?",
+        a: "Treat dates beyond the current week as provisional. Download the weekly final cause list for your registry, check supplementary lists during the week, and recheck the evening before any hearing date before travelling.",
+      },
+      {
+        q: "Which list shows whether my case is actually fixed for hearing?",
+        a: "The cause list, not the case status. Registration and fixation are separate stages: status shows where the case stands, while the weekly final and supplementary cause lists show a hearing date once the case is fixed before a bench.",
+      },
     ],
     related: ["islamabad-high-court-case-status", "ecp-voter-check-8300", "pakistan-citizen-portal"],
     keywords: "Supreme Court Pakistan cause list case status supremecourt.gov.pk scp.gov.pk registry judgment",
@@ -1323,6 +1491,18 @@ export const V3_INSTITUTIONS: HubInstitution[] = [
       { q: "What do adj, dnp, W/O and L/O mean?", a: "Adjourned, dismissed for non-prosecution, wait for order, and left over respectively. The signed order remains the authoritative record." },
       { q: "Can I search district court cases on the same portal?", a: "Yes. The system also covers Islamabad district courts East and West and special courts and tribunals." },
       { q: "How do I track a certified copy application?", a: "Use the copy status facility on the IHC website with your copying branch receipt number." },
+      {
+        q: "Why might my IHC hearing date change after I see it online?",
+        a: "Only the current week's hearing dates are confirmed; dates beyond that are provisional and may change. Recheck the cause list on the hearing morning and confirm your case and serial position before travelling.",
+      },
+      {
+        q: "Which courts does mis.ihc.gov.pk cover besides the High Court?",
+        a: "The same MIS portal covers Islamabad district courts East and West, special courts and tribunals, so select the right court before searching by case number, title, FIR number, parties or diary number.",
+      },
+      {
+        q: "What should I do if my case data on the IHC portal looks wrong?",
+        a: "Portal data is guidance — the court record and signed order govern where they differ. Recheck the list, then contact the case branch if data is missing or wrong rather than acting on the portal entry alone.",
+      },
     ],
     related: ["supreme-court-cause-list", "cda-islamabad-complaint-building-control", "pakistan-citizen-portal"],
     keywords: "Islamabad High Court case status cause list mis.ihc.gov.pk IHC diary number copy status",
@@ -1405,6 +1585,18 @@ export const V3_INSTITUTIONS: HubInstitution[] = [
       { q: "Do I need CDA approval to build in Islamabad?", a: "Yes. Construction, alteration or occupancy in ICT requires prior CDA approval under the CDA Ordinance and building control regulations." },
       { q: "How do I check if a housing project is approved?", a: "Ask for its layout plan approval and NOC, then verify the status directly with CDA's building and housing control directorate before investing." },
       { q: "What is the difference between CDA and MCI?", a: "CDA handles planning, land, building control and major development; Metropolitan Corporation Islamabad runs many municipal services. CDA grievance handling covers complaints about both." },
+      {
+        q: "Where do I file a CDA complaint, and what does it cost?",
+        a: "At complaints.cda.gov.pk, after creating an account with your name, CNIC, email and mobile number. No fee is charged to file; a payment demand to expedite repairs or closure is not CDA process.",
+      },
+      {
+        q: "Why verify CDA building approval before buying in Islamabad?",
+        a: "Construction, alteration or occupancy in ICT without prior CDA approval is illegal under CDA's regulations and risks enforcement. Ask for the layout plan approval and NOC, then verify status with CDA building control before building or investing.",
+      },
+      {
+        q: "Which body handles municipal services — CDA or MCI?",
+        a: "Many municipal services now sit with Metropolitan Corporation Islamabad, while CDA handles planning, land, building control and major development under the CDA Ordinance 1960. CDA's complaint system covers grievances about both.",
+      },
     ],
     related: ["islamabad-high-court-case-status", "nha-m-tag-registration", "pakistan-citizen-portal"],
     keywords: "CDA Islamabad complaints.cda.gov.pk building control approval illegal construction cda.gov.pk",
@@ -1487,6 +1679,18 @@ export const V3_INSTITUTIONS: HubInstitution[] = [
       { q: "What if the pack details do not match the index?", a: "Keep the pack and receipt, note the batch number, and report a product quality defect through DRAP's safety reporting on dra.gov.pk." },
       { q: "How do I report a side effect?", a: "Tell your doctor or pharmacist, and report through DRAP's Med Vigilance e-reporting system with the medicine and batch details." },
       { q: "What is DRAP's official website?", a: "dra.gov.pk — note the spelling. The authority is the Drug Regulatory Authority of Pakistan, established under the DRAP Act 2012." },
+      {
+        q: "Can a medicine missing from the DRAP index still be legal?",
+        a: "The Registered Drugs Index is a provisional list and may contain errors, so a missing record is a reason to ask and report, not proof of a crime by itself. Compare brand, generic, strength and registration number from the pack before concluding anything.",
+      },
+      {
+        q: "Where do I check DRAP recalls and safety alerts?",
+        a: "Through dra.gov.pk — check its recall and rapid alerts if your medicine is named in reports, and report quality defects or side effects through DRAP's safety and Med Vigilance reporting with the batch number from the pack.",
+      },
+      {
+        q: "Why is the spelling dra.gov.pk important?",
+        a: "DRAP's official domain is dra.gov.pk, and lookalike domains trade on the authority's name. Registration and price checks should start from that address, not from a similarly spelled site.",
+      },
     ],
     related: ["nih-islamabad-services", "pemra-complaint-tv-channel", "pakistan-citizen-portal"],
     keywords: "DRAP dra.gov.pk medicine registration check PharmaPrice fake medicine report Pakistan",
@@ -1567,6 +1771,18 @@ export const V3_INSTITUTIONS: HubInstitution[] = [
       { q: "Can the public use NIH services directly?", a: "Yes, services such as diagnostic laboratories and the allergy centre serve the public; specialised reference tests usually arrive through hospitals and health departments." },
       { q: "Does NIH vaccinate children?", a: "NIH produces vaccines and biologicals; childhood immunisation is delivered through EPI health facilities and outreach sessions." },
       { q: "Why do outbreak confirmations mention NIH?", a: "Its reference laboratories confirm priority diseases for the national surveillance system, so confirmed-case announcements rest on its testing. That confirmation step is deliberately slower than rumour, and the gap between a suspected case and a confirmed one is where misinformation usually grows fastest and does the most damage." },
+      {
+        q: "How do I use NIH diagnostic or allergy services?",
+        a: "Confirm timings, referral requirements and fees on nih.org.pk or by phone first, then travel to Park Road, Chak Shahzad, Islamabad with previous reports and prescriptions. Specialised reference tests usually arrive through a hospital or health department referral.",
+      },
+      {
+        q: "Which NIH services are for the public and which are national programmes?",
+        a: "Diagnostic laboratories and the allergy centre serve the public directly. Disease surveillance, reference laboratories, vaccine production and research are national functions under the Ministry of National Health Services — childhood vaccination itself is delivered through EPI facilities, not walk-in at NIH.",
+      },
+      {
+        q: "Why confirm NIH timings before travelling from another city?",
+        a: "Service timings and test availability change, so a long trip on old information can end at a closed counter. Check nih.org.pk first, and during outbreaks trust NIH and health ministry confirmations over social media case counts.",
+      },
     ],
     related: ["drap-medicine-registration-check", "ndma-disaster-alerts", "pakistan-citizen-portal"],
     keywords: "NIH Islamabad nih.org.pk National Institute of Health allergy centre diagnostic laboratory vaccine",
@@ -1648,6 +1864,18 @@ export const V3_INSTITUTIONS: HubInstitution[] = [
       { q: "Where are Councils of Complaints located?", a: "Islamabad, Lahore, Karachi, Quetta and Peshawar, covering their respective regions." },
       { q: "Can PEMRA act on social media content?", a: "No. PEMRA regulates its licensed TV, radio and cable operators; online platforms fall under other laws and agencies." },
       { q: "Can media employees complain to PEMRA?", a: "Yes. Since the 2023 amendment, Councils of Complaints also review electronic media employees' complaints about unpaid wages and dues. Employees should attach appointment letters, salary slips and bank records showing the shortfall, so the council can test the claim against documents rather than assertions." },
+      {
+        q: "Why should I note the exact broadcast time in a PEMRA complaint?",
+        a: "PEMRA acts on a specific broadcast, so the channel, programme or advert, date and exact time identify what was aired, backed by any recording or screenshots. File through one route — helpline 0800-73672, the PEMRA app, or your regional Council of Complaints — and keep the complaint number.",
+      },
+      {
+        q: "Which media does PEMRA not regulate?",
+        a: "Newspapers, social media and streaming services sit outside PEMRA. Its licence regime covers television channels, FM radio stations and cable distribution operators, so a complaint about a licensed broadcaster or cable operator is the kind it can act on.",
+      },
+      {
+        q: "Can a cable subscriber complain about an illegal cable operation?",
+        a: "Yes — illegal cable operation is within PEMRA's remit over cable distribution operators. Note the operator name, your area and the dates of the problem, then file on 0800-73672 or through the PEMRA app.",
+      },
     ],
     related: ["fia-complaint-online", "competition-commission-pakistan-complaint", "pakistan-citizen-portal"],
     keywords: "PEMRA complaint 0800-73672 pemra.gov.pk TV channel cable operator Council of Complaints",
@@ -1729,6 +1957,18 @@ export const V3_INSTITUTIONS: HubInstitution[] = [
       { q: "Does CCP handle my faulty product refund?", a: "No. Individual purchase disputes belong in consumer courts. CCP acts on market conduct such as cartels, abuse of dominance and deceptive marketing." },
       { q: "What counts as deceptive marketing?", a: "False approval claims, misleading advertisements, hidden charges and similar practices that misrepresent goods or services to consumers." },
       { q: "When must a merger be notified to CCP?", a: "Mergers above statutory thresholds need pre-merger notification and clearance through CCP's systems; confirm current thresholds on cc.gov.pk." },
+      {
+        q: "Where do I send evidence of price-fixing or misleading advertising?",
+        a: "To the Competition Commission through cc.gov.pk, or by email to complaints@cc.gov.pk and miu@cc.gov.pk, with the business name, dates, location and supporting material such as advertisements, invoices or price lists attached.",
+      },
+      {
+        q: "Why do parallel prices alone not prove a cartel?",
+        a: "Similar prices can have ordinary market explanations, so CCP needs documents and facts, not only suspicion. Send the evidence of coordination — dates, correspondence, price lists — rather than a bare claim that prices look alike.",
+      },
+      {
+        q: "Can anyone alert CCP, or only businesses?",
+        a: "Anyone can alert the commission, which may enquire on its own. A formal complaint with prescribed particulars and the regulated filing fee is filed by an undertaking or a registered association of consumers; confirm the current fee from CCP guidance before filing.",
+      },
     ],
     related: ["pemra-complaint-tv-channel", "smeda-sme-registration", "fbr-iris-return-filing"],
     keywords: "Competition Commission Pakistan CCP cc.gov.pk complaint price fixing deceptive marketing cartel",
@@ -1809,6 +2049,18 @@ export const V3_INSTITUTIONS: HubInstitution[] = [
       { q: "Does SMEDA give loans?", a: "No. SMEDA facilitates and guides; banks appraise and issue loans, including under government schemes." },
       { q: "What free tools does SMEDA offer?", a: "Financial calculators, an accounting package, a consultant database, a banking products database and e-learning through its website." },
       { q: "Why formalise a small business?", a: "Registration, accounts and tax records improve access to bank finance, buyers and government support programmes that ask for documented enterprises. Formalisation is therefore not paperwork for its own sake; it is the evidence trail that lets strangers trust your business with money and orders." },
+      {
+        q: "Where do I register my SME with SMEDA?",
+        a: "Through the SME Registration Portal (SMERP), reached from the registration link on smeda.org.pk. Registration is free and records owner and business particulars — owner CNIC and contact details, business name, sector, location and size.",
+      },
+      {
+        q: "Can SMEDA arrange a loan for my business?",
+        a: "SMEDA facilitates finance but does not lend. It points you to its banking products database and guidance; the loan itself is appraised and issued by a bank under its own or a government scheme.",
+      },
+      {
+        q: "Which SMEDA tools help before starting a business?",
+        a: "The pre-feasibility studies are the starting point — a template of investment, costs, market and returns for a sector, localised with your own figures — backed by financial calculators, an accounting package, and consultant and banking databases on smeda.org.pk.",
+      },
     ],
     related: ["fbr-iris-return-filing", "competition-commission-pakistan-complaint", "pakistan-bureau-of-statistics"],
     keywords: "SMEDA smeda.org.pk SME registration SMERP pre-feasibility small business Pakistan",
@@ -1890,6 +2142,18 @@ export const V3_INSTITUTIONS: HubInstitution[] = [
       { q: "How long is the OPF membership card valid?", a: "Five years, after which it is renewable." },
       { q: "What documents do I need?", a: "A copy of your valid passport, the protectorate seal page if you are a compulsory member, and identity and family documents as the application requires." },
       { q: "What benefits does membership give my family?", a: "Access to OPF education, housing, welfare, facilitation and complaint services, each under its own eligibility rules. Because each service is applied for separately, families should watch OPF announcements for housing balloting, admission quotas and welfare windows instead of assuming membership alone enrols them." },
+      {
+        q: "Where do I join OPF and pay the membership fee?",
+        a: "Through the membership section at opf.org.pk: register on the OPF web portal, complete personal and family details, upload passport and identity documents, and pay through OPF's official gateway or a pay order in OPF's favour — never to a personal account.",
+      },
+      {
+        q: "Why check compulsory status before paying for voluntary membership?",
+        a: "Pakistanis who went abroad after 23 March 1979 on protected work visas through the Protectorate of Emigrants, BE&OE or OEC are already compulsory members. Paying the Rs 10,000 voluntary fee without checking could pay twice for the same membership.",
+      },
+      {
+        q: "Can my family in Pakistan use OPF services on my membership?",
+        a: "Yes — membership connects your dependents to OPF education, housing, welfare, facilitation and complaint services, each under its own eligibility rules. Keep the membership card details with your family and note its five-year validity.",
+      },
     ],
     related: ["dgip-online-passport-renewal", "nadra-pak-identity-cnic", "pakistan-citizen-portal"],
     keywords: "OPF membership opf.org.pk Overseas Pakistanis Foundation card voluntary compulsory",

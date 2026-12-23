@@ -33,6 +33,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://www.kpbte.edu.pk/Pages/Result.aspx",
     officialLabel: "kpbte.edu.pk",
+    lastUpdated: "2026-12-23",
     blurb:
       "Check KPBTE results by roll number — DAE and other technical exams for KP, Islamabad, AJK and Gilgit-Baltistan.",
     title: "KPBTE Peshawar Result by Roll Number — PakPortalOnline",
@@ -89,6 +90,18 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
         q: "Where is the KPBTE office?",
         a: "Plot 22, Sector B-1, Phase-V, Hayatabad, Peshawar. Phone 091-9217410, email contact@kpbte.edu.pk.",
       },
+      {
+        q: "What examinations does KPBTE publish results for?",
+        a: "Technical and commerce examinations such as the DAE Annual Examination 2026, listed on the result page at kpbte.edu.pk/Pages/Result.aspx with a Search by Roll No. option and a Gazette.",
+      },
+      {
+        q: "Why pick the examination before entering my KPBTE roll number?",
+        a: "The page is organised as an examination list first: the same roll number under the wrong examination heading tells you nothing. Choose your examination, then search by roll number, and cross-check in the Gazette if in doubt.",
+      },
+      {
+        q: "What should I save from my KPBTE result?",
+        a: "The result or Gazette entry once found — technical admissions, apprenticeships and job applications ask for these marks repeatedly, while the board's issued documents remain the formal record. Checking is free; never pay anyone for it.",
+      },
     ],
     related: [
       "kp-trade-testing-board-result",
@@ -110,6 +123,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://www.kpttb.gov.pk/results/",
     officialLabel: "kpttb.gov.pk",
+    lastUpdated: "2026-12-23",
     blurb:
       "KP Trade Testing Board results — gazette-style lists by institute with roll number, marks and Pass/Fail.",
     title: "KP Trade Testing Board Result — Gazette Lists",
@@ -166,6 +180,18 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
         q: "When was the KP Trade Testing Board reconstituted?",
         a: "By the KP Trade Testing Board Act 2025, notified on 19 May 2025. The board was first established in 1994.",
       },
+      {
+        q: "Where are KP Trade Testing Board results published?",
+        a: "On the results page at kpttb.gov.pk/results/, as gazette-style lists by institute showing roll number, name, father's name, registration number, marks and Pass/Fail.",
+      },
+      {
+        q: "Why is my institute the first port of call if my name is missing?",
+        a: "Candidates come through institutes, and DIT registration and results likewise go through them, so a missing name or wrong detail is corrected through the channel that sent your registration to the board.",
+      },
+      {
+        q: "Which board holds a DAE result — KP Trade Testing Board or KPBTE?",
+        a: "DAE and technical board examinations belong to KPBTE. The KP Trade Testing Board runs trade tests and issues certificates for candidates through institutes.",
+      },
     ],
     related: [
       "kpbte-peshawar-result",
@@ -195,7 +221,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
     ctaNote: "You are leaving PakPortalOnline for the official KP-RETP portal. Confirm the current round, amount and dates there before registering.",
     hideCtaUrl: true,
     ogImage: "/og-welfare-support.png",
-    lastUpdated: "2026-12-14",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "KP-RETP Youth Grant — eligibility, apply online and status FAQs",
     quickFacts: [
@@ -290,6 +316,9 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { q: "Do I need a medical fitness certificate for the grant?", a: "The portal marks that certificate, and parent/guardian consent, as applicable for Job Market Induction only." },
       { q: "My application is pending or rejected. Where do I complain?", a: "Use KP-RETP's grievance channel: phone 091-9217957/59 or email grm@kpretp.gov.pk, with your CNIC, qualification and application details ready." },
       { q: "Can an agent apply on my behalf for a fee?", a: "No fee or agent is stated on the official pages. Apply yourself on retp.kptevta.gov.pk and never pay for submission or \"release\" of payment." },
+      { q: "Where do I apply for the KP-RETP Youth Grant?", a: "Only through retp.kptevta.gov.pk, typing the address yourself rather than following a forwarded link. Register with details exactly as on your CNIC, keeping qualification certificate and CNIC ready." },
+      { q: "Why do mismatched names or an expired CNIC delay a RETP case?", a: "Eligibility turns on KP domicile, valid CNIC, a named qualification completed in 2023 or later and the age band, so unreadable uploads or name differences between CNIC and certificate stall verification. Resolve mismatches through the issuing board." },
+      { q: "Which KP-RETP track is startup capital and which is job placement?", a: "The Youth Grant is startup capital for self-employment after a TVET qualification; the separate Job Market Integration / Induction (OJT) track is placement and on-the-job training with employers. A KP-TEVTA course itself is training, not grant money." },
     ],
     related: ["kp-ehsaas-naujawan-loan", "kp-trade-testing-board-result", "kpbte-peshawar-result", "dastak-kp-citizen-portal"],
     keywords: "KP-RETP youth grant, KP RETP grant apply online, KP-TEVTA grant, retp.kptevta.gov.pk, startup capital KP technical graduates, kp-retp youth grant apply online",
@@ -316,7 +345,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
     hideCtaUrl: true,
     ogImage: "/og-welfare-support.png",
     usesUrdu: true,
-    lastUpdated: "2026-12-13",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "KP Sahara Card widow search questions families ask",
     quickFacts: [
@@ -439,6 +468,8 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { q: "What if my fingerprints do not verify?", a: "The form allows the fund to be issued to another close relative with the widow's permission. Arrange this through your Local Zakat Committee, not through an agent." },
       { q: "My record does not appear in the widow search. What should I do?", a: "First check the timing — information is expected about one month after the submission deadline. If it is still missing after that, take your copy of the form to your Local Zakat Committee chairman, then to the District Zakat Committee." },
       { q: "Why are existing beneficiaries being checked again?", a: "In November 2026 the provincial government ordered fresh scrutiny of Sahara Card beneficiaries to ensure genuinely deserving widows are selected. Keep your documents current and respond through your committee if verification is requested." },
+      { q: "Where do I register for the Sahara Card and where do I search my record?", a: "Registration is a free paper form through your Local Zakat Committee, not an online application. The online part is the ZMIS widow search by CNIC on the department's swkpk.gov.pk domain, about one month after the form submission date." },
+      { q: "What happens if my Sahara Card form is incomplete?", a: "It will not be put through scrutiny at all. The compulsory attachments are a copy of the widow's computerised CNIC, verified NADRA Family Registration Certificate and her late husband's death certificate." },
     ],
     related: ["kp-sehat-card-plus-eligibility", "kp-ehsaas-naujawan-loan", "kp-retp-youth-grant"],
     keywords: "KP Sahara Card widow search ZMIS Zakat beneficiary CNIC kp sahara card widow search by cnic",
@@ -464,7 +495,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
     ctaNote: "Leaving PakPortalOnline takes you to the programme's official website, where eligibility, hospital and coverage information must be confirmed before treatment.",
     hideCtaUrl: true,
     ogImage: "/og-health-cover.png",
-    lastUpdated: "2026-12-15",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "KP Sehat Card Plus FAQs — eligibility check by CNIC, hospitals and coverage limit",
     quickFacts: [
@@ -553,6 +584,8 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { q: "Can Punjab or Gilgit-Baltistan patients use KP hospitals?", a: "An official KP statement mentions such patients benefiting, but personal entitlement must be confirmed with the programme and hospital desk." },
       { q: "What is the Sehat Card Plus helpline?", a: "No helpline was verified on an official page read today; take contact details only from the official programme website." },
       { q: "Is Sehat Card Plus the same as PESSI or BISP?", a: "No. PESSI is worker social security in Punjab and BISP 8171 is household income support; Sehat Card Plus is KP health cover." },
+      { q: "Where does Sehat Card Plus cover actually work?", a: "At empanelled or panel hospitals working under programme packages and referral rules. Confirm the hospital's empanelled status on the official portal before travelling, especially for planned surgery or maternity care." },
+      { q: "Why check the empanelled hospital list before travelling?", a: "Eligibility alone does not make every hospital free, and the list changes as hospitals join, leave or are suspended. Ask the desk to confirm eligibility and the treatment package before non-emergency admission." },
     ],
     related: ["sehat-sahulat-eligibility", "balochistan-health-card", "eobi-pension-check", "pessi-social-security-card"],
     keywords: "sehat card plus eligibility, sehat card check by cnic kpk, sehat card plus sms check, sehat card plus hospitals list, sehat card plus coverage limit, khyber pakhtunkhwa health card, kp sehat card plus eligibility check by cnic",
@@ -578,7 +611,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
     ctaNote: "Leaving PakPortalOnline takes you to the official KP e-Stamping portal where Challan 32-A and verification are done; PakPortalOnline does not issue stamp paper.",
     hideCtaUrl: true,
     ogImage: "/og-land-revenue.png",
-    lastUpdated: "2026-12-15",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "KP e-Stamping FAQs — Challan 32-A, verification and e-Registry",
     quickFacts: [
@@ -674,6 +707,8 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { q: "Who runs KP e-Stamping?", a: "The Board of Revenue, KP, with KPITB's system and Bank of Khyber as authorised banking channel under a 2024 agreement." },
       { q: "What duty will I pay?", a: "It depends on instrument and valuation; check the official portal for the latest figure for your district and deed." },
       { q: "Which website address should I use?", a: "estamping.kp.gov.pk, the address published by the KP Revenue Department." },
+      { q: "Can I verify a KP e-stamp someone hands me before paying?", a: "Yes — verify the e-stamp number online at estamping.kp.gov.pk, or by its QR code, and confirm parties, value, district and date match the deed before money changes hands." },
+      { q: "Why check every Challan 32-A detail before generating it in KP?", a: "Corrections after payment are far harder than corrections on screen. Check parties, deed type, district and value first, then print, pay at an authorised Bank of Khyber branch, and receive the e-stamp immediately." },
     ],
     related: ["e-stamp-paper-punjab", "e-stamping-sindh", "balochistan-e-stamping", "plra-land-record-fard"],
     keywords: "e stamp kpk, kp e-stamping, challan 32-a kp, e-stamp verification kpk, kp e-registry, estamping kp gov pk, kp e-stamping challan 32-a",
@@ -699,7 +734,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
     ctaNote: "You are leaving PakPortalOnline for the Directorate of Youth Affairs KP website. Follow the application route linked there for your category — no dedicated application-portal address is published here.",
     hideCtaUrl: true,
     ogImage: "/og-welfare-support.png",
-    lastUpdated: "2026-12-13",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "KP Ehsaas Naujawan Loan questions young applicants ask",
     quickFacts: [
@@ -833,6 +868,9 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { q: "Is there an application deadline or fee?", a: "Check the official portal for the latest figure. No deadline or fee could be confirmed officially for this guide, and no agent should be paid to submit your application." },
       { q: "I live in Punjab. Can I apply?", a: "No — this is a Khyber Pakhtunkhwa programme for KP youth. Punjab applicants should look at Punjab schemes such as Asaan Karobar, linked below." },
       { q: "Is this the same as the PM Youth Business Loan?", a: "No. The PM Youth Business & Agriculture Loan is a separate federal scheme. Ehsaas Naujawan is provincial, for Khyber Pakhtunkhwa." },
+      { q: "Where do I confirm the genuine Ehsaas Naujawan application route?", a: "On the official Directorate of Youth Affairs website, kpyouthaffairs.gov.pk, before handing CNIC or business papers to anyone. Which partner handles your case depends on your category." },
+      { q: "Can I apply through Bank of Khyber or Akhuwat directly?", a: "Delivery is through those partners under MoUs with the Directorate, but whether you apply online, at a bank or at a partner branch depends on the category you fall into — confirm the routing on the official Directorate website first." },
+      { q: "Why distrust loan amounts on unofficial Ehsaas Naujawan pages?", a: "Copycat pages publish loan ranges, deadlines and apply-now buttons that are not official figures. For the current amount, tenure and route, check the official portal for the latest figure; the confirmed eligibility fact is age 18 to 35 for KP youth." },
     ],
     related: ["kp-retp-youth-grant", "kp-zakat-sahara-card-widow-search", "dastak-kp-citizen-portal"],
     keywords: "KP Ehsaas Naujawan loan interest-free youth Bank of Khyber Akhuwat kp ehsaas naujawan loan apply online",
@@ -849,6 +887,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://ecitizen.kp.gov.pk",
     officialLabel: "ecitizen.kp.gov.pk",
+    lastUpdated: "2026-12-23",
     blurb:
       "Dastak KP citizen portal — learner permits, licence renewal and duplicate, tracking and verification in one app.",
     title: "Dastak KP Citizen Portal — Licence & Services",
@@ -906,6 +945,18 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
         q: "How do I verify a KP licence on Dastak?",
         a: "Open Driving Licence on the portal, enter your licence number and CNIC — it shows your name, father's name, CNIC, address, licence number, issue and expiry dates, category, and all licences against your CNIC.",
       },
+      {
+        q: "Where do I open Dastak KP services?",
+        a: "At ecitizen.kp.gov.pk or the Dastak App, run by the KP Digital Transformation Unit. Use that primary address — an alternative domain cited in one guide is not the primary, and Punjab's Dastak is a different service.",
+      },
+      {
+        q: "Can I renew, replace or track a KP licence on Dastak?",
+        a: "Yes — Dastak KP driving licence services cover learner permit, new permanent licence, renewal, duplicate, tracking and verification, the last added on 30 November 2026.",
+      },
+      {
+        q: "Which details does Dastak licence verification show?",
+        a: "Enter licence number and CNIC under Driving Licence to see name, father's name, CNIC, address, licence number, issue and expiry dates, category, and all licences against your CNIC.",
+      },
     ],
     related: [
       "kp-driving-licence-verification",
@@ -935,7 +986,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
     ctaNote: "The button leaves PakPortalOnline for the Peshawar Development Authority's own approved and un-approved societies lists, which you should check before any payment.",
     hideCtaUrl: true,
     ogImage: "/og-land-revenue.png",
-    lastUpdated: "2026-12-15",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "PDA Peshawar FAQs — approved societies, illegal schemes and NOC verification",
     quickFacts: [
@@ -1028,6 +1079,8 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { q: "Where is the PDA office?", a: "Phase 5, Hayatabad, Peshawar, open Monday to Thursday 9 AM–5 PM and Friday 9 AM–1 PM." },
       { q: "What about transfer and building-plan approval?", a: "PDA has Estate Management and Building Control directorates and Building Control Regulations 2024; check the official portal for the latest fees and procedure." },
       { q: "Is PDA Peshawar the same as other development authorities?", a: "No — it is Peshawar's authority under the PDA Act 2017; other cities have their own authorities and lists." },
+      { q: "Can PDA confirm a society's status before I pay?", a: "Yes — PDA's own steps are to check the approved list, call the office to verify registration status, see the developer's original NOC, and get written confirmation. Only listed approved societies are registered with PDA." },
+      { q: "Why does PDA approval of a society not guarantee my plot?", a: "A society NOC says the scheme may legally exist and sell plots; it does not prove your specific plot or file is genuine, unsold to another buyer, or that possession will follow on schedule. Pair it with a land-record ownership check." },
     ],
     related: ["kp-land-record-efard", "kp-e-stamping-eregistry", "plra-land-record-fard", "e-stamping-sindh"],
     keywords: "pda approved societies list, illegal housing schemes peshawar, pda noc check, housing society approved peshawar, pda.kp.gov.pk, pda peshawar approved housing societies",
@@ -1053,7 +1106,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
     ctaNote: "Leaving PakPortalOnline opens the official KPRA taxpayer facilitation portal for e-enrolment, e-registration, e-filing and tax payment.",
     hideCtaUrl: true,
     ogImage: "/og-tax-business.png",
-    lastUpdated: "2026-12-16",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "KPRA sales tax FAQs — registration, e-filing, rates, withholding and appeals",
     quickFacts: [
@@ -1145,6 +1198,8 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { q: "How does withholding affect my return?", a: "A withholding client deducts and deposits tax and issues a certificate you claim in your return; confirm current treatment on the official portal." },
       { q: "Where do KPRA appeals go?", a: "To the Collector (Appeals), KPRA, whose office is at EOBI Building, Phase-5 Hayatabad, Peshawar, under the Finance Act 2013." },
       { q: "What is the KPRA helpline?", a: "No helpline was verified on an official KPRA page read today; take contact details only from kpra.gov.pk or the portal." },
+      { q: "Why map my service to KPRA's Second Schedule before quoting a client?", a: "The standard rate is 15 percent, telecom 19.5 percent, but your service may sit at a reduced rate with conditions, be exempt, or carry input-tax restrictions. Schedules and rates change through finance acts and notifications." },
+      { q: "Which authority taxes services in KP — KPRA or FBR?", a: "KPRA administers sales tax on services in Khyber Pakhtunkhwa under the KP Finance Act 2013, payable on taxable services rendered in KP whether the provider is resident there or not. FBR, PRA, SRB and BRA are separate authorities." },
     ],
     related: ["bra-balochistan-sales-tax", "pra-sales-tax-efiling", "srb-sindh-sales-tax-efiling", "fbr-atl-filer-check"],
     keywords: "kpra e-filing return, kpra registration kp, kpra challan payment, kp sales tax rate services, kpra withholding appeal, kpra sales tax on services",

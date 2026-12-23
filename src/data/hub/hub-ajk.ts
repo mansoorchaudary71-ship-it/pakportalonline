@@ -138,6 +138,18 @@ export const INSTITUTIONS: HubInstitution[] = [
         q: "Is AJK PSC the same as FPSC?",
         a: "No. AJKPSC recruits for AJK government departments from Muzaffarabad; FPSC is the federal commission. An AJK department post advertised by AJKPSC will not be filled through FPSC, and vice versa.",
       },
+      {
+        q: "How do I apply for AJK PSC jobs online, step by step?",
+        a: "Read the current numbered advertisement at ajkpsc.gov.pk in full, check the post, qualification, age, quota and closing date against your documents, create your candidate-portal account, apply for the correct post with the required photo and documents, and pay the fee exactly as the advertisement directs.",
+      },
+      {
+        q: "Why apply several days before the AJK PSC closing date?",
+        a: "Commission portals slow down near closing dates, and a missed submission loses the post entirely. Applying early also leaves time to correct a photograph or document upload and to keep the submitted application and tracking number safe.",
+      },
+      {
+        q: "Which details must match my CNIC and certificates in the application?",
+        a: "Personal details exactly as printed on your CNIC and educational certificates — a name or date-of-birth mismatch creates verification trouble later that is far harder to fix than careful typing now. Keep the advertisement copy with your application record.",
+      },
     ],
     related: ["ajk-bise-mirpur-result", "ajk-police", "ajk-government-portal"],
     keywords:
@@ -250,6 +262,18 @@ export const INSTITUTIONS: HubInstitution[] = [
       {
         q: "Can I check the result by SMS?",
         a: "An SMS code is circulated by third-party sites but was not confirmed on the board's own pages when this guide was checked, so use the board website, your institution or the gazette instead.",
+      },
+      {
+        q: "Why does AJK have only one board for SSC and HSSC results?",
+        a: "Unlike Punjab or Khyber Pakhtunkhwa, where several boards divide the province, AJK has a single Board of Intermediate & Secondary Education headquartered in Mirpur. Candidates from Muzaffarabad to Bhimber all receive results through ajkbise.net.",
+      },
+      {
+        q: "Which class result should I open on ajkbise.net?",
+        a: "The service matching the examination on your roll number slip: SSC-I for 9th, SSC-II for 10th, HSSC-I for 11th and HSSC-II for 12th, in the correct annual session. A wrong class or session returns nothing even for a genuine roll number.",
+      },
+      {
+        q: "Can the online AJK BISE result be used for admissions?",
+        a: "The online result supports admissions, but the board-issued result card and certificate are the formal record. For the complete authoritative record, download the official gazette from ajkbise.net/results.php.",
       },
     ],
     related: ["ajk-psc-jobs", "ajk-police", "ajk-government-portal"],
@@ -365,6 +389,18 @@ export const INSTITUTIONS: HubInstitution[] = [
         q: "How do I join AJK Police?",
         a: "Constables are recruited directly — the FAQ describes matriculation, age 18 to 28, and document/measurement/race, written and interview stages — while ASPs and half of ASIs come through the Public Service Commission. Apply only against a current official advertisement.",
       },
+      {
+        q: "Why are there different AJK Police numbers for complaints, tourists and emergencies?",
+        a: "Each route fits a situation: SMS 9121 registers a complaint on the Police Helpline, tourists call 1422, and suspicious activity or an emergency in progress goes to 15 or the nearest station — not an online form. Using the right number gets a faster response.",
+      },
+      {
+        q: "Which AJK driving licences verify through DLIMS?",
+        a: "New DLIMS licences verify through the DLIMS verification service linked from ajkpolice.gok.pk; licences issued earlier verify through the older traffic police verification page. Licence forms, fee details and the theory book are on the site's Traffic Police page.",
+      },
+      {
+        q: "Can I pay someone to arrange AJK Police recruitment or a licence?",
+        a: "No — never pay anyone promising recruitment, a character certificate or a licence outside the official process. Pay licence fees only against an official challan at the amount in the current fee details on ajkpolice.gok.pk.",
+      },
     ],
     related: ["ajk-psc-jobs", "ajk-bise-mirpur-result", "ajk-government-portal"],
     keywords:
@@ -477,6 +513,18 @@ export const INSTITUTIONS: HubInstitution[] = [
       {
         q: "What if my AJK service has no online route?",
         a: "Use the department or district office that owns the record, carry your CNIC and documents, and keep a receipt or diary number. Treat any paid website claiming to complete it online as unverified.",
+      },
+      {
+        q: "Why can I not finish every AJK service inside ajk.gov.pk?",
+        a: "The portal is an information and directory front door — AJK overview, government news and the departments section — while services are completed department-wise on each institution's own site. A unified state digital portal is being rolled out, but it is not yet the single counter.",
+      },
+      {
+        q: "Which official address patterns should AJK citizens trust?",
+        a: "ajk.gov.pk and its department subdomains, ajkpsc.gov.pk for the Public Service Commission, ajkpolice.gok.pk for the police, and ajkbise.net for the board. Type the address yourself before entering a CNIC, roll number or payment.",
+      },
+      {
+        q: "Can a paid website complete an AJK service that has no online route?",
+        a: "Treat that offer as unverified. Where no official online check or application exists, the correct route is the department or district office that owns the record, with your CNIC and documents and a written receipt or diary number.",
       },
     ],
     related: ["ajk-psc-jobs", "ajk-bise-mirpur-result", "ajk-police"],

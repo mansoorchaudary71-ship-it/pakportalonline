@@ -114,6 +114,18 @@ export const V3_INSTITUTIONS: HubInstitution[] = [
       { q: "What number do I call in an emergency?", a: "Police 15. Deal with safety first, then the station visit and paperwork." },
       { q: "Where do I get a police character certificate in Quetta?", a: "Through the Police Khidmat Markaz — its portal is pkm.balochistanpolice.gov.pk and mobile units work in Quetta. Keep your CNIC copy, photographs and proof of residence ready, and confirm the current fee at the counter." },
       { q: "The station refused my FIR and 1715 has not resolved it. What next?", a: "Escalate quoting your complaint number, and consider the legal route: a Sessions Judge as ex-officio Justice of the Peace can direct police action under section 22-A(6) CrPC. A lawyer can advise on filing that application." },
+      {
+        q: "How do I complain about Balochistan Police conduct online?",
+        a: "Lodge an e-complaint at balochistanpolice.gov.pk/e-complaints with supporting documents attached, or call or SMS the IGP Complaint Center on 1715. Keep your CNIC and an active mobile number ready, and save every complaint number and SMS update.",
+      },
+      {
+        q: "Why is an e-complaint not the same as an FIR?",
+        a: "The e-complaints page takes complaints, including about FIR refusal, but registering a crime still happens at the police station for the area where it occurred. Report the crime there, ask for the FIR number and a copy, and use 1715 when the complaint is about police conduct itself.",
+      },
+      {
+        q: "Which services does the Police Khidmat Markaz offer in Quetta?",
+        a: "Character certificates, police verification and a copy of an FIR, through its portal at pkm.balochistanpolice.gov.pk and mobile units in Quetta — saving a trip back to a home district for routine paperwork. Confirm certificate fees and timelines on the official portal or counter.",
+      },
     ],
     related: ["balochistan-ombudsman-complaint", "quetta-driving-licence-verification", "balochistan-information-commission-rti"],
     keywords: "Balochistan Police complaint 1715 e-complaints FIR Khidmat Markaz character certificate",
@@ -213,6 +225,18 @@ export const V3_INSTITUTIONS: HubInstitution[] = [
       { q: "Who records my flood or earthquake losses for relief?", a: "Your district administration through the District Disaster Management Authority under the Deputy Commissioner. PDMA coordinates provincially through its Emergency Operation Center, but district records drive relief." },
       { q: "Which hazards does PDMA Balochistan cover?", a: "Floods, earthquakes, droughts, landslides, heatwaves, cyclones and tsunamis, including the Gwadar coast where it has installed a satellite early warning system and marked evacuation routes." },
       { q: "Someone is collecting money in PDMA's name for relief. What should I do?", a: "Do not pay. Official relief is recorded through district administration without a fee, and nobody needs your bank details or one-time codes. Report the person to the district administration or police." },
+      {
+        q: "How do I check whether a PDMA Balochistan alert is current?",
+        a: "Open pdma.gob.pk and read the date on the daily weather report or advisory before acting — old-season PDFs stay on the site and forwarded alerts are often stale or from another province. Cross-check the forecast with the Pakistan Meteorological Department links PDMA provides.",
+      },
+      {
+        q: "Can PDMA record my losses directly for relief?",
+        a: "No — PDMA coordinates provincially through its Provincial Emergency Operation Center, while your district administration through the DDMA under the Deputy Commissioner records losses and relief. Keep your CNIC, property details and copies of every submission; no fee buys a place on a relief list.",
+      },
+      {
+        q: "Why is the PDMA address pdma.gob.pk and not .gov.pk?",
+        a: "Balochistan uses the .gob.pk ending, unlike other provinces, so pdma.gob.pk is the correct official address. Checking the ending carefully helps you avoid lookalike alert pages.",
+      },
     ],
     related: ["balochistan-police-complaint", "balochistan-social-welfare-kumak", "balochistan-health-card"],
     keywords: "PDMA Balochistan pdma.gob.pk weather alert flood relief DDMA PEOC disaster",
@@ -314,6 +338,18 @@ export const V3_INSTITUTIONS: HubInstitution[] = [
       { q: "I am a Balochistan government servant. Is there a housing route for me?", a: "Yes, a separate one: the Balochistan Government Servants Housing Foundation, established under a 2007 Act to provide plots to provincial government servants on a no-profit-no-loss basis. It is distinct from BDA and QDA." },
       { q: "A dealer showed me a BDA letter for a housing scheme. Is that approval?", a: "Not by itself. Ask which authority approved the scheme, demand the NOC with number and date, confirm that authority has jurisdiction over the land, and verify with the authority before paying." },
       { q: "I hold old BDA allotment papers. What should I do?", a: "Keep originals safe and approach the Authority's Quetta head office in person with your CNIC and complete file, asking in writing for the allotment status and transfer procedure. Pay only against official bank challans." },
+      {
+        q: "How do I verify a housing scheme in Balochistan before paying?",
+        a: "Identify the authority with jurisdiction — QDA in Quetta, GDA in Gwadar — demand the scheme approval or NOC letter, match your plot to the approved layout plan and land numbers, verify the approval with that authority, and check the land record separately before paying anything.",
+      },
+      {
+        q: "Can I check a BDA plot or file online?",
+        a: "No verified BDA housing application or scheme-check portal was found, so a site offering BDA plot booking, allotment checks or file verification for CNIC copies or payment should be treated as unofficial until the Government of Balochistan itself links to it.",
+      },
+      {
+        q: "Why is a BDA letter not housing scheme approval?",
+        a: "BDA's mandate under the Balochistan Development Authority Act, 1974 is economic and industrial development, not housing approval. A BDA letter alone does not approve a scheme — the approving authority for the land, such as QDA in Quetta, must have issued the NOC.",
+      },
     ],
     related: ["qda-quetta-housing-schemes", "balochistan-land-record", "gda-gwadar"],
     keywords: "BDA Balochistan Development Authority housing plots QDA Quetta scheme approval NOC",
@@ -414,6 +450,18 @@ export const V3_INSTITUTIONS: HubInstitution[] = [
       { q: "How long does a BFA food licence take?", a: "Usually two to three weeks, according to BFA's FAQ. Apply through the website, the official app linked from bfa.gob.pk, or the manual procedure." },
       { q: "Can BFA get my money back for spoiled food?", a: "No. BFA inspects, fines, seals and prosecutes. Refunds and compensation are consumer court matters, where your complaint record and any test result help as evidence." },
       { q: "Is there an official BFA app?", a: "BFA lists an official app on its website and mentions app applications in its FAQ. Reach it only through links on bfa.gob.pk and check the developer name before installing." },
+      {
+        q: "What details make a Balochistan Food Authority complaint actionable?",
+        a: "The business name and exact location, what you observed — expired dates, suspected adulteration, dirty preparation areas, food stored beside chemicals — and when you saw it, with a photograph of the product or expiry date if safe. Send it by WhatsApp to +92 333 4664507 or through bfa.gob.pk.",
+      },
+      {
+        q: "Where do food businesses apply for a BFA licence?",
+        a: "Through bfa.gob.pk, the official app reached only from links on that site, or the manual procedure. Restaurants, bakeries, dairies, packaged-food producers, distributors and retailers covered by the BFA Act, 2014 need licensing, and packaged products need registration.",
+      },
+      {
+        q: "Why confirm your BFA licence fee category before paying?",
+        a: "No single fee covers every food business, so the category on the official portal decides the amount. The licence procedure usually takes two to three weeks, per BFA's FAQ.",
+      },
     ],
     related: ["balochistan-ombudsman-complaint", "balochistan-police-complaint", "balochistan-health-card"],
     keywords: "Balochistan Food Authority BFA complaint WhatsApp licence registration bfa.gob.pk",
@@ -514,6 +562,18 @@ export const V3_INSTITUTIONS: HubInstitution[] = [
       { q: "How many documents can I attach online?", a: "Up to five supporting files in PDF or JPG with the bilingual form. If you have more, the portal advises a further submission quoting your earlier diary number." },
       { q: "How do I track my complaint?", a: "On pob.gov.pk with your diary number and CNIC. The Secretariat also sends updates by WhatsApp and email at every step." },
       { q: "Do I need a lawyer to complain to the Mohtasib?", a: "No. The process is designed for citizens to file directly, in Urdu or English, with their documents attached. A clear, dated account with evidence matters more than legal drafting." },
+      {
+        q: "Where do I lodge a Balochistan Ombudsman complaint online?",
+        a: "At pob.gov.pk, choosing Lodge Complaint and completing the bilingual form naming the provincial agency, facts and dates, with up to five PDF or JPG documents attached. The diary number arrives by WhatsApp and email, and lodging is free, 24/7.",
+      },
+      {
+        q: "Why might the Ombudsman not take my complaint?",
+        a: "Its jurisdiction is maladministration by Balochistan provincial government agencies — delay, neglect, arbitrary or unfair decisions. A lawful decision properly made is not maladministration merely because it went against you, and federal bodies belong to the Wafaqi Mohtasib instead.",
+      },
+      {
+        q: "Which details should a strong Mohtasib complaint include?",
+        a: "The office and service you were entitled to, what you applied for and when, each visit, letter or promise with dates, the paper trail attached, and the specific relief you seek. Keep your CNIC and diary number private — together they open your tracking page.",
+      },
     ],
     related: ["balochistan-information-commission-rti", "balochistan-police-complaint", "wafaqi-mohtasib-complaint"],
     keywords: "Balochistan Ombudsman Mohtasib online complaint pob.gov.pk diary number track",
@@ -610,6 +670,18 @@ export const V3_INSTITUTIONS: HubInstitution[] = [
       { q: "What does an RTI request cost?", a: "Filing is free. The body may charge actual copying and postage costs under the Commission's schedule, with no fee for the first ten pages." },
       { q: "What if my request is refused or ignored?", a: "Ask the head of the public body for internal review within 60 days — it must be decided within 14 days — and complain free of charge to the Balochistan Information Commission, which is to decide within 60 days." },
       { q: "Does the Balochistan Information Commission have a website?", a: "No verified official website was found when this guide was checked, and 2026 reporting describes the Commission as formed late and short of full membership. File in writing, keep proof of submission, and ask for a receiving number." },
+      {
+        q: "Where do I send an RTI request in Balochistan?",
+        a: "To the public information officer of the Balochistan public body holding the record, found via the department's website or office. Submit a written request naming the record precisely, state your reasons, attach a CNIC copy — never the original — and keep proof of submission.",
+      },
+      {
+        q: "Why must I state reasons in a Balochistan RTI request?",
+        a: "The Balochistan Right to Information Act, 2021 requires appropriate reasons and a CNIC copy with the request — two requirements that differ from some other provinces and catch applicants out. A refusal must rest on the Act's exceptions, not convenience.",
+      },
+      {
+        q: "Which remedy comes first if my RTI request is ignored?",
+        a: "Internal review: within 60 days of the decision or silence, ask the head of the public body to review it, decided within 14 days. A free complaint to the Balochistan Information Commission can run alongside, since reporting describes the Commission as still short of full membership.",
+      },
     ],
     related: ["balochistan-ombudsman-complaint", "balochistan-police-complaint", "balochistan-land-record"],
     keywords: "Balochistan RTI Right to Information Act 2021 Information Commission public information officer",
@@ -710,6 +782,18 @@ export const V3_INSTITUTIONS: HubInstitution[] = [
       { q: "What documents do I need?", a: "CNIC, local domicile, photographs and attested education and experience certificates as a baseline; a disability certificate for the reserved quota, and an NOC if you are already in government service." },
       { q: "Is the Job Portal the same as BPSC?", a: "No. The portal carries departmental recruitment filled by department committees. BPSC separately conducts commission examinations and selection for gazetted posts through its own system." },
       { q: "Someone asked for money to confirm my seat. What should I do?", a: "Do not pay. Genuine recruitment runs through the official portal or a named government office, and selection follows the advertised criteria. Report the demand instead of funding it." },
+      {
+        q: "How do I apply on the Balochistan Job Portal without rejection?",
+        a: "Read the exact post first — grade, positions, district breakup, education, age, domicile and last date — prepare CNIC, local domicile, photographs and attested certificates, then apply separately for each post well before the closing date. Incomplete, late or unattested applications are rejected without discretion.",
+      },
+      {
+        q: "Why apply on jobportal.sit.gob.pk instead of a jobs aggregator?",
+        a: "Aggregator copies of listings can carry stale deadlines and conditions. The official portal — also cited as jobs.balochistan.gov.pk in department advertisements — shows the department, grade, positions, advertisement number, last date and district-wise breakup as the department published them.",
+      },
+      {
+        q: "Which door is mine — Job Portal or BPSC?",
+        a: "Departmental posts advertised and filled by department committees go through the Job Portal. Gazetted and commission posts, selected through competitive examinations with their own advertisements and syllabi, belong to the Balochistan Public Service Commission.",
+      },
     ],
     related: ["bpsc-jobs", "b-tevta-balochistan-courses", "beef-balochistan-scholarship"],
     keywords: "Balochistan job portal jobs.balochistan.gov.pk jobportal.sit.gob.pk apply online government jobs",
@@ -809,6 +893,18 @@ export const V3_INSTITUTIONS: HubInstitution[] = [
       { q: "My case is not on the list. What should I do?", a: "Contact the Roster Branch on the ground floor of the High Court, as the court's own FAQ directs, and use the information kiosk for guidance on fixation and hearing." },
       { q: "Can I read my court file online?", a: "No. The court's FAQ states court records cannot be accessed online. Cause lists and case status are online; the file and certified copies come through the court's branches." },
       { q: "Does the page cover district courts and tribunals too?", a: "Yes. Below the High Court benches it carries Services, Customs and Election Tribunal lists and a District Judiciary section where you select the sessions division and court." },
+      {
+        q: "Why re-check the Balochistan High Court cause list on the hearing morning?",
+        a: "Benches are reconstituted, cases transfer between benches, and additional benches at Quetta or video-link sittings change where you must appear. A list saved the previous afternoon is provisional until re-checked, especially before a long journey.",
+      },
+      {
+        q: "Which benches and tribunals does the cause lists page cover?",
+        a: "Principal Seat Quetta, the Sibi, Turbat, Loralai and Khuzdar benches, then the Services, Customs and Election Tribunals, and finally the District Judiciary, where you choose the sessions division and court.",
+      },
+      {
+        q: "Can the cause list tell me my case history or next date after adjournment?",
+        a: "No — a cause list only shows a case is fixed, with its serial number and bench. History and the next date after an adjournment come from the court's case status services, searchable by bench, case category, number and year.",
+      },
     ],
     related: ["balochistan-ombudsman-complaint", "balochistan-information-commission-rti", "balochistan-police-complaint"],
     keywords: "Balochistan High Court cause list BHC bhc.gov.pk Quetta Sibi Turbat Loralai Khuzdar bench",

@@ -51,7 +51,7 @@ const INSTITUTIONS: HubInstitution[] = [
     ctaNote: "The button leaves PakPortalOnline for the official Board of Revenue Sindh portal, where you search the record and find your service centre.",
     hideCtaUrl: true,
     ogImage: "/og-land-revenue.png",
-    lastUpdated: "2026-12-15",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "Sindh Zameen FAQs — record search, Village Forms and certified copies",
     quickFacts: [
@@ -142,6 +142,8 @@ const INSTITUTIONS: HubInstitution[] = [
       { q: "How does mutation work in Sindh?", a: "Service centres handle mutation and transfer of the computerised record after a sale or inheritance; search again afterwards to confirm the new owner's name." },
       { q: "Can I search by CNIC instead of name?", a: "Yes — CNIC search sits alongside name search on the portal; it suits owners checking entries linked to their own card." },
       { q: "Is Sindh Zameen the same as Punjab's PLRA?", a: "No — Sindh uses Village Forms on Sindh Zameen, Punjab uses PLRA's Fard system, and KP uses eFard; match the portal to the province." },
+      { q: "Where can I see cadastral survey maps and revenue deed verification for Sindh land?", a: "On the same Sindh Zameen portal at sindhzameen.gos.pk, alongside property registry search and the Village Form records — it is the Board of Revenue Sindh platform for all of these, not a separate website." },
+      { q: "Which Village Form should I look for — VII-A, VII-B or II?", a: "Farmland sits in Village Form VII-A or VII-B, the agricultural record and its mutation history, while a town plot belongs in Village Form II, the urban property register for smaller towns. Searching the wrong form can hide a record that exists." },
     ],
     related: ["plra-land-record-fard", "kp-land-record-efard", "balochistan-land-record", "e-stamping-sindh"],
     keywords: "sindh land record online check, sindhzameen.gos.pk, village form vii-a vii-b, sindh fard, larmis sindh, land record sindh cnic, sindh zameen land record search",
@@ -170,7 +172,7 @@ const INSTITUTIONS: HubInstitution[] = [
       "You are leaving PakPortalOnline and opening the Government of Sindh's own e-Stamping Citizen Portal in a new tab.",
     hideCtaUrl: true,
     ogImage: "/og-land-revenue.png",
-    lastUpdated: "2026-12-13",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "Sindh e-stamp questions, answered",
     quickFacts: [
@@ -360,6 +362,14 @@ const INSTITUTIONS: HubInstitution[] = [
         q: "What is the Sindh e-Stamping helpline?",
         a: "The portal publishes the query number 0800-77000. Keep your challan number, stamp number and bank receipt ready when you call.",
       },
+      {
+        q: "Why does Sindh issue e-stamp certificates instead of printed stamp paper above Rs 500?",
+        a: "The e-Stamping system exists to stop fake stamp paper: the challan is generated on estamps.gos.pk, paid at a designated bank, and the certificate is printed on yellow security paper that offices can verify online before you sign.",
+      },
+      {
+        q: "Can I pay a registration or mutation fee through the same Sindh e-Stamping portal?",
+        a: "Yes — the portal handles Challan 32-A variants for registration fee, mutation fee, certified true copy fee and similar charges. Generate that specific challan type rather than adding the amount to a stamp-duty challan.",
+      },
     ],
     related: [
       "sindh-zameen-land-record",
@@ -395,7 +405,7 @@ const INSTITUTIONS: HubInstitution[] = [
     ctaNote: "Leaving PakPortalOnline opens the official Sindh Police TRACS portal; follow its current e-ticket check and payment links.",
     hideCtaUrl: true,
     ogImage: "/og-transport-vehicle.png",
-    lastUpdated: "2026-12-16",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "Sindh TRACS e-challan FAQs — check, payment, evidence and dispute",
     quickFacts: [
@@ -490,6 +500,8 @@ const INSTITUTIONS: HubInstitution[] = [
       { q: "I sold the vehicle but tickets keep coming — what now?", a: "Dispute with sale and transfer papers and get the registration record corrected; do not ignore the tickets." },
       { q: "Can unpaid e-challans affect my licence?", a: "Repeat or unpaid violations can put licence and vehicle transactions at risk; confirm the current position on the official portal." },
       { q: "What is the Sindh TRACS helpline?", a: "No helpline was verified on the official portal read today; take contact details only from tracs.sindhpolice.gov.pk." },
+      { q: "Why should I not ignore a TRACS e-ticket in Sindh?", a: "Repeat or unpaid camera violations can put your driving licence and vehicle transactions at risk, so settle or dispute the ticket through the official TRACS route instead of leaving it — confirm the current position on tracs.sindhpolice.gov.pk." },
+      { q: "Which portal checks a Karachi camera challan — TRACS, KP or Punjab e-challan?", a: "A Karachi or other Sindh city camera ticket belongs to TRACS at tracs.sindhpolice.gov.pk. KP challan verification and Punjab e-challan are separate provincial systems and will not show a Sindh ticket." },
     ],
     related: ["kp-e-challan", "sindh-driving-licence-verification", "dlims-driving-licence", "nhmp-motorway-police"],
     keywords: "tracs sindh e challan, karachi e challan check by vehicle number, sindh police e ticket payment, tracs challan dispute, sindh traffic fine list, sindh e challan check online",
@@ -515,7 +527,7 @@ const INSTITUTIONS: HubInstitution[] = [
     ctaNote: "Leaving PakPortalOnline opens the official Driving License Sindh (DLS) website under Sindh Police; follow its current verification and application links.",
     hideCtaUrl: true,
     ogImage: "/og-transport-vehicle.png",
-    lastUpdated: "2026-12-16",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "Sindh driving licence verification FAQs — DLS check, learner and renewal",
     quickFacts: [
@@ -605,6 +617,8 @@ const INSTITUTIONS: HubInstitution[] = [
       { q: "How do I track my licence card?", a: "Use only the official tracking route or courier reference shown on your DLS receipt." },
       { q: "What is the DLS Sindh helpline?", a: "No helpline was verified on an official DLS page read today; take contact details only from dls.sindhpolice.gov.pk." },
       { q: "Does licence verification clear Sindh e-challans?", a: "No — camera tickets are a separate TRACS record; check them on the Sindh e-challan portal." },
+      { q: "Why verify my Sindh licence record before renewal or a duplicate?", a: "Verification lets you compare the name, licence type, vehicle categories and validity dates on the DLS record against your physical card first, so a mismatch is spotted before you follow the renewal or duplicate route." },
+      { q: "Which system holds a Karachi, Hyderabad or Sukkur licence record?", a: "Driving License Sindh (DLS) under Sindh Police, at dls.sindhpolice.gov.pk. Punjab licences sit on DLIMS instead, and a Sindh licence will not appear there." },
     ],
     related: ["sindh-e-challan", "dlims-driving-licence", "quetta-driving-licence-verification", "kp-driving-licence-verification"],
     keywords: "dls sindh licence verification by cnic, driving license sindh online check, sindh learner licence online, dls licence renewal, sindh international driving permit, sindh driving licence verification",
@@ -630,7 +644,7 @@ const INSTITUTIONS: HubInstitution[] = [
     ctaNote: "Leaving PakPortalOnline opens the official e-Pay Sindh portal of the Government of Sindh; generate and pay challans only there or through your bank.",
     hideCtaUrl: true,
     ogImage: "/og-tax-business.png",
-    lastUpdated: "2026-12-16",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "e-Pay Sindh FAQs — challan generation, PSID payment, receipts and refunds",
     quickFacts: [
@@ -716,6 +730,9 @@ const INSTITUTIONS: HubInstitution[] = [
       { q: "Is e-Pay Sindh the same as ePay Punjab?", a: "No — separate provincial systems; match the platform to the government that assessed your tax or fee." },
       { q: "Is Sindh sales tax paid through e-Pay Sindh?", a: "Sindh sales tax on services has the Sindh Revenue Board's own e-payment route; follow the department named on your challan." },
       { q: "What is the e-Pay Sindh helpline?", a: "No helpline was verified on an official page read today; take contact details only from epay.gos.pk or the department's site." },
+      { q: "Where can I pay an e-Pay Sindh challan without queuing at a bank?", a: "Through the channels PITB lists for e-Pay Sindh: mobile app, internet banking, ATM, over-the-counter and branchless banking — after generating the challan or PSID on the official portal or department route." },
+      { q: "Can I pay again if money was deducted but e-Pay Sindh still shows unpaid?", a: "No — do not pay a second time. Take the bank transaction ID and receipt to the receiving department and your bank for tracing, and confirm the department record shows paid." },
+      { q: "Why check the name, head and amount before paying a Sindh PSID?", a: "A payment made against the wrong head or amount has to be corrected through the receiving department's adjustment or refund procedure, so verifying the challan details first is far easier than undoing a wrong payment." },
     ],
     related: ["epay-punjab", "sindh-e-challan", "srb-sindh-sales-tax-efiling", "bra-balochistan-sales-tax"],
     keywords: "e-pay sindh online payment, sindh government tax pay online, epay gos psid, sindh challan verify receipt, epay sindh vs epay punjab, epay sindh challan payment",
@@ -741,7 +758,7 @@ const INSTITUTIONS: HubInstitution[] = [
     ctaNote: "Leaving PakPortalOnline opens the official Sindh Public Service Commission website, where advertisements, the candidate portal and results are handled by SPSC itself.",
     hideCtaUrl: true,
     ogImage: "/og-jobs-courses.png",
-    lastUpdated: "2026-12-17",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "SPSC jobs FAQs — candidate portal, documents and results",
     quickFacts: [
@@ -852,6 +869,8 @@ const INSTITUTIONS: HubInstitution[] = [
       { q: "Is there an SPSC mobile app?", a: "Yes, SPSC links its mobile app from spsc.gov.pk for online applications and updates; install it only through the official link." },
       { q: "What is the SPSC contact number and email?", a: "022-9200694 and info@spsc.gov.pk, published on the official website, office hours Monday to Friday 9 AM to 5 PM." },
       { q: "Can an agent get me an SPSC post?", a: "No. Apply only through spsc.gov.pk and pay only the advertised fee through the advertised channel; promises of selection for cash are fraud." },
+      { q: "Why does SPSC ask for documents before I select a post?", a: "The candidate portal works profile-first: you create the login, upload mandatory documents and complete biodata exactly as the documents show, then choose the advertisement and post. Documents lock after the closing date, so a complete profile avoids a last-day scramble." },
+      { q: "Which SPSC documents are only needed where they apply to me?", a: "NOC or departmental permission, equivalence and disability certificates are uploaded only if they apply to you. CNIC, photograph, certificates, domicile and PRC Form-D where applicable form the core set the portal asks for." },
     ],
     related: ["kppsc-jobs", "ppsc-apply-merit-list", "sef-sindh-scholarship", "sindh-youth-card"],
     keywords: "sindh public service commission jobs, spsc candidate portal documents, spsc advertisement apply, spsc written test results, spsc interview results, info@spsc.gov.pk, spsc jobs apply online",
@@ -872,6 +891,7 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://biek.edu.pk",
     officialLabel: "biek.edu.pk",
+    lastUpdated: "2026-12-23",
     blurb:
       "Check BIEK Karachi Intermediate (11th & 12th) results — gazette PDFs by class and group, or the online result portal.",
     title: "BIEK Karachi Inter Result — Gazette & Online — PakPortalOnline",
@@ -927,6 +947,18 @@ INSTITUTIONS.push(
         q: "Where are the 2026 result gazettes?",
         a: "On biek.edu.pk — the 2026 result gazettes are indexed on the domain, under Result Declaration.",
       },
+      {
+        q: "Can I check my BIEK Inter result on my phone?",
+        a: "Yes — besides the gazette PDFs on biek.edu.pk, the online-result portal takes your roll number, name, mobile number and a maths check, and the BIEK Android app is another route in.",
+      },
+      {
+        q: "Why does my seat number not appear in the BIEK gazette I opened?",
+        a: "Usually the wrong file: BIEK gazettes are split by class, group and year under Result Declaration, so a neighbouring group's gazette will not contain your number. A Matric candidate will also find nothing here — that result sits with BSEK.",
+      },
+      {
+        q: "Which BIEK gazette should an 11th or 12th candidate open?",
+        a: "The gazette for the class you sat, the group you were entered in and the correct year, in the Result Declaration section of biek.edu.pk — then find your seat (roll) number inside that PDF.",
+      },
     ],
     related: [
       "bsek-karachi-result",
@@ -948,6 +980,7 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://bsek.edu.pk",
     officialLabel: "bsek.edu.pk",
+    lastUpdated: "2026-12-23",
     indexVerified: true,
     blurb:
       "Check BSEK Karachi Matric results by roll number on the official board website — BSEK covers Matric; BIEK covers Inter.",
@@ -1002,6 +1035,18 @@ INSTITUTIONS.push(
         q: "What if my BSEK Karachi roll number shows no result?",
         a: "Check the roll number and the exam/session selection again. If it still shows nothing, contact the BSEK Karachi office through bsek.edu.pk.",
       },
+      {
+        q: "Where on bsek.edu.pk do I enter my Matric roll number?",
+        a: "In the result section on the board's own website: select the Matric exam and session first, then enter your BSEK roll number and submit.",
+      },
+      {
+        q: "Can a parent check a child's BSEK Matric result?",
+        a: "Yes — work from the roll number slip rather than memory, copy the number digit by digit, and select the exam and session the child actually sat.",
+      },
+      {
+        q: "What session should I select for my BSEK result?",
+        a: "The session of the Matric exam you actually sat. A correct roll number submitted against the wrong session can return nothing, so recheck both before concluding the result is unavailable.",
+      },
     ],
     related: [
       "biek-karachi-result",
@@ -1023,6 +1068,7 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://biseh.edu.pk",
     officialLabel: "biseh.edu.pk",
+    lastUpdated: "2026-12-23",
     blurb:
       "Check BISE Hyderabad results by seat (roll) number in the gazette PDF — SSC-I Science gazette announced 9 Dec 2026.",
     title: "BISE Hyderabad Result Check — Gazette PDF — PakPortalOnline",
@@ -1074,6 +1120,18 @@ INSTITUTIONS.push(
         q: "What if my BISE Hyderabad seat number is not in the gazette?",
         a: "Check the number and the exam link again — gazettes are per exam. If it is still missing, contact the BISE Hyderabad board office through biseh.edu.pk.",
       },
+      {
+        q: "Where is the RESULT link on the BISE Hyderabad website?",
+        a: "In the Important Updates box on biseh.edu.pk — follow the RESULT link for your own exam to open its gazette PDF, then find your seat (roll) number with Find-in-page.",
+      },
+      {
+        q: "Can I save the Hyderabad board gazette and search it offline?",
+        a: "Yes — saving the gazette PDF after it opens lets you search it again offline if biseh.edu.pk slows under result-day traffic.",
+      },
+      {
+        q: "Why use biseh.edu.pk and not bisehyd.edu.pk for Hyderabad results?",
+        a: "biseh.edu.pk is the board's verified address; bisehyd.edu.pk appears in one directory but is not the verified address, so results should be read from biseh.edu.pk only.",
+      },
     ],
     related: [
       "bise-sukkur-result",
@@ -1095,6 +1153,7 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://bisesuksindh.edu.pk",
     officialLabel: "bisesuksindh.edu.pk",
+    lastUpdated: "2026-12-23",
     blurb:
       "Check BISE Sukkur results by seat (roll) number in the gazette PDF — also split by district.",
     title: "BISE Sukkur Result Check — Gazette PDF — PakPortalOnline",
@@ -1146,6 +1205,18 @@ INSTITUTIONS.push(
         q: "Where do I check a Hyderabad result instead?",
         a: "On the BISE Hyderabad page on this portal — each board has its own website.",
       },
+      {
+        q: "Can I check a BISE Sukkur result without an account or password?",
+        a: "Yes — it is a document search, not a login. Open the result gazette PDF for your exam on bisesuksindh.edu.pk and find your seat (roll) number inside it.",
+      },
+      {
+        q: "Why open my own district's portion of the Sukkur gazette first?",
+        a: "Sukkur gazettes are also split by district — Sukkur, Khairpur and Ghotki. A Khairpur student searching a Ghotki section can wrongly conclude the result is missing when it sits in another part of the same publication.",
+      },
+      {
+        q: "What should I keep ready before searching the Sukkur gazette?",
+        a: "Your seat (roll) number exactly as printed on your slip, plus the exam you sat and your district, so you open the correct gazette portion first.",
+      },
     ],
     related: [
       "bise-hyderabad-result",
@@ -1167,6 +1238,7 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://biselrk.edu.pk",
     officialLabel: "biselrk.edu.pk",
+    lastUpdated: "2026-12-23",
     blurb:
       "Check BISE Larkana results by seat (roll) number on the official board website — the site itself spells it \"Larkano\".",
     title: "BISE Larkana Result Check by Roll Number — PakPortalOnline",
@@ -1218,6 +1290,18 @@ INSTITUTIONS.push(
         q: "What if my BISE Larkana seat number shows no result?",
         a: "Check the number again, then contact the BISE Larkana board office through biselrk.edu.pk.",
       },
+      {
+        q: "Where do I enter my seat number for a BISE Larkana result?",
+        a: "In the result search form on biselrk.edu.pk, the board's verified address — enter the seat (roll) number from your slip and submit.",
+      },
+      {
+        q: "Can a Dadu student belong to BISE Larkana instead of Hyderabad?",
+        a: "Yes — Larkana covers two Dadu talukas alongside Larkana, Qambar Shahdadkot, Shikarpur, Jacobabad and Kashmore, so the school that sent the entry decides which board holds the result.",
+      },
+      {
+        q: "What is the only input the Larkana result form needs?",
+        a: "Your seat (roll) number, copied digit by digit from your slip. If the form returns nothing, re-enter it slowly before assuming the result is undeclared — a mistyped digit looks identical on screen.",
+      },
     ],
     related: [
       "bise-sukkur-result",
@@ -1239,6 +1323,7 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://bisempk.edu.pk",
     officialLabel: "bisempk.edu.pk",
+    lastUpdated: "2026-12-23",
     blurb:
       "Check BISE Mirpurkhas results by seat (roll) number on the official board website — online enrolment at online.bisempk.edu.pk.",
     title: "BISE Mirpurkhas Result Check by Roll Number — PakPortalOnline",
@@ -1289,6 +1374,18 @@ INSTITUTIONS.push(
       {
         q: "What if my BISE Mirpurkhas seat number shows no result?",
         a: "Check the number again, then contact the BISE Mirpurkhas board office through bisempk.edu.pk.",
+      },
+      {
+        q: "Can I check a BISE Mirpurkhas result by name or CNIC?",
+        a: "No — the result search form on bisempk.edu.pk asks for the seat (roll) number from your slip, not a name or CNIC, so copy every digit in order before you type.",
+      },
+      {
+        q: "Why is online.bisempk.edu.pk not where I read my result?",
+        a: "That address runs online enrolment, which is separate from results. A declared Mirpurkhas result is read through the result search form on the main site, bisempk.edu.pk.",
+      },
+      {
+        q: "How do Umerkot and Tharparkar students know Mirpurkhas is their board?",
+        a: "BISE Mirpurkhas covers Mirpurkhas, Umerkot and Tharparkar districts. If your school or college sent your entry through Mirpurkhas, this board holds your result even if relatives elsewhere use a different board site.",
       },
     ],
     related: [

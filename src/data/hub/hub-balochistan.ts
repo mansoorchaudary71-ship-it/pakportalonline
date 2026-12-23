@@ -41,6 +41,7 @@ const INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://qwasa.gob.pk",
     officialLabel: "qwasa.gob.pk",
+    lastUpdated: "2026-12-23",
     indexVerified: true,
     blurb:
       "Find your Q-WASA Quetta water bill on the authority's online billing portal — use your consumer details.",
@@ -99,6 +100,18 @@ const INSTITUTIONS: HubInstitution[] = [
         q: "Where is the Q-WASA office?",
         a: "New Zarghoon Road, Quetta. The helpline is 081 9211609.",
       },
+      {
+        q: "Can I view my Q-WASA bill online instead of generating it?",
+        a: "Yes — the online billing portal linked from qwasa.gob.pk under Citizen Services, \"Find my bill\", offers both Generate Bill and View Bill. Either route asks for your consumer details from the bill.",
+      },
+      {
+        q: "Why does this page not list the exact Q-WASA portal fields?",
+        a: "The billing portal could not be read directly when checked — the host firewall blocked the fetch — so the exact field labels are unverified and deliberately not guessed. Use qwasa.gob.pk as the front door and follow the labels shown there.",
+      },
+      {
+        q: "Which documents are needed for a new Q-WASA connection?",
+        a: "An attested CNIC copy, an attested sale deed, an E&T assessment copy and a site plan. The Q-WASA office is on New Zarghoon Road, Quetta, and the helpline is 081 9211609.",
+      },
     ],
     related: [
       "balochistan-land-record",
@@ -128,7 +141,7 @@ const INSTITUTIONS: HubInstitution[] = [
     ctaNote: "Leaving PakPortalOnline takes you to the official Balochistan land-records portal, where any fee, form or status shown there replaces the general guidance on this page.",
     hideCtaUrl: true,
     ogImage: "/og-land-revenue.png",
-    lastUpdated: "2026-12-15",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "Balochistan Land Record FAQs — fard, BLRMIS and mutation",
     quickFacts: [
@@ -220,6 +233,10 @@ const INSTITUTIONS: HubInstitution[] = [
       { q: "Someone offered an instant online Balochistan fard — is it official?", a: "Treat it as unverified: no such public download was confirmed on the official portal read today, and a fard should come from the centre or revenue office holding the record." },
       { q: "Where do I complain about a land-record problem?", a: "The portal lists Grievance and Complaint routes; keep your application diary numbers and documents ready when you file." },
       { q: "Does a fard alone prove a plot is safe to buy?", a: "No — match a fresh fard against the deed and the plot, confirm charges officially, complete mutation after registry, and check scheme approval separately where a development authority applies." },
+      {
+        q: "Why can I not simply search Balochistan land records online like Punjab?",
+        a: "Digitisation under BLRMIS is a programme still being rolled out, and no public khasra search was confirmed on balochistan-zameen.gob.pk when checked — the portal highlights eStamping, registry, Markaz-e-Sahooliyat centres and grievance services. Plan on the centre or tehsil revenue office for your district, with CNIC and the mouza, khewat and khasra identifiers.",
+      },
     ],
     related: ["balochistan-e-stamping", "gda-gwadar", "plra-land-record-fard", "sindh-zameen-land-record"],
     keywords: "balochistan land record online, fard balochistan, BLRMIS, balochistan zameen, arazi record centre balochistan, mutation balochistan, markaz e sahooliyat, balochistan land record fard",
@@ -245,7 +262,7 @@ const INSTITUTIONS: HubInstitution[] = [
     ctaNote: "Leaving PakPortalOnline opens the official Excise, Taxation and Anti-Narcotics Department Balochistan website, where vehicle registration and tax services are published by the department itself.",
     hideCtaUrl: true,
     ogImage: "/og-transport-vehicle.png",
-    lastUpdated: "2026-12-16",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "Balochistan vehicle verification FAQs — record, tax, transfer and plates",
     quickFacts: [
@@ -336,6 +353,10 @@ const INSTITUTIONS: HubInstitution[] = [
       { q: "What if my registration book or smart card is lost?", a: "Apply for a duplicate through the Excise office holding the vehicle's file, with identity proof and the documents you still hold." },
       { q: "Is there an MTMIS for Balochistan?", a: "MTMIS is Punjab's system; Balochistan vehicles are verified through the Balochistan Excise department's own service." },
       { q: "What is the Excise Balochistan helpline?", a: "No helpline was verified on an official department page read today; take contact details only from excise.balochistan.gov.pk." },
+      {
+        q: "Why verify a Balochistan vehicle before buying it?",
+        a: "The Excise record should match the vehicle and the seller's documents — owner name, make and model, chassis and engine numbers and registration district. Verifying by registration number through excise.balochistan.gov.pk before paying catches a mismatched or transferred record while you can still walk away; transfer itself requires biometric verification of seller and buyer.",
+      },
     ],
     related: ["quetta-driving-licence-verification", "kp-vehicle-verification", "qda-quetta-housing-schemes", "balochistan-land-record"],
     keywords: "excise balochistan vehicle check, quetta vehicle verification online, balochistan token tax check, vehicle transfer balochistan, mtmis balochistan, balochistan vehicle verification",
@@ -361,7 +382,7 @@ const INSTITUTIONS: HubInstitution[] = [
     ctaNote: "Leaving PakPortalOnline opens the official Quetta Traffic Police website, where licence verification through CNIC is offered.",
     hideCtaUrl: true,
     ogImage: "/og-transport-vehicle.png",
-    lastUpdated: "2026-12-16",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "Quetta driving licence verification FAQs — CNIC check, learner and duplicate",
     quickFacts: [
@@ -451,6 +472,10 @@ const INSTITUTIONS: HubInstitution[] = [
       { q: "Do I need a valid licence for an international licence?", a: "Verify your underlying licence record first and confirm current requirements on the official site." },
       { q: "What is the Quetta Traffic Police helpline?", a: "No helpline was verified on the official page read today; take contact details only from qtp.gob.pk." },
       { q: "Does licence verification also check my vehicle?", a: "No — vehicle registration and tax are separate records; use the Balochistan vehicle verification guide." },
+      {
+        q: "Which system verifies my driving licence — Quetta, Punjab or Sindh?",
+        a: "The issuing province's system: Quetta Traffic Police licences verify by CNIC at qtp.gob.pk, a Punjab licence belongs in DLIMS and a Sindh licence in DLS. A Punjab licence will not show on qtp.gob.pk, and licence verification does not check your vehicle record.",
+      },
     ],
     related: ["balochistan-vehicle-verification", "sindh-driving-licence-verification", "kp-driving-licence-verification", "dlims-driving-licence"],
     keywords: "balochistan driving licence verification by cnic, qtp licence verification, quetta learner permit, quetta permanent licence, duplicate driving licence quetta, quetta driving licence verification",
@@ -476,7 +501,7 @@ const INSTITUTIONS: HubInstitution[] = [
     ctaNote: "Leaving PakPortalOnline opens the Balochistan Public Service Commission website, where applications, roll number slips and notices are published.",
     hideCtaUrl: true,
     ogImage: "/og-jobs-courses.png",
-    lastUpdated: "2026-12-17",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "BPSC jobs FAQs — Advertisement 10/2026, fee, domicile and roll number slips",
     quickFacts: [
@@ -567,6 +592,10 @@ const INSTITUTIONS: HubInstitution[] = [
       { q: "What must I bring to the test?", a: "Original CNIC and the downloaded admission certificate or roll number slip." },
       { q: "When are documents submitted?", a: "Viva voce qualifiers must furnish verified and attested documents within ten days of the BPSC notice." },
       { q: "What phone number is printed for recruitment queries?", a: "081-9201601 for Deputy Director Recruitment in Advertisement 10/2026." },
+      {
+        q: "Where do I apply for BPSC jobs, and can I submit a hard copy instead?",
+        a: "Online only at bpsc.gob.pk — no hard copy of the online application is required. For Consolidated Advertisement No 10/2026 the fee is Rs 800 for BPS-16 and BPS-17 posts, paid through a generic PSID via 1Link channels, with a closing date of 12 January 2027 as printed in that advertisement.",
+      },
     ],
     related: ["kppsc-jobs", "bef-balochistan-schools", "b-tevta-balochistan-courses", "beef-balochistan-scholarship"],
     keywords: "bpsc advertisement 10 2026, bpsc application fee 800 psid, bpsc roll number slip, bpsc domicile zonal allocation, bpsc jobs last date january 2027, bpsc jobs balochistan apply online",
@@ -584,6 +613,7 @@ const INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://bbise.edu.pk",
     officialLabel: "bbise.edu.pk",
+    lastUpdated: "2026-12-23",
     indexVerified: true,
     blurb:
       "Check BBISE Quetta results by roll number — all Balochistan districts, SSC and HSSC.",
@@ -641,6 +671,18 @@ const INSTITUTIONS: HubInstitution[] = [
       {
         q: "Is bbiseqta.edu.pk still the board's site?",
         a: "No — the old site redirects to the new one. Use bbise.edu.pk.",
+      },
+      {
+        q: "What details do I enter on the BBISE Quetta result portal?",
+        a: "Choose SSC or HSSC at bbise.edu.pk/Result, then enter your roll number in digits only, plus the year, session and class, and search. A wrong session or class returns no record even with the right roll number.",
+      },
+      {
+        q: "Can I get my BBISE Quetta result by SMS?",
+        a: "No SMS result service is listed for this board, so use the result portal at bbise.edu.pk/Result, or the gazette copies on the Notifications page of bbise.edu.pk.",
+      },
+      {
+        q: "Why should I use bbise.edu.pk instead of the old board address?",
+        a: "bbiseqta.edu.pk is the old site and redirects to bbise.edu.pk, the board's current website covering all Balochistan districts for SSC and HSSC. Starting at the new address avoids stale result links.",
       },
     ],
     related: [

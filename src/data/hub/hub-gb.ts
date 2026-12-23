@@ -144,6 +144,18 @@ export const INSTITUTIONS: HubInstitution[] = [
         q: "A website says it is the official GBPSC portal. Should I apply there?",
         a: "Not unless the GB government portal or FPSC links to it. Unverified GBPSC domains circulate on third-party sites; never enter CNIC details or pay a fee on one.",
       },
+      {
+        q: "How do I apply for a BS-16 or above GB government post?",
+        a: "Watch FPSC's official consolidated advertisements for GB cases, since FPSC conducts BS-16-and-above recruitment on GB government requisitions. Apply and pay only through the channel the advertisement itself names, with CNIC, domicile and educational certificates as it requires.",
+      },
+      {
+        q: "Can I trust a GBPSC application portal found on a jobs site?",
+        a: "No — no operating GBPSC website was verified on 23 December 2026, and candidate domains on third-party sites are unconfirmed. Do not enter CNIC or fee details there unless the GB government portal or FPSC links to it.",
+      },
+      {
+        q: "Why does the GBCCE not run every year?",
+        a: "The GB Combined Competitive Examination runs infrequently, when the GB government requisitions posts, rather than on a fixed annual calendar. It is conducted by FPSC under special arrangements, so only the current FPSC advertisement and rules are authoritative.",
+      },
     ],
     related: [
       "kiu-examination-board-result",
@@ -264,6 +276,18 @@ export const INSTITUTIONS: HubInstitution[] = [
         q: "Where do I get examination forms and admit cards?",
         a: "Through the same official portal, examinations.kiu.edu.pk, which carries examination forms with board guidelines, admit cards, date sheets, syllabuses and fee challans. Follow the current session's notification for fees and deadlines.",
       },
+      {
+        q: "What selections does the KIU result search ask for?",
+        a: "Exam year, examination (SSC-I, SSC-II, HSSC-I or HSSC-II), session, and your roll number exactly as printed, including any leading zero — or alternatively a search by institution, at examinations.kiu.edu.pk/results.",
+      },
+      {
+        q: "Can I check a KIU result if my institution is affiliated with FBISE?",
+        a: "No — a Federal Board result will never appear on the KIU portal, because GB institutions divide between FBISE and the KIU Examination Board. The board named on your admit card decides where the result exists.",
+      },
+      {
+        q: "Why does a genuine KIU roll number sometimes return nothing?",
+        a: "Wrong selections return nothing: a second-annual candidate searching the annual session, or an HSSC Part-I candidate selecting Part-II, finds no record. Work through year, examination, session and roll number against your admit card, in that order.",
+      },
     ],
     related: [
       "gb-public-service-commission",
@@ -381,6 +405,18 @@ export const INSTITUTIONS: HubInstitution[] = [
         q: "How do I give feedback or complain about policing in GB?",
         a: "Through the feedback route on gbp.gov.pk, which the force says is given full attention. Write the facts plainly with dates, places and station details, and keep copies of anything you submit.",
       },
+      {
+        q: "Can I report a crime to GB Police through the website?",
+        a: "The website's public route is feedback about policing, given full attention by the force. For a crime, accident or emergency, the reliable route is the nearest police station to where the incident happened, in person or through locally known district police channels.",
+      },
+      {
+        q: "Why is no GB Police helpline number listed here?",
+        a: "No force-wide helpline was verified on the official pages read for this guide, so none is printed rather than guessed. Take any number only from gbp.gov.pk or your district police office, not a forwarded post.",
+      },
+      {
+        q: "Which districts have women police stations in Gilgit-Baltistan?",
+        a: "The official station list on gbp.gov.pk lists women police stations for Chilas, Astore, Gilgit, Gahkuch, Hunza, Skardu and Khaplu, within its district-wise station list with locations.",
+      },
     ],
     related: [
       "gb-public-service-commission",
@@ -496,6 +532,18 @@ export const INSTITUTIONS: HubInstitution[] = [
       {
         q: "How do I know a GB government link is genuine?",
         a: "Check the address pattern — gilgitbaltistan.gov.pk, department .gov.pk or .gog.pk sites, examinations.kiu.edu.pk — and re-enter through the portal if anything asks for payment to a personal account.",
+      },
+      {
+        q: "Why are GB services completed on department sites instead of the portal?",
+        a: "gilgitbaltistan.gov.pk is a directory and noticeboard linking core departments outward to their own sites. Each service, scheme, certificate and vacancy belongs to a department and is completed there or at its office — there is no single GB login.",
+      },
+      {
+        q: "Which departments does the GB portal link from its homepage?",
+        a: "Core department links include Rescue 1122, Excise & Taxation, the Anti-Corruption Establishment, School Education, Information Technology, Water and Power (leading to its billing service), and Mines and Minerals, alongside notifications, downloads and citizen FAQs.",
+      },
+      {
+        q: "Can I assume every GB institution I expect actually exists online?",
+        a: "No — there is no verified GBPSC website and no standalone GB BISE. BS-16-and-above recruitment runs through FPSC, and matric/intermediate results divide between the KIU Examination Board and FBISE, so check the route before paying anyone.",
       },
     ],
     related: [

@@ -49,7 +49,7 @@ const INSTITUTIONS: HubInstitution[] = [
     ctaNote: "Leaving PakPortalOnline opens PTA's DIRBS site, where device verification and registration guidance is published.",
     hideCtaUrl: true,
     ogImage: "/og-default.png",
-    lastUpdated: "2026-12-17",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "PTA DIRBS IMEI check FAQs — compliant status, registration and buying safely",
     quickFacts: [
@@ -184,6 +184,10 @@ const INSTITUTIONS: HubInstitution[] = [
       { q: "How much PTA tax will I pay on an imported phone?", a: "Check the official portal for the latest figure for your device; no amount was verified today." },
       { q: "Can a stolen or duplicate-IMEI phone be registered?", a: "Treat that status as a stop sign and do not buy the device." },
       { q: "What is the PTA DIRBS helpline?", a: "No helpline was verified today; use contact details from official PTA pages only." },
+      {
+        q: "Why check a phone's IMEI in DIRBS before buying it?",
+        a: "DIRBS is PTA's Device Identification, Registration and Blocking System, and a compliant device needs a valid, unique 15-digit IMEI that is type approved and not on lost or stolen lists. Checking at dirbs.pta.gov.pk before paying tells you whether the phone is compliant for Pakistani networks — check every IMEI on a dual-SIM phone, not only the first.",
+      },
     ],
     related: ["fbr-atl-filer-check", "secp-company-search", "pakistan-airports-authority", "national-savings-digital"],
     keywords: "pta approved check, dirbs compliant meaning, imei verification pakistan, register imported phone pta, non-compliant device pakistan, pta dirbs, dirbs pta gov pk, pta dirbs login, pta dirbs registration online, pta dirbs imei check",
@@ -200,6 +204,7 @@ const INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://citizenportal.gov.pk",
     officialLabel: "citizenportal.gov.pk",
+    lastUpdated: "2026-12-23",
     blurb:
       "File complaints and suggestions to federal and provincial departments through the Prime Minister's Citizen Portal — app or web.",
     title: "Pakistan Citizen Portal Complaints — PakPortalOnline",
@@ -259,6 +264,18 @@ const INSTITUTIONS: HubInstitution[] = [
         q: "How do I follow up on my complaint?",
         a: "Track it through your portal account with the tracking details issued when you submitted it. The department's response appears there.",
       },
+      {
+        q: "Where do I file a complaint on the Pakistan Citizen Portal — app or website?",
+        a: "Either route reaches the same portal: register in the Pakistan Citizen Portal app, or use the web version at web.citizenportal.gov.pk, reached from citizenportal.gov.pk. Both ask for your CNIC and a mobile number verified by SMS OTP.",
+      },
+      {
+        q: "Why does the Citizen Portal ask for my CNIC and mobile number?",
+        a: "Registration ties the complaint to you: your CNIC identifies the complainant and the SMS OTP proves the mobile number is yours, so the tracking details and the department's response stay linked to your account.",
+      },
+      {
+        q: "Which complaints does the Citizen Portal not handle?",
+        a: "It takes complaints and suggestions about government departments only — it does not check utility bills or pay any dues. For a bill, use the bill checker for your own provider instead of filing it here as a payment request.",
+      },
     ],
     related: [
       "wafaqi-mohtasib-complaint",
@@ -279,6 +296,7 @@ const INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://mohtasib.gov.pk",
     officialLabel: "mohtasib.gov.pk",
+    lastUpdated: "2026-12-23",
     blurb:
       "Complain free to the Federal Ombudsman about maladministration by a federal agency — no lawyer needed, decision within 60 days.",
     title: "Wafaqi Mohtasib Online Complaint — PakPortalOnline",
@@ -339,6 +357,18 @@ const INSTITUTIONS: HubInstitution[] = [
         q: "Can I complain about a provincial department here?",
         a: "The Wafaqi Mohtasib deals with federal agencies. Provincial departments have their own ombudsman offices — the Pakistan Citizen Portal also routes complaints to provincial departments.",
       },
+      {
+        q: "Where do I file a Wafaqi Mohtasib complaint online?",
+        a: "On the online complaint form at mohtasib.gov.pk, the Federal Ombudsman's own website. Verify your mobile number or email with the OTP, then attach your CNIC copy and any reply the agency already gave you.",
+      },
+      {
+        q: "Why must a Mohtasib complaint be filed within 3 months?",
+        a: "The 3-month limit is the filing window for the matter you are complaining about, so an older grievance risks falling outside it. File as soon as the agency's delay or wrong decision is clear, and keep the complaint reference.",
+      },
+      {
+        q: "Which ombudsman should I use — federal or provincial?",
+        a: "Use the Wafaqi Mohtasib when the agency is a federal government agency. A provincial department goes to that province's own ombudsman office; the Pakistan Citizen Portal also routes complaints to provincial departments.",
+      },
     ],
     related: [
       "pakistan-citizen-portal",
@@ -368,7 +398,7 @@ const INSTITUTIONS: HubInstitution[] = [
   ctaNote: "You are leaving PakPortalOnline and opening the Federal Board of Revenue's own IRIS portal in a new tab. The ATL check is free and needs no login.",
   hideCtaUrl: true,
   ogImage: "/og-tax-business.png",
-  lastUpdated: "2026-12-13",
+  lastUpdated: "2026-12-23",
   dateLabel: "Last updated",
   faqHeading: "FBR filer and ATL questions, answered",
   quickFacts: [
@@ -712,7 +742,11 @@ const INSTITUTIONS: HubInstitution[] = [
     {
       q: "Does FBR filer status cover provincial sales tax on services?",
       a: "No. Services tax is provincial — PRA in Punjab, SRB in Sindh, KPRA in Khyber Pakhtunkhwa and BRA in Balochistan — with separate registration and returns."
-    }
+    },
+    {
+      q: "Can I check my filer status without logging in to IRIS?",
+      a: "Yes. The ATL check under Online Verifications at iris.fbr.gov.pk needs only your 13-digit CNIC and the captcha, with no login, and the SMS route — ATL, a space, then your CNIC to 9966 — needs no internet at all. Registration alone does not make you a filer; filing a return and appearing on the Active Taxpayer List does.",
+    },
   ],
   related: [
     "secp-company-search",
@@ -741,7 +775,7 @@ const INSTITUTIONS: HubInstitution[] = [
     ctaNote: "Leaving PakPortalOnline opens the SECP eServices name search facility, where the proposed company name is checked with SECP itself.",
     hideCtaUrl: true,
     ogImage: "/og-tax-business.png",
-    lastUpdated: "2026-12-16",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "SECP company search FAQs — name reservation, incorporation and annual filing",
     quickFacts: [
@@ -833,6 +867,10 @@ const INSTITUTIONS: HubInstitution[] = [
       { q: "Which annual return form applies?", a: "Form A, B, C or D depending on the company, alongside officer forms and financial statements as applicable." },
       { q: "What if my proposed name is rejected?", a: "Read the reason, choose a distinct alternative or supply what is missing, and use SECP's current review route if needed." },
       { q: "What is the SECP eServices helpline?", a: "Service Desk UAN 111-117-327, and helpdesk.eservices@secp.gov.pk, per SECP's FAQs." },
+      {
+        q: "Why search a company name before reserving it with SECP?",
+        a: "The name search is information only — the final availability decision rests with the dealing Registrar of the Company Registration Office — but searching first on SECP eServices shows obvious conflicts before you prepare proposed names with their significance, company kind and principal line of business for reservation.",
+      },
     ],
     related: ["fbr-atl-filer-check", "pra-sales-tax-efiling", "srb-sindh-sales-tax-efiling", "epay-punjab"],
     keywords: "secp name reservation online, secp company incorporation eservices, secp company verification, secp annual return form a, secp director search, secp company name search",
@@ -849,6 +887,7 @@ const INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://www.sbp.org.pk/raast",
     officialLabel: "sbp.org.pk/raast",
+    lastUpdated: "2026-12-23",
     isInfoOnly: true,
     blurb:
       "RAAST is Pakistan's instant payment system — but it has no login portal of its own. It lives inside your bank or wallet app.",
@@ -906,6 +945,18 @@ const INSTITUTIONS: HubInstitution[] = [
         q: "Where can I read the official information?",
         a: "On the State Bank's own page at sbp.org.pk/raast. That page is informational — it is not a login page.",
       },
+      {
+        q: "Why is there no RAAST app to download?",
+        a: "RAAST is the State Bank's payment system, not a standalone service — it lives inside your own bank or wallet app. Any separate app or site asking you to log in to RAAST with your bank password or OTP is fake.",
+      },
+      {
+        q: "Can I receive money on RAAST without sharing my IBAN?",
+        a: "Yes. Once your mobile number is linked to your IBAN as your Raast ID inside your bank or wallet app, people can send you money using that mobile number instead of the long account number.",
+      },
+      {
+        q: "Which details does the sender need for a RAAST transfer?",
+        a: "Only the receiver's Raast ID — usually their mobile number — and the amount, entered in the Raast section of the sender's own bank or wallet app. Person-to-person transfers are free and settle in 20 seconds or less, per the State Bank.",
+      },
     ],
     related: [
       "fbr-atl-filer-check",
@@ -934,7 +985,7 @@ const INSTITUTIONS: HubInstitution[] = [
     ctaNote: "Leaving PakPortalOnline opens the National Savings digital account opening portal, where the application is submitted to National Savings itself.",
     hideCtaUrl: true,
     ogImage: "/og-default.png",
-    lastUpdated: "2026-12-17",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "National Savings digital account FAQs — opening online, account types and safety",
     quickFacts: [
@@ -1065,6 +1116,10 @@ const INSTITUTIONS: HubInstitution[] = [
       { q: "What if the portal rejects my application?", a: "Note the exact error, correct the detail to match your documents, and retry only on the official portal." },
       { q: "Should I share my code with a caller?", a: "Never. Do not share a one-time code, password or PIN with anyone." },
       { q: "What is the National Savings helpline?", a: "No helpline was verified today; use contact details from savings.gov.pk only." },
+      {
+        q: "How do I open a National Savings account without visiting a centre?",
+        a: "Use the official portal at account.nationalsavings.digital: the Digital Saving Account, Digital Sarwa Islamic Saving Account and Digital Micro Saving Account can be opened from home without visiting a National Savings Centre. Check the current profit rate and terms for your chosen account on the portal before depositing.",
+      },
     ],
     related: ["prize-bond-draw-search", "fbr-atl-filer-check", "secp-company-search", "eobi-pension-check"],
     keywords: "open national savings account online, digital saving account pakistan, sarwa islamic saving account, digital micro saving account, account.nationalsavings.digital, national savings login, national savings internet banking, national savings digital account opening, national savings digital account",
@@ -1093,7 +1148,7 @@ INSTITUTIONS.push(
     ctaNote: "Leaving PakPortalOnline opens National Savings, the official site that publishes prize bond draw lists and results.",
     hideCtaUrl: true,
     ogImage: "/og-default.png",
-    lastUpdated: "2026-12-17",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "Prize bond draw search FAQs — results, lists and claims",
     quickFacts: [
@@ -1223,6 +1278,10 @@ INSTITUTIONS.push(
       { q: "What prize amount will I get?", a: "Check the official portal for the latest figure for your denomination and prize level; none is printed here." },
       { q: "Should I pay someone to check or claim for me?", a: "No. Check the official list yourself and claim only through the official channel." },
       { q: "What is the National Savings helpline?", a: "No helpline was verified today; use contact details from savings.gov.pk only." },
+      {
+        q: "Which draw list should I search for my prize bond?",
+        a: "The official draw list for your bond's denomination and the specific draw date, on savings.gov.pk. Search the full bond number including leading zeros, one draw at a time for old draws, and confirm any forwarded screenshot against that official list before treating it as a win.",
+      },
     ],
     related: ["national-savings-digital", "fbr-atl-filer-check", "secp-company-search", "eobi-pension-check"],
     keywords: "prize bond result check online, national savings prize bond draw, check prize bond number, prize bond draw list download, savings.gov.pk prize bonds, prize bond check online, national savings draw search, draw list of prize bond, prize bond draw search",
@@ -1247,7 +1306,7 @@ INSTITUTIONS.push(
     ctaNote: "Leaving PakPortalOnline opens the official National Highways and Motorway Police website; take helpline, advisory and challan details only from there.",
     hideCtaUrl: true,
     ogImage: "/og-transport-vehicle.png",
-    lastUpdated: "2026-12-16",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "NHMP motorway police FAQs — helpline, challan, speed limits and complaints",
     quickFacts: [
@@ -1337,6 +1396,10 @@ INSTITUTIONS.push(
       { q: "Can I pay a fine to an officer's personal account?", a: "No — pay only through the official route on the challan or site, never a personal account or cash agent." },
       { q: "What should I tell the operator in an emergency?", a: "Road, direction, nearest interchange or kilometre marker, vehicle description, what happened and whether anyone is injured." },
       { q: "Why does this page not print fine amounts?", a: "Fine schedules change and the official site was unreachable in today's check, so check the official portal for the latest figure." },
+      {
+        q: "Which roads does NHMP cover, and which does it not?",
+        a: "NHMP's jurisdiction is motorways and national highways — traffic enforcement, road safety and traveller help there. City roads belong to provincial traffic police, so a city challan or complaint goes to that force, while motorway fog, closures and travel advisories are checked on nhmp.gov.pk.",
+      },
     ],
     related: ["sindh-e-challan", "kp-e-challan", "sindh-e-payments", "epay-punjab"],
     keywords: "motorway police challan payment, nhmp travel advisory, motorway speed limit pakistan, motorway police complaint, nhmp fine check, nhmp motorway police helpline",
@@ -1353,6 +1416,7 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://www.pakrail.gov.pk",
     officialLabel: "pakrail.gov.pk",
+    lastUpdated: "2026-12-23",
     blurb:
       "Book train tickets and check train status on the official Pakistan Railways website — the only official address.",
     title: "Pakistan Railways e-Ticket & Train Status — PakPortalOnline",
@@ -1412,6 +1476,18 @@ INSTITUTIONS.push(
         q: "I found a different Railways booking website. Is it official?",
         a: "Only trust pakrail.gov.pk. Sources disagree about booking subdomains, and lookalike sites exist — book only through the link on the official website.",
       },
+      {
+        q: "How do I book a Pakistan Railways ticket online, step by step?",
+        a: "Start at pakrail.gov.pk and follow the e-ticketing link on that site, create an account with your name, CNIC, mobile number and email, choose your train and seats, and pay by JazzCash, Easypaisa or card.",
+      },
+      {
+        q: "Where should I check my train's status before travelling?",
+        a: "On pakrail.gov.pk itself — train status is available on the official site and needs no booking account. Avoid status pages on lookalike sites that copy the Railways name.",
+      },
+      {
+        q: "Why does this page not link straight to a booking subdomain?",
+        a: "Sources disagree on the booking subdomain, so a guessed deep link could send you to the wrong place. The safe route is the e-ticketing link published on pakrail.gov.pk, the sole official website.",
+      },
     ],
     related: [
       "nhmp-motorway-police",
@@ -1440,7 +1516,7 @@ INSTITUTIONS.push(
     ctaNote: "Leaving PakPortalOnline opens the Pakistan Airports Authority website for official airport information and notices.",
     hideCtaUrl: true,
     ogImage: "/og-default.png",
-    lastUpdated: "2026-12-17",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "Pakistan Airports Authority FAQs — headquarters, airports and passenger help",
     quickFacts: [
@@ -1577,6 +1653,10 @@ INSTITUTIONS.push(
       { q: "Why do old documents mention another authority?", a: "PAA publication records functional segregation of PAA and the Civil Aviation Authority." },
       { q: "Where are PAA jobs and tenders published?", a: "Read the full notice on paa.gov.pk and confirm deadlines there before applying." },
       { q: "What is the PAA helpline?", a: "No passenger helpline was verified today; use contact details from the official site only." },
+      {
+        q: "Can PAA help with my baggage claim or ticket refund?",
+        a: "Baggage and refunds sit with your airline, not the airports authority. PAA runs airport functions and publishes aeronautical information from its Karachi headquarters at Terminal 1, Jinnah International Airport; for flight status, check the official portal at paa.gov.pk and your airline.",
+      },
     ],
     related: ["pta-dirbs-imei-check", "nhmp-motorway-police", "pakistan-railways-ticket", "pakistan-post-tracking"],
     keywords: "paa.gov.pk, pakistan airports authority headquarters, jinnah international airport karachi, allama iqbal international airport lahore, islamabad international airport paa, pakistan airports authority",
@@ -1594,6 +1674,7 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://www.fpsc.gov.pk",
     officialLabel: "fpsc.gov.pk",
+    lastUpdated: "2026-12-23",
     blurb:
       "Apply for federal government jobs and check FPSC results and roll number slips on the official FPSC website.",
     title: "FPSC Apply Online & Results — PakPortalOnline",
@@ -1653,6 +1734,18 @@ INSTITUTIONS.push(
         q: "What is the FPSC helpline?",
         a: "051-111-000-248 is the published helpline.",
       },
+      {
+        q: "Where do I apply for FPSC jobs and see results?",
+        a: "Both happen on fpsc.gov.pk: applications are submitted online there for each advertised post, and results are published on the same site as roll-number PDF lists for the post.",
+      },
+      {
+        q: "Can I download my FPSC roll number slip without a tracking ID?",
+        a: "The slip is retrieved with your CNIC plus the tracking ID issued for that application, so keep the tracking ID safe after applying — there is no permanent FPSC account to recover it from.",
+      },
+      {
+        q: "Why is there no permanent FPSC account?",
+        a: "FPSC issues a tracking ID per application instead: you apply with your CNIC for each post, and that post's fee challan, roll number slip and result are all tied to the application rather than to a standing account.",
+      },
     ],
     related: [
       "hec-degree-attestation",
@@ -1674,6 +1767,7 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://eservices.hec.gov.pk",
     officialLabel: "eservices.hec.gov.pk",
+    lastUpdated: "2026-12-23",
     blurb:
       "Get your degree attested online from HEC — fully paperless since May 2026, with a blockchain-secured e-Attestation Certificate.",
     title: "HEC Degree Attestation Online — PakPortalOnline",
@@ -1734,6 +1828,18 @@ INSTITUTIONS.push(
         q: "I have a foreign degree. What do I do first?",
         a: "Get an equivalence letter first, and then apply for attestation. The HEC website also has a degree verification page.",
       },
+      {
+        q: "Where do I download my HEC e-Attestation Certificate?",
+        a: "From your own account at eservices.hec.gov.pk once attestation is issued. The certificate is blockchain-secured and downloaded digitally — since 11 May 2026 the process is fully paperless, so there is no office copy to collect.",
+      },
+      {
+        q: "Can an agent get my degree attested faster?",
+        a: "No agent is needed: attestation is fully online since 11 May 2026, and you submit the degree details, CNIC and document scans yourself at eservices.hec.gov.pk. Do not pay anyone promising attestation without the documents.",
+      },
+      {
+        q: "Which documents do I upload for HEC attestation?",
+        a: "Your CNIC and scans of the documents to be attested, uploaded as PDF files, along with the degree details — level, title, session and registration or roll number. The fee is Rs 3,000 per document through 1-Link/1Bill.",
+      },
     ],
     related: [
       "fpsc-apply-result",
@@ -1754,6 +1860,7 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://my.pec.org.pk",
     officialLabel: "my.pec.org.pk",
+    lastUpdated: "2026-12-23",
     blurb:
       "Verify a PEC-registered engineer and renew registration on the new Smart PEC portal — the old verification portal closed in Nov 2026.",
     title: "PEC Engineer Verification & Renewal — PakPortalOnline",
@@ -1812,6 +1919,18 @@ INSTITUTIONS.push(
         q: "How do I log in to the new PEC portal?",
         a: "With the email and password from the old portal, at my.pec.org.pk.",
       },
+      {
+        q: "Can I still finish an already-paid PEC application on the old portal?",
+        a: "Yes — the limited portal.pec.org.pk only finishes already-paid applications. New verification and renewal work belongs on the Smart PEC portal at my.pec.org.pk, because verification.pec.org.pk closed on 23 November 2026.",
+      },
+      {
+        q: "Why did PEC replace plastic cards with an e-Card?",
+        a: "Plastic PEC cards were replaced by the PEC e-Card on 1 December 2026, so a plastic card is no longer the current proof of registration. The e-Card is available through the Smart PEC portal and also in the NADRA Pak ID app.",
+      },
+      {
+        q: "Which login do I use for PEC renewal on the new portal?",
+        a: "The same email and password you used on the old portal, entered at my.pec.org.pk. Renewal then needs your PEC number and documents, with the Registered Engineer fee at Rs 1,000 per year plus Rs 500 per year of arrears.",
+      },
     ],
     related: [
       "hec-degree-attestation",
@@ -1832,6 +1951,7 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://pmdc.pk",
     officialLabel: "pmdc.pk",
+    lastUpdated: "2026-12-23",
     blurb:
       "Verify a doctor's PMDC licence free — by registration number, name or father's name — and check its validity and qualifications.",
     title: "PMDC Doctor Licence Verification — PakPortalOnline",
@@ -1890,6 +2010,18 @@ INSTITUTIONS.push(
         q: "What is the PMDC helpline?",
         a: "051-9190000 (extension 103 for the relevant desk).",
       },
+      {
+        q: "Where do doctors renew a PMDC licence?",
+        a: "Practitioners renew through the practitioner login at portal.pmdc.pk. The public search on pmdc.pk is only for checking a licence — it needs no login and does not renew anything.",
+      },
+      {
+        q: "Why should I check \"License Valid Upto\" before treatment?",
+        a: "That date is the licence validity shown in the PMDC result, alongside the registered qualifications. A lapsed date means the licence is not currently valid, however confident the practitioner's own claims sound.",
+      },
+      {
+        q: "Can I verify a doctor if I only know the father's name?",
+        a: "Yes — the free public search on pmdc.pk accepts the PMDC registration number, the doctor's full name, or the father's name, so any one of the three can start the check.",
+      },
     ],
     related: [
       "pnmc-nurse-verification",
@@ -1910,6 +2042,7 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://pnmc.gov.pk",
     officialLabel: "pnmc.gov.pk",
+    lastUpdated: "2026-12-23",
     blurb:
       "Verify a nurse, midwife or LHV licence free with CNIC or passport on the Pakistan Nursing & Midwifery Council portal.",
     title: "PNMC Nurse Licence Verification — PakPortalOnline",
@@ -1966,6 +2099,18 @@ INSTITUTIONS.push(
         q: "What is the PNMC online portal?",
         a: "online.pnmc.gov.pk — reached from the main PNMC website at pnmc.gov.pk.",
       },
+      {
+        q: "Where is the PNMC licence check, and which old site should I avoid?",
+        a: "Use \"Track Nursing Professionals\" on pnmc.gov.pk, with the online portal at online.pnmc.gov.pk. The old pnc.org.pk portal is legacy from before the council became the Pakistan Nursing & Midwifery Council under the amended Act 2023.",
+      },
+      {
+        q: "Can I check a midwife or LHV licence the same way as a nurse?",
+        a: "Yes — the free public check covers nurses, Lady Health Visitors (LHVs), midwives, community midwives and Certified Nursing Assistants (CNAs), searched by CNIC or passport number with no login.",
+      },
+      {
+        q: "Why would I need a formal PNMC verification letter instead of the free check?",
+        a: "The free check confirms a licence on screen, while the letter is a formal document applied for on the PNMC site with your registration card and diplomas — Rs 1,000 for local verification and Rs 10,000 for foreign verification.",
+      },
     ],
     related: [
       "pmdc-doctor-verification",
@@ -1986,6 +2131,7 @@ INSTITUTIONS.push(
     mode: "B",
     officialUrl: "https://pakistanbarcouncil.org",
     officialLabel: "pakistanbarcouncil.org",
+    lastUpdated: "2026-12-23",
     blurb:
       "Verify a Supreme Court advocate by name on the Pakistan Bar Council site — provincial lawyers are checked on provincial councils.",
     title: "Pakistan Bar Council Advocate Verification — PakPortalOnline",
@@ -2043,6 +2189,18 @@ INSTITUTIONS.push(
         q: "Does the PBC site list every lawyer in Pakistan?",
         a: "No — it lists Supreme Court advocates only. Provincial lawyers are on their provincial councils' portals.",
       },
+      {
+        q: "What does the Pakistan Bar Council search actually cover?",
+        a: "Supreme Court advocates only, searched by name on pakistanbarcouncil.org — about 6,550 were listed in October 2026. It is not a register of every practising lawyer in Pakistan.",
+      },
+      {
+        q: "Why is my provincial lawyer not appearing on the PBC site?",
+        a: "Because the Pakistan Bar Council lists Supreme Court advocates; a lawyer who practises in a province is verified on that province's bar council portal instead — Punjab by CNIC or mobile, Islamabad and Sindh on their own council sites.",
+      },
+      {
+        q: "Which details do I need to verify a Punjab advocate?",
+        a: "The Punjab Bar Council portal at portal.pbbarcouncil.com searches by CNIC or mobile number, unlike the name-only search for Supreme Court advocates on pakistanbarcouncil.org.",
+      },
     ],
     related: [
       "pnmc-nurse-verification",
@@ -2075,7 +2233,7 @@ INSTITUTIONS.push(
       "You are leaving PakPortalOnline for BISP's own website; enter your CNIC only there, never on a lookalike page.",
     hideCtaUrl: true,
     ogImage: "/og-welfare-support.png",
-    lastUpdated: "2026-12-13",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last verified",
     faqHeading: "BISP 8171 questions beneficiaries ask most",
     quickFacts: [
@@ -2217,6 +2375,10 @@ INSTITUTIONS.push(
       { q: "My fingerprints do not verify. Is there another way?", a: "BISP advises women with biometric difficulties to obtain a facial recognition certificate from NADRA and to seek help at the BISP office rather than paying an intermediary." },
       { q: "Can someone increase my payment or add my name for a fee?", a: "No. Eligibility follows the NSER PMT survey, all BISP services are free, and anyone charging for enrolment or a higher amount is running a scam." },
       { q: "What is the BISP helpline for complaints?", a: "0800-26477. You can also visit the nearest BISP tehsil office for deductions, survey and SIM problems." },
+      {
+        q: "Which number should BISP messages come from, and why ignore others?",
+        a: "8171 is BISP's only official number, so a message from any other number should be treated as fake — that is how fee and deduction scams reach beneficiaries. Check eligibility free at 8171.bisp.gov.pk or by SMS of your CNIC to 8171, and use the helpline 0800-26477 for complaints.",
+      },
     ],
     related: ["sehat-sahulat-eligibility", "pakistan-bait-ul-mal-assistance"],
     keywords: "BISP 8171 eligibility check payment status Benazir Kafalat 14500 CNIC SMS dynamic registry",
@@ -2251,7 +2413,7 @@ INSTITUTIONS.push(
     hideCtaUrl: true,
     ogImage: "/og-health-cover.png",
     usesUrdu: true,
-    lastUpdated: "2026-12-13",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "Sehat Sahulat questions families ask at the hospital gate",
     quickFacts: [
@@ -2452,6 +2614,10 @@ INSTITUTIONS.push(
       {
         q: "Which helpline do I call to complain?",
         a: "0800-09009 for the federal programme and 0800-89898 for Sehat Card Plus KP. Call from the hospital if you can, and note the hospital name, time and reason given for any refusal.",
+      },
+      {
+        q: "Where does the federal Sehat Sahulat cover actually apply?",
+        a: "For permanent-resident families of Islamabad (ICT), Azad Jammu & Kashmir and Gilgit-Baltistan, with cashless inpatient treatment at empanelled hospitals. The SMS check — 13-digit CNIC to 8500 — is the federal programme only; KP uses 9780 instead, so using the wrong code gives a meaningless reply.",
       },
     ],
     related: ["bisp-8171-eligibility", "eobi-pension-check", "pakistan-citizen-portal"],

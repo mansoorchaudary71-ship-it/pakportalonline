@@ -36,6 +36,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://pbte.edu.pk/result.aspx",
     officialLabel: "pbte.edu.pk",
+    lastUpdated: "2026-12-23",
     blurb:
       "Check your PBTE result by roll number — DAE, D.Com, DIT, DBA, DDM, DSE and Matric Tech/Vocational. The 2026 First Annual results came out on 24 September 2026.",
     title: "PBTE Result — DAE, D.Com & Technical — PakPortalOnline",
@@ -93,6 +94,18 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
         q: "Is the PBTE result check free?",
         a: "Yes. Checking your result on pbte.edu.pk is free.",
       },
+      {
+        q: "What details does the PBTE result form ask for?",
+        a: "Your programme — DAE, D.Com, DIT, DBA, DDM, DSE or Matric Tech/Vocational — the examination, and the roll number exactly as printed on your slip, entered at pbte.edu.pk/result.aspx.",
+      },
+      {
+        q: "Where is the only official PBTE result route?",
+        a: "The roll-number check on pbte.edu.pk. No official SMS code for PBTE results was found, so an SMS number claiming to give PBTE results should not be trusted.",
+      },
+      {
+        q: "Why get the programme selection right before entering a PBTE roll number?",
+        a: "DAE, D.Com and the other diploma programmes are separate examinations, so a correct roll number under the wrong programme or examination can return nothing. Match both selections to the exam you sat.",
+      },
     ],
     related: [
       "pec-grade-5-8-result",
@@ -126,7 +139,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       "This button opens the Asaan Karobar Card portal (akc.punjab.gov.pk). For Asaan Karobar Finance, use akf.punjab.gov.pk. Loans are through the Bank of Punjab; helpline 1786.",
     hideCtaUrl: true,
     ogImage: "/og-welfare-support.png",
-    lastUpdated: "2026-12-13",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "Asaan Karobar questions Punjab businesses ask",
     quickFacts: [
@@ -220,6 +233,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { q: "Can I check status by SMS?", a: "No verified SMS status service exists for this scheme. Use the portals or 1786, and ignore SMS codes shared online." },
       { q: "How long is repayment?", a: "Card: 3 years including 3-month grace, then 33 instalments. Finance: up to 5 years with grace up to 6 months for new businesses." },
       { q: "Which bank gives the loan?", a: "The Bank of Punjab, under the Punjab government schemes." },
+      { q: "Why are there fees if Asaan Karobar is interest-free?", a: "The 0% end-user markup is subsidised by the Punjab government, but product fees still apply — the Card charges a Rs 500 processing fee and Rs 25,000 annual fee plus FED, and Finance has its own processing fees by tier." },
     ],
     related: ["apni-chhat-apna-ghar", "punjab-green-tractor-scheme", "punjab-livestock-card"],
     keywords: "Asaan Karobar Card Finance Punjab business loan 1 million akc akf asaan karobar card apply online",
@@ -245,7 +259,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
     ctaNote: "You are leaving PakPortalOnline for the official ACAG portal, acag.punjab.gov.pk. Confirm a fresh application window is open there before entering your CNIC.",
     hideCtaUrl: true,
     ogImage: "/og-welfare-support.png",
-    lastUpdated: "2026-12-13",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "Apni Chhat Apna Ghar questions applicants ask",
     quickFacts: [
@@ -418,6 +432,8 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { q: "What happens if the borrower dies or becomes disabled?", a: "The outstanding loan is waived on the borrower's death or permanent disability, and a widow waiver applies for a female borrower whose husband passes away during the tenure, under the 13 July 2025 cabinet approval cited by PHATA." },
       { q: "Is there a benefit to repaying early?", a: "Yes. Full early repayment earns a 20% rebate within 1–3 years and 10% within 4–6 years, per PHATA." },
       { q: "Which helpline should I call?", a: "0800-09100, listed on the Punjab Portal helplines page for Apni Chhat Apna Ghar; 1317 is shown on the same entry." },
+      { q: "Where is an Apni Chhat Apna Ghar application actually submitted?", a: "Online on the official portal, acag.punjab.gov.pk, in the category matching your need — new house, extra floor, or completion and renovation. Check the address ends in punjab.gov.pk before entering your CNIC." },
+      { q: "Why does owning a plot decide ACAG eligibility?", a: "The loan finances building on land you already own, within 5 marla urban or 10 marla rural limits. Families without a plot belong in Apni Zameen Apna Ghar, the separate free-plot scheme." },
     ],
     related: ["apni-zameen-apna-ghar", "asaan-karobar-card-finance", "lda-approval-check"],
     keywords: "Apni Chhat Apna Ghar ACAG PHATA housing loan 1.5 million apni chhat apna ghar apply online",
@@ -446,7 +462,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       "You are leaving PakPortalOnline for azag.punjab.gov.pk. Type the address yourself and confirm the official portal loads before entering any CNIC — registration is only open when the portal itself shows it open.",
     hideCtaUrl: true,
     ogImage: "/og-welfare-support.png",
-    lastUpdated: "2026-12-13",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "Apni Zameen Apna Ghar questions families ask",
     quickFacts: [
@@ -539,6 +555,10 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { q: "Can an agent register me for a fee?", a: "No authorised agent exists. Registration is online and free when open." },
       { q: "After getting a plot, how do I build?", a: "Look at the Apni Chhat Apna Ghar interest-free construction loan and confirm current terms on its official portal." },
       { q: "How is AZAG different from the federal Apna Ghar loan?", a: "AZAG is Punjab-only and gives a free plot; the federal programme is a subsidised bank loan with no plot." },
+      { q: "Where can a ballot result be checked without trusting social media?", a: "Through the result facility on azag.punjab.gov.pk with your CNIC, or via helpline 0800-09100. If the portal does not show registration open, treat every 'apply now' post as false." },
+      { q: "Why do documents matter more than speed in AZAG registration?", a: "Verification, not clicking speed, decides who survives to the computerised ballot. CNIC, spouse's CNIC, family registration as head of the nucleus family, own-name mobile and socio-economic registry record should be in order first." },
+
+      { q: "Which scheme fits a family that already owns a small plot?", a: "Apni Chhat Apna Ghar, the interest-free construction loan for plot owners. AZAG targets landless families for a free 3-marla plot by ballot, so property owners do not belong in its registration." },
     ],
     related: ["apni-chhat-apna-ghar", "plra-land-record-fard", "punjab-rashan-card"],
     keywords: "Apni Zameen Apna Ghar AZAG free plot 3 marla ballot PHATA apni zameen apna ghar free plot",
@@ -563,7 +583,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
     ctaNote: "You are leaving PakPortalOnline for the official Punjab Bait-ul-Maal portal. Register with your own CNIC and mobile number; PakPortalOnline cannot register you, check your case or approve assistance.",
     hideCtaUrl: true,
     ogImage: "/og-welfare-support.png",
-    lastUpdated: "2026-12-13",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "Punjab Bait-ul-Maal questions applicants ask",
     quickFacts: [
@@ -715,6 +735,10 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { q: "How do I check my application status?", a: "Use the portal account you registered with, ask your district committee office, or call helpline 1312. No public CNIC status-checker could be verified, so avoid third-party sites asking for your CNIC." },
       { q: "What is the Punjab Bait-ul-Maal helpline number?", a: "1312 — the Social Welfare & Bait-ul-Maal helpline listed as active on the Punjab Portal. Use it for eligibility questions, status follow-up and reporting anyone who asks for money to process your case." },
       { q: "Does applying cost anything?", a: "Registration is through the official portal, app, e-Khidmat centre or district office. Anyone demanding a fee, PIN or bank code to submit or \"release\" your assistance is not acting for the department — report it on 1312." },
+      { q: "Where can someone without internet apply for Punjab Bait-ul-Maal?", a: "At the district Bait-ul-Maal committee office, where staff can submit the application with you, or through an e-Khidmat centre. Take your CNIC and hardship documents." },
+      { q: "Why does applying to Pakistan Bait-ul-Mal not count for Punjab Bait-ul-Maal?", a: "They are separate bodies — provincial and federal — with their own offices, forms and rules. An application, portal account or approval from one does not carry over to the other." },
+
+      { q: "Which committee decides a Punjab Bait-ul-Maal case?", a: "The District Bait-ul-Maal Committee for your area of permanent residence assesses the case. Online registration at bm.punjab.gov.pk only starts the process; it is not an approval, and payment depends on available funds." },
     ],
     related: ["punjab-zakat-assistance", "rehmat-card-punjab", "himmat-card-punjab"],
     keywords: "Punjab Bait-ul-Maal registration cash help marriage grant medical punjab bait-ul-maal online registration",
@@ -744,7 +768,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
     hideCtaUrl: true,
     ogImage: "/og-himmat-card.png",
     usesUrdu: true,
-    lastUpdated: "2026-12-13",
+    lastUpdated: "2026-12-23",
     faqHeading: "Frequently asked questions",
     quickFacts: [
       { label: "Amount", value: "Rs 10,500 per quarter" },
@@ -1035,6 +1059,14 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
         q: "Can I withdraw from any ATM?",
         a: "Withdraw at a Bank of Punjab ATM with your PIN. DPMIS shows status, not bank balance.",
       },
+      {
+        q: "Where is Himmat Card registration actually done?",
+        a: "On the official DPMIS portal, free of charge; there is no separate Himmat Card form. The department shortlists from the disability record itself, so that record must be complete and correct.",
+      },
+      {
+        q: "Why can an expired CNIC stop Himmat Card payment?",
+        a: "An expired CNIC is not accepted and is a known cause of a card arriving without payment. Renew it through NADRA, keep your mobile number updated for payment SMS, and call 1312 if a full quarterly cycle passes.",
+      },
     ],
     related: [
       "punjab-bait-ul-maal",
@@ -1066,7 +1098,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
     ctaNote: "You are leaving PakPortalOnline for the Zakat & Ushr Department Punjab website. Applications are made in writing to your Local Zakat & Ushr Committee — there is no online application.",
     hideCtaUrl: true,
     ogImage: "/og-welfare-support.png",
-    lastUpdated: "2026-12-14",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "Punjab Zakat FAQs — guzara allowance, online apply and payment status",
     quickFacts: [
@@ -1172,6 +1204,10 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { q: "What are the Deeni Madaris stipend rates?", a: "Rs 5,000 a year for Hifz-o-Nazira, Rs 9,000 for Mouqoof Aleh and Rs 15,000 for Daura Hadith." },
       { q: "How do I check my zakat payment status in Punjab?", a: "Ask your Local Zakat & Ushr Committee whether istehqaq was determined and whether district funds have been released; no central online status portal was confirmed on official pages read today." },
       { q: "Is Rehmat Card the same as Punjab Zakat assistance?", a: "No — the CM Punjab Rahmat Card is a separate initiative with its own app, portal and helpline; Rashan Card, marriage grant and stipends run through Local Zakat Committees." },
+      { q: "Where is a Punjab Zakat case decided?", a: "Locally. The Local Zakat & Ushr Committee of your area determines istehqaq and distributes funds, while the District Committee releases funds to local committees. That is why there is no central online status portal for general assistance." },
+      { q: "Why can BISP or Bait-ul-Maal beneficiaries not also take the Rashan Card?", a: "Persons already receiving assistance from Punjab Bait-ul-Maal, Pakistan Bait-ul-Mal, PSPA, BISP or another public institution are not eligible, and only one mustahiq per household is selected for the Rs 2,000 monthly card." },
+
+      { q: "Which Zakat help is monthly, and which is one-time?", a: "The Zakat Rashan Card is Rs 2,000 a month for the chronic poor, paid through branchless banking after biometric verification. Marriage assistance of Rs 50,000 is a one-time grant through the local and district committees." },
     ],
     related: ["rehmat-card-punjab", "punjab-bait-ul-maal", "punjab-rashan-card", "himmat-card-punjab"],
     keywords: "punjab zakat online apply, guzara allowance punjab, zakat rashan card punjab, punjab zakat marriage grant, local zakat committee application, zakat payment status punjab, punjab zakat assistance apply",
@@ -1197,7 +1233,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
     hideCtaUrl: true,
     ogImage: "/og-welfare-support.png",
     usesUrdu: true,
-    lastUpdated: "2026-12-13",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "Rehmat Card Punjab phase 2 questions families ask",
     quickFacts: [
@@ -1322,6 +1358,10 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { q: "Is there an SMS code to register or check status?", a: "No SMS code is published on the department's programme page. The official channels are the mobile app, the web portal and helpline 1077." },
       { q: "My CNIC still shows me as married. What should I do?", a: "Get it updated to reflect widow status before applying, because the official procedure requires an updated and valid CNIC showing widow status." },
       { q: "Can an agent guarantee my selection for a fee?", a: "No. Selection runs through PSER means testing, district allocation and balloting. Anyone promising a guaranteed place for payment is not following the published procedure." },
+      { q: "Where should phase 2 news be confirmed before sharing a CNIC?", a: "On the Zakat & Ushr Department's programme page and official portal, or through helpline 1077. Payment stopped on 18 September 2026 and phase 2 has been signalled without a date, so 'registration open' messages are unconfirmed." },
+      { q: "Why prepare documents now if Rehmat Card registration is not dated?", a: "Phase 1 selection used the PSER database and Proxy Means Test, and a widow needs an updated CNIC reflecting widow status while an orphan application needs the child's B-Form. Having those ready avoids a rush if phase 2 opens." },
+
+      { q: "What should a widow keep ready while phase 2 is undated?", a: "An updated, valid CNIC reflecting widow status; an orphan application needs the child's B-Form. Watch the department's page for phase 2 rules and confirm on helpline 1077 rather than paying an agent." },
     ],
     related: ["punjab-zakat-assistance", "punjab-bait-ul-maal", "himmat-card-punjab"],
     keywords: "Rehmat Card Punjab widows orphans 100000 Zakat 1077 rehmat card punjab phase 2 status",
@@ -1346,7 +1386,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
     ctaNote: "You are leaving PakPortalOnline for the Agriculture Department's Green Tractor programme page. Confirm the phase announcement, application route and result there — no deadline is published on this page.",
     hideCtaUrl: true,
     ogImage: "/og-welfare-support.png",
-    lastUpdated: "2026-12-13",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "Punjab Green Tractor Scheme questions farmers ask",
     quickFacts: [
@@ -1488,6 +1528,10 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { q: "What is the last date to apply?", a: "No deadline was confirmable officially in this check and third-party dates disagree. Check the official portal for the latest figure and date." },
       { q: "Someone wants a fee to register/confirm me. What do I do?", a: "Stop; verify on 0800-17000. No agent fee is published on the official programme page." },
       { q: "CNIC and land-record names differ — can I apply?", a: "Correct the record first; eligibility turns on proving the holding, and mismatches stall verification. Verify any payment demand on 0800-17000." },
+      { q: "Where is the Green Tractor balloting result checked?", a: "Through the Agriculture Department's balloting result page for your phase — the Hi-Power result page is named on the department site — using your application CNIC and details, or by confirming on helpline 0800-17000." },
+      { q: "Why correct a CNIC and land-record name mismatch before applying?", a: "Eligibility turns on proving the holding your phase requires — 5 acres and above for Low Power, 7 and above for Hi Power — in your name. A mismatch stalls verification, and no agent fee is published officially." },
+
+      { q: "Can a 6-acre farmer enter the Hi-Power phase?", a: "No. Phase-V Hi Power requires 7 acres and above for its Rs 10 lakh subsidy on 75–125 hp tractors; a 6-acre holding fits Phase-IV Low Power, which starts at 5 acres with Rs 7.5 lakh subsidy." },
     ],
     related: ["punjab-livestock-card", "punjab-kissan-card", "asaan-karobar-card-finance"],
     keywords: "Green Tractor Scheme Punjab subsidy 10 lakh Hi-Power gts punjab green tractor scheme subsidy eligibility",
@@ -1516,7 +1560,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       "You are leaving PakPortalOnline for the Punjab Livestock Department website. Registration windows are phase-based — confirm a window is open there or on 08000-9211 before sending any SMS.",
     hideCtaUrl: true,
     ogImage: "/og-welfare-support.png",
-    lastUpdated: "2026-12-13",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "Punjab Livestock Card questions farmers ask",
     quickFacts: [
@@ -1609,6 +1653,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { q: "Which bank issues the card?", a: "The Bank of Punjab." },
       { q: "Is registration open right now?", a: "Windows are phase-based; confirm on livestock.punjab.gov.pk or 08000-9211 before applying." },
       { q: "Why was my application rejected?", a: "Commonly record mismatches — mobile not on your CNIC, animals not in SPMS-9211, animal count outside 5–10, or prior loan default." },
+      { q: "Where can Livestock Card credit be spent?", a: "Through registered dealers, on wanda, silage and mineral mixtures for calf fattening. The Rs 27,000 per animal facility is for feed purchases, not general cash spending." },
     ],
     related: ["punjab-green-tractor-scheme", "punjab-kissan-card", "asaan-karobar-card-finance"],
     keywords: "Punjab Livestock Card PLC 8070 9211 feed silage punjab livestock card 8070",
@@ -1625,6 +1670,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
     mode: "B",
     officialUrl: "https://schools.punjab.gov.pk/results",
     officialLabel: "schools.punjab.gov.pk",
+    lastUpdated: "2026-12-23",
     blurb:
       "Check Grade 5 and Grade 8 results by class, district and roll number on schools.punjab.gov.pk/results — or by SMS, sending your roll number to 800222.",
     title: "PEC Grade 5 & 8 Result Punjab — PakPortalOnline",
@@ -1686,6 +1732,14 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
         q: "What is the PEC helpline?",
         a: "0800-05500.",
       },
+      {
+        q: "How is a PEC Grade 5 or 8 result searched by name?",
+        a: "On schools.punjab.gov.pk/results, choose the class — 5th or 8th — and district, then enter the roll number or search by name. The SMS alternative is the roll number sent to 800222.",
+      },
+      {
+        q: "Why should old pec.edu.pk links be avoided for results?",
+        a: "That address is deprecated; Grade 5 and 8 results now live at schools.punjab.gov.pk/results. Checking is free, so never pay anyone for a PEC result.",
+      },
     ],
     related: [
       "pbte-result",
@@ -1719,7 +1773,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       "Applications and status checks happen only on the Punjab Higher Education Commission portal. PakPortalOnline does not accept applications.",
     hideCtaUrl: true,
     ogImage: "/og-scholarships.png",
-    lastUpdated: "2026-12-13",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "Honhaar questions students ask after applying",
     quickFacts: [
@@ -1908,6 +1962,22 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
         q: "What is the PHEC contact number for Honhaar queries?",
         a: "042-99231903-04 is the Punjab Higher Education Commission number published for programme queries. Also ask your institution's focal person, who handles verification locally.",
       },
+      {
+        q: "Where do Honhaar application and status both live?",
+        a: "On the Punjab Higher Education Commission portal, honhaarscholarship.punjabhec.gov.pk — the only application address. Phase IV has closed, so use it for status and any new phase announcement, not lookalike sites or WhatsApp links.",
+      },
+      {
+        q: "Why is Honhaar not a monthly stipend to budget around?",
+        a: "It pays 100% of the tuition fee for the undergraduate programme's duration. Hostel, transport and other charges remain the student's to budget unless the institution says otherwise.",
+      },
+
+      {
+
+        q: "Which marks decide Honhaar merit for a new entrant?",
+
+        a: "Board marks weighted 30% Matric and 70% Intermediate, inside the income ceiling and minimum-marks bar for the institution type. Continuing students are judged on university performance against published equivalent-percentage thresholds.",
+
+      },
     ],
     related: ["peef-scholarship", "tevta-admission", "pbte-result"],
     keywords:
@@ -1940,7 +2010,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
     ctaNote: "Leaving PakPortalOnline opens the Punjab Educational Endowment Fund website, where scholarship information and the student's portal are published by PEEF itself.",
     hideCtaUrl: true,
     ogImage: "/og-scholarships.png",
-    lastUpdated: "2026-12-17",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "PEEF scholarship FAQs — eligibility, outreach selection, special quota and status",
     quickFacts: [
@@ -2060,6 +2130,10 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { q: "How do I check PEEF status?", a: "Through the student's portal reached from peef.org.pk, which PEEF provides for scholarship status." },
       { q: "What is the current last date?", a: "No current-cycle date was verified on an official page today; check the official portal for the latest date." },
       { q: "Is there a PEEF helpline?", a: "None was verified today; use contacts from peef.org.pk and your institution focal person only." },
+      { q: "Where is PEEF scholarship status checked?", a: "Through the student's portal reached from peef.org.pk. Use contact details only from that site and your institution's focal person, since the fund's office has moved and old addresses still circulate." },
+      { q: "Why do Outreach students not apply to PEEF themselves?", a: "The board shortlists from annual results and forms go to shortlisted students. Waiting for a public application form is the wrong route for Outreach; at least 60 percent in the relevant annual examination is the published marks bar." },
+
+      { q: "Which PEEF route can a student check status for online?", a: "Scholarship status is checked through the student's portal reached from peef.org.pk. Outreach selection itself starts with board shortlisting from annual results, not a self-submitted application." },
     ],
     related: ["honhaar-scholarship", "pef-voucher-scheme", "bise-lahore-result", "himmat-card-punjab"],
     keywords: "punjab educational endowment fund, peef outreach scholarship, peef special quota categories, peef scholarship eligibility 60 percent, peef student portal status, peef scholarship student portal, peef scholarship check online by peef code, peef scholarship apply online, peef scholarship status, peef scholarship punjab apply",
@@ -2084,7 +2158,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
     ctaNote: "Leaving PakPortalOnline opens the Punjab Education Foundation EVS overview, where the scheme model and level-wise fee per child are published by PEF itself.",
     hideCtaUrl: true,
     ogImage: "/og-scholarships.png",
-    lastUpdated: "2026-12-17",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "PEF voucher scheme FAQs — nomination, voucher amount, free fee rule and complaints",
     quickFacts: [
@@ -2205,6 +2279,8 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { q: "Can the voucher be used at any school?", a: "Only at EVS partner schools, but PEF says it can be used in any EVS partner school." },
       { q: "How do I complain about a partner school?", a: "Written application to PEF or the centralized complaint cell on 042-99230127 and 042-99230113, confirming numbers on pef.edu.pk." },
       { q: "What is the EVS last date?", a: "No deadline was verified today; check the official portal for the latest phase announcement." },
+      { q: "Where does a PEF voucher seat actually begin?", a: "With registration as an eligible NADRA-verified student through a partner school's nomination or a PEF household survey — there is no public online form for parents. A PEF board outside the school is the first partnership check." },
+      { q: "Which schools can encash an Education Voucher?", a: "Only EVS partner schools, though PEF says the voucher can be used in any EVS partner school. The school encashes it in lieu of monthly fee and may not charge parents any fee in any form." },
     ],
     related: ["peef-scholarship", "honhaar-scholarship", "punjab-rashan-card", "himmat-card-punjab"],
     keywords: "punjab education foundation education voucher scheme, evs partner school nomination, pef voucher amount 550 600 900 1100, pef complaint cell, nadra verified voucher student, school voucher, efc vouchers, pef voucher scheme free school",
@@ -2230,7 +2306,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
     ctaNote: "You are leaving PakPortalOnline for the official CM Solar Scheme portal. The last published registration date was 5 January 2025 — confirm any new window there before sending your CNIC anywhere.",
     hideCtaUrl: true,
     ogImage: "/og-welfare-support.png",
-    lastUpdated: "2026-12-13",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "CM Punjab Free Solar Panel Scheme questions households ask",
     quickFacts: [
@@ -2375,6 +2451,8 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { q: "First come, first served?", a: "No. Computerised balloting, after verification by bill reference number and CNIC." },
       { q: "What is the helpline number?", a: "042-99030204, listed Active for the Free Solar Panel Scheme in the Punjab Portal directory." },
       { q: "Any fee for system or installation?", a: "Systems are described as free of cost. Verify any money demand through the official helpline before paying." },
+      { q: "Can a household choose the 1,100-watt system instead of 550 watts?", a: "No — size follows the consumption band. Around-100-unit consumers were to receive 550-watt systems and up-to-200-unit consumers 1,100-watt systems, judged on the June 2024 bill with sanctioned load up to 2 kW." },
+      { q: "Where were solar scheme applications submitted?", a: "Through cmsolarscheme.punjab.gov.pk and by SMS — bill reference, space, CNIC — to 8800. The last published date was 5 January 2025, so check the official portal for any new window before sending details anywhere." },
     ],
     related: ["punjab-rashan-card", "punjab-green-tractor-scheme", "epay-punjab"],
     keywords: "Punjab solar panel scheme free 550W 1100W 8800 ballot cm punjab free solar panel scheme eligibility",
@@ -2403,7 +2481,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       "You are leaving PakPortalOnline for a Punjab government website; PakPortalOnline cannot issue a card or check your record for you.",
     hideCtaUrl: true,
     ogImage: "/og-welfare-support.png",
-    lastUpdated: "2026-12-13",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "Maryam Nawaz Ration Card questions workers ask",
     quickFacts: [
@@ -2547,6 +2625,8 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { q: "My card is lost or blocked. Who do I contact?", a: "Call the ration-card helpline 1105 promptly, ask for blocking and replacement, and do not pay anyone cash for a duplicate." },
       { q: "Which helpline is for what?", a: "1105 is for the Maryam Nawaz Ration Card under PESSI. 0800-02345 covers PSER and related Chief Minister Complaint Center matters." },
       { q: "We are not a worker household. Where else can we look?", a: "Check federal BISP eligibility on the 8171 portal, and compare Punjab Bait-ul-Maal and Punjab Zakat assistance, which use separate records and conditions." },
+      { q: "Where does a registered worker start if no Rashan Card has arrived?", a: "With the employer: ask whether you are registered with social security (PESSI). If registered and still without a card, call the Maryam Nawaz Ration Card helpline 1105 with your CNIC details ready." },
+      { q: "Why do SMS codes 8123 and 8070 not check this card?", a: "8123 belonged to the old Punjab Ehsaas Rashan Riayat registration in 2022, and 8070 is used with prefixes for farmers' services such as Kissan and Livestock Cards. Neither is a verified ration-card check." },
     ],
     related: ["himmat-card-punjab", "punjab-bait-ul-maal", "punjab-zakat-assistance", "rehmat-card-punjab", "pessi-social-security-card"],
     keywords: "Maryam Nawaz Ration Card Punjab Rashan Card PESSI helpline 1105 status registered workers",
@@ -2571,7 +2651,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
     ctaNote: "Leaving PakPortalOnline opens the Punjab Skills Development Fund website, where programme pages carry the Enroll Now application route.",
     hideCtaUrl: true,
     ogImage: "/og-jobs-courses.png",
-    lastUpdated: "2026-12-17",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "PSDF free courses FAQs — eligibility, entry test, merit list and helpline",
     quickFacts: [
@@ -2662,6 +2742,8 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { q: "Is a job guaranteed after PSDF training?", a: "No. Placement support is provided and merit-based, with top performers prioritised." },
       { q: "What stipend do PSDF courses pay?", a: "No general stipend figure was verified today; check the official portal for the latest figure for your programme." },
       { q: "What is the PSDF helpline?", a: "0800-HUNAR (48627), also +92 42 35752190 and Info@psdf.org.pk on psdf.org.pk." },
+      { q: "Where is a PSDF course applied for?", a: "Online on psdf.org.pk, under the specific programme that fits you — Advance Tech, Mein Digital, Tabeer or another Hunarmand Naujawan programme. Each has its own age, education and Punjab address conditions, so read that programme page first." },
+      { q: "Why is there no single PSDF eligibility rule for every applicant?", a: "PSDF funds more than 250 trades through over 500 training partners, and each programme targets a different group. Advance Tech, for example, is for Punjab-address CNIC holders aged 22 to 35 who are fresh graduates in a relevant field." },
     ],
     related: ["tevta-admission", "honhaar-scholarship", "digiskills-free-courses", "epay-punjab"],
     keywords: "psdf advance tech eligibility, psdf hunarmand naujawan courses, psdf entry test merit list, psdf helpline 0800 hunar, psdf training options punjab, psdf org pk, psdf portal, psdf free courses punjab apply online",
@@ -2686,7 +2768,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
     ctaNote: "Leaving PakPortalOnline opens the TEVTA Punjab admission portal; if it does not load, retry from tevta.gop.pk rather than using a copied form.",
     hideCtaUrl: true,
     ogImage: "/og-jobs-courses.png",
-    lastUpdated: "2026-12-17",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "TEVTA admission FAQs — online form, course choice, fees and portal problems",
     quickFacts: [
@@ -2776,6 +2858,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { q: "Is TEVTA the same as PSDF?", a: "No. TEVTA runs institute-based technical training; PSDF funds training programmes through partner providers." },
       { q: "Should I pay an agent to fill the form?", a: "No. Use the official portal yourself and keep your application record." },
       { q: "What is the TEVTA helpline?", a: "No helpline was verified on an official page read today; take numbers only from tevta.gop.pk." },
+      { q: "How should an institute and course be chosen before the TEVTA form?", a: "Start from your education and goal — diploma-level technical route, vocational trade or short skill course — then shortlist institutes by district, travel time, shift and trade availability. Submitting the form alone does not confirm a seat." },
     ],
     related: ["psdf-free-courses", "b-tevta-balochistan-courses", "honhaar-scholarship", "pbte-result"],
     keywords: "tevta online admission form, tevta dae admission punjab, tevta course fee structure, tevta institute near me, portal tevta gop pk admission, tevta admission punjab apply online",
@@ -2801,7 +2884,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
     ctaNote: "Leaving PakPortalOnline takes you to PESSI's own website, where worker, employer and hospital information is handled by the institution itself.",
     hideCtaUrl: true,
     ogImage: "/og-health-cover.png",
-    lastUpdated: "2026-12-15",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "PESSI FAQs — registration, benefits, Social Security hospitals and e-HRMIS",
     quickFacts: [
@@ -2890,6 +2973,10 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { q: "Where do I get treatment under PESSI?", a: "At Social Security hospitals and dispensaries, with your CNIC and social security record; confirm family coverage at the desk." },
       { q: "What is the PESSI helpline number?", a: "No helpline was verified on the official page read today; take contact details only from the official website." },
       { q: "Is PESSI the same as EOBI?", a: "No. PESSI covers medical care and cash benefits during working life in Punjab; EOBI covers old-age, invalidity and survivor pension." },
+      { q: "Can a worker register with PESSI alone through an online form?", a: "No self-registration route was verified on the official page read for this guide. Entitlement follows registration through employment, so ask your employer for your social security number and confirm the current process on pessi.punjab.gov.pk." },
+      { q: "Why does the employer's PESSI record matter as much as the card?", a: "Medical care and cash benefits follow registered-worker status and contributions. A worker whose establishment has registered them has the entitlement; confirm your record with your CNIC through the PESSI office serving your area." },
+
+      { q: "Which benefits apply while a worker is still in employment?", a: "Medical care at Social Security hospitals and dispensaries, plus cash benefits when sickness, injury, maternity or disablement stops wages, with survivor support in defined cases. That working-life cover is what separates PESSI from EOBI." },
     ],
     related: ["eobi-pension-check", "sessi-benazir-mazdoor-card", "punjab-healthcare-commission", "sehat-sahulat-eligibility"],
     keywords: "pessi, pessi registration punjab, pessi benefits for workers, pessi ehrmis, social security hospital punjab, pessi sickness maternity injury benefit, pessi social security card punjab",
@@ -2918,7 +3005,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       "You are leaving PakPortalOnline for the Punjab Food Authority's own complaint page. For an emergency, call the PFA helpline 1223 first.",
     hideCtaUrl: true,
     ogImage: "/og-portal-punjab.png",
-    lastUpdated: "2026-12-13",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "Punjab Food Authority complaint questions",
     quickFacts: [
@@ -3015,6 +3102,8 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { q: "Someone offered to settle my PFA inspection for cash. Is that genuine?", a: "No. PFA warns that circulating advertisements in its name are fake; use only the channels on pfa.gop.pk and never pay a personal account." },
       { q: "Where is PFA's head office?", a: "83-C, New Muslim Town near Naqsha Stop, Lahore, telephone 0800-80500, per the authority's contact page." },
       { q: "Does PFA cover complaints outside Punjab?", a: "No. Food safety is provincial; complaints in Sindh, KP or Balochistan belong to those provinces' food authorities." },
+      { q: "Which PFA channel suits a complaint with photographs?", a: "WhatsApp to 0333 1017300, sending the business name and address, date and time, what you observed, photographs and the receipt if you have one. The 24/7 helpline 1223 fits a hazard you can see right now." },
+      { q: "Why call 1223 quickly when people are ill after eating somewhere?", a: "Medical help comes first, then the call while the food, premises and staff on duty are still as they were. That timing is what makes an inspector's visit count as evidence." },
     ],
     related: ["punjab-healthcare-commission", "maryam-ki-dastak", "e-khidmat-domicile"],
     keywords: "Punjab Food Authority complaint 1223 licence tracking PFA",
@@ -3039,7 +3128,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
     ctaNote: "Leaving PakPortalOnline takes you to the Commission's own website, where registration, licensing and complaint services are handled by PHC itself.",
     hideCtaUrl: true,
     ogImage: "/og-health-cover.png",
-    lastUpdated: "2026-12-15",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "Punjab Healthcare Commission FAQs — registration check, complaints and quackery",
     quickFacts: [
@@ -3129,6 +3218,10 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { q: "How do I report a quack in Punjab?", a: "Note the name, address and services advertised and report through the official PHC website; PHC runs a comprehensive Anti-Quackery Strategy." },
       { q: "What is the Punjab Healthcare Commission helpline?", a: "No helpline was verified on the official page read today; take contact details only from the official PHC website." },
       { q: "Will PHC pay me compensation?", a: "Do not assume so. Check the official portal for the latest position on the Commission's powers in your case before filing." },
+      { q: "Can PHC pay for my treatment or enrol me in a health card?", a: "No. PHC registers providers, licenses and inspects establishments, acts against quackery and investigates complaints; it does not enrol patients, issue a card or pay a hospital bill." },
+      { q: "Where does a PHC registration check start?", a: "From the registration and licensing services on the official PHC website, comparing the facility's name and address with the official record. A provisional licence alone is not compliance with the relevant standards." },
+
+      { q: "Why check which licence stage a facility holds before trusting it?", a: "Registration under Section 13 of the PHC Act 2010 is the legal starting point, and a provisional licence is expressly not compliance with the relevant standards. Inspection and full licensing follow, so the stage tells you how far scrutiny has gone." },
     ],
     related: ["pessi-social-security-card", "eobi-pension-check", "sehat-sahulat-eligibility", "kp-sehat-card-plus-eligibility"],
     keywords: "punjab healthcare commission, phc registration check, phc complaint online, check hospital registered punjab, report a quack punjab, phc licence hospital clinic lab, punjab healthcare commission registration check",
@@ -3154,7 +3247,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
     ctaNote: "Leaving PakPortalOnline opens the Punjab Revenue Authority portal, where e-enrolment, return filing and payment are completed with PRA itself.",
     hideCtaUrl: true,
     ogImage: "/og-tax-business.png",
-    lastUpdated: "2026-12-16",
+    lastUpdated: "2026-12-23",
     dateLabel: "Last updated",
     faqHeading: "PRA Punjab sales tax FAQs — registration, return, challan and deadlines",
     quickFacts: [
@@ -3244,6 +3337,10 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       { q: "Can I pay PRA tax through e-Pay Punjab?", a: "Confirm on the PRA portal whether your liability uses e-Pay PSID or PRA's own challan route before paying." },
       { q: "What is the PRA helpline?", a: "No helpline was verified today; PRA lists eSupport@e.pra.punjab.gov.pk in its portal terms." },
       { q: "Is PRA the same as FBR or SRB?", a: "No — PRA is Punjab services, SRB is Sindh services and FBR is federal; one registration does not replace another." },
+      { q: "Where does a Punjab service provider register and file?", a: "On the PRA portal at e.pra.punjab.gov.pk, where e-enrolment gives a login ID, password and PIN for e-services and return filing. Confirm your service, threshold and rate there before charging tax." },
+      { q: "Why does FBR or SRB registration not cover Punjab services?", a: "PRA is Punjab's authority for sales tax on services, SRB covers Sindh services and FBR is federal. Where the service is provided decides the authority, and one registration does not replace another." },
+
+      { q: "Which schedule decides whether a Punjab service is taxable?", a: "PRA's current taxable-services schedule for Punjab — not a Sindh SRB list or an FBR goods schedule. Rates, thresholds and reduced-rate categories change through Punjab finance legislation, so confirm your category on e.pra.punjab.gov.pk." },
     ],
     related: ["srb-sindh-sales-tax-efiling", "epay-punjab", "fbr-atl-filer-check", "kpra-sales-tax-efiling"],
     keywords: "pra registration online, punjab sales tax return, pra challan psid, pra withholding services, e.pra.punjab.gov.pk login, pra punjab sales tax e filing",
