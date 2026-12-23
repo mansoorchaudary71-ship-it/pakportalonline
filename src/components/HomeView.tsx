@@ -44,6 +44,7 @@ import {
 } from "../utils/billStorage";
 import { CompanyIdentityCard, ProviderLogo } from "./ProviderIdentity";
 import { TelecomCompanies } from "./TelecomCompanies";
+import { HeroSearch } from "./HeroSearch";
 // HubSearch is lazy: its code (and the search index it loads on first
 // use) stays out of the client main chunk. The Suspense fallback mirrors
 // the search bar, so the prerendered home page still shows it.
@@ -856,12 +857,6 @@ export function HomeView({
     onOpenProvider(lookupProvider.id, validation.cleaned);
   };
 
-  const handleHeroSearch = (e: FormEvent) => {
-    e.preventDefault();
-    document
-      .getElementById("providers")
-      ?.scrollIntoView({ behavior: "smooth", block: "start" });
-  };
   const handleChip = (term: string) => {
     // Companies that live in a tab below the grid open that tab
     // instead of searching the grid, where they no longer appear.
@@ -968,30 +963,7 @@ export function HomeView({
             </p>
           </div>
 
-          <form
-            onSubmit={handleHeroSearch}
-            className="mx-auto mt-6 flex w-full max-w-[1060px] overflow-hidden rounded-[4px] bg-white shadow-[0_14px_32px_rgba(0,0,0,0.32)]"
-            role="search"
-          >
-            <label className="sr-only" htmlFor="hero-portal-search">
-              Search portals
-            </label>
-            <input
-              id="hero-portal-search"
-              type="search"
-              value={providerQuery}
-              onChange={(e) => setProviderQuery(e.target.value)}
-              placeholder="Search LESCO, IESCO, MEPCO…"
-              autoComplete="off"
-              className="min-w-0 flex-1 px-5 py-[17px] text-[15px] text-[#0f172a] placeholder:text-[#526176] focus:outline-none"
-            />
-            <button
-              type="submit"
-              className="shrink-0 bg-[#0b2d54] px-6 py-[17px] text-[15px] font-extrabold text-white transition hover:bg-[#071c36] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#cca125] sm:px-8"
-            >
-              Search
-            </button>
-          </form>
+          <HeroSearch />
 
           <div className="mt-[14px] flex flex-wrap justify-center gap-[9px]">
             {["LESCO", "SNGPL", "PTCL", "WASA", "e-Challan"].map((chip) => (
