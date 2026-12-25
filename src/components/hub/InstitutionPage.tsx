@@ -154,7 +154,7 @@ export function InstitutionPage(): ReactElement {
               href={inst.officialUrl}
               target="_blank"
               rel="nofollow noopener noreferrer"
-              className="btn-soft inline-flex min-h-[52px] items-center justify-center gap-2 rounded-full px-7 py-2 text-[15px]"
+              className="btn-gradient flex w-full min-h-[44px] items-center justify-center gap-2 whitespace-nowrap rounded-full px-5 py-2 text-sm font-medium text-white transition-colors"
             >
               <span>
                 {inst.ctaLabel ??
