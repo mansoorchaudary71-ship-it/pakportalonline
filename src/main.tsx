@@ -32,6 +32,11 @@ async function boot() {
     Promise.all([
       preloadHubForPath(window.location.pathname),
       preloadRouteForPath(window.location.pathname),
+      // Homepage chunk must be ready before hydration (prerendered
+      // HTML already contains it); other routes never fetch it.
+      window.location.pathname === "/"
+        ? import("./components/HomeView")
+        : Promise.resolve(),
     ]),
     new Promise((resolve) => window.setTimeout(resolve, 4000)),
   ]).catch(() => undefined);
@@ -114,4 +119,22 @@ void boot();
   };
   if (document.readyState === "complete") scheduleIdlePrefetch();
   else window.addEventListener("load", scheduleIdlePrefetch, { once: true });
+}
+
+// Perf (2026-12-25): service worker — GitHub Pages serves assets
+// with max-age=600 only, so repeat visits re-download everything.
+// Cache-first for hashed assets/fonts/logos, network-first for HTML
+// (no stale-page trap). Registered after load, idle.
+if ("serviceWorker" in navigator) {
+  window.addEventListener(
+    "load",
+    () => {
+      const register = () =>
+        void navigator.serviceWorker.register("/sw.js").catch(() => undefined);
+      if (window.requestIdleCallback)
+        window.requestIdleCallback(register, { timeout: 4000 });
+      else window.setTimeout(register, 2000);
+    },
+    { once: true },
+  );
 }

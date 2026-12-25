@@ -130,8 +130,11 @@ function preloadLinksForRoute(route) {
   const hub = route.hubData;
   if (hub?.kind === "portal" && hub.portal?.id)
     sources.push(`src/data/hub/index-${hub.portal.id}.ts`);
-  else if (hub?.kind === "institution" && hub.institution?.portal)
-    sources.push(`src/data/hub/hub-${hub.institution.portal}.ts`);
+  else if (hub?.kind === "institution")
+    sources.push(
+      `src/data/hub/inst/${route.path.replace(/^\/institution\//, "").replace(/\/$/, "")}.ts`,
+    );
+  else if (route.path === "/") sources.push("src/components/HomeView.tsx");
   else if (route.kind === "disco") sources.push("src/data/routes/disco.ts");
   else if (route.path.startsWith("/guides/"))
     sources.push("src/data/routes/guides.ts");

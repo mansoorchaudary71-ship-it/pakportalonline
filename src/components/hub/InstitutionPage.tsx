@@ -17,48 +17,12 @@ import { ContentBlocks } from "../ContentBlocks";
 import { getRoute } from "../../router/routes";
 import { useRouteLocation } from "../../router/router";
 import { HUB_DISCLAIMER, categoryLabel } from "../../data/hub/hubCore";
-import { HUB_PORTALS } from "../../data/hub/hubTypes";
-import { SEARCH_INDEX } from "../../data/hub/search-index";
 import { OfficialAppSection } from "../OfficialAppSection";
 import {
   RelatedGuidesTools,
   RouteSources,
   hasSourcesHeading,
 } from "../PageMetaBlocks";
-
-/**
- * Related services (internal-link depth fix, 2026-12-15): institution
- * pages were linked almost only from their portal hub (61 pages had
- * ≤3 inlinks). Each page now links 6 siblings — same portal + same
- * category first, then same portal — rotated by the page's position
- * in the index so inlinks spread evenly instead of clustering on the
- * first entries. Descriptive anchors (full service name), no footer
- * dump. SEARCH_INDEX is already in the hub chunk, so no new weight.
- */
-function relatedServices(rawPath: string) {
-  const path = rawPath.endsWith("/") ? rawPath : `${rawPath}/`;
-  const selfIdx = SEARCH_INDEX.findIndex((e) => e.path === path);
-  const self = SEARCH_INDEX[selfIdx];
-  if (!self) return [];
-  const pool = SEARCH_INDEX.filter(
-    (e) => e.path !== path && e.path.startsWith("/institution/"),
-  );
-  const sameCat = pool.filter(
-    (e) => e.portal === self.portal && e.category === self.category,
-  );
-  const samePortal = pool.filter(
-    (e) => e.portal === self.portal && e.category !== self.category,
-  );
-  const ordered = [...sameCat, ...samePortal];
-  if (ordered.length === 0) return [];
-  const start = selfIdx % ordered.length;
-  const rotated = [...ordered.slice(start), ...ordered.slice(0, start)];
-  const seen = new Set<string>();
-  return rotated
-    .filter((e) => (seen.has(e.path) ? false : (seen.add(e.path), true)))
-    .slice(0, 8);
-}
-
 
 const H1_CLASS =
   "text-2xl sm:text-3xl font-semibold tracking-[-0.01em] text-ink";
@@ -224,7 +188,7 @@ export function InstitutionPage(): ReactElement {
 
 
       {/* Verified official mobile app (renders only when one exists). */}
-      <OfficialAppSection institutionPath={path.endsWith("/") ? path : `${path}/`} />
+      <OfficialAppSection app={data.officialApp} />
 
       {/* FAQs */}
       {faq.length > 0 && (
@@ -246,10 +210,8 @@ export function InstitutionPage(): ReactElement {
 
       {/* Related services — contextual sibling links (link-depth fix) */}
       {(() => {
-        const related = relatedServices(path);
-        const portal = HUB_PORTALS.find(
-          (p) => p.id === SEARCH_INDEX.find((e) => e.path === (path.endsWith("/") ? path : `${path}/`))?.portal,
-        );
+        const related = data.relatedServices ?? [];
+        const portal = data.portalLight;
         if (related.length === 0) return null;
         return (
           <section aria-label="Related services" className="space-y-3">

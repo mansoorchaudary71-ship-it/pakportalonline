@@ -422,8 +422,24 @@ export interface HubInstitution extends HubCard {
 }
 
 /** What a route record carries for a hub page (read by the components). */
+export interface HubPortalLight {
+  id: HubPortalId;
+  name: string;
+  short: string;
+  path: string;
+}
+
 export type HubData =
-  | { kind: "institution"; institution: HubInstitution }
+  | {
+      kind: "institution";
+      institution: HubInstitution;
+      /** Perf split (2026-12-25): precomputed per-institution chunk
+       * fields so the page never downloads the whole portal hub,
+       * search index or official-apps data. */
+      portalLight?: HubPortalLight;
+      relatedServices?: Array<{ name: string; path: string }>;
+      officialApp?: import("../officialApps").OfficialApp | null;
+    }
   | { kind: "portal"; portal: HubPortalMeta; cards: HubCard[] };
 
 /** The independent-directory disclaimer, shown in the footer and on

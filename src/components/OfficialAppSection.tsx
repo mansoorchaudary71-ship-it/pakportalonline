@@ -9,24 +9,16 @@
 
 import type { ReactElement } from "react";
 import { ArrowUpRight, ShieldCheck, Smartphone } from "lucide-react";
-import {
-  OFFICIAL_APPS_BY_INSTITUTION,
-  OFFICIAL_APPS_BY_PROVIDER,
-  type OfficialApp,
-} from "../data/officialApps";
+import type { OfficialApp } from "../data/officialApps";
 
+/** Presentational only (perf split 2026-12-25): callers pass the one
+ * app entry for their page, so institution pages never download the
+ * whole official-apps data file. */
 export function OfficialAppSection({
-  providerId,
-  institutionPath,
+  app,
 }: {
-  providerId?: string;
-  institutionPath?: string;
+  app?: OfficialApp | null;
 }): ReactElement | null {
-  const app: OfficialApp | undefined =
-    (providerId ? OFFICIAL_APPS_BY_PROVIDER[providerId] : undefined) ??
-    (institutionPath
-      ? OFFICIAL_APPS_BY_INSTITUTION[institutionPath]
-      : undefined);
   if (!app) return null;
 
   return (

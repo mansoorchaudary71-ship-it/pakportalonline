@@ -21,6 +21,7 @@
 
 import { renderToString } from "react-dom/server";
 import App from "./App";
+import { HomeView } from "./components/HomeView";
 import { getAllRoutes, getRoute, registerRoutes } from "./router/routes";
 import type { RouteRecord } from "./router/routes";
 // SSR-only: registers the hub routes (5 portals + 149 institution
@@ -122,7 +123,9 @@ export function buildHead(route: RouteRecord | undefined): string {
 export function render(url: string): { html: string; head: string } {
   const { path } = splitLocation(url);
   const route = getRoute(path);
-  const html = renderToString(<App initialPath={url} />);
+  const html = renderToString(
+    <App initialPath={url} homeComponent={HomeView} />,
+  );
   return { html, head: buildHead(route) };
 }
 

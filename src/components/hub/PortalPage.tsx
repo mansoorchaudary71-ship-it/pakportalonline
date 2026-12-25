@@ -146,7 +146,7 @@ function InstitutionCard({ card, index = 0 }: { card: HubCard; index?: number })
   return (
     <a
       href={toHref(card.path)}
-      className="disco-card inst-card inst-4c group relative overflow-hidden text-left flex flex-col"
+      className="disco-card inst-card inst-4c cv-auto group relative overflow-hidden text-left flex flex-col"
     >
       {/* 4C Vertical Index Rail replicated inside portals: rotated
           index + category rail, faint icon watermark, gold rule. */}

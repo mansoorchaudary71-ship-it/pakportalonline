@@ -99,3 +99,56 @@ registerRoutes(kpkRecords);
 registerRoutes(balochistanRecords);
 registerRoutes(ajkRecords);
 registerRoutes(gbRecords);
+
+/**
+ * Perf-split guard (2026-12-25): generated per-institution chunks
+ * (inst/<slug>.ts, what an institution page loads) must match the
+ * full hub data exactly. A hub edit without regenerating
+ * (npx tsx scripts/generate-institution-chunks.ts) fails the build.
+ */
+{
+  const chunkModules = import.meta.glob("./inst/*.ts", {
+    eager: true,
+  }) as Record<string, { buildRecord: () => RouteRecord }>;
+  const all = [
+    ...pakRecords,
+    ...punjabRecords,
+    ...sindhRecords,
+    ...kpkRecords,
+    ...balochistanRecords,
+    ...ajkRecords,
+    ...gbRecords,
+  ].filter((r) => r.hubData?.kind === "institution");
+  if (Object.keys(chunkModules).length !== all.length) {
+    throw new Error(
+      `hubSsr: institution chunk count ${Object.keys(chunkModules).length} != ${all.length} — run: npx tsx scripts/generate-institution-chunks.ts`,
+    );
+  }
+  for (const full of all) {
+    const slug = full.path
+      .replace(/^\/institution\//, "")
+      .replace(/\/$/, "");
+    const mod = chunkModules[`./inst/${slug}.ts`];
+    if (!mod) {
+      throw new Error(
+        `hubSsr: missing institution chunk ${slug} — run: npx tsx scripts/generate-institution-chunks.ts`,
+      );
+    }
+    const chunk = mod.buildRecord();
+    const pick = (r: RouteRecord) =>
+      JSON.stringify({
+        hubData: r.hubData,
+        siblings: r.siblings ?? [],
+        content: r.content,
+        faq: r.faq,
+        jsonLd: r.jsonLd,
+        title: r.title,
+        description: r.description,
+      });
+    if (pick(full) !== pick(chunk)) {
+      throw new Error(
+        `hubSsr: institution chunk ${slug} is stale — run: npx tsx scripts/generate-institution-chunks.ts`,
+      );
+    }
+  }
+}

@@ -5,7 +5,14 @@ import {
   upsertTrackedBill,
 } from "./utils/billStorage";
 import { PROVIDERS, getProviderById } from "./utils/providers";
-import { HomeView } from "./components/HomeView";
+// Perf split (2026-12-25): HomeView (homepage only, ~88 KB source)
+ // is lazy so portal/institution/direct pages never download it.
+ // SSR passes the statically-imported component via prop so the
+ // prerendered homepage HTML is unchanged; main.tsx preloads the
+ // chunk before hydration on "/".
+const LazyHomeView = lazy(() =>
+  import("./components/HomeView").then((m) => ({ default: m.HomeView })),
+);
 // Tab-only panels, lazy-loaded to keep the main entry chunk small:
 // neither renders during the prerender (the home page prerenders with
 // the "home" tab active) nor on any route's initial render — they only
@@ -53,7 +60,23 @@ type ActiveTab = "home" | "check" | "status" | "help";
 
 const STORAGE_BILLS_KEY = "pakportalonline_tracked_bills_v1";
 
-export default function App({ initialPath }: { initialPath?: string } = {}) {
+export default function App({
+  initialPath,
+  homeComponent: HomeComponent,
+}: {
+  initialPath?: string;
+  homeComponent?: React.ComponentType<{
+    onOpenProvider: (providerId: string, referenceNumber?: string) => void;
+    onNavigateTab: (tab: ActiveTab) => void;
+    trackedBills: TrackedBill[];
+    recentRefs: Array<{
+      providerId: string;
+      providerName: string;
+      referenceNumber: string;
+    }>;
+  }>;
+} = {}) {
+  const HomeView = HomeComponent ?? LazyHomeView;
   const [activeTab, setActiveTab] = useState<ActiveTab>("home");
   const [recentRefs, setRecentRefs] = useState<
     Array<{ providerId: string; providerName: string; referenceNumber: string }>
@@ -281,12 +304,20 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
             <>
               {activeTab === "home" && (
                 <>
-                  <HomeView
-                    onOpenProvider={handleOpenProvider}
-                    onNavigateTab={handleNavigateTab}
-                    trackedBills={trackedBills}
-                    recentRefs={recentRefs}
-                  />
+                  <Suspense
+                    fallback={
+                      <p className="text-sm text-ink-2 py-8 text-center">
+                        Loading…
+                      </p>
+                    }
+                  >
+                    <HomeView
+                      onOpenProvider={handleOpenProvider}
+                      onNavigateTab={handleNavigateTab}
+                      trackedBills={trackedBills}
+                      recentRefs={recentRefs}
+                    />
+                  </Suspense>
                   {/* Home record content (src/data/routes/home.ts) —
                       staged in the route record but previously never
                       rendered. HomeView does not render it. */}

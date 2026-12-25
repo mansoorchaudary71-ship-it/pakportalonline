@@ -1424,3 +1424,11 @@ main [class~="bg-surface"][class*="rounded"],main [class~="bg-white"][class*="ro
 .hero-premium{background:radial-gradient(600px 340px at 88% 0%,rgba(204,161,37,.16),transparent 60%),
   radial-gradient(560px 380px at 4% 100%,rgba(11,45,84,.12),transparent 60%),
   linear-gradient(160deg,#ffffff,#eef2f8)}
+
+/* Perf (2026-12-25): off-screen portal cards / institution sections
+   skip layout+paint until near the viewport — portal lists render
+   60-100 cards and felt late on phones. No visual change. */
+.cv-auto {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 220px;
+}
