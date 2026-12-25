@@ -118,9 +118,10 @@ export function SiteFooter({
               <div className="pt-1">
                 <ContactIconButtons
                   email="support@pakportalonline.com"
-                  tel="tel:+923409290101"
-                  wa="https://wa.me/923409290101"
-                  phoneDisplay="03409290101"
+                  tel="tel:+923055728945"
+                  wa="https://wa.me/923055728945"
+                  phoneDisplay="+92 305 5728945"
+                  onDark
                 />
               </div>
               <p className="font-medium text-[#DCE6F2]">
