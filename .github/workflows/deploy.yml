@@ -41,8 +41,6 @@ jobs:
 
       - name: Build
         run: npm run build
-        env:
-          VITE_SITE_BASE: /pakportalonline
 
       - name: Bundle size report
         run: |
