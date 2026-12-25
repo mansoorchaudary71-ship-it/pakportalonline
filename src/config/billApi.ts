@@ -100,13 +100,25 @@ async function postJson<T>(path: string, body: unknown): Promise<T> {
   // when the service is actually up. A non-JSON answer (proxy/worker
   // fault) is an upstream error, never a connection error.
   let lastErr: unknown;
-  for (let attempt = 0; attempt < 2; attempt++) {
+  for (let attempt = 0; attempt < 3; attempt++) {
+    // AbortSignal.timeout is missing on older phone browsers (Samsung
+    // Internet / WebViews): calling it throws before any request is
+    // sent and reads exactly like "check your connection". Build the
+    // timeout from AbortController, which those browsers support.
+    const controller =
+      typeof AbortController !== 'undefined' ? new AbortController() : null;
+    const timer = controller
+      ? setTimeout(() => controller.abort(), 30000)
+      : null;
     try {
       const res = await fetch(`${WORKER_URL}${path}`, {
         method: 'POST',
+        mode: 'cors',
+        credentials: 'omit',
+        cache: 'no-store',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(body),
-        signal: AbortSignal.timeout(30000),
+        signal: controller?.signal,
       });
       const text = await res.text();
       try {
@@ -117,7 +129,10 @@ async function postJson<T>(path: string, body: unknown): Promise<T> {
     } catch (err) {
       if (err instanceof Error && err.message === 'upstream') throw err;
       lastErr = err;
-      if (attempt === 0) await new Promise((r) => setTimeout(r, 1200));
+      if (attempt < 2)
+        await new Promise((r) => setTimeout(r, 1200 * (attempt + 1)));
+    } finally {
+      if (timer) clearTimeout(timer);
     }
   }
   throw lastErr;
