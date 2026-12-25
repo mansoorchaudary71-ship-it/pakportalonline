@@ -57,7 +57,7 @@ export function CallIcon({ className = "h-4 w-4 shrink-0" }: IconProps) {
 }
 
 const BASE =
-  "inline-flex h-12 w-12 items-center justify-center rounded-full shadow-sm transition-transform duration-150 hover:scale-110 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2563eb]";
+  "contact-icon-btn inline-flex h-12 w-12 items-center justify-center rounded-full shadow-sm ring-1 ring-slate-900/10 transition-transform duration-150 hover:scale-110 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2563eb]";
 
 function kindClass(kind: "email" | "whatsapp" | "call", onDark: boolean): string {
   if (kind === "email") return "bg-[#2563eb] text-white hover:bg-[#1d4ed8]";
@@ -91,7 +91,7 @@ export function ContactIconButton({
         : {})}
       aria-label={label}
       title={label}
-      className={`${BASE} ${kindClass(kind, dark)}`}
+      className={`${BASE} contact-icon-${kind} ${kindClass(kind, dark)}`}
     >
       {kind === "whatsapp" ? (
         <WhatsAppIcon className="h-6 w-6 shrink-0" />
@@ -126,13 +126,13 @@ export function ContactIconButtons({
 }) {
   return (
     <span className={`inline-flex items-center gap-3 ${className}`}>
-      <a href={`mailto:${email}`} aria-label={`Email ${email}`} title={`Email ${email}`} className={`${BASE} ${kindClass("email", onDark)}`}>
+      <a href={`mailto:${email}`} aria-label={`Email ${email}`} title={`Email ${email}`} className={`${BASE} contact-icon-email ${kindClass("email", onDark)}`}>
         <EmailIcon className="h-6 w-6 shrink-0" />
       </a>
-      <a href={wa} target="_blank" rel="noopener noreferrer" aria-label={`WhatsApp ${phoneDisplay}`} title={`WhatsApp ${phoneDisplay}`} className={`${BASE} ${kindClass("whatsapp", onDark)}`}>
+      <a href={wa} target="_blank" rel="noopener noreferrer" aria-label={`WhatsApp ${phoneDisplay}`} title={`WhatsApp ${phoneDisplay}`} className={`${BASE} contact-icon-whatsapp ${kindClass("whatsapp", onDark)}`}>
         <WhatsAppIcon className="h-6 w-6 shrink-0" />
       </a>
-      <a href={tel} aria-label={`Call ${phoneDisplay}`} title={`Call ${phoneDisplay}`} className={`${BASE} ${kindClass("call", onDark)}`}>
+      <a href={tel} aria-label={`Call ${phoneDisplay}`} title={`Call ${phoneDisplay}`} className={`${BASE} contact-icon-call ${kindClass("call", onDark)}`}>
         <CallIcon className="h-6 w-6 shrink-0" />
       </a>
     </span>

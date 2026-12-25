@@ -1432,3 +1432,12 @@ main [class~="bg-surface"][class*="rounded"],main [class~="bg-white"][class*="ro
   content-visibility: auto;
   contain-intrinsic-size: auto 220px;
 }
+
+/* Contact icon buttons (2026-12-25): keep the 48px round discs round
+   despite the global 4px rectangular rule, and keep the footer call
+   disc readable — white disc needs its dark icon, but the global
+   `footer a{color:#eef3fa!important}` above was painting the icon
+   near-white on white. These later, more specific rules win. */
+a.contact-icon-btn{border-radius:9999px!important}
+footer a.contact-icon-call{color:#0d0c22!important}
+footer a.contact-icon-call:hover{color:#0d0c22!important;background:#f3f3f4!important}
