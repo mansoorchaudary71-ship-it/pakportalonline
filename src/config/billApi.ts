@@ -22,7 +22,7 @@
  */
 import type { RealBill } from '../utils/parseBill';
 
-export const WORKER_URL = 'https://pakportalonline-bill-api.pakportalonline-pk.workers.dev';
+export const WORKER_URL = 'https://pakportalonline-bill-api.mybill-pk.workers.dev';
 
 export const BILL_API_CONFIGURED = WORKER_URL.length > 0;
 

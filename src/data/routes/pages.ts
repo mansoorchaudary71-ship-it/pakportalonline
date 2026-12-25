@@ -13,9 +13,10 @@
  * another site's address here (e.g. support@easygradetool.com, which
  * belongs to a different site).
  *
- * Storage facts (verified from the repo, not assumed): PakPortalOnline sets no
- * cookies of its own — no tracking, advertising or analytics cookies,
- * and no analytics service runs on the site. Everything the site
+ * Storage facts (verified from the repo, not assumed): Google
+ * Analytics 4 (G-MFXGCYLQ51) loads only after the visitor accepts the
+ * cookie banner (pakportalonline_cookie_consent_v1 === "accepted"),
+ * with advertising signals off; declining loads nothing. Everything the site
  * remembers lives in the visitor's browser under the keys listed in
  * STORAGE_TABLE below (localStorage) plus one sessionStorage key. The
  * Cloudflare Worker that fetches a bill keeps nothing after the check:
@@ -419,7 +420,7 @@ export const routes: RouteRecord[] = [
     description:
       "About PakPortalOnline, Pakistan’s independent utility bill and e-services directory by Muhammad Mansoor Haidar — free duplicate bill checks, no sign-up.",
     pageType: "AboutPage",
-    lastmod: "2026-12-17",
+    lastmod: "2026-12-25",
     howTo: {
       name: "How a DISCO bill check works, step by step",
       steps: [
@@ -477,7 +478,7 @@ export const routes: RouteRecord[] = [
       { type: "heading", level: 2, text: "Free, and built to stay free" },
       {
         type: "paragraph",
-        text: "Checking a bill on PakPortalOnline is free and needs no account. The site may display third-party advertising, such as Google AdSense; how advertising cookies work and how to opt out is explained in our Privacy Policy and Cookie Policy.",
+        text: "Checking a bill on PakPortalOnline is free and needs no account. Visit measurement (Google Analytics 4) runs only if you accept the cookie banner, and the site may display third-party advertising, such as Google AdSense; how these cookies work and how to opt out is explained in our Privacy Policy and Cookie Policy.",
       },
       {
         type: "image",
@@ -643,7 +644,7 @@ export const routes: RouteRecord[] = [
     description:
       "PakPortalOnline Privacy Policy: bill reference numbers and Saved Bills stay only in your browser. No server storage, no accounts, full cookie disclosure.",
     pageType: "WebPage",
-    lastmod: "2026-12-17",
+    lastmod: "2026-12-25",
     content: [
       { type: "heading", level: 2, text: "Privacy at a glance" },
       {
@@ -671,7 +672,7 @@ export const routes: RouteRecord[] = [
         items: [
           "No name, address, phone number, CNIC number or bank details — the site never asks for them.",
           "No location, no browsing history, no list of the pages you visited.",
-          "No analytics — the site runs no analytics service and sets no tracking or advertising cookies.",
+          "Analytics only with your consent — Google Analytics 4 loads only if you accept the cookie banner; if you decline or do not answer, no analytics script or analytics cookies load. Advertising signals are off.",
           "No advertising — there are no ads on the site, and no advertiser receives anything about you.",
         ],
       },
@@ -722,7 +723,7 @@ export const routes: RouteRecord[] = [
       { type: "heading", level: 2, text: "Cookies" },
       {
         type: "paragraph",
-        text: "PakPortalOnline sets no cookies — no first-party cookies and no third-party tracking or advertising cookies. What the site stores is browser storage (the table above), not cookies. The full detail is on the Cookie Policy page.",
+        text: "If you accept the cookie banner, Google Analytics 4 sets its _ga cookies to measure visits (advertising signals off). If you decline or do not answer, PakPortalOnline sets no cookies at all. Everything else the site stores is browser storage (the table above), not cookies. The full detail is on the Cookie Policy page.",
       },
       { type: "heading", level: 2, text: "Children's privacy" },
       {
@@ -952,12 +953,12 @@ export const routes: RouteRecord[] = [
     description:
       "PakPortalOnline Cookie Policy: essential local storage for saved bills and numbers, analytics and advertising cookies explained, with clear/delete steps.",
     pageType: "WebPage",
-    lastmod: "2026-12-17",
+    lastmod: "2026-12-25",
     content: [
       { type: "heading", level: 2, text: "What Are Cookies & Local Storage" },
       {
         type: "paragraph",
-        text: "PakPortalOnline sets no cookies at all — no tracking cookies, no advertising cookies, no analytics cookies. What the site does use is your browser's local storage and session storage: small pieces of data kept on your own device, listed in full below. Nothing in that list is ever sent to PakPortalOnline's servers.",
+        text: "PakPortalOnline sets cookies only if you accept the cookie banner: then Google Analytics 4 sets _ga cookies to measure visits, with advertising signals off. If you decline or do not answer, no analytics script loads and no analytics cookies are set. The site also uses your browser's local storage and session storage: small pieces of data kept on your own device, listed in full below.",
       },
       { type: "heading", level: 2, text: "What is stored in your browser" },
       {
@@ -982,7 +983,7 @@ export const routes: RouteRecord[] = [
       { type: "heading", level: 2, text: "Third-party cookies" },
       {
         type: "paragraph",
-        text: "PakPortalOnline itself sets no tracking cookies. Bill images and styles load from bill.pitc.com.pk and some photos load from Wikimedia servers (thumb.wikimedia.org), which receive your IP address and browser details when your browser requests them; fonts are self-hosted. The cookie banner choice itself is remembered in your browser storage (pakportalonline_cookie_consent_v1 in the table above) so the banner does not reappear on every visit.",
+        text: "Apart from the consent-gated Google Analytics cookies above, PakPortalOnline sets no tracking cookies. Bill images and styles load from bill.pitc.com.pk and some photos load from Wikimedia servers (thumb.wikimedia.org), which receive your IP address and browser details when your browser requests them; fonts are self-hosted. The cookie banner choice itself is remembered in your browser storage (pakportalonline_cookie_consent_v1 in the table above) so the banner does not reappear on every visit.",
       },
       { type: "heading", level: 2, text: "Advertising cookies and opting out" },
       {
