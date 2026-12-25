@@ -378,6 +378,19 @@ async function handleRedirectLog(request: Request): Promise<Response> {
 
 export default {
   async fetch(request: Request, env: Env): Promise<Response> {
+    try {
+      return await handle(request, env);
+    } catch (err) {
+      // Never leak a non-JSON 500: the site client would read it as a
+      // connection failure. A real-bill parse/sanitize fault must surface
+      // as the honest upstream error instead.
+      console.error('[worker] unhandled', err);
+      return withCors(json({ ok: false, error: 'upstream' }, 502), request, env);
+    }
+  },
+};
+
+async function handle(request: Request, env: Env): Promise<Response> {
     const url = new URL(request.url);
     const isApiPost =
       request.method === 'POST' &&
@@ -425,5 +438,4 @@ export default {
       response = json({ ok: false, error: 'not_found' }, 404);
     }
     return withCors(response, request, env);
-  },
-};
+}

@@ -95,12 +95,32 @@ function isFresh(challenge: Challenge): boolean {
 }
 
 async function postJson<T>(path: string, body: unknown): Promise<T> {
-  const res = await fetch(`${WORKER_URL}${path}`, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify(body),
-  });
-  return (await res.json()) as T;
+  // One automatic retry on a dropped connection: mobile networks flap,
+  // and a single failed fetch must not read as "check your connection"
+  // when the service is actually up. A non-JSON answer (proxy/worker
+  // fault) is an upstream error, never a connection error.
+  let lastErr: unknown;
+  for (let attempt = 0; attempt < 2; attempt++) {
+    try {
+      const res = await fetch(`${WORKER_URL}${path}`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(body),
+        signal: AbortSignal.timeout(30000),
+      });
+      const text = await res.text();
+      try {
+        return JSON.parse(text) as T;
+      } catch {
+        throw new Error('upstream');
+      }
+    } catch (err) {
+      if (err instanceof Error && err.message === 'upstream') throw err;
+      lastErr = err;
+      if (attempt === 0) await new Promise((r) => setTimeout(r, 1200));
+    }
+  }
+  throw lastErr;
 }
 
 /** Fetch one fresh challenge from the Worker (no cache interaction). */
@@ -109,8 +129,8 @@ async function fetchChallenge(companyId: string): Promise<Challenge> {
   let data: { ok: boolean; session?: string; captchaImage?: string; error?: string };
   try {
     data = await postJson('/challenge', { company: companyId });
-  } catch {
-    throw new Error('network');
+  } catch (err) {
+    throw new Error(err instanceof Error && err.message === 'upstream' ? 'upstream' : 'network');
   }
   if (!data.ok || !data.session || !data.captchaImage) {
     throw new Error((data.error as BillApiError) || 'upstream');
@@ -193,8 +213,8 @@ export async function checkBill(
   let data: { ok: boolean; bill?: RealBill; fullBillHtml?: string; error?: string };
   try {
     data = await postJson('/bill/check', { session, ref, captcha });
-  } catch {
-    throw new Error('network');
+  } catch (err) {
+    throw new Error(err instanceof Error && err.message === 'upstream' ? 'upstream' : 'network');
   }
   if (!data.ok || !data.bill) {
     throw new Error((data.error as BillApiError) || 'upstream');
