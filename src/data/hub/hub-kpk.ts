@@ -54,7 +54,7 @@ const INSTITUTIONS: HubInstitution[] = [
       "Two things catch Peshawar households out. First, the charge is not metered usage — it is a flat monthly rate set by plot size, so a bill that looks unchanged month after month is expected, not a mistake. Second, WSSP covers Peshawar only: if the property is in Abbottabad, Mardan, Swat or another divisional headquarters, that city's own water company applies and, as the WSSC KPK page explains, it has no online generator. For a wrong plot size, a disputed charge or a connection problem, the helpline 1334 is the route, since the generator can only reprint the bill as billed.",
     ],
     photo: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Andar_Shehr%2C_Peshawar%2C_Pakistan_-_panoramio.jpg/960px-Andar_Shehr%2C_Peshawar%2C_Pakistan_-_panoramio.jpg",
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Andar_Shehr%2C_Peshawar%2C_Pakistan_-_panoramio.jpg/500px-Andar_Shehr%2C_Peshawar%2C_Pakistan_-_panoramio.jpg.webp",
       alt: "Old-city homes in Andar Shehr, Peshawar",
       caption: "Andar Shehr, in Peshawar's old city — the households WSSP serves with water, conservancy and sewerage on one bill. Photo: franek2 / Wikimedia Commons, CC BY-SA 3.0.",
       width: 900,
@@ -140,7 +140,7 @@ const INSTITUTIONS: HubInstitution[] = [
       "So the practical route depends on what you actually need. A Peshawar water bill goes through the WSSP generator with a consumer code. A Swat or Mardan matter starts on that company's own verified site. Anything else — a blocked sewer, a leaking main, a new connection in any of the six divisional cities — goes through the shared helpline 1334. If a company later launches a genuine bill portal, this guide will be updated; until then, no online WSSC bill lookup is promised here because none was verified.",
     ],
     photo: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Mardan_hoti.jpg/960px-Mardan_hoti.jpg",
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Mardan_hoti.jpg/500px-Mardan_hoti.jpg.webp",
       alt: "A view of Mardan, Khyber Pakhtunkhwa",
       caption: "Mardan \u2014 one of the divisional headquarters served by a KP water and sanitation company. Photo: Berryyousafxai / Wikimedia Commons, CC BY-SA 4.0.",
       width: 900,
@@ -1134,7 +1134,7 @@ const INSTITUTIONS: HubInstitution[] = [
       "A result on screen is the announcement, not the final document. Keep a screenshot or printout for immediate use — college admissions and family records often ask for the marks straight away — but treat the board's issued documents as the authoritative record when they follow through your school or college. And if your institution falls under Mardan, Swat or another neighbouring board rather than Peshawar, use that board's own page on this portal: each KP board publishes separately, and a Peshawar search will never find a Mardan or Swat roll number.",
     ],
     photo: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Islamia_College_04.jpg/960px-Islamia_College_04.jpg",
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Islamia_College_04.jpg/500px-Islamia_College_04.jpg.webp",
       alt: "Islamia College, Peshawar",
       caption: "Islamia College, Peshawar — BISE Peshawar serves Peshawar, Charsadda, Chitral, Khyber and Mohmand. Photo: Saadkhan12345 / Wikimedia Commons, CC0.",
       width: 900,
@@ -1215,7 +1215,7 @@ const INSTITUTIONS: HubInstitution[] = [
       "Once the result is on screen, save the e-DMC rather than relying on memory or a relative's screenshot; admissions, scholarship forms and family records all tend to ask for the same numbers again within weeks. Students whose schools sit in a neighbouring board's territory — Peshawar or Mardan side, for example — will not find their roll numbers here, because each KP board publishes only its own candidates. The related board pages on this portal route you to the right one, and the KPPSC page is there for the next step many intermediate graduates take: applying for provincial government posts.",
     ],
     photo: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Abbottabad_Board.jpg/960px-Abbottabad_Board.jpg",
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Abbottabad_Board.jpg/500px-Abbottabad_Board.jpg.webp",
       alt: "The BISE Abbottabad board building",
       caption: "The Board of Intermediate & Secondary Education, Abbottabad — results and e-DMC are checked by roll number. Photo: IamAnisurrahman / Wikimedia Commons, CC BY-SA 4.0.",
       width: 900,
@@ -1296,7 +1296,7 @@ const INSTITUTIONS: HubInstitution[] = [
       "Save what you see. A screenshot or printout of the result serves for immediate admission queries, while the board's formal documents follow through your institution as the lasting record. If your school is actually registered with Peshawar, Swat or another board — common for families who moved between districts — search that board's page on this portal instead, since roll numbers only exist in the system of the board that issued them. And for students finishing intermediate with an eye on government employment, the KPPSC page on this portal explains the provincial application route.",
     ],
     photo: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Guides_Memorial%2C_Mardan_-_panoramio_%288%29.jpg/960px-Guides_Memorial%2C_Mardan_-_panoramio_%288%29.jpg",
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Guides_Memorial%2C_Mardan_-_panoramio_%288%29.jpg/500px-Guides_Memorial%2C_Mardan_-_panoramio_%288%29.jpg.webp",
       alt: "The Guides Memorial in Mardan",
       caption: "The Guides Memorial, Mardan — BISE Mardan covers Mardan, Nowshera and Swabi. Photo: GhazanfarAliKhan / Wikimedia Commons, CC BY 3.0.",
       width: 900,
@@ -1378,7 +1378,7 @@ const INSTITUTIONS: HubInstitution[] = [
       "When the result appears, keep a copy — screenshot or print — for admission and scholarship paperwork that tends to arrive quickly after intermediate results. The formal documents issued through your school or college remain the authoritative record. Students from neighbouring Malakand or Peshawar board areas will not be found in this system; each board publishes only its own candidates, and the related pages on this portal lead to the right search. For graduates looking beyond admission, the KPPSC page covers applying for Khyber Pakhtunkhwa government posts.",
     ],
     photo: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Beautiful_Mingora%2C_Swat_Valley.jpg/960px-Beautiful_Mingora%2C_Swat_Valley.jpg",
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Beautiful_Mingora%2C_Swat_Valley.jpg/500px-Beautiful_Mingora%2C_Swat_Valley.jpg.webp",
       alt: "Mingora in the Swat valley",
       caption: "Mingora, in the Swat valley — BISE Swat covers Swat, Shangla and Buner. Photo: Usman Sharif / Wikimedia Commons, CC BY-SA 3.0.",
       width: 900,
@@ -1460,7 +1460,7 @@ const INSTITUTIONS: HubInstitution[] = [
       "Keep the DMC or a screenshot once you have it: college admissions and other paperwork repeatedly ask for the same marks in the weeks after results. The board's issued documents, received through your institution, remain the formal record behind the screen version. Candidates from Kohat or DI Khan board areas belong to those boards' systems, not this one, and the related pages on this portal point to each. For intermediate graduates thinking about provincial government jobs, the KPPSC page explains how applications work.",
     ],
     photo: {
-      src: "https://upload.wikimedia.org/wikipedia/commons/b/bb/Bannu%2C_Pakistan.jpg",
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Bannu%2C_Pakistan.jpg/500px-Bannu%2C_Pakistan.jpg.webp",
       alt: "A street in Bannu",
       caption: "Bannu — its board covers Bannu, Lakki Marwat and North Waziristan, with a name search if the roll number is lost. Photo: Omer Wazir from Tucson, AZ, USA / Wikimedia Commons, CC BY-SA 2.0.",
       width: 900,
@@ -1540,7 +1540,7 @@ const INSTITUTIONS: HubInstitution[] = [
       "Once your result is displayed, save a screenshot or printout for the admission and documentation requests that follow results, while remembering the board's formally issued documents are the lasting record. Families who have moved between districts should double-check which board their school is registered with, because a Kohat search cannot find a Bannu or Peshawar candidate. The related board pages on this portal cover those searches, and the KPPSC page is the next stop for graduates aiming at Khyber Pakhtunkhwa government posts. Parents checking on a child's behalf should keep the slip, not just the number, until admissions are settled: the same roll number is asked for again on forms, and having the original document prevents the small transcription errors that cause the most result-day distress.",
     ],
     photo: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Kohattanda.jpg/960px-Kohattanda.jpg",
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Kohattanda.jpg/500px-Kohattanda.jpg.webp",
       alt: "Kohat seen from the Tanda mountains",
       caption: "Kohat from the Tanda mountains — BISE Kohat covers Kohat, Karak, Hangu, Orakzai and Kurram. Photo: Aftabbanoori / Wikimedia Commons, CC BY-SA 4.0.",
       width: 900,
@@ -1620,7 +1620,7 @@ const INSTITUTIONS: HubInstitution[] = [
       "Save the eDMC once you have it; admissions and scholarship applications ask for these numbers repeatedly, and having the document copy at hand beats searching again under deadline pressure. The board's issued certificate, received through your institution, remains the authoritative record. Candidates registered with Swat or Peshawar boards belong to those systems instead — the related pages on this portal route each search correctly — and intermediate graduates considering provincial government employment will find the application route on the KPPSC page. For Bajaur and Dir families especially, the eDMC also removes a journey: a document copy obtained at home can start an admission application while the printed record is still travelling through the institution, provided the college accepts the electronic copy for initial processing.",
     ],
     photo: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/View_from_Top_of_Malakand_Pass.jpg/960px-View_from_Top_of_Malakand_Pass.jpg",
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/View_from_Top_of_Malakand_Pass.jpg/500px-View_from_Top_of_Malakand_Pass.jpg.webp",
       alt: "The view from the top of the Malakand Pass",
       caption: "From the top of the Malakand Pass — BISE Malakand covers Malakand, Lower Dir, Upper Dir and Bajaur. Photo: Drsaeed90 / Wikimedia Commons, CC BY-SA 4.0.",
       width: 900,
@@ -1700,7 +1700,7 @@ const INSTITUTIONS: HubInstitution[] = [
       "Keep a screenshot or printout of the result for admission paperwork, while treating the board's issued documents, received through your school or college, as the formal record. Students whose institutions fall under Bannu or Kohat boards are published by those boards instead, and the related pages on this portal lead to each search. For those finishing intermediate and looking toward provincial government service, the KPPSC page on this portal explains how to apply. Families in South Waziristan and Tank should note the result needs no visit to DI Khan city to discover: the announcement, the search and the copy you save all happen on the phone in your hand, on the board's own page.",
     ],
     photo: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Qureshi_Morr_Dera_Ismail_Khan.jpg/960px-Qureshi_Morr_Dera_Ismail_Khan.jpg",
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Qureshi_Morr_Dera_Ismail_Khan.jpg/500px-Qureshi_Morr_Dera_Ismail_Khan.jpg.webp",
       alt: "Qureshi Morr in Dera Ismail Khan",
       caption: "Qureshi Morr, Dera Ismail Khan — its board covers DI Khan, Tank and Upper and Lower South Waziristan. Photo: Amirk94391 / Wikimedia Commons, CC BY-SA 4.0.",
       width: 900,

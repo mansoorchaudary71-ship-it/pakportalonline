@@ -904,7 +904,7 @@ INSTITUTIONS.push(
       "Within BIEK, results are organised as gazette PDFs per class, group and year under Result Declaration. That structure rewards precision: choose the class you sat, the group you were entered in, and the correct year, then find your seat (roll) number inside the document. Opening a neighbouring group's gazette is an easy mistake when several files are listed together, and it produces the same empty search as a wrong number. The online-result portal is the alternative route, asking for roll number, name, mobile number and a maths check, and the BIEK Android app offers another way in for students who prefer a phone.",
     ],
     photo: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Silver_Jubilee_Gate_Karachi_University.jpg/960px-Silver_Jubilee_Gate_Karachi_University.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Silver_Jubilee_Gate_Karachi_University.jpg/500px-Silver_Jubilee_Gate_Karachi_University.jpg.webp",
       alt: "Silver Jubilee Gate of the University of Karachi",
       caption: "The Silver Jubilee Gate of the University of Karachi. Photo: King Eliot, CC BY-SA 4.0, via Wikimedia Commons.",
       width: 900,
@@ -994,7 +994,7 @@ INSTITUTIONS.push(
       "On the board's own website, the result route asks you to select the Matric exam and session and enter your roll number. The session selection deserves the same care as the number itself, because a correct roll number submitted against the wrong session can return nothing. Use the roll number printed on your BSEK roll number slip for the exam and session you actually sat, copy it digit by digit, and only conclude the result is unavailable after both the number and the session have been rechecked. Parents checking on a child's behalf should work from the slip rather than from memory, since a remembered number is where transposed digits usually enter.",
     ],
     photo: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Empress_Market_Saddar_Karachi_cropped.jpg/960px-Empress_Market_Saddar_Karachi_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Empress_Market_Saddar_Karachi_cropped.jpg/500px-Empress_Market_Saddar_Karachi_cropped.jpg.webp",
       alt: "Empress Market in Saddar, Karachi",
       caption: "Empress Market in Saddar, Karachi. Photo: Siddiqi, CC BY-SA 4.0, via Wikimedia Commons.",
       width: 900,
@@ -1082,7 +1082,7 @@ INSTITUTIONS.push(
       "One directory address causes avoidable confusion: bisehyd.edu.pk appears in a directory but is not the verified address, while biseh.edu.pk is the board's own site. Saving the gazette PDF after it opens is a practical step on result day, because the file can then be searched again offline if the website slows under heavy traffic. Search for the seat number exactly as printed, and if it is missing, confirm you opened the gazette for your exam before concluding anything is wrong. Only after that check should you contact the board office through biseh.edu.pk, and never pay a third party for a result the board publishes itself.",
     ],
     photo: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Showing_Jamshoro_and_Hyderabad_city_-_in_between_Indus_river_flows.jpg/960px-Showing_Jamshoro_and_Hyderabad_city_-_in_between_Indus_river_flows.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Showing_Jamshoro_and_Hyderabad_city_-_in_between_Indus_river_flows.jpg/500px-Showing_Jamshoro_and_Hyderabad_city_-_in_between_Indus_river_flows.jpg.webp",
       alt: "Jamshoro and Hyderabad with the Indus River between them",
       caption: "Jamshoro in the foreground and Hyderabad beyond, with the Indus River between them. Photo: Ayazan57, CC BY-SA 4.0, via Wikimedia Commons.",
       width: 900,
@@ -1167,7 +1167,7 @@ INSTITUTIONS.push(
       "Address accuracy matters here too. The verified board address is bisesuksindh.edu.pk, while bisesukkur.edu.pk appears in one guide and is not the verified address. Type or follow the verified domain, especially on result day when lookalike pages and forwarded links circulate on social media. Downloading the gazette once and keeping the PDF also helps if the site is slow under result-day traffic, since you can search the saved file repeatedly without reloading. If your seat number is absent from the correct exam and district gazette after a careful search, contact the board office through bisesuksindh.edu.pk rather than paying anyone who promises to reveal the result another way.",
     ],
     photo: {
-      src: "https://upload.wikimedia.org/wikipedia/commons/5/52/Sukkur_Barrage_in_daylight.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Sukkur_Barrage_in_daylight.jpg/500px-Sukkur_Barrage_in_daylight.jpg.webp",
       alt: "Sukkur Barrage on the Indus River in daylight",
       caption: "Sukkur Barrage on the Indus River. Photo: Ashahid83, CC BY-SA 4.0, via Wikimedia Commons.",
       width: 900,
@@ -1252,7 +1252,7 @@ INSTITUTIONS.push(
       "Two naming quirks surround this board. Its own site spells the city \"Larkano\", which is the board's spelling rather than a sign you have reached the wrong website. The real wrong turn is biselrk.com, an address that appears in two directories but is not the verified one; biselrk.edu.pk is the address to use. On a busy result day, forwarded links often point at the directory address, so checking the domain before entering your seat number is worthwhile. If a correct number still shows no result, the board office through biselrk.edu.pk is the official route for help, and no fee should be paid to anyone offering the result privately.",
     ],
     photo: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Moenjodaro%2C_Larkana%2C_Sindh%2C_Pakistan.jpg/960px-Moenjodaro%2C_Larkana%2C_Sindh%2C_Pakistan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Moenjodaro%2C_Larkana%2C_Sindh%2C_Pakistan.jpg/500px-Moenjodaro%2C_Larkana%2C_Sindh%2C_Pakistan.jpg.webp",
       alt: "Ruins of Moenjodaro near Larkana, Sindh",
       caption: "Moenjodaro, in Larkana district, Sindh. Photo: Akhtargorshani, CC BY-SA 3.0, via Wikimedia Commons.",
       width: 900,
@@ -1337,7 +1337,7 @@ INSTITUTIONS.push(
       "Two address traps catch Mirpurkhas students every result season. The first is bisemirpurkhas.edu.pk, which appears in two directories but is not the verified address — the board's own site is bisempk.edu.pk. The second is confusing the result search with online enrolment, which runs separately at online.bisempk.edu.pk and is for enrolment, not for reading a declared result. Use the result form on the main site for the result itself, and treat any other site offering a Mirpurkhas result for a fee, or asking for personal details beyond the seat number, as unofficial. If the number still returns nothing after a careful re-entry, the board office contact route through bisempk.edu.pk is the next step, not a paid intermediary.",
     ],
     photo: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Chitorri_graves_view7.JPG/960px-Chitorri_graves_view7.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Chitorri_graves_view7.JPG/500px-Chitorri_graves_view7.JPG.webp",
       alt: "Canopy tombs at Chitorri Graveyard near Mirpur Khas",
       caption: "Canopy tombs at the Chitorri Graveyard near Mirpur Khas. Photo: Saqib Qayyum, CC BY-SA 3.0, via Wikimedia Commons.",
       width: 900,

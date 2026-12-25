@@ -50,7 +50,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       "If the page does not return a result, work through the simple causes first: a mistyped digit, the wrong examination session, or results for your programme not yet uploaded. Because no official SMS code exists for PBTE, forwarded messages offering a result by text message, and lookalike websites copying the board's name, should be ignored — pbte.edu.pk/result.aspx is the only route this page can point you to. Students who have passed a technical diploma often next look at TEVTA Punjab admissions for further vocational courses, while younger siblings' Grade 5 and 8 results are checked separately through the PEC/PECTAA route.",
     ],
     photo: {
-      src: "https://upload.wikimedia.org/wikipedia/commons/a/ae/Students_they%27re_writing_the_examination_in_the_hall.jpg",
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Students_they%27re_writing_the_examination_in_the_hall.jpg/500px-Students_they%27re_writing_the_examination_in_the_hall.jpg.webp",
       alt: "Students writing an examination in a hall",
       caption:
         "Students sitting an examination, shown as an illustration of technical-board exams — not a PBTE examination hall. Photo: Hauwasysy, Wikimedia Commons, CC BY-SA 4.0.",
@@ -1684,7 +1684,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       "Two practical points prevent most failed checks. First, the old pec.edu.pk address is deprecated, so bookmarks and forwarded links to it should be replaced with schools.punjab.gov.pk/results. Second, where internet access is poor, the SMS route — roll number to 800222 — gives the result without the website, and the helpline 0800-05500 exists for cases neither route resolves. The examinations run across all 36 districts of Punjab in February and March, so a result not appearing may simply mean that district or class has not been uploaded yet. Older students in the same family will be on different systems: BISE boards for Matric and Intermediate, and PBTE for technical diplomas such as DAE and D.Com.",
     ],
     photo: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Classroom_in_a_small_village.jpg/960px-Classroom_in_a_small_village.jpg",
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Classroom_in_a_small_village.jpg/500px-Classroom_in_a_small_village.jpg.webp",
       alt: "A classroom in a small village",
       caption:
         "A village classroom, illustrating the school setting behind Grade 5 and 8 examinations. Photo: As4155756, Wikimedia Commons, CC BY-SA 4.0.",

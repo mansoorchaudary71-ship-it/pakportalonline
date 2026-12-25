@@ -398,7 +398,7 @@ export const routes: RouteRecord[] = [
     content: [
       {
         type: "image",
-        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Aeroporti_di_Roma_spA_-_information_desk_at_Rome_Fiumicino_Int%27l.JPG/960px-Aeroporti_di_Roma_spA_-_information_desk_at_Rome_Fiumicino_Int%27l.JPG",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Aeroporti_di_Roma_spA_-_information_desk_at_Rome_Fiumicino_Int%27l.JPG/500px-Aeroporti_di_Roma_spA_-_information_desk_at_Rome_Fiumicino_Int%27l.JPG.webp",
         variant: "card",
         alt: "An information desk where visitors ask for help",
         caption: "Start with the helpline table above \u2014 the right number saves a trip to an office. Photo: Mattes, Public domain, via Wikimedia Commons.",
@@ -482,7 +482,7 @@ export const routes: RouteRecord[] = [
       },
       {
         type: "image",
-        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Minar-e-Pakistan%2C_Lahore..jpg/960px-Minar-e-Pakistan%2C_Lahore..jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Minar-e-Pakistan%2C_Lahore..jpg/500px-Minar-e-Pakistan%2C_Lahore..jpg.webp",
         variant: "wide",
         alt: "Minar-e-Pakistan in Lahore, Pakistan",
         caption: "Minar-e-Pakistan, Lahore. PakPortalOnline is built in Punjab, for bill-payers across Pakistan. Photo: Kamran Aslam, CC BY-SA 4.0, via Wikimedia Commons.",
@@ -610,7 +610,7 @@ export const routes: RouteRecord[] = [
       },
       {
         type: "image",
-        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Polish_Post%2C_mailbox.jpg/960px-Polish_Post%2C_mailbox.jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Polish_Post%2C_mailbox.jpg/500px-Polish_Post%2C_mailbox.jpg.webp",
         variant: "inset",
         alt: "A post box for letters",
         caption: "Call, WhatsApp or email PakPortalOnline for support and corrections. Photo: Zalasem1, CC BY 4.0, via Wikimedia Commons.",
@@ -688,7 +688,7 @@ export const routes: RouteRecord[] = [
       },
       {
         type: "image",
-        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Padlock_7642.jpg/960px-Padlock_7642.jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Padlock_7642.jpg/500px-Padlock_7642.jpg.webp",
         variant: "card",
         alt: "A heavy padlock securing a gate",
         caption: "Saved bills stay locked in your own browser \u2014 nothing is kept on a server. Photo: ImagePerson, CC BY-SA 4.0, via Wikimedia Commons.",
@@ -822,7 +822,7 @@ export const routes: RouteRecord[] = [
       },
       {
         type: "image",
-        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Legal_Contract_%26_Signature_-_Warm_Tones.jpg/960px-Legal_Contract_%26_Signature_-_Warm_Tones.jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Legal_Contract_%26_Signature_-_Warm_Tones.jpg/500px-Legal_Contract_%26_Signature_-_Warm_Tones.jpg.webp",
         variant: "inset",
         alt: "A contract being signed with a pen",
         caption: "Plain-language terms: a free tool, provided as-is, and your bill is the final word. Photo: Blogtrepreneur, CC BY 2.0, via Wikimedia Commons.",
@@ -881,7 +881,7 @@ export const routes: RouteRecord[] = [
       },
       {
         type: "image",
-        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Ehnen_Signposts_R01.jpg/960px-Ehnen_Signposts_R01.jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Ehnen_Signposts_R01.jpg/500px-Ehnen_Signposts_R01.jpg.webp",
         variant: "card",
         alt: "Road signposts pointing in different directions",
         caption: "PakPortalOnline points you to the official source \u2014 it does not issue bills itself. Photo: Marc Ryckaert, CC BY 3.0, via Wikimedia Commons.",
@@ -973,7 +973,7 @@ export const routes: RouteRecord[] = [
       },
       {
         type: "image",
-        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Plate_of_chocolate_chip_cookies%2C_ready_to_munch.jpg/960px-Plate_of_chocolate_chip_cookies%2C_ready_to_munch.jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Plate_of_chocolate_chip_cookies%2C_ready_to_munch.jpg/500px-Plate_of_chocolate_chip_cookies%2C_ready_to_munch.jpg.webp",
         variant: "inset",
         alt: "A plate of chocolate chip cookies",
         caption: "No cookies here \u2014 the site stores your saved numbers only in your browser. Photo: The-Wuje, CC BY-SA 4.0, via Wikimedia Commons.",
@@ -1120,7 +1120,7 @@ export const routes: RouteRecord[] = [
       { type: "heading", level: 2, text: "Photo credits" },
       {
         type: "paragraph",
-        text: "Homepage hero photograph of Faisal Mosque, Islamabad: Ali Mujtaba, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Ali_Mujtaba_WLM2021_FAISAL_MOSQUE_4.jpg). The photograph is displayed cropped to fill the hero area with a dark overlay for text readability.",
+        text: "Homepage hero photograph of Badshahi Mosque, Lahore: Zapata1000, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Badshahi_mosque_of_Lahore,_Pakistan.jpg). The photograph is displayed cropped to fill the hero area with a dark overlay for text readability.",
       },
       { type: "heading", level: 2, text: "Corrections" },
       {

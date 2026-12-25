@@ -519,7 +519,7 @@ const electricityContent: ContentBlock[] = [
   },
     {
     type: "image",
-    src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Transmission_Lines_at_Sunset.jpg/960px-Transmission_Lines_at_Sunset.jpg",
+    src: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Transmission_Lines_at_Sunset.jpg/500px-Transmission_Lines_at_Sunset.jpg.webp",
     variant: "wide",
     alt: "High-voltage transmission lines on lattice towers at sunset",
     caption: "Transmission lines carry power to the 11 DISCOs that bill your home. Photo: Kkiefuik, CC BY 4.0, via Wikimedia Commons.",
@@ -647,7 +647,7 @@ const gasContent: ContentBlock[] = [
   },
     {
     type: "image",
-    src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Gas_pipeline_bridge_Dolne_Zelenice.jpg/960px-Gas_pipeline_bridge_Dolne_Zelenice.jpg",
+    src: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Gas_pipeline_bridge_Dolne_Zelenice.jpg/500px-Gas_pipeline_bridge_Dolne_Zelenice.jpg.webp",
     variant: "card",
     alt: "A gas pipeline carried across a river on a bridge",
     caption: "Gas reaches homes through pipelines \u2014 SNGPL in the north, SSGC in the south. Photo: Szombat78, CC0, via Wikimedia Commons.",
@@ -757,7 +757,7 @@ const waterContent: ContentBlock[] = [
   },
   {
     type: "image",
-    src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Water_Tank_Dhab_Kalan.jpg/960px-Water_Tank_Dhab_Kalan.jpg",
+    src: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Water_Tank_Dhab_Kalan.jpg/500px-Water_Tank_Dhab_Kalan.jpg.webp",
     variant: "wide",
     alt: "A raised water storage tank against the sky",
     caption: "City water agencies store and supply water locally \u2014 there is no national water bill. Photo: White.pearl7, CC BY-SA 4.0, via Wikimedia Commons.",
@@ -881,7 +881,7 @@ const internetContent: ContentBlock[] = [
   },
   {
     type: "image",
-    src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/ELECOM_WRC-300FEBK_WPS_WiFi_router_2.jpg/960px-ELECOM_WRC-300FEBK_WPS_WiFi_router_2.jpg",
+    src: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/ELECOM_WRC-300FEBK_WPS_WiFi_router_2.jpg/500px-ELECOM_WRC-300FEBK_WPS_WiFi_router_2.jpg.webp",
     variant: "inset",
     alt: "A home Wi-Fi router with its antennas up",
     caption: "Your router is the first thing to check when the internet drops. Photo: Syced, CC0, via Wikimedia Commons.",
@@ -1118,7 +1118,7 @@ const civicContent: ContentBlock[] = [
   },
     {
     type: "image",
-    src: "https://upload.wikimedia.org/wikipedia/commons/5/57/Town_janitor.jpg",
+    src: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Town_janitor.jpg/500px-Town_janitor.jpg.webp",
     variant: "inset",
     alt: "A sanitation worker sweeping a street",
     caption: "Suthra Punjab covers door-to-door waste collection and street sweeping. Photo: Rangbaz, CC BY-SA 4.0, via Wikimedia Commons.",
@@ -1292,7 +1292,7 @@ const vehicleContent: ContentBlock[] = [
   },
   {
     type: "image",
-    src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Traffic_Towards_Lahore_-_panoramio.jpg/960px-Traffic_Towards_Lahore_-_panoramio.jpg",
+    src: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Traffic_Towards_Lahore_-_panoramio.jpg/500px-Traffic_Towards_Lahore_-_panoramio.jpg.webp",
     variant: "wide",
     alt: "Traffic on the road towards Lahore",
     caption: "Traffic towards Lahore. Challans and vehicle records live on the official portals linked above. Photo: Sunni Person, CC BY-SA 3.0, via Wikimedia Commons.",

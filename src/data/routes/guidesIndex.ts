@@ -237,7 +237,7 @@ export const routes: RouteRecord[] = [
       },
       {
         type: "image",
-        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Hydro_power_station_-_outdoor_transformers_%2828923908062%29.jpg/960px-Hydro_power_station_-_outdoor_transformers_%2828923908062%29.jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Hydro_power_station_-_outdoor_transformers_%2828923908062%29.jpg/500px-Hydro_power_station_-_outdoor_transformers_%2828923908062%29.jpg.webp",
         alt: "Outdoor transformers at a hydroelectric power station",
         caption: "Outdoor transformers at a hydro power station. Photo: Community Archives, Public domain, via Wikimedia Commons.",
         width: 900,

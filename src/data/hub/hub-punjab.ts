@@ -2148,7 +2148,7 @@ INSTITUTIONS.push(
       "On this portal, Dastak connects directly to DLIMS driving licence applications and renewals, the e-Khidmat domicile certificate, and eBiz Punjab building-plan help. The fee structure is worth stating plainly before you book: the government fee for the service, plus Rs 950 doorstep fee and Rs 15 platform fee. Before booking, read the chosen service's document list on the portal and keep the originals ready for the facilitator's visit, since a missing document is the usual reason a doorstep visit has to be repeated.",
     ],
     photo: {
-      src: "https://upload.wikimedia.org/wikipedia/commons/0/0f/Houses_in_old_Lahore%2C_Pakistan.jpg",
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Houses_in_old_Lahore%2C_Pakistan.jpg/500px-Houses_in_old_Lahore%2C_Pakistan.jpg.webp",
       alt: "Houses in old Lahore, Pakistan",
       caption: "Houses in old Lahore, Pakistan. Photo: NoorFatimaSultanKhan, CC BY-SA 3.0, via Wikimedia Commons.",
       width: 900,
@@ -2661,7 +2661,7 @@ INSTITUTIONS.push(
       "If the website will not load under result-day traffic, the board's SMS route is the fallback: send the roll number to 800296. Use only biserawalpindi.edu.pk for the web check — unofficial result sites copy board names to collect traffic, and a result shown anywhere else is not the board's result. Neighbouring Punjab boards on this portal include BISE Lahore, BISE Gujranwala and BISE Sargodha, each with its own official site and SMS code, so a student who has moved boards should check the board that actually conducted the exam. Students who sat the exam as private candidates should be extra careful to use the roll number issued for that attempt, since there is no school office keeping a copy for them. Writing the roll number down in more than one place before result day is a small precaution that prevents a stressful search when the result is announced.",
     ],
     photo: {
-      src: "https://upload.wikimedia.org/wikipedia/commons/b/ba/Old_building_of_raja_bazaar_Rawalpindi.jpg",
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Old_building_of_raja_bazaar_Rawalpindi.jpg/500px-Old_building_of_raja_bazaar_Rawalpindi.jpg.webp",
       alt: "An old building in Raja Bazaar, Rawalpindi",
       caption: "An old building in Raja Bazaar, Rawalpindi. Photo: Fahads1982, CC BY-SA 4.0, via Wikimedia Commons.",
       width: 900,
@@ -2746,7 +2746,7 @@ INSTITUTIONS.push(
       "The SMS alternative avoids website traffic altogether: send the roll number to 800293. It suits students checking from areas with weak internet as well as anyone whose browser keeps timing out on result day. Related southern Punjab boards on this portal are BISE Bahawalpur, BISE DG Khan and BISE Sahiwal — each board publishes only its own Matric and Intermediate results, so check the board named on your roll number slip, not the nearest city.",
     ],
     photo: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Multan_Fort.jpg/960px-Multan_Fort.jpg",
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Multan_Fort.jpg/500px-Multan_Fort.jpg.webp",
       alt: "Multan Fort, with the tomb of Shah Rukn-e-Alam in view",
       caption: "Multan Fort \u2014 the city whose board results BISE Multan publishes. Photo: Junaidahmadj, CC BY-SA 3.0, via Wikimedia Commons.",
       width: 900,
@@ -2831,7 +2831,7 @@ INSTITUTIONS.push(
       "When the site is crowded, SMS is the board's parallel route: send the roll number to 800240. It needs no internet connection and no captcha, which makes it the practical choice for many families checking from a basic phone. Students who appeared through a different board should use that board's page instead — BISE Lahore, BISE Sargodha and BISE Gujranwala are the related Punjab boards linked from this portal, each with its own domain and SMS code. Students who have lost the slip should recover the roll number from their school or college record rather than guessing digits on the result form. A guessed number that happens to return a result is almost certainly another candidate's marks, and acting on it — celebrating, applying, or paying a fee — creates problems that a short delay to confirm the correct number would have avoided.",
     ],
     photo: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Government_college_University_faisalabad.jpg/960px-Government_college_University_faisalabad.jpg",
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Government_college_University_faisalabad.jpg/500px-Government_college_University_faisalabad.jpg.webp",
       alt: "The lawn of Government College University, Faisalabad",
       caption: "Government College University, Faisalabad \u2014 the city whose board results BISE Faisalabad publishes. Photo: As4155756, CC BY-SA 4.0, via Wikimedia Commons.",
       width: 900,
@@ -2918,7 +2918,7 @@ INSTITUTIONS.push(
       "SMS gives Gujranwala students a second official channel: send the roll number to 800299 when the website is slow or the internet connection is poor. No other website's result should be treated as the board's, however similar its name looks. Related boards on this portal include BISE Lahore, BISE Rawalpindi and BISE Sargodha; a student who changed boards between Matric and Intermediate should check each result with the board that conducted that exam. Private candidates should keep their roll number record safely, since no institution holds a copy for them, and parents checking for Matric students should match the session selection to the slip before reading marks aloud. Those two habits prevent nearly every result-day panic that reaches a board office.",
     ],
     photo: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Railway_Station_city_Gujranwala.jpg/960px-Railway_Station_city_Gujranwala.jpg",
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Railway_Station_city_Gujranwala.jpg/500px-Railway_Station_city_Gujranwala.jpg.webp",
       alt: "The main railway station in Gujranwala",
       caption: "Gujranwala railway station \u2014 the city whose board results BISE Gujranwala publishes. Photo: Tipoo Fawwad, CC BY-SA 4.0, via Wikimedia Commons.",
       width: 900,
@@ -3003,7 +3003,7 @@ INSTITUTIONS.push(
       "For students without reliable internet on result day, the board's SMS channel is the practical alternative: send the roll number to 800298 and receive the result by text. That route also helps parents checking on a basic phone. The other southern Punjab boards on this portal — BISE Multan, BISE DG Khan and BISE Sahiwal — publish their own Matric and Intermediate results separately, so always check with the board named on your slip rather than a neighbouring board. Parents checking on a child's behalf should use the same care with the session selection, because Matric and Intermediate results sit on the same board site. If the result still does not appear after rechecking the roll number and session, the school or college that entered the candidate is the natural first place to ask which board and session the entry was made under.",
     ],
     photo: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/View_of_Noor_Mahal_Bahawalpur.jpg/960px-View_of_Noor_Mahal_Bahawalpur.jpg",
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/View_of_Noor_Mahal_Bahawalpur.jpg/500px-View_of_Noor_Mahal_Bahawalpur.jpg.webp",
       alt: "Noor Mahal in Bahawalpur",
       caption: "Noor Mahal in Bahawalpur. Photo: Asif Nawaz, CC BY-SA 3.0, via Wikimedia Commons.",
       width: 900,
@@ -3088,7 +3088,7 @@ INSTITUTIONS.push(
       "SMS is the board's traffic-proof alternative: send the roll number to 800290. It is especially useful where internet access is patchy or the website is overloaded in the first hours after announcement. Related Punjab boards linked here are BISE Rawalpindi, BISE Faisalabad and BISE Lahore, and each publishes only its own Matric and Intermediate results — the board on your roll number slip is the one whose result you need. Private candidates, who have no school office holding their record, should store the roll number in more than one place before announcement day. Parents checking for younger students should likewise match the session to the slip, because Matric and Intermediate results are both reached through the same board website.",
     ],
     photo: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Sargodha%2C_Pakistan_-_panoramio.jpg/960px-Sargodha%2C_Pakistan_-_panoramio.jpg",
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Sargodha%2C_Pakistan_-_panoramio.jpg/500px-Sargodha%2C_Pakistan_-_panoramio.jpg.webp",
       alt: "Sargodha, Pakistan",
       caption: "Sargodha, Pakistan. Photo: Sikandar Sajid, CC BY 3.0, via Wikimedia Commons.",
       width: 900,
@@ -3173,7 +3173,7 @@ INSTITUTIONS.push(
       "The SMS route suits Sahiwal families checking without internet: send the roll number to 800292. It bypasses result-day website traffic entirely. Only bisesahiwal.edu.pk is the board's website, so a result displayed on any other site should not be relied on. Neighbouring boards on this portal — BISE Multan, BISE Bahawalpur and BISE Lahore — each run their own result systems, and the correct one is always the board that conducted your examination. Parents often check Sahiwal results on behalf of Matric students, and the same discipline applies: slip in hand, session matched, name verified on screen before marks are read out to the family. If a candidate's result genuinely does not appear after those checks, the entering school or college can confirm the board and session under which the candidate was registered.",
     ],
     photo: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/SahiwalStation.jpg/960px-SahiwalStation.jpg",
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/SahiwalStation.jpg/500px-SahiwalStation.jpg.webp",
       alt: "The railway station in Sahiwal, Punjab, Pakistan",
       caption: "The railway station in Sahiwal, Punjab, Pakistan. Photo: Torbenbrinker, CC BY-SA 4.0, via Wikimedia Commons.",
       width: 900,
@@ -3258,7 +3258,7 @@ INSTITUTIONS.push(
       "Where internet access is weak, SMS is the board's own fallback: send the roll number to 800295. No captcha and no website queue are involved, which makes it the dependable option for many families in the DG Khan area. Treat any other result website as unofficial. The related boards on this portal are BISE Multan, BISE Bahawalpur and BISE Sahiwal, and each publishes only its own results, so check the board named on your roll number slip. Parents checking for a Matric student should follow the same routine — slip in hand, correct session, name checked before marks. If the result cannot be found after rechecking, the school or college that entered the candidate can confirm the board and session of the entry, which resolves most such cases without a trip to the board office.",
     ],
     photo: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Mountains_in_Dera_Ghazi_Khan_District.jpg/960px-Mountains_in_Dera_Ghazi_Khan_District.jpg",
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Mountains_in_Dera_Ghazi_Khan_District.jpg/500px-Mountains_in_Dera_Ghazi_Khan_District.jpg.webp",
       alt: "Mountains in Dera Ghazi Khan District",
       caption: "Mountains in Dera Ghazi Khan District. Photo: Khanantik, CC BY-SA 4.0, via Wikimedia Commons.",
       width: 900,
@@ -3479,7 +3479,7 @@ INSTITUTIONS.push(
       "The related Punjab services for a farming household are the Punjab Kissan Card for seasonal finance, PLRA for the land record behind a holding, and the Board of Revenue Punjab as the parent revenue body. No abiana figure is quoted on this page because the reported flat rates could not be verified. When you complain, state the canal and the nature of the Warabandi or water-share problem clearly, and note the date, time and complaint ID together. That record is what makes a follow-up call productive instead of a fresh start, and it is also the evidence that a complaint was made if the dispute needs to be taken further within the department.",
     ],
     photo: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Irrigation_canals_of_Faislabad_%28cropped%29.jpg/960px-Irrigation_canals_of_Faislabad_%28cropped%29.jpg",
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Irrigation_canals_of_Faislabad_%28cropped%29.jpg/500px-Irrigation_canals_of_Faislabad_%28cropped%29.jpg.webp",
       alt: "An irrigation canal in Faisalabad District, Pakistan",
       caption: "An irrigation canal in Faisalabad District, Pakistan. Photo: PSSP, CC BY 2.0, via Wikimedia Commons.",
       width: 900,

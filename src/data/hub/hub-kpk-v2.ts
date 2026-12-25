@@ -47,7 +47,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       "Save the result or Gazette entry once found; technical admissions, apprenticeships and job applications ask for these marks repeatedly, and the board's issued documents remain the formal record behind the screen. The office at Plot 22, Sector B-1, Phase-V, Hayatabad, Peshawar — phone 091-9217410 — is the fallback for record problems the page cannot settle. Checking is free on the board's own site, and the related pages on this portal cover the KP Trade Testing Board and BISE Peshawar for candidates whose examinations sit with those bodies instead.",
     ],
     photo: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Hayatabad_Pesh.jpg/960px-Hayatabad_Pesh.jpg",
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Hayatabad_Pesh.jpg/500px-Hayatabad_Pesh.jpg.webp",
       alt: "Hayatabad, Peshawar",
       caption: "Hayatabad, Peshawar — the KPBTE office is in Phase-V, Hayatabad, and results are searched by roll number. Photo: Drsaeed90 / Wikimedia Commons, CC BY-SA 4.0.",
       width: 900,
@@ -137,7 +137,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       "When you find your entry, keep a copy of the list page showing your roll number, marks and Pass/Fail; employers and further-training applications ask for the outcome, and the certificate issued through the board's process is the formal document behind the list. Checking the published lists costs nothing. Candidates whose examination belongs to KPBTE — DAE and technical board exams — should use that board's page on this portal instead, and those looking at startup support after qualifying will find the KP-RETP youth grant page relevant.",
     ],
     photo: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/TEVTA.jpg/960px-TEVTA.jpg",
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/TEVTA.jpg/500px-TEVTA.jpg.webp",
       alt: "A TEVTA institute building in Sangla Hill, Punjab",
       caption: "A TEVTA vocational institute — KP Trade Testing Board results are published as lists by institute, not by individual search. Photo: Brother1341 / Wikimedia Commons, CC BY-SA 3.0.",
       width: 900,
@@ -898,7 +898,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       "For a learner permit, register with your CNIC and mobile, upload a copy of your CNIC, complete NADRA verification (through a challan or the Pak ID app biometric), pay through One Bill, Easypaisa or a bank app, and download your permit. The fees per the KP Transport Department (14 November 2026) are: learner Rs 1,000, medical Rs 150, test Rs 500, and licence card Rs 2,000 for 5 years. A learner permit matures in 45 days. One guide cites an alternative domain, dastakappecitizenkp.pk — use ecitizen.kp.gov.pk as the primary address.",
     ],
     photo: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Balahisar-peshawar.jpg/960px-Balahisar-peshawar.jpg",
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Balahisar-peshawar.jpg/500px-Balahisar-peshawar.jpg.webp",
       alt: "Bala Hisar Fort, Peshawar",
       caption: "Bala Hisar Fort, Peshawar — Dastak KP is the province's citizen portal for licence and other services. Photo: Marwatt at en.wikipedia / Wikimedia Commons, Public domain.",
       width: 900,

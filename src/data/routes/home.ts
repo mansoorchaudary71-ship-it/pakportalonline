@@ -92,7 +92,7 @@ export const routes: RouteRecord[] = [
       },
       {
         type: "image",
-        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Karachi_Skyline_2025.jpg/960px-Karachi_Skyline_2025.jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Karachi_Skyline_2025.jpg/500px-Karachi_Skyline_2025.jpg.webp",
         variant: "wide",
         alt: "The Clifton skyline of Karachi, Pakistan",
         caption: "Karachi's Clifton skyline. PakPortalOnline checks bills for homes across Pakistan. Photo: Ktownboy103, CC0, via Wikimedia Commons.",

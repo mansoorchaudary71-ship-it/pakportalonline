@@ -48,7 +48,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       "Institutions follow a different route. An employer, a college or a government department that needs to verify a BBTE result for appointment or admission does not use the public roll-number form; departmental and institutional verification goes through the board's Contact Us page. Keeping the two routes apart protects candidates as well: if someone asks you to pay for an institutional-style verification letter, or offers to \"confirm\" your result through a private channel, that is not how this board works. And when comparing boards across provinces, remember BBTE is Balochistan's — SBTE is Sindh's technical board and KPBTE is Khyber Pakhtunkhwa's, each with its own results.",
     ],
     photo: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/TECHNICAL_COLLEGE_FOR_WOMEN_-_panoramio.jpg/960px-TECHNICAL_COLLEGE_FOR_WOMEN_-_panoramio.jpg",
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/TECHNICAL_COLLEGE_FOR_WOMEN_-_panoramio.jpg/500px-TECHNICAL_COLLEGE_FOR_WOMEN_-_panoramio.jpg.webp",
       alt: "A technical college building",
       caption: "A technical college building. Photo: Saif Gill, CC BY 3.0, via Wikimedia Commons.",
       width: 900,

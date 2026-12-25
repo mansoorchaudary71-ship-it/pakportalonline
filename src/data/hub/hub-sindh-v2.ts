@@ -41,7 +41,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       "The announcements themselves show the board's cadence. The DAE 3rd Year Annual 2026 result was published on 29 September 2026 and the DIT Semester-II result on 12 November 2026, each as a PDF announcement on the results page. That dated, programme-by-programme publication means a result exists when its announcement appears, not when a neighbouring programme's does, so a student whose programme has not yet been listed is waiting on the board rather than failing a search. Your roll number is the input the page asks for, and it should be entered exactly as issued for your programme. First, there is no SMS result service: results are PDF announcements, and anyone offering an SBTE result by SMS or for a fee is not official.",
     ],
     photo: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/NED_University_Karachi.jpg/960px-NED_University_Karachi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/NED_University_Karachi.jpg/500px-NED_University_Karachi.jpg.webp",
       alt: "NED University campus in Karachi",
       caption: "NED University in Karachi, a centre of technical education in the city. Photo: King Eliot, CC BY-SA 4.0, via Wikimedia Commons.",
       width: 900,
@@ -130,7 +130,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       "Recent gazettes show the range of what the board certifies. The 3-month short courses for March–May 2025 recorded 915 appeared and 762 passed, published on 4 June 2026, while the One Year Diploma Semester-I for January–June 2025 recorded 5,895 appeared. Short courses and one-year diplomas thus sit in the same gazette system, separated by centre and trade, and the appeared-and-passed figures printed with each gazette tell a candidate how large their cohort was. Opening the gazette for your own centre and trade, then finding your roll number within it, is the complete method — any site offering a roll-number search for this board is not official.",
     ],
     photo: {
-      src: "https://upload.wikimedia.org/wikipedia/commons/3/3b/Industrial_Area_Of_Karachi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Industrial_Area_Of_Karachi.jpg/500px-Industrial_Area_Of_Karachi.jpg.webp",
       alt: "Industrial area in Karachi",
       caption: "An industrial area of Karachi, where many trade skills are put to work. Photo: Sidra Safdar Durrani, CC BY-SA 4.0, via Wikimedia Commons.",
       width: 900,

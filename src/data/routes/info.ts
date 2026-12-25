@@ -280,7 +280,7 @@ export const routes: RouteRecord[] = [
       },
       {
         type: "image",
-        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Muzaffarabad_City%2C_Azad_Kashmir%2C_Pakistan.jpg/960px-Muzaffarabad_City%2C_Azad_Kashmir%2C_Pakistan.jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Muzaffarabad_City%2C_Azad_Kashmir%2C_Pakistan.jpg/500px-Muzaffarabad_City%2C_Azad_Kashmir%2C_Pakistan.jpg.webp",
         alt: "Muzaffarabad city in Azad Kashmir",
         caption: "Muzaffarabad, the capital of Azad Kashmir. Photo: King Eliot, CC BY-SA 4.0, via Wikimedia Commons.",
         width: 900,
@@ -405,7 +405,7 @@ export const routes: RouteRecord[] = [
       },
       {
         type: "image",
-        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Karachi_Chundrigar_skyline.jpg/960px-Karachi_Chundrigar_skyline.jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Karachi_Chundrigar_skyline.jpg/500px-Karachi_Chundrigar_skyline.jpg.webp",
         alt: "I. I. Chundrigar Road skyline in Karachi",
         caption: "The I. I. Chundrigar Road skyline, Karachi. Photo: Swerveut, Public domain, via Wikimedia Commons.",
         width: 900,
@@ -504,7 +504,7 @@ export const routes: RouteRecord[] = [
       },
       {
         type: "image",
-        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Sui_Northern_Gas_Pipelines_Limited_Plant_in_Gilgit.jpg/960px-Sui_Northern_Gas_Pipelines_Limited_Plant_in_Gilgit.jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Sui_Northern_Gas_Pipelines_Limited_Plant_in_Gilgit.jpg/500px-Sui_Northern_Gas_Pipelines_Limited_Plant_in_Gilgit.jpg.webp",
         alt: "A Sui Northern Gas Pipelines Limited plant in Gilgit",
         caption: "A Sui Northern Gas Pipelines Limited plant in Gilgit. Photo: Kskhh, CC BY-SA 4.0, via Wikimedia Commons.",
         width: 900,
@@ -604,7 +604,7 @@ export const routes: RouteRecord[] = [
       },
       {
         type: "image",
-        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Sui_Southern_Gas_Company_Headquarters.jpg/960px-Sui_Southern_Gas_Company_Headquarters.jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Sui_Southern_Gas_Company_Headquarters.jpg/500px-Sui_Southern_Gas_Company_Headquarters.jpg.webp",
         alt: "Sui Southern Gas Company headquarters building",
         caption: "Sui Southern Gas Company headquarters. Photo: Ahsanullah2015, CC BY-SA 4.0, via Wikimedia Commons.",
         width: 900,
@@ -705,7 +705,7 @@ export const routes: RouteRecord[] = [
       },
       {
         type: "image",
-        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Badshahi_mosque_of_Lahore%2C_Pakistan.jpg/960px-Badshahi_mosque_of_Lahore%2C_Pakistan.jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Badshahi_mosque_of_Lahore%2C_Pakistan.jpg/500px-Badshahi_mosque_of_Lahore%2C_Pakistan.jpg.webp",
         alt: "The Badshahi Mosque in Lahore",
         caption: "The Badshahi Mosque, Lahore. Photo: Zapata1000, CC BY-SA 4.0, via Wikimedia Commons.",
         width: 900,
@@ -805,7 +805,7 @@ export const routes: RouteRecord[] = [
       },
       {
         type: "image",
-        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Rawalpindi_Saddar.jpg/960px-Rawalpindi_Saddar.jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Rawalpindi_Saddar.jpg/500px-Rawalpindi_Saddar.jpg.webp",
         alt: "Saddar area of Rawalpindi",
         caption: "Saddar, Rawalpindi. Photo: Idontknow1213, CC BY-SA 4.0, via Wikimedia Commons.",
         width: 900,
@@ -915,7 +915,7 @@ export const routes: RouteRecord[] = [
       },
       {
         type: "image",
-        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Faisalabad_Canal_way2.jpg/960px-Faisalabad_Canal_way2.jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Faisalabad_Canal_way2.jpg/500px-Faisalabad_Canal_way2.jpg.webp",
         alt: "A canal in Faisalabad",
         caption: "A canal in Faisalabad, the city WASA Faisalabad serves. Photo: MughalSultanAli, CC BY-SA 4.0, via Wikimedia Commons.",
         width: 900,
@@ -1015,7 +1015,7 @@ export const routes: RouteRecord[] = [
       },
       {
         type: "image",
-        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Shah_Rukn-e-Alam_Shrine.jpg/960px-Shah_Rukn-e-Alam_Shrine.jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Shah_Rukn-e-Alam_Shrine.jpg/500px-Shah_Rukn-e-Alam_Shrine.jpg.webp",
         alt: "The tomb of Shah Rukn-e-Alam in Multan",
         caption: "The tomb of Shah Rukn-e-Alam, Multan. Photo: Tahsin Shah, CC BY-SA 4.0, via Wikimedia Commons.",
         width: 900,
@@ -1115,7 +1115,7 @@ export const routes: RouteRecord[] = [
       },
       {
         type: "image",
-        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/City_housing_Gujranwala_block_c.jpg/960px-City_housing_Gujranwala_block_c.jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/City_housing_Gujranwala_block_c.jpg/500px-City_housing_Gujranwala_block_c.jpg.webp",
         alt: "Homes in City Housing, Gujranwala",
         caption: "City Housing, Gujranwala \u2014 homes of the kind WASA Gujranwala supplies with water. Photo: Faraz Ishfaq Shah, CC BY-SA 4.0, via Wikimedia Commons.",
         width: 900,
@@ -1215,7 +1215,7 @@ export const routes: RouteRecord[] = [
       },
       {
         type: "image",
-        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Clifton_Beach_karachi.jpg/960px-Clifton_Beach_karachi.jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Clifton_Beach_karachi.jpg/500px-Clifton_Beach_karachi.jpg.webp",
         alt: "Clifton Beach (Seaview) in Karachi",
         caption: "Clifton Beach (Seaview), Karachi. Photo: Humayun Hasan, CC BY-SA 2.0, via Wikimedia Commons.",
         width: 900,
@@ -1346,7 +1346,7 @@ export const routes: RouteRecord[] = [
       },
       {
         type: "image",
-        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Cul-de-sac_at_the_End_of_Narrow_Streets%2C_Delhi_Gate%2C_Lahore%2C_Punjab%2C_Pakistan.jpg/960px-Cul-de-sac_at_the_End_of_Narrow_Streets%2C_Delhi_Gate%2C_Lahore%2C_Punjab%2C_Pakistan.jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Cul-de-sac_at_the_End_of_Narrow_Streets%2C_Delhi_Gate%2C_Lahore%2C_Punjab%2C_Pakistan.jpg/500px-Cul-de-sac_at_the_End_of_Narrow_Streets%2C_Delhi_Gate%2C_Lahore%2C_Punjab%2C_Pakistan.jpg.webp",
         alt: "A narrow street near Delhi Gate in the Walled City of Lahore, Punjab",
         caption: "A street near Delhi Gate, Walled City Lahore, Punjab. Photo: AnoshNadeemButt, CC BY-SA 4.0, via Wikimedia Commons.",
         width: 900,
@@ -1460,7 +1460,7 @@ export const routes: RouteRecord[] = [
       },
       {
         type: "image",
-        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/PTCL_building_on_I.I._Chundrigar_Road_in_Karachi.jpg/960px-PTCL_building_on_I.I._Chundrigar_Road_in_Karachi.jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/PTCL_building_on_I.I._Chundrigar_Road_in_Karachi.jpg/500px-PTCL_building_on_I.I._Chundrigar_Road_in_Karachi.jpg.webp",
         alt: "The PTCL building on I. I. Chundrigar Road, Karachi",
         caption: "The PTCL building on I. I. Chundrigar Road, Karachi. Photo: Khigrapher, CC BY-SA 4.0, via Wikimedia Commons.",
         width: 900,
@@ -1560,7 +1560,7 @@ export const routes: RouteRecord[] = [
       },
       {
         type: "image",
-        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Optical_fiber_connectors-optical_patch_cable-01ASD.jpg/960px-Optical_fiber_connectors-optical_patch_cable-01ASD.jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Optical_fiber_connectors-optical_patch_cable-01ASD.jpg/500px-Optical_fiber_connectors-optical_patch_cable-01ASD.jpg.webp",
         alt: "Optical fibre connectors on a patch cable",
         caption: "Optical fibre connectors and patch cable. Photo: Asurnipal, CC BY-SA 4.0, via Wikimedia Commons.",
         width: 900,
@@ -1660,7 +1660,7 @@ export const routes: RouteRecord[] = [
       },
       {
         type: "image",
-        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Home_Gateway_and_Wi-Fi_Router.jpg/960px-Home_Gateway_and_Wi-Fi_Router.jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Home_Gateway_and_Wi-Fi_Router.jpg/500px-Home_Gateway_and_Wi-Fi_Router.jpg.webp",
         alt: "A home gateway and Wi-Fi router",
         caption: "A home gateway and Wi-Fi router. Photo: Project Kei, CC BY-SA 4.0, via Wikimedia Commons.",
         width: 900,
@@ -1759,7 +1759,7 @@ export const routes: RouteRecord[] = [
       },
       {
         type: "image",
-        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/TWA-Cables.jpg/960px-TWA-Cables.jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/TWA-Cables.jpg/500px-TWA-Cables.jpg.webp",
         alt: "Transworld Associates cables in Pakistan",
         caption: "Transworld Associates cables in Pakistan. Photo: Tes.marketing, CC BY-SA 4.0, via Wikimedia Commons.",
         width: 900,
@@ -1857,7 +1857,7 @@ export const routes: RouteRecord[] = [
       },
       {
         type: "image",
-        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Cable_TV_Box_%2849045039997%29.jpg/960px-Cable_TV_Box_%2849045039997%29.jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Cable_TV_Box_%2849045039997%29.jpg/500px-Cable_TV_Box_%2849045039997%29.jpg.webp",
         alt: "A cable TV box with a coaxial cable line in",
         caption: "A cable TV box with coaxial line in. Photo: Tony Webster from Minneapolis, Minnesota, United States, CC BY 2.0, via Wikimedia Commons.",
         width: 900,
@@ -1953,7 +1953,7 @@ export const routes: RouteRecord[] = [
       },
       {
         type: "image",
-        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/NBN-Fixed-Wireless-ODU.jpg/960px-NBN-Fixed-Wireless-ODU.jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/NBN-Fixed-Wireless-ODU.jpg/500px-NBN-Fixed-Wireless-ODU.jpg.webp",
         alt: "An external fixed-wireless broadband antenna unit",
         caption: "A fixed-wireless outdoor antenna unit. Photo: Groogle, CC BY-SA 4.0, via Wikimedia Commons.",
         width: 900,
@@ -2056,7 +2056,7 @@ export const routes: RouteRecord[] = [
       },
       {
         type: "image",
-        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Pakistan_Khyber_Pass_IMG_9826.jpg/960px-Pakistan_Khyber_Pass_IMG_9826.jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Pakistan_Khyber_Pass_IMG_9826.jpg/500px-Pakistan_Khyber_Pass_IMG_9826.jpg.webp",
         alt: "Cellular and telecommunications towers at the Khyber Pass, Pakistan",
         caption: "Cellular and telecommunications towers at the Khyber Pass. Photo: Anthony Maw, CC BY 3.0, via Wikimedia Commons.",
         width: 900,
@@ -2175,7 +2175,7 @@ export const routes: RouteRecord[] = [
       },
       {
         type: "image",
-        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Zong_headquarters_Islamabad.jpg/960px-Zong_headquarters_Islamabad.jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Zong_headquarters_Islamabad.jpg/500px-Zong_headquarters_Islamabad.jpg.webp",
         alt: "Zong headquarters in Islamabad, Pakistan",
         caption: "Zong headquarters, Islamabad. Photo: Pakieditor, CC BY-SA 4.0, via Wikimedia Commons.",
         width: 900,
@@ -2272,7 +2272,7 @@ export const routes: RouteRecord[] = [
       },
       {
         type: "image",
-        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Telenor_Pakistan_SalesService.JPG/960px-Telenor_Pakistan_SalesService.JPG",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Telenor_Pakistan_SalesService.JPG/500px-Telenor_Pakistan_SalesService.JPG.webp",
         alt: "A Telenor Pakistan sales and service centre",
         caption: "A Telenor Pakistan sales and service centre. Photo: John Matthews, CC BY-SA 3.0, via Wikimedia Commons.",
         width: 900,
@@ -2370,7 +2370,7 @@ export const routes: RouteRecord[] = [
       },
       {
         type: "image",
-        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Ufone_Tower%2C_Islamabad_%28cropped%29.jpg/960px-Ufone_Tower%2C_Islamabad_%28cropped%29.jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Ufone_Tower%2C_Islamabad_%28cropped%29.jpg/500px-Ufone_Tower%2C_Islamabad_%28cropped%29.jpg.webp",
         alt: "The Ufone Tower in Islamabad",
         caption: "The Ufone Tower, Islamabad. Photo: King Eliot, CC BY-SA 4.0, via Wikimedia Commons.",
         width: 900,
@@ -2485,7 +2485,7 @@ export const routes: RouteRecord[] = [
       },
       {
         type: "image",
-        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Traffic_jam_at_MM_ALAM_Road.jpg/960px-Traffic_jam_at_MM_ALAM_Road.jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Traffic_jam_at_MM_ALAM_Road.jpg/500px-Traffic_jam_at_MM_ALAM_Road.jpg.webp",
         alt: "Traffic on M. M. Alam Road, Lahore, Pakistan",
         caption: "Traffic on M. M. Alam Road, Lahore. Photo: Jugni, CC BY-SA 3.0, via Wikimedia Commons.",
         width: 900,
@@ -2652,7 +2652,7 @@ export const routes: RouteRecord[] = [
       },
       {
         type: "image",
-        src: "https://upload.wikimedia.org/wikipedia/commons/d/d0/City_Boulevard_%28Islamabad%2C_Pakistan%29.jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/City_Boulevard_%28Islamabad%2C_Pakistan%29.jpg/500px-City_Boulevard_%28Islamabad%2C_Pakistan%29.jpg.webp",
         alt: "Jinnah Avenue in Islamabad",
         caption: "Jinnah Avenue, Islamabad. Photo: Shubert Ciencia, CC BY 2.0, via Wikimedia Commons.",
         width: 858,
@@ -2828,7 +2828,7 @@ export const routes: RouteRecord[] = [
       },
       {
         type: "image",
-        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Eden_Heights_on_Jail_Road_Lahore.jpg/960px-Eden_Heights_on_Jail_Road_Lahore.jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Eden_Heights_on_Jail_Road_Lahore.jpg/500px-Eden_Heights_on_Jail_Road_Lahore.jpg.webp",
         alt: "A busy road, Jail Road, in Lahore, Pakistan",
         caption: "Jail Road, Lahore. Photo: alipk33, CC BY-SA 2.0, via Wikimedia Commons.",
         width: 900,
@@ -3000,7 +3000,7 @@ export const routes: RouteRecord[] = [
       },
       {
         type: "image",
-        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Karachi_street_scene.jpg/960px-Karachi_street_scene.jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karachi_street_scene.jpg/500px-Karachi_street_scene.jpg.webp",
         alt: "People and traffic in Karachi, Pakistan",
         caption: "People and traffic in Karachi. Photo: Jan Kranendonk, CC BY-SA 4.0, via Wikimedia Commons.",
         width: 900,

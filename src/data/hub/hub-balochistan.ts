@@ -55,7 +55,7 @@ const INSTITUTIONS: HubInstitution[] = [
       "Before you begin, keep the paper bill beside you if you have one, because the portal asks for your consumer details exactly as they appear on it. If the details you type do not match the authority's record, re-check each character against the bill rather than guessing a variation. For anything the portal cannot settle — a new connection, a complaint, or a billing dispute — the authority's office is on New Zarghoon Road, Quetta, the helpline is 081 9211609, and the website carries a complaint form asking for your name, email, phone, subject and a description of the problem.",
     ],
     photo: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Hanna_lake_near_Quetta.jpg/960px-Hanna_lake_near_Quetta.jpg",
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Hanna_lake_near_Quetta.jpg/500px-Hanna_lake_near_Quetta.jpg.webp",
       alt: "Hanna Lake near Quetta, Balochistan",
       caption: "Hanna Lake near Quetta. Photo: Sana.iqbal, CC BY-SA 4.0, via Wikimedia Commons.",
       width: 900,
@@ -628,7 +628,7 @@ const INSTITUTIONS: HubInstitution[] = [
       "One route does not exist for this board: no SMS result service is listed, so a message promising your BBISE result by text, or a third-party site asking for payment to reveal it, is not the board. The board's own address also changed — the old bbiseqta.edu.pk redirects to bbise.edu.pk — so bookmarks and shared links from earlier years should be updated to the current site and its /Result portal.",
     ],
     photo: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Classroom_1_-_WASH_in_schools_-_Pakistan_%2838435105931%29.jpg/960px-Classroom_1_-_WASH_in_schools_-_Pakistan_%2838435105931%29.jpg",
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Classroom_1_-_WASH_in_schools_-_Pakistan_%2838435105931%29.jpg/500px-Classroom_1_-_WASH_in_schools_-_Pakistan_%2838435105931%29.jpg.webp",
       alt: "Students in a school classroom in Pakistan",
       caption: "A school classroom in Pakistan. Photo: SuSanA Secretariat, CC BY-SA 2.0, via Wikimedia Commons.",
       width: 900,

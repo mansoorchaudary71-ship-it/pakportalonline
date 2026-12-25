@@ -396,6 +396,13 @@ export function ContentBlocks({ blocks }: { blocks: ContentBlock[] }) {
               >
                 <img
                   src={publicAsset(block.src)}
+                  srcSet={
+                    block.src.includes("/500px-")
+                      ? `${block.src} 500w, ${block.src.replace("/500px-", "/960px-")} 960w`
+                      : undefined
+                  }
+                  sizes="(max-width: 640px) 100vw, 760px"
+                  decoding="async"
                   alt={block.alt}
                   width={block.width}
                   height={block.height}

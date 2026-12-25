@@ -1188,7 +1188,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       "Pakistan Post sits with Pakistan Railways, NHMP motorway advisories and the Pakistan Airports Authority in this portal's transport cluster; wider complaints belong on the Pakistan Citizen Portal.",
     ],
     photo: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/General_Post_Office_Lahore_by_Damn_Cruze.jpg/960px-General_Post_Office_Lahore_by_Damn_Cruze.jpg",
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/General_Post_Office_Lahore_by_Damn_Cruze.jpg/500px-General_Post_Office_Lahore_by_Damn_Cruze.jpg.webp",
       alt: "General Post Office building in Lahore",
       caption: "The General Post Office, Lahore. Photo: Shahzaib Damn Cruze, CC BY-SA 4.0, via Wikimedia Commons.",
       width: 900,
@@ -1398,7 +1398,7 @@ export const V2_INSTITUTIONS: HubInstitution[] = [
       "Gas complaints follow the same two-stage logic as electricity complaints to NEPRA: the company first, the regulator second, with a filing window measured from the problem itself. Keeping the gas bill, supply application and any review-committee decision together from the start makes the eventual OGRA filing a submission rather than a search through drawers.",
     ],
     photo: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Flame_from_the_burner_of_a_gas_stove.jpg/960px-Flame_from_the_burner_of_a_gas_stove.jpg",
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Flame_from_the_burner_of_a_gas_stove.jpg/500px-Flame_from_the_burner_of_a_gas_stove.jpg.webp",
       alt: "Blue flame of a gas stove burner",
       caption: "The blue flame of a gas stove burner. Photo: BogTar201213, CC BY-SA 4.0, via Wikimedia Commons.",
       width: 900,

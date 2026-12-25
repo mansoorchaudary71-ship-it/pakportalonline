@@ -75,7 +75,7 @@ const BILL_CALCULATOR_CONTENT: ContentBlock[] = [
   },
   {
     type: "image",
-    src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Desktop_with_laptop_and_calculator_%28Unsplash%29.jpg/960px-Desktop_with_laptop_and_calculator_%28Unsplash%29.jpg",
+    src: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Desktop_with_laptop_and_calculator_%28Unsplash%29.jpg/500px-Desktop_with_laptop_and_calculator_%28Unsplash%29.jpg.webp",
     variant: "card",
     alt: "A laptop and calculator on a desk, ready to work out a bill",
     caption: "Work out the lines of your bill before it arrives. Photo: Unsplash, CC0, via Wikimedia Commons.",
@@ -111,7 +111,7 @@ const NET_METERING_CONTENT: ContentBlock[] = [
   },
   {
     type: "image",
-    src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Rooftop_solar_panels_in_Caldicot_-_geograph.org.uk_-_6388281.jpg/960px-Rooftop_solar_panels_in_Caldicot_-_geograph.org.uk_-_6388281.jpg",
+    src: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Rooftop_solar_panels_in_Caldicot_-_geograph.org.uk_-_6388281.jpg/500px-Rooftop_solar_panels_in_Caldicot_-_geograph.org.uk_-_6388281.jpg.webp",
     variant: "wide",
     alt: "Rooftop solar panels on a house in Caldicot, Wales",
     caption: "Rooftop solar panels in Caldicot, Wales: units you export are credited against the units you import. Photo: Jaggery, CC BY-SA 2.0, via Wikimedia Commons.",
@@ -147,7 +147,7 @@ const METER_TRACKER_CONTENT: ContentBlock[] = [
   },
   {
     type: "image",
-    src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/India_-_Kolkata_electricity_meters_-_3832.jpg/960px-India_-_Kolkata_electricity_meters_-_3832.jpg",
+    src: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/India_-_Kolkata_electricity_meters_-_3832.jpg/500px-India_-_Kolkata_electricity_meters_-_3832.jpg.webp",
     variant: "card",
     alt: "Electricity meters and wiring on a building in Kolkata, India",
     caption: "Electricity meters in Kolkata, India \u2014 your meter is the source of every figure on the bill, so read it weekly. Photo: Jorge Royan, CC BY-SA 3.0, via Wikimedia Commons.",
@@ -178,7 +178,7 @@ const PEAK_HOURS_CONTENT: ContentBlock[] = [
   },
   {
     type: "image",
-    src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Electricity_pylons%2C_sunset_03.jpg/960px-Electricity_pylons%2C_sunset_03.jpg",
+    src: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Electricity_pylons%2C_sunset_03.jpg/500px-Electricity_pylons%2C_sunset_03.jpg.webp",
     variant: "wide",
     alt: "Electricity pylons silhouetted against a sunset sky",
     caption: "Peak hours are the expensive evening hours \u2014 shift heavy loads out of them. Photo: Novoklimov, CC BY 4.0, via Wikimedia Commons.",

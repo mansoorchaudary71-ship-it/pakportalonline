@@ -218,7 +218,7 @@ const INSTITUTIONS: HubInstitution[] = [
       "Some grievances have a specialist door instead: the Wafaqi Mohtasib for federal maladministration, NEPRA for electricity after the DISCO stage, and OGRA for gas after the company stage.",
     ],
     photo: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Prime_Minister_Secretariat_Islamabad.jpg/960px-Prime_Minister_Secretariat_Islamabad.jpg",
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Prime_Minister_Secretariat_Islamabad.jpg/500px-Prime_Minister_Secretariat_Islamabad.jpg.webp",
       alt: "Prime Minister's Secretariat building in Islamabad at night",
       caption: "The Prime Minister's Secretariat, Islamabad — the Citizen Portal is run by the Prime Minister's Performance Delivery Unit. Photo: Mhtoori, CC BY-SA 4.0, via Wikimedia Commons.",
       width: 900,
@@ -309,7 +309,7 @@ const INSTITUTIONS: HubInstitution[] = [
       "Complaint routes on this portal divide by subject. The Pakistan Citizen Portal is the general tracked channel for federal and provincial departments, NEPRA hears electricity complaints after the DISCO stage, and OGRA hears gas complaints after the company stage. The Mohtasib is the maladministration route for federal agencies. PakPortalOnline does not file or pursue complaints — it explains the official form on mohtasib.gov.pk and the limits that apply to it.",
     ],
     photo: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Pak_Secretariat_buildings%2CIslamabad_by_Usman_Ghani.jpg/960px-Pak_Secretariat_buildings%2CIslamabad_by_Usman_Ghani.jpg",
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Pak_Secretariat_buildings%2CIslamabad_by_Usman_Ghani.jpg/500px-Pak_Secretariat_buildings%2CIslamabad_by_Usman_Ghani.jpg.webp",
       alt: "Pakistan Secretariat buildings in Islamabad below the Margalla Hills",
       caption: "Pakistan Secretariat buildings, Islamabad. Photo: Usman.pg, CC BY-SA 3.0, via Wikimedia Commons.",
       width: 900,
@@ -901,7 +901,7 @@ const INSTITUTIONS: HubInstitution[] = [
       "RAAST belongs with National Savings Digital, the FBR filer check and the SECP company search in this portal's money cluster. PakPortalOnline does not move money — it links the State Bank's information page so you can read the official description first.",
     ],
     photo: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Old_building_of_State_Bank_of_Pakistan%2C_Now_its_known_as_State_Bank_Museum.jpg/960px-Old_building_of_State_Bank_of_Pakistan%2C_Now_its_known_as_State_Bank_Museum.jpg",
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Old_building_of_State_Bank_of_Pakistan%2C_Now_its_known_as_State_Bank_Museum.jpg/500px-Old_building_of_State_Bank_of_Pakistan%2C_Now_its_known_as_State_Bank_Museum.jpg.webp",
       alt: "Old State Bank of Pakistan building in Karachi, now the State Bank Museum",
       caption: "The old State Bank of Pakistan building in Karachi, now the State Bank Museum. Photo: Asim Iftikhar Nagi, CC BY-SA 4.0, via Wikimedia Commons.",
       width: 900,
@@ -1430,7 +1430,7 @@ INSTITUTIONS.push(
       "Train travel connects naturally with the other federal transport pages here: NHMP for motorway advisories if part of the journey is by road, the Pakistan Airports Authority for flights, and Pakistan Post if a parcel is travelling instead of a person. PakPortalOnline does not sell tickets or hold seats — it explains the official booking route and sends you to pakrail.gov.pk to complete it.",
     ],
     photo: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Pakistan_Railways_ZCU-20_Locomotive.jpg/960px-Pakistan_Railways_ZCU-20_Locomotive.jpg",
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Pakistan_Railways_ZCU-20_Locomotive.jpg/500px-Pakistan_Railways_ZCU-20_Locomotive.jpg.webp",
       alt: "Pakistan Railways locomotive hauling the Jaffar Express at Attock Junction",
       caption: "Pakistan Railways locomotive with the Jaffar Express at Attock Junction. Photo: Mazahirshah, CC BY-SA 4.0, via Wikimedia Commons.",
       width: 900,
@@ -1687,7 +1687,7 @@ INSTITUTIONS.push(
       "Federal recruitment connects to the education and profession pages around it: HEC degree attestation for documents, HEC scholarships for further study, and PEC, PMDC and PNMC registration where a post demands a professional licence. PakPortalOnline does not accept applications or publish results — everything happens on fpsc.gov.pk, and this page maps the stages so you arrive at each one prepared.",
     ],
     photo: {
-      src: "https://upload.wikimedia.org/wikipedia/commons/a/a1/Shahra-e-Dastoor%2C_Islamabad%2C_Pakistan.jpg",
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Shahra-e-Dastoor%2C_Islamabad%2C_Pakistan.jpg/500px-Shahra-e-Dastoor%2C_Islamabad%2C_Pakistan.jpg.webp",
       alt: "Shahra-e-Dastoor road in Islamabad with a government signboard",
       caption: "Shahra-e-Dastoor, Islamabad, the federal government district. Photo: Msirfankhalid, CC BY-SA 4.0, via Wikimedia Commons.",
       width: 900,
@@ -1781,7 +1781,7 @@ INSTITUTIONS.push(
       "Attestation connects to HEC scholarships, FPSC applications and the PEC, PMDC and PNMC professional registers on this portal — the places attested documents are usually demanded next.",
     ],
     photo: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Jehanzeb_Hafeez.jpg/960px-Jehanzeb_Hafeez.jpg",
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Jehanzeb_Hafeez.jpg/500px-Jehanzeb_Hafeez.jpg.webp",
       alt: "Graduates in red gowns at a university convocation in Pakistan",
       caption: "Graduates at the UVAS Convocation 2018. Photo: Jehanzeb Hafeez, CC BY-SA 4.0, via Wikimedia Commons.",
       width: 900,
@@ -1873,7 +1873,7 @@ INSTITUTIONS.push(
       "Engineer verification is one of the professional-register checks grouped on this portal with PMDC for doctors, PNMC for nurses and midwives, and the Pakistan Bar Council for advocates, while HEC attestation covers the degree documents behind them. PakPortalOnline does not verify engineers or renew registrations — the search and renewal happen on my.pec.org.pk, linked above.",
     ],
     photo: {
-      src: "https://upload.wikimedia.org/wikipedia/commons/e/ea/Peclogo.jpg",
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Peclogo.jpg/500px-Peclogo.jpg.webp",
       alt: "Pakistan Engineering Council logo",
       caption: "The Pakistan Engineering Council logo. Photo: Laeq77, CC BY-SA 3.0, via Wikimedia Commons.",
       width: 900,
@@ -1965,7 +1965,7 @@ INSTITUTIONS.push(
       "Doctor verification belongs with the other health and professional registers on this portal: PNMC for nurses, midwives and LHVs, PEC for engineers and the Pakistan Bar Council for advocates. If your concern is hospital cover rather than the practitioner, the Sehat Sahulat eligibility check is the related page. PakPortalOnline does not verify any doctor itself — the check happens on pmdc.pk, and this page simply shows you how to run it and how to read what comes back.",
     ],
     photo: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Pims2.jpg/960px-Pims2.jpg",
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Pims2.jpg/500px-Pims2.jpg.webp",
       alt: "Main building of the Pakistan Institute of Medical Sciences in Islamabad",
       caption: "The main building of the Pakistan Institute of Medical Sciences (PIMS), Islamabad. Photo: Imran.doctor, CC0, via Wikimedia Commons.",
       width: 900,
@@ -2056,7 +2056,7 @@ INSTITUTIONS.push(
       "Nurse verification pairs with PMDC doctor verification on this portal, with PEC and Pakistan Bar Council checks covering engineers and advocates; for treatment cover rather than registration, see Sehat Sahulat eligibility.",
     ],
     photo: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Cowasjee_Foundation_for_Nurses..jpg/960px-Cowasjee_Foundation_for_Nurses..jpg",
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Cowasjee_Foundation_for_Nurses..jpg/500px-Cowasjee_Foundation_for_Nurses..jpg.webp",
       alt: "Cowasjee Foundation for Nurses building",
       caption: "The Cowasjee Foundation for Nurses building. Photo: Zunairaghaffar, CC BY-SA 3.0, via Wikimedia Commons.",
       width: 900,
@@ -2145,7 +2145,7 @@ INSTITUTIONS.push(
       "Advocate verification sits in the same family of professional checks as the PMDC doctor licence search, the PNMC nurse check and PEC engineer verification on this portal: each regulator keeps its own register, and each register answers only for its own profession. PakPortalOnline does not verify any advocate itself — it explains which official register applies and sends you to that council's website to run the check.",
     ],
     photo: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Supreme_Court_of_Pakistan%2C_Islamabad_by_Usman_Ghani.jpg/960px-Supreme_Court_of_Pakistan%2C_Islamabad_by_Usman_Ghani.jpg",
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Supreme_Court_of_Pakistan%2C_Islamabad_by_Usman_Ghani.jpg/500px-Supreme_Court_of_Pakistan%2C_Islamabad_by_Usman_Ghani.jpg.webp",
       alt: "Supreme Court of Pakistan building in Islamabad",
       caption: "The Supreme Court of Pakistan, Islamabad — the Pakistan Bar Council register covers Supreme Court advocates. Photo: Usman.pg, CC BY-SA 3.0, via Wikimedia Commons.",
       width: 900,

@@ -548,7 +548,7 @@ const GUIDES: GuideDef[] = [
       },
       {
         type: "image",
-        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Kos-Kos_city-Electricity_meter-01ASD.jpg/960px-Kos-Kos_city-Electricity_meter-01ASD.jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Kos-Kos_city-Electricity_meter-01ASD.jpg/500px-Kos-Kos_city-Electricity_meter-01ASD.jpg.webp",
         alt: "Electricity meters mounted on the outside wall of a house",
         caption: "Electricity meters on the outside wall of a house in Kos, Greece. Photo: Asurnipal, CC BY-SA 4.0, via Wikimedia Commons.",
         width: 900,
@@ -676,7 +676,7 @@ const GUIDES: GuideDef[] = [
       },
       {
         type: "image",
-        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Aurora_electronic_calculator_DT210_04.jpg/960px-Aurora_electronic_calculator_DT210_04.jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Aurora_electronic_calculator_DT210_04.jpg/500px-Aurora_electronic_calculator_DT210_04.jpg.webp",
         alt: "An electronic desktop calculator",
         caption: "An electronic desktop calculator. Photo: Coyau, CC BY-SA 3.0, via Wikimedia Commons.",
         width: 900,
@@ -898,7 +898,7 @@ const GUIDES: GuideDef[] = [
       },
       {
         type: "image",
-        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Mechanical_electricity_meter_1965_%281%29.jpg/960px-Mechanical_electricity_meter_1965_%281%29.jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Mechanical_electricity_meter_1965_%281%29.jpg/500px-Mechanical_electricity_meter_1965_%281%29.jpg.webp",
         alt: "Close-up of a mechanical electricity meter showing its dials",
         caption: "Close-up of a mechanical electricity meter with dials. Photo: Mike1024, Public domain, via Wikimedia Commons.",
         width: 900,
@@ -1053,7 +1053,7 @@ const GUIDES: GuideDef[] = [
       },
       {
         type: "image",
-        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Electricity_pylon_dusk_cheshire.jpg/960px-Electricity_pylon_dusk_cheshire.jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Electricity_pylon_dusk_cheshire.jpg/500px-Electricity_pylon_dusk_cheshire.jpg.webp",
         alt: "Electricity pylons silhouetted at dusk",
         caption: "Electricity pylons at dusk in Cheshire, England. Photo: Benjamin Shaw, CC BY-SA 4.0, via Wikimedia Commons.",
         width: 900,
@@ -1229,7 +1229,7 @@ const GUIDES: GuideDef[] = [
       },
       {
         type: "image",
-        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Power_pole_replacement_1.JPG/960px-Power_pole_replacement_1.JPG",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Power_pole_replacement_1.JPG/500px-Power_pole_replacement_1.JPG.webp",
         alt: "Workers with a crane truck replacing a power pole",
         caption: "Workers replacing a power pole in Albury, Australia. Photo: Thennicke, CC BY-SA 4.0, via Wikimedia Commons.",
         width: 900,
@@ -1399,7 +1399,7 @@ const GUIDES: GuideDef[] = [
       },
       {
         type: "image",
-        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Man_responds_to_telephone_call.jpg/960px-Man_responds_to_telephone_call.jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Man_responds_to_telephone_call.jpg/500px-Man_responds_to_telephone_call.jpg.webp",
         alt: "A man wearing a telephone headset answering a call",
         caption: "A technician wearing a telephone headset. Photo: Diane A. Reid, Public domain, via Wikimedia Commons.",
         width: 900,
@@ -1568,7 +1568,7 @@ const GUIDES: GuideDef[] = [
       },
       {
         type: "image",
-        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/2008-08-12_Technician_reading_electricity_meter_at_a_residence.jpg/960px-2008-08-12_Technician_reading_electricity_meter_at_a_residence.jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/2008-08-12_Technician_reading_electricity_meter_at_a_residence.jpg/500px-2008-08-12_Technician_reading_electricity_meter_at_a_residence.jpg.webp",
         alt: "A technician reading the electricity meter on the side of a house",
         caption: "A technician reading an electricity meter at a home in Durham, North Carolina. Photo: Ildar Sagdejev (Specious), CC BY-SA 4.0, via Wikimedia Commons.",
         width: 900,
@@ -1729,7 +1729,7 @@ const GUIDES: GuideDef[] = [
       },
       {
         type: "image",
-        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Rooftop_Solar_panels_on_homes_in_Mehsana%2C_Gujarat%2C_India.jpg/960px-Rooftop_Solar_panels_on_homes_in_Mehsana%2C_Gujarat%2C_India.jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Rooftop_Solar_panels_on_homes_in_Mehsana%2C_Gujarat%2C_India.jpg/500px-Rooftop_Solar_panels_on_homes_in_Mehsana%2C_Gujarat%2C_India.jpg.webp",
         alt: "Solar panels installed on the roofs of homes",
         caption: "Rooftop solar panels on homes in Mehsana, Gujarat, India. Photo: Nizil Shah, CC BY-SA 4.0, via Wikimedia Commons.",
         width: 900,
@@ -1854,7 +1854,7 @@ const GUIDES: GuideDef[] = [
       },
       {
         type: "image",
-        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Couple_working_at_home_%28Unsplash%29.jpg/960px-Couple_working_at_home_%28Unsplash%29.jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Couple_working_at_home_%28Unsplash%29.jpg/500px-Couple_working_at_home_%28Unsplash%29.jpg.webp",
         alt: "Two people working on a laptop at a table at home",
         caption: "Working on a laptop at home. Photo: Crew, CC0, via Wikimedia Commons.",
         width: 900,
@@ -2016,7 +2016,7 @@ const GUIDES: GuideDef[] = [
       },
       {
         type: "image",
-        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Canon_PIXMA_TS_3480_Multifunction_ink-jet_Printer_%284%29.jpg/960px-Canon_PIXMA_TS_3480_Multifunction_ink-jet_Printer_%284%29.jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Canon_PIXMA_TS_3480_Multifunction_ink-jet_Printer_%284%29.jpg/500px-Canon_PIXMA_TS_3480_Multifunction_ink-jet_Printer_%284%29.jpg.webp",
         alt: "A Canon PIXMA home ink-jet printer",
         caption: "A home ink-jet printer. Photo: Dinkun Chen, CC BY-SA 4.0, via Wikimedia Commons.",
         width: 900,
@@ -2185,7 +2185,7 @@ const GUIDES: GuideDef[] = [
       },
       {
         type: "image",
-        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Gas_meter.JPG/960px-Gas_meter.JPG",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Gas_meter.JPG/500px-Gas_meter.JPG.webp",
         alt: "A residential gas meter with its dials",
         caption: "A residential gas meter. Photo: RadRafe, Public domain, via Wikimedia Commons.",
         width: 900,
@@ -2325,7 +2325,7 @@ const GUIDES: GuideDef[] = [
       },
       {
         type: "image",
-        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Food_Street_Lahore_Pakistan.JPG/960px-Food_Street_Lahore_Pakistan.JPG",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Food_Street_Lahore_Pakistan.JPG/500px-Food_Street_Lahore_Pakistan.JPG.webp",
         alt: "Food Street in Lahore, Pakistan",
         caption: "Food Street in Lahore. Photo: Sohailsarwar12, CC BY-SA 3.0, via Wikimedia Commons.",
         width: 900,
@@ -2509,7 +2509,7 @@ const GUIDES: GuideDef[] = [
       },
       {
         type: "image",
-        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/HK_Central_%E4%B8%AD%E7%92%B0%E4%B8%AD%E5%BF%83_The_Center_mall_shop_interior_service_counters_queue_line_barrier_visitors.jpg/960px-HK_Central_%E4%B8%AD%E7%92%B0%E4%B8%AD%E5%BF%83_The_Center_mall_shop_interior_service_counters_queue_line_barrier_visitors.jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/HK_Central_%E4%B8%AD%E7%92%B0%E4%B8%AD%E5%BF%83_The_Center_mall_shop_interior_service_counters_queue_line_barrier_visitors.jpg/500px-HK_Central_%E4%B8%AD%E7%92%B0%E4%B8%AD%E5%BF%83_The_Center_mall_shop_interior_service_counters_queue_line_barrier_visitors.jpg.webp",
         alt: "People queuing behind barriers at service counters",
         caption: "People queuing at service counters in Hong Kong. Photo: Womeodemen, CC BY-SA 3.0, via Wikimedia Commons.",
         width: 900,
@@ -2659,7 +2659,7 @@ const GUIDES: GuideDef[] = [
       },
       {
         type: "image",
-        src: "https://upload.wikimedia.org/wikipedia/commons/3/35/Poland_people_queues_October_2018_government_office_voivodeship.jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Poland_people_queues_October_2018_government_office_voivodeship.jpg/500px-Poland_people_queues_October_2018_government_office_voivodeship.jpg.webp",
         alt: "People queuing inside a government office",
         caption: "People queuing at a government office in Poland. Photo: Rakoon, CC0, via Wikimedia Commons.",
         width: 900,
@@ -2836,7 +2836,7 @@ const GUIDES: GuideDef[] = [
       },
       {
         type: "image",
-        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Street_sweeper_vehicles_in_Iran_Qom_city-Canon_Photography_01.jpg/960px-Street_sweeper_vehicles_in_Iran_Qom_city-Canon_Photography_01.jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Street_sweeper_vehicles_in_Iran_Qom_city-Canon_Photography_01.jpg/500px-Street_sweeper_vehicles_in_Iran_Qom_city-Canon_Photography_01.jpg.webp",
         alt: "A street sweeper vehicle cleaning a road",
         caption: "A street sweeper vehicle in Qom, Iran. Photo: Mostafameraji, CC0, via Wikimedia Commons.",
         width: 900,
@@ -3014,7 +3014,7 @@ const GUIDES: GuideDef[] = [
       },
       {
         type: "image",
-        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Installing_solar_panels_%283077176261%29.jpg/960px-Installing_solar_panels_%283077176261%29.jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Installing_solar_panels_%283077176261%29.jpg/500px-Installing_solar_panels_%283077176261%29.jpg.webp",
         alt: "A worker aligning a solar panel during installation",
         caption: "A worker installing solar panels in Oregon, USA. Photo: Oregon Department of Transportation, CC BY 2.0, via Wikimedia Commons.",
         width: 900,
@@ -3144,7 +3144,7 @@ const GUIDES: GuideDef[] = [
       },
       {
         type: "image",
-        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Filling_out_a_form_%289787696074%29.jpg/960px-Filling_out_a_form_%289787696074%29.jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Filling_out_a_form_%289787696074%29.jpg/500px-Filling_out_a_form_%289787696074%29.jpg.webp",
         alt: "A clerk going over a form with a customer at a counter",
         caption: "A clerk going over a form with a customer \u2014 a meter name change starts with the application form and supporting documents. Photo: Oregon Department of Transportation, CC BY 2.0, via Wikimedia Commons.",
         width: 900,
@@ -3293,7 +3293,7 @@ const GUIDES: GuideDef[] = [
       },
       {
         type: "image",
-        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/GasStoveBurner_20220521_181829.jpg/960px-GasStoveBurner_20220521_181829.jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/GasStoveBurner_20220521_181829.jpg/500px-GasStoveBurner_20220521_181829.jpg.webp",
         alt: "A gas stove burner with a blue flame",
         caption: "A lit gas stove burner. Photo: Ka23 13, CC BY-SA 4.0, via Wikimedia Commons.",
         width: 900,
@@ -3408,7 +3408,7 @@ const GUIDES: GuideDef[] = [
       },
       {
         type: "image",
-        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Airplane_wing_sky_and_clouds.jpg/960px-Airplane_wing_sky_and_clouds.jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Airplane_wing_sky_and_clouds.jpg/500px-Airplane_wing_sky_and_clouds.jpg.webp",
         alt: "An aeroplane wing seen from a window above clouds",
         caption: "An aeroplane wing above the clouds. Photo: Tobias1984, CC BY-SA 3.0, via Wikimedia Commons.",
         width: 900,
@@ -3568,7 +3568,7 @@ const GUIDES: GuideDef[] = [
       },
       {
         type: "image",
-        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Light_bulb_glowing_and_additional_lights_in_a_blurry_background._Bokeh_effect_-_Flickr_-_Ivan_Radic.jpg/960px-Light_bulb_glowing_and_additional_lights_in_a_blurry_background._Bokeh_effect_-_Flickr_-_Ivan_Radic.jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Light_bulb_glowing_and_additional_lights_in_a_blurry_background._Bokeh_effect_-_Flickr_-_Ivan_Radic.jpg/500px-Light_bulb_glowing_and_additional_lights_in_a_blurry_background._Bokeh_effect_-_Flickr_-_Ivan_Radic.jpg.webp",
         alt: "A glowing light bulb with blurred lights behind it",
         caption: "A glowing light bulb. Photo: Ivan Radic, CC BY 2.0, via Wikimedia Commons.",
         width: 900,
@@ -3688,7 +3688,7 @@ const GUIDES: GuideDef[] = [
       },
       {
         type: "image",
-        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Electric_Ceramic_Space_Heater_%2832569563908%29.jpg/960px-Electric_Ceramic_Space_Heater_%2832569563908%29.jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Electric_Ceramic_Space_Heater_%2832569563908%29.jpg/500px-Electric_Ceramic_Space_Heater_%2832569563908%29.jpg.webp",
         alt: "A small ceramic electric space heater",
         caption: "A ceramic electric space heater. Photo: Tony Webster, CC BY 2.0, via Wikimedia Commons.",
         width: 900,
@@ -3795,7 +3795,7 @@ const GUIDES: GuideDef[] = [
       },
       {
         type: "image",
-        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Rural_power_lines_-_geograph.org.uk_-_7221213.jpg/960px-Rural_power_lines_-_geograph.org.uk_-_7221213.jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Rural_power_lines_-_geograph.org.uk_-_7221213.jpg/500px-Rural_power_lines_-_geograph.org.uk_-_7221213.jpg.webp",
         alt: "Wooden poles carrying power lines across green fields",
         caption: "Power lines in the countryside in England. Photo: Jeff Gogarty, CC BY-SA 2.0, via Wikimedia Commons.",
         width: 900,
@@ -3948,7 +3948,7 @@ const GUIDES: GuideDef[] = [
       },
       {
         type: "image",
-        src: "https://upload.wikimedia.org/wikipedia/commons/b/bc/Pylon_Sunset_-_geograph.org.uk_-_5667618.jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Pylon_Sunset_-_geograph.org.uk_-_5667618.jpg/500px-Pylon_Sunset_-_geograph.org.uk_-_5667618.jpg.webp",
         alt: "غروب آفتاب کے پس منظر میں بجلی کا ٹاور",
         caption: "غروب کے وقت بجلی کا ٹاور. Photo: Gordon Griffiths, CC BY-SA 2.0, via Wikimedia Commons.",
         width: 900,
