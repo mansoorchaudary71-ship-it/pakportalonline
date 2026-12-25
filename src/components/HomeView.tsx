@@ -1146,19 +1146,6 @@ export function HomeView({
           </span>
         </div>
 
-        <figure className="mb-4 overflow-hidden rounded-[4px] border border-[#dbe3ee]">
-          <img
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Badshahi_mosque_of_Lahore%2C_Pakistan.jpg/1280px-Badshahi_mosque_of_Lahore%2C_Pakistan.jpg.webp"
-            srcSet="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Badshahi_mosque_of_Lahore%2C_Pakistan.jpg/960px-Badshahi_mosque_of_Lahore%2C_Pakistan.jpg.webp 960w, https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Badshahi_mosque_of_Lahore%2C_Pakistan.jpg/1280px-Badshahi_mosque_of_Lahore%2C_Pakistan.jpg.webp 1280w"
-            sizes="(max-width: 1060px) 100vw, 1060px"
-            alt="Badshahi Mosque in Lahore, Pakistan"
-            width={1280}
-            height={847}
-            loading="lazy"
-            decoding="async"
-            className="h-[180px] w-full object-cover object-center sm:h-[240px]"
-          />
-        </figure>
 
         <div className="relative mb-3">
           <Search
