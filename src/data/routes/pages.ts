@@ -1119,7 +1119,7 @@ export const routes: RouteRecord[] = [
       { type: "heading", level: 2, text: "Photo credits" },
       {
         type: "paragraph",
-        text: "Homepage hero photograph of Badshahi Mosque, Lahore: Zapata1000, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Badshahi_mosque_of_Lahore,_Pakistan.jpg). The photograph is displayed cropped to fill the hero area with a dark overlay for text readability.",
+        text: "Homepage hero photograph of Faisal Mosque, Islamabad: Ali Mujtaba, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Ali_Mujtaba_WLM2021_FAISAL_MOSQUE_4.jpg), displayed cropped to fill the hero area with a dark overlay for text readability. Badshahi Mosque, Lahore photograph above the electricity-company filter: Zapata1000, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Badshahi_mosque_of_Lahore,_Pakistan.jpg), displayed cropped as a banner.",
       },
       { type: "heading", level: 2, text: "Corrections" },
       {
