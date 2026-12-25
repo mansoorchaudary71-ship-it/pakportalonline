@@ -3,7 +3,7 @@
  *
  * No company-name columns: the DISCO / WASA / gas / telecom provider
  * links live on the home page and in the header nav, not here. The
- * footer is one slim row — brand, tools, guides, company — plus a
+ * footer is one slim row — brand, bills, company, tools, portals — plus a
  * single-line independence note. Every link is real.
  */
 
@@ -28,14 +28,6 @@ const BILL_LINKS = [
   { label: "Internet Bills", href: "/internet-bills/" },
   { label: "Mobile Bills", href: "/mobile-bills/" },
   { label: "Vehicle & e-Challan", href: "/vehicle-challan/" },
-];
-
-const GUIDE_LINKS = [
-  { label: "All Guides", href: "/guides/" },
-  { label: "Find Your Reference Number", href: "/guides/find-reference-number-consumer-id/" },
-  { label: "Protected vs Unprotected Slabs", href: "/guides/protected-vs-unprotected-electricity-slabs/" },
-  { label: "Helplines & Complaints", href: "/guides/utility-helplines-complaint-numbers/" },
-  { label: "Help Center", href: "/help-center/" },
 ];
 
 const PORTAL_LINKS = [
@@ -146,29 +138,7 @@ export function SiteFooter({
                 ))}
               </FooterColumn>
 
-              <FooterColumn title="Tools">
-                {TOOL_LINKS.map((link) => (
-                  <FooterLink key={link.href} href={link.href} label={link.label} />
-                ))}
-              </FooterColumn>
-
-              <FooterColumn title="Guides">
-                {GUIDE_LINKS.map((link) => (
-                  <FooterLink key={link.href} href={link.href} label={link.label} />
-                ))}
-              </FooterColumn>
-
-              <FooterColumn title="Government Portals">
-                {PORTAL_LINKS.map((link) => (
-                  <FooterLink key={link.href} href={link.href} label={link.label} />
-                ))}
-              </FooterColumn>
-
-              <FooterColumn
-                title="Company"
-                className="col-span-2"
-                twoColOnMobile
-              >
+              <FooterColumn title="Company">
                 {LEGAL_LINKS.map((link) => (
                   <FooterLink key={link.href} href={link.href} label={link.label} />
                 ))}
@@ -187,6 +157,18 @@ export function SiteFooter({
                 >
                   Official PITC Portal
                 </a>
+              </FooterColumn>
+
+              <FooterColumn title="Tools">
+                {TOOL_LINKS.map((link) => (
+                  <FooterLink key={link.href} href={link.href} label={link.label} />
+                ))}
+              </FooterColumn>
+
+              <FooterColumn title="Government Portals">
+                {PORTAL_LINKS.map((link) => (
+                  <FooterLink key={link.href} href={link.href} label={link.label} />
+                ))}
               </FooterColumn>
             </div>
           </div>
