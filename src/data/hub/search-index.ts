@@ -14,7 +14,7 @@
  * the corresponding record in its portal data file.
  */
 
-import type { HubCategory, HubPortalId } from "./hubTypes";
+import type { HubCategory, HubPortalId } from "./hubCore";
 
 export interface SearchEntry {
   name: string;

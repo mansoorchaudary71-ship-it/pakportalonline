@@ -16,11 +16,8 @@ import { ArrowUpRight } from "lucide-react";
 import { ContentBlocks } from "../ContentBlocks";
 import { getRoute } from "../../router/routes";
 import { useRouteLocation } from "../../router/router";
-import {
-  HUB_DISCLAIMER,
-  HUB_PORTALS,
-  categoryLabel,
-} from "../../data/hub/hubTypes";
+import { HUB_DISCLAIMER, categoryLabel } from "../../data/hub/hubCore";
+import { HUB_PORTALS } from "../../data/hub/hubTypes";
 import { SEARCH_INDEX } from "../../data/hub/search-index";
 import { OfficialAppSection } from "../OfficialAppSection";
 import {

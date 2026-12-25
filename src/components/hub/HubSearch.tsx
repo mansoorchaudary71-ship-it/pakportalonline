@@ -17,7 +17,7 @@ import {
   HUB_CATEGORIES,
   categoryLabel,
   type HubCategory,
-} from "../../data/hub/hubTypes";
+} from "../../data/hub/hubCore";
 import type { SearchEntry } from "../../data/hub/search-index";
 
 type IndexState =

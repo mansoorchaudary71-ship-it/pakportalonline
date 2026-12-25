@@ -38,7 +38,7 @@ import {
   type HubCard,
   type HubCategory,
   type HubPortalMeta,
-} from "../../data/hub/hubTypes";
+} from "../../data/hub/hubCore";
 
 const H1_CLASS =
   "text-2xl sm:text-3xl font-semibold tracking-[-0.01em] text-ink";

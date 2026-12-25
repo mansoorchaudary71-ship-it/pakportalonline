@@ -7,6 +7,9 @@ import {
   preloadRouteForPath,
   isHubPath,
   isLazyRoutePath,
+  portalIdForPath,
+  prefetchPortalIndex,
+  prefetchAllPortalIndexes,
 } from "./router/routes";
 
 // Stale-chunk recovery: after a deploy, a cached tab can reference a
@@ -76,4 +79,39 @@ void boot();
   document.addEventListener("pointerover", warm, { passive: true });
   document.addEventListener("focusin", warm);
   document.addEventListener("touchstart", warm, { passive: true });
+}
+
+// Perf (2026-12-25): homepage -> portal must not wait for a cold
+// fetch. Warm a portal's light index chunk when its card/link enters
+// the viewport, and warm all seven indexes at idle time on the
+// homepage (staggered, after the page itself has loaded).
+{
+  const warmVisiblePortals = () => {
+    const anchors = document.querySelectorAll<HTMLAnchorElement>(
+      'a[href$="-portal/"], a[href$="-portal"]',
+    );
+    if (!("IntersectionObserver" in window)) return;
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (!entry.isIntersecting) continue;
+          const href = (entry.target as HTMLAnchorElement).getAttribute("href");
+          const portalId = href ? portalIdForPath(href.split(/[?#]/)[0]) : undefined;
+          if (portalId) void prefetchPortalIndex(portalId);
+          observer.unobserve(entry.target);
+        }
+      },
+      { rootMargin: "200px" },
+    );
+    anchors.forEach((a) => observer.observe(a));
+  };
+  const scheduleIdlePrefetch = () => {
+    if (window.location.pathname !== "/") return;
+    warmVisiblePortals();
+    const idle = window.requestIdleCallback?.bind(window);
+    if (idle) idle(() => prefetchAllPortalIndexes(), { timeout: 3000 });
+    else window.setTimeout(prefetchAllPortalIndexes, 2500);
+  };
+  if (document.readyState === "complete") scheduleIdlePrefetch();
+  else window.addEventListener("load", scheduleIdlePrefetch, { once: true });
 }

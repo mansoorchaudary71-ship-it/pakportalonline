@@ -38,7 +38,7 @@
  * NOT statically import it from any main-chunk module.
  */
 
-import type { DiagramId } from "./hubTypes";
+import type { DiagramId } from "./hubCore";
 
 export interface HubDiagram {
   /** Inline SVG markup (rendered with dangerouslySetInnerHTML). */

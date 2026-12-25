@@ -103,6 +103,8 @@ function writePage(outPath, html) {
 
 
 // Perf (2026-12-25): modulepreload the route's lazy chunk(s) so the
+// (portal list pages preload only their light index chunk — full
+// institution content loads on the institution page itself)
 // browser downloads portal/institution/DISCO data in parallel with the
 // main bundle instead of only after it executes (portal pages felt
 // slow: main JS + up to ~750 KB hub data loaded serially).
@@ -127,7 +129,7 @@ function preloadLinksForRoute(route) {
   const sources = [];
   const hub = route.hubData;
   if (hub?.kind === "portal" && hub.portal?.id)
-    sources.push(`src/data/hub/hub-${hub.portal.id}.ts`);
+    sources.push(`src/data/hub/index-${hub.portal.id}.ts`);
   else if (hub?.kind === "institution" && hub.institution?.portal)
     sources.push(`src/data/hub/hub-${hub.institution.portal}.ts`);
   else if (route.kind === "disco") sources.push("src/data/routes/disco.ts");
