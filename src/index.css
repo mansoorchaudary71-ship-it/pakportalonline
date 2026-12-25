@@ -258,13 +258,28 @@
  * 135deg diagonal as the pile-of-bills banner. Used for primary CTA
  * buttons and for active pill/tab fills — the banner's teal-blue is
  * the dominant accent; green stays the secondary brand accent. */
+/* Primary navy CTA (official-portal button on every institution page,
+ * all provinces + federal). On hover / press / keyboard focus it
+ * converts to the site's secondary gold (#cca125) with dark navy text
+ * for contrast — a 200%-wide navy|gold gradient slides across, so the
+ * colour change animates smoothly instead of snapping. */
 .btn-gradient {
-  background-image: linear-gradient(90deg, #071c36, #0b2d54);
+  background-image: linear-gradient(
+    90deg,
+    #071c36 0%,
+    #0b2d54 50%,
+    #cca125 50%,
+    #d9b23a 100%
+  );
+  background-size: 200% 100%;
+  background-position: 0 0;
   color: #fff;
   transition:
     transform 0.25s ease,
     box-shadow 0.25s ease,
-    filter 0.25s ease;
+    filter 0.25s ease,
+    background-position 0.35s ease,
+    color 0.25s ease;
   will-change: transform;
 }
 .btn-gradient svg {
@@ -272,20 +287,25 @@
 }
 @media (hover: hover) {
   .btn-gradient:hover {
+    background-position: 100% 0;
+    color: #071c36;
     transform: scale(1.03);
-    filter: brightness(1.08);
-    box-shadow: 0 14px 28px -10px rgba(11, 45, 84, 0.45);
+    box-shadow: 0 14px 28px -10px rgba(204, 161, 37, 0.55);
   }
   .btn-gradient:hover svg {
     transform: translate(2px, -2px);
   }
 }
 .btn-gradient:active {
+  background-position: 100% 0;
+  color: #071c36;
   transform: scale(0.99);
 }
 .btn-gradient:focus-visible {
+  background-position: 100% 0;
+  color: #071c36;
   outline: none;
-  box-shadow: 0 0 0 3px rgba(204, 161, 37, 0.55);
+  box-shadow: 0 0 0 3px rgba(11, 45, 84, 0.65);
 }
 @media (prefers-reduced-motion: reduce) {
   .btn-gradient,
