@@ -101,6 +101,46 @@ function writePage(outPath, html) {
   console.log(`prerender: ${path.relative(root, outPath)}`);
 }
 
+
+// Perf (2026-12-25): modulepreload the route's lazy chunk(s) so the
+// browser downloads portal/institution/DISCO data in parallel with the
+// main bundle instead of only after it executes (portal pages felt
+// slow: main JS + up to ~750 KB hub data loaded serially).
+const viteManifest = (() => {
+  try {
+    return JSON.parse(
+      fs.readFileSync(path.join(distDir, ".vite", "manifest.json"), "utf8"),
+    );
+  } catch {
+    return {};
+  }
+})();
+function chunkFilesForSource(source, seen = new Set(), out = []) {
+  const entry = viteManifest[source];
+  if (!entry || seen.has(source)) return out;
+  seen.add(source);
+  if (entry.file && source !== "index.html") out.push(entry.file);
+  for (const dep of entry.imports ?? []) chunkFilesForSource(dep, seen, out);
+  return out;
+}
+function preloadLinksForRoute(route) {
+  const sources = [];
+  const hub = route.hubData;
+  if (hub?.kind === "portal" && hub.portal?.id)
+    sources.push(`src/data/hub/hub-${hub.portal.id}.ts`);
+  else if (hub?.kind === "institution" && hub.institution?.portal)
+    sources.push(`src/data/hub/hub-${hub.institution.portal}.ts`);
+  else if (route.kind === "disco") sources.push("src/data/routes/disco.ts");
+  else if (route.path.startsWith("/guides/"))
+    sources.push("src/data/routes/guides.ts");
+  else if (route.path.startsWith("/tools/"))
+    sources.push("src/data/routes/tools.ts");
+  const files = [...new Set(sources.flatMap((src) => chunkFilesForSource(src)))];
+  return files
+    .map((f) => `<link rel="modulepreload" href="./${f}" />`)
+    .join("\n    ");
+}
+
 const routes = getAllRoutes();
 console.log(`prerender: ${routes.length} route(s)`);
 
@@ -127,7 +167,7 @@ for (const route of routes) {
 for (const route of routes) {
   const { html, head } = render(route.path);
   const depth = routeDepth(route.path);
-  let page = injectHead(template, head);
+  let page = injectHead(template, [head, preloadLinksForRoute(route)].filter(Boolean).join("\n    "));
   if (route.lang) page = page.replace('<html lang="en">', `<html lang="${route.lang}">`);
   page = injectRoot(page, html);
   page = rebaseAssets(page, depth);

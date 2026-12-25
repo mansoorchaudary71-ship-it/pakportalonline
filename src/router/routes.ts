@@ -482,7 +482,7 @@ export const CHANGELOG_RECORD: RouteRecord = {
  */
 let routeModules: Record<string, { routes?: RouteRecord[] }> = {};
 try {
-  routeModules = import.meta.glob("../data/routes/{home,disco}.{ts,tsx}", {
+  routeModules = import.meta.glob("../data/routes/home.{ts,tsx}", {
     eager: true,
   });
 } catch {
@@ -646,6 +646,7 @@ export function preloadHubForPath(
  * content edit) can never false-404 — it only fetches extra chunks.
  */
 type LazyRouteGroup =
+  | "disco"
   | "guides"
   | "info"
   | "pillars"
@@ -658,6 +659,7 @@ const LAZY_GROUP_LOADERS: Record<
   LazyRouteGroup,
   () => Promise<{ routes?: RouteRecord[] }>
 > = {
+  disco: () => import("../data/routes/disco"),
   guides: () => import("../data/routes/guides"),
   info: () => import("../data/routes/info"),
   pillars: () => import("../data/routes/pillars"),
@@ -668,6 +670,17 @@ const LAZY_GROUP_LOADERS: Record<
 
 /** Normalized path (no trailing slash) -> owning lazy group. */
 const LAZY_ROUTE_GROUP_BY_PATH: Record<string, LazyRouteGroup> = {
+  "/iesco-bill": "disco",
+  "/lesco-bill": "disco",
+  "/mepco-bill": "disco",
+  "/fesco-bill": "disco",
+  "/gepco-bill": "disco",
+  "/pesco-bill": "disco",
+  "/hesco-bill": "disco",
+  "/hazeco-bill": "disco",
+  "/sepco-bill": "disco",
+  "/qesco-bill": "disco",
+  "/tesco-bill": "disco",
   "/guides/protected-vs-unprotected-electricity-slabs": "guides",
   "/guides/electricity-bill-taxes-fca-qta-explained": "guides",
   "/guides/find-reference-number-consumer-id": "guides",

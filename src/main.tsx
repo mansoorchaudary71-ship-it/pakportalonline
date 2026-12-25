@@ -2,7 +2,12 @@ import { createRoot, hydrateRoot } from "react-dom/client";
 import App from "./App.tsx";
 import "./index.css";
 import { installChunkReloadHandler } from "./utils/chunkReload";
-import { preloadHubForPath, preloadRouteForPath } from "./router/routes";
+import {
+  preloadHubForPath,
+  preloadRouteForPath,
+  isHubPath,
+  isLazyRoutePath,
+} from "./router/routes";
 
 // Stale-chunk recovery: after a deploy, a cached tab can reference a
 // hashed chunk that no longer exists. The inline boot script in
@@ -54,3 +59,21 @@ async function boot() {
 }
 
 void boot();
+
+// Perf (2026-12-25): warm the destination chunk on hover/focus/touch
+// start so portal/institution navigation does not wait for a cold
+// chunk fetch after the click. Same-origin route links only.
+{
+  const warm = (event: Event) => {
+    const anchor = (event.target as HTMLElement | null)?.closest?.("a[href]");
+    const href = anchor?.getAttribute("href");
+    if (!href || !href.startsWith("/")) return;
+    const path = href.split(/[?#]/)[0];
+    if (isHubPath(path)) void preloadHubForPath(path).catch(() => undefined);
+    else if (isLazyRoutePath(path))
+      void preloadRouteForPath(path).catch(() => undefined);
+  };
+  document.addEventListener("pointerover", warm, { passive: true });
+  document.addEventListener("focusin", warm);
+  document.addEventListener("touchstart", warm, { passive: true });
+}

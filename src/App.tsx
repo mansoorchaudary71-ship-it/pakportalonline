@@ -6,7 +6,6 @@ import {
 } from "./utils/billStorage";
 import { PROVIDERS, getProviderById } from "./utils/providers";
 import { HomeView } from "./components/HomeView";
-import { BillCheckerView } from "./components/BillCheckerView";
 // Tab-only panels, lazy-loaded to keep the main entry chunk small:
 // neither renders during the prerender (the home page prerenders with
 // the "home" tab active) nor on any route's initial render — they only
@@ -16,6 +15,11 @@ import { BillCheckerView } from "./components/BillCheckerView";
 const TrackedBillsView = lazy(() =>
   import("./components/TrackedBillsView").then((m) => ({
     default: m.TrackedBillsView,
+  })),
+);
+const BillCheckerView = lazy(() =>
+  import("./components/BillCheckerView").then((m) => ({
+    default: m.BillCheckerView,
   })),
 );
 const GuidesView = lazy(() =>
@@ -295,11 +299,19 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
               )}
 
               {activeTab === "check" && (
-                <BillCheckerView
-                  trackedBills={trackedBills}
-                  onNavigateHome={handleNavigateHome}
-                  onRecordRecentRef={handleRecordRecentRef}
-                />
+                <Suspense
+                  fallback={
+                    <p className="text-sm text-ink-2 py-8 text-center">
+                      Loading bill checker…
+                    </p>
+                  }
+                >
+                  <BillCheckerView
+                    trackedBills={trackedBills}
+                    onNavigateHome={handleNavigateHome}
+                    onRecordRecentRef={handleRecordRecentRef}
+                  />
+                </Suspense>
               )}
 
               {activeTab === "status" && (

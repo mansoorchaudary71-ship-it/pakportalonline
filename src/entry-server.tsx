@@ -35,6 +35,7 @@ import "./data/hub/hubSsr";
 // ensureRouteGroup in src/router/routes.ts. A NEW group file must be
 // added here (and to the loaders/map in routes.ts) or it will not
 // prerender.
+import { routes as discoRoutes } from "./data/routes/disco";
 import { routes as guidesRoutes } from "./data/routes/guides";
 import { routes as infoRoutes } from "./data/routes/info";
 import { routes as pillarsRoutes } from "./data/routes/pillars";
@@ -44,6 +45,7 @@ import { routes as guidesIndexRoutes } from "./data/routes/guidesIndex";
 import { normalizePath } from "./router/router";
 
 registerRoutes([
+  ...discoRoutes,
   ...guidesRoutes,
   ...infoRoutes,
   ...pillarsRoutes,

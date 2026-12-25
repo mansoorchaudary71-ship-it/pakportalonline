@@ -23,7 +23,7 @@ export default defineConfig(({isSsrBuild}) => {
             },
           },
         }
-      : {}),
+      : {build: {manifest: true}}),
     plugins: [
       react(),
       tailwindcss(),
