@@ -4,7 +4,7 @@
  * immutable by name -> cache-first. HTML -> network-first with
  * cache fallback (never serves a stale page while online).
  * Cross-origin and the bill-worker API are never cached. */
-const CACHE = "pakportal-v3";
+const CACHE = "pakportal-v4";
 self.addEventListener("install", () => self.skipWaiting());
 self.addEventListener("activate", (event) => {
   event.waitUntil(
