@@ -285,6 +285,65 @@ const DISCLAIMERS: Record<string, string> = {
   "tesco": "PakPortalOnline is independent of TESCO and PITC. Your bill belongs to TESCO’s records; this page merely shows the official duplicate."
 };
 
+
+/**
+ * December 2026 – February 2027 bill increase (verified 26 Dec 2026
+ * against the official NEPRA notifications):
+ *  - Forward-Looking Fuel Charges Adjustment (FFCA) Rs 2.86/kWh,
+ *    S.R.O. 2353(I)/2026 dated 8 Dec 2026, for Oct–Dec 2026 fuel
+ *    costs, charged on Dec 2026–Feb 2027 bills on the units billed
+ *    in each month, shown as a separate bill line. The notification
+ *    lists no exempt consumer category.
+ *  - Quarterly Tariff Adjustment (QTA) Rs 1.1948/kWh for the 3rd
+ *    quarter of CY 2026, S.R.O. 2356(I)/2026 dated 9 Dec 2026,
+ *    billed Dec 2026–Feb 2027 to all consumer categories except
+ *    lifeline consumers, units billed under the incremental
+ *    consumption package, and prepaid consumers.
+ * Both also apply to K-Electric consumers for the same period.
+ */
+function decFebBlocks(p: ProviderInfo): ContentBlock[] {
+  return [
+    {
+      type: "heading",
+      level: 2,
+      text: `Why your ${p.name} bill is higher from December 2026 to February 2027`,
+    },
+    {
+      type: "paragraph",
+      text: `Two NEPRA charges are added to ${p.name} bills for the December 2026, January 2027 and February 2027 billing months. The Forward-Looking Fuel Charges Adjustment (FFCA) is Rs 2.86 per unit: NEPRA approved it for October to December 2026 fuel costs (S.R.O. 2353(I)/2026, 8 December 2026), it is charged on the units billed in each of those three months, and it is shown as a separate line on the bill. The Quarterly Tariff Adjustment (QTA) is Rs 1.1948 per unit for the third quarter of 2026 (S.R.O. 2356(I)/2026, 9 December 2026), also billed over December 2026 to February 2027. Together they add Rs 4.0548 per unit before any tax lines.`,
+    },
+    {
+      type: "table",
+      headers: ["Units billed in the month", "FFCA at Rs 2.86/unit", "QTA at Rs 1.1948/unit", "Extra before taxes"],
+      rows: [
+        ["200 units", "Rs 572", "Rs 238.96", "Rs 810.96"],
+        ["300 units", "Rs 858", "Rs 358.44", "Rs 1,216.44"],
+        ["500 units", "Rs 1,430", "Rs 597.40", "Rs 2,027.40"],
+      ],
+    },
+    {
+      type: "paragraph",
+      text: `Worked example: a ${p.name} home billed for 300 units in January 2027 pays 300 × Rs 2.86 = Rs 858 of FFCA plus 300 × Rs 1.1948 = Rs 358.44 of QTA, an extra Rs 1,216.44 before taxes. The QTA does not apply to lifeline consumers, units billed under the incremental consumption package, or prepaid consumers. The FFCA notification lists no exempt category, so check the FFCA line on your own printed bill. If a bill for this period was issued before the QTA notification, NEPRA allows the QTA to be applied in the following month.`,
+    },
+    {
+      type: "richParagraph",
+      segments: [
+        { text: "Sources (checked 26 December 2026): " },
+        {
+          label: "NEPRA S.R.O. 2353(I)/2026 — FFCA Rs 2.86/kWh (8 December 2026)",
+          href: "https://nepra.org.pk/tariff/Tariff/Notifications/2026/12%20Dec/SRO2353(I)2026%20FFCA%20XWDISCOs%20Oct-2026%20to%20Dec-2026%20Dated%2008-12-2026.PDF",
+        },
+        { text: " and " },
+        {
+          label: "NEPRA S.R.O. 2356(I)/2026 — QTA Rs 1.1948/kWh (9 December 2026)",
+          href: "https://nepra.org.pk/tariff/Tariff/Notifications/2026/12%20Dec/SRO%202356(I)-2026%20Dated%2009-12-2026.pdf",
+        },
+        { text: ". Your printed bill remains the final authority." },
+      ],
+    },
+  ];
+}
+
 function discoContent(p: ProviderInfo): ContentBlock[] {
   const unique = DISCO_UNIQUE[p.id];
   if (!unique) throw new Error(`disco.ts: missing unique content for ${p.id}`);
@@ -300,6 +359,7 @@ function discoContent(p: ProviderInfo): ContentBlock[] {
       blocks.push({ type: "list", ordered: true, items: section.list });
     }
   }
+  blocks.push(...decFebBlocks(p));
   blocks.push(...discoGuideBlocks(p));
   blocks.push(
     { type: "heading", level: 2, text: "بل چیک کرنے کا طریقہ", lang: "ur" },
