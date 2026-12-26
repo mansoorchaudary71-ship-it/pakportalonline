@@ -24,6 +24,17 @@ import type { RealBill } from '../utils/parseBill';
 
 export const WORKER_URL = 'https://pakportalonline-bill-api.mybill-pk.workers.dev';
 
+/* Fallback endpoint: the MyBillPak Worker runs the identical PITC code
+ * and allows this site's origin. Some mobile networks/ISPs cannot reach
+ * one workers.dev host; when the primary fails (network or upstream),
+ * the challenge is fetched from the fallback instead. A captcha session
+ * is sealed by the Worker that issued it, so the bill submit always goes
+ * back to that same endpoint (see activeWorkerUrl). */
+export const FALLBACK_WORKER_URL =
+  'https://mybill-bill-api.mybill-pk.workers.dev';
+const WORKER_ENDPOINTS = [WORKER_URL, FALLBACK_WORKER_URL];
+let activeWorkerUrl = WORKER_URL;
+
 export const BILL_API_CONFIGURED = WORKER_URL.length > 0;
 
 /* Worker preconnect on first intent, not on page load: no Worker request
@@ -94,13 +105,13 @@ function isFresh(challenge: Challenge): boolean {
   return Date.now() - challenge.fetchedAt < CHALLENGE_FRESH_MS;
 }
 
-async function postJson<T>(path: string, body: unknown): Promise<T> {
+async function postJson<T>(base: string, path: string, body: unknown): Promise<T> {
   // One automatic retry on a dropped connection: mobile networks flap,
   // and a single failed fetch must not read as "check your connection"
   // when the service is actually up. A non-JSON answer (proxy/worker
   // fault) is an upstream error, never a connection error.
   let lastErr: unknown;
-  for (let attempt = 0; attempt < 3; attempt++) {
+  for (let attempt = 0; attempt < 2; attempt++) {
     // AbortSignal.timeout is missing on older phone browsers (Samsung
     // Internet / WebViews): calling it throws before any request is
     // sent and reads exactly like "check your connection". Build the
@@ -111,7 +122,7 @@ async function postJson<T>(path: string, body: unknown): Promise<T> {
       ? setTimeout(() => controller.abort(), 30000)
       : null;
     try {
-      const res = await fetch(`${WORKER_URL}${path}`, {
+      const res = await fetch(`${base}${path}`, {
         method: 'POST',
         mode: 'cors',
         credentials: 'omit',
@@ -129,7 +140,7 @@ async function postJson<T>(path: string, body: unknown): Promise<T> {
     } catch (err) {
       if (err instanceof Error && err.message === 'upstream') throw err;
       lastErr = err;
-      if (attempt < 2)
+      if (attempt < 1)
         await new Promise((r) => setTimeout(r, 1200 * (attempt + 1)));
     } finally {
       if (timer) clearTimeout(timer);
@@ -141,20 +152,32 @@ async function postJson<T>(path: string, body: unknown): Promise<T> {
 /** Fetch one fresh challenge from the Worker (no cache interaction). */
 async function fetchChallenge(companyId: string): Promise<Challenge> {
   if (!BILL_API_CONFIGURED) throw new Error('not_configured');
-  let data: { ok: boolean; session?: string; captchaImage?: string; error?: string };
-  try {
-    data = await postJson('/challenge', { company: companyId });
-  } catch (err) {
-    throw new Error(err instanceof Error && err.message === 'upstream' ? 'upstream' : 'network');
+  let lastCode: BillApiError = 'network';
+  for (const base of WORKER_ENDPOINTS) {
+    let data: { ok: boolean; session?: string; captchaImage?: string; error?: string };
+    try {
+      data = await postJson(base, '/challenge', { company: companyId });
+    } catch (err) {
+      lastCode =
+        err instanceof Error && err.message === 'upstream'
+          ? 'upstream'
+          : 'network';
+      continue; // unreachable host -> try the fallback endpoint
+    }
+    if (data.ok && data.session && data.captchaImage) {
+      activeWorkerUrl = base; // session is sealed by this Worker
+      return {
+        session: data.session,
+        captchaImage: data.captchaImage,
+        fetchedAt: Date.now(),
+      };
+    }
+    lastCode = (data.error as BillApiError) || 'upstream';
+    // Upstream/PITC faults may be endpoint-specific; try the fallback.
+    // A definitive answer (invalid company) is not retried elsewhere.
+    if (!String(lastCode).startsWith('upstream')) break;
   }
-  if (!data.ok || !data.session || !data.captchaImage) {
-    throw new Error((data.error as BillApiError) || 'upstream');
-  }
-  return {
-    session: data.session,
-    captchaImage: data.captchaImage,
-    fetchedAt: Date.now(),
-  };
+  throw new Error(lastCode);
 }
 
 /** Start a fetch and register it in `inflight`; on success the challenge
@@ -227,7 +250,7 @@ export async function checkBill(
   if (!BILL_API_CONFIGURED) throw new Error('not_configured');
   let data: { ok: boolean; bill?: RealBill; fullBillHtml?: string; error?: string };
   try {
-    data = await postJson('/bill/check', { session, ref, captcha });
+    data = await postJson(activeWorkerUrl, '/bill/check', { session, ref, captcha });
   } catch (err) {
     throw new Error(err instanceof Error && err.message === 'upstream' ? 'upstream' : 'network');
   }
