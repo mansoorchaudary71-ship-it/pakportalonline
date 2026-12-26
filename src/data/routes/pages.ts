@@ -266,7 +266,7 @@ function pageRoute(spec: PageSpec): RouteRecord {
         "@type": "Organization",
         name: "PakPortalOnline",
         url: `${SITE_URL}/`,
-        logo: `${SITE_URL}/favicon.svg`,
+        logo: `${SITE_URL}/icon-512.png`,
         email: "support@pakportalonline.com",
         telephone: "+92-305-5728945",
         founder: { "@type": "Person", name: "Muhammad Mansoor Haidar" },

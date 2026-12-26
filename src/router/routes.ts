@@ -318,7 +318,7 @@ export const HOME_RECORD: RouteRecord = {
       "@type": "Organization",
       name: "PakPortalOnline",
       url: `${SITE_URL}/`,
-      logo: `${SITE_URL}/favicon.svg`,
+      logo: `${SITE_URL}/icon-512.png`,
     },
     {
       "@context": "https://schema.org",
