@@ -95,6 +95,7 @@ export function BillCheckerView({
   // captcha). The visitor types the code; nothing is solved or bypassed.
   const [session, setSession] = useState<string | null>(null);
   const [captchaImage, setCaptchaImage] = useState<string | null>(null);
+  const [captchaLength, setCaptchaLength] = useState<number | null>(null);
   const [captchaInput, setCaptchaInput] = useState("");
   const [captchaError, setCaptchaError] = useState<string | null>(null);
   const captchaInputRef = useRef<HTMLInputElement | null>(null);
@@ -102,7 +103,7 @@ export function BillCheckerView({
   // for the same captcha input (set synchronously, so no race window).
   const captchaSubmittingRef = useRef(false);
   // Last captcha input already auto-submitted — the effect must not fire
-  // twice for the same 6 characters. Reset when the input is cleared.
+  // twice for the same code. Reset when the input is cleared.
   const autoSubmittedRef = useRef("");
   const [activeBill, setActiveBill] = useState<RealBill | null>(null);
   const [billProvider, setBillProvider] = useState<ProviderInfo | null>(null);
@@ -208,6 +209,7 @@ export function BillCheckerView({
     setStage("idle");
     setSession(null);
     setCaptchaImage(null);
+    setCaptchaLength(null);
     setCaptchaInput("");
     setCaptchaError(null);
     setActiveBill(null);
@@ -243,6 +245,7 @@ export function BillCheckerView({
       const started = await takeChallenge(provider.id);
       setSession(started.session);
       setCaptchaImage(started.captchaImage);
+      setCaptchaLength(started.captchaLength ?? null);
       setCaptchaInput("");
       setStage("captcha");
       return true;
@@ -297,7 +300,9 @@ export function BillCheckerView({
     return () => window.clearTimeout(t);
   }, [showCaptcha]);
 
-  // Auto-submit the captcha the moment the 6th valid character is typed
+  // Auto-submit only at the exact reported length (or 6, the accepted
+  // maximum, when PITC/Worker does not report a length — shorter codes
+  // submit with the Show My Bill button, never prematurely)
   // — one less tap for the visitor. The busy flag plus the
   // captchaSubmittingRef guard inside handleCaptchaSubmit, plus
   // autoSubmittedRef here, keep one input from ever submitting twice.
@@ -307,7 +312,8 @@ export function BillCheckerView({
       return;
     }
     if (stage !== "captcha" || busy) return;
-    if (!/^[A-Z0-9]{6}$/.test(captchaInput)) return;
+    if (!/^[A-Z0-9]+$/.test(captchaInput)) return;
+    if (captchaLength ? captchaInput.length !== captchaLength : captchaInput.length !== 6) return;
     if (autoSubmittedRef.current === captchaInput) return;
     autoSubmittedRef.current = captchaInput;
     void handleCaptchaSubmit();
@@ -315,7 +321,7 @@ export function BillCheckerView({
     // the captcha input itself, and the captured handler reads the
     // current input, session and reference.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [captchaInput, stage, busy]);
+  }, [captchaInput, stage, busy, captchaLength]);
 
   const handleSelectProvider = (provider: ProviderInfo) => {
     resetLookup();
@@ -355,8 +361,15 @@ export function BillCheckerView({
   const handleCaptchaSubmit = async () => {
     if (!session || captchaSubmittingRef.current) return;
     const code = captchaInput.trim().toUpperCase();
-    if (!/^[A-Z0-9]{6}$/.test(code)) {
-      setCaptchaError("Please type the 6 characters shown in the security code image.");
+    const validCode = captchaLength
+      ? new RegExp(`^[A-Z0-9]{${captchaLength}}$`).test(code)
+      : /^[A-Z0-9]{4,6}$/.test(code);
+    if (!validCode) {
+      setCaptchaError(
+        captchaLength
+          ? `Please type the ${captchaLength} characters shown in the security code image.`
+          : "Please type the characters shown in the security code image.",
+      );
       return;
     }
     captchaSubmittingRef.current = true;
@@ -411,6 +424,7 @@ export function BillCheckerView({
         setCaptchaInput("");
         setSession(null);
         setCaptchaImage(null);
+        setCaptchaLength(null);
         const refreshed = await startLookup(
           selectedProvider,
           referenceInput.replace(/\D/g, ""),
@@ -426,6 +440,7 @@ export function BillCheckerView({
           setStage("idle");
           setSession(null);
           setCaptchaImage(null);
+          setCaptchaLength(null);
         }
       } else {
         // No bill for this number: show the friendly not-found card
@@ -441,6 +456,7 @@ export function BillCheckerView({
         setStage("idle");
         setSession(null);
         setCaptchaImage(null);
+        setCaptchaLength(null);
         setCaptchaError(null);
       }
     } finally {
@@ -913,7 +929,7 @@ export function BillCheckerView({
                 </label>
                 {/* Reference input — same search-bar pill as the home
                     checker: white pill, sky→teal gradient border, teal
-                    magnifier. The 6-char captcha input below stays as is. */}
+                    magnifier. The captcha input below stays as is. */}
                 <div className="search-bar flex items-center gap-2.5 rounded-full px-4 py-1.5 transition-shadow">
                   <Search
                     className="h-5 w-5 shrink-0 text-[#0b2d54]"
@@ -956,6 +972,7 @@ export function BillCheckerView({
                         setStage("idle");
                         setSession(null);
                         setCaptchaImage(null);
+                        setCaptchaLength(null);
                         setCaptchaInput("");
                         setCaptchaError(null);
                       }
@@ -1103,7 +1120,7 @@ export function BillCheckerView({
                         htmlFor="captcha-input"
                         className="block text-sm font-medium text-ink-2"
                       >
-                        Type the 6 characters
+                        {captchaLength ? `Type the ${captchaLength} characters` : "Type the characters shown"}
                       </label>
                       <input
                         ref={captchaInputRef}
@@ -1113,13 +1130,13 @@ export function BillCheckerView({
                         autoComplete="off"
                         autoCapitalize="characters"
                         spellCheck={false}
-                        maxLength={6}
+                        maxLength={captchaLength ?? 6}
                         value={captchaInput}
                         onChange={(e) => {
-                          setCaptchaInput(e.target.value.toUpperCase());
+                          setCaptchaInput(e.target.value.toUpperCase().replace(/[^A-Z0-9]/g, ""));
                           if (captchaError) setCaptchaError(null);
                         }}
-                        placeholder="6 characters"
+                        placeholder={captchaLength ? `${captchaLength} characters` : "Characters in image"}
                         className="w-full min-h-[52px] px-4 rounded-2xl bg-surface-2 border border-slate-300 dark:border-line font-mono-tabular text-base font-medium text-ink focus:outline-none focus:border-oneui"
                       />
                       {captchaError && (

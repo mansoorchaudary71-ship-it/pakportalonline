@@ -17,8 +17,8 @@
  *   (also accepts the old `sessionId` field name). The ref is validated
  *   server-side; a spent/expired session answers `expired` (410).
  *
- * The captcha is PITC's own lock: the visitor reads the 6 characters from
- * the image and types them in. Nothing here solves, OCRs, or bypasses it.
+ * The captcha is PITC's own lock: the visitor reads the characters from
+ * the image (PITC length varies by DISCO/challenge) and types them in. Nothing here solves, OCRs, or bypasses it.
  */
 import type { RealBill } from '../utils/parseBill';
 
@@ -72,6 +72,8 @@ export interface BillStartResult {
   session: string;
   /** PITC's own captcha image (base64 PNG data URL) for the visitor to read. */
   captchaImage: string;
+  /** Exact code length when the Worker reports it; absent = varies. */
+  captchaLength?: number;
 }
 
 /** A fetched challenge, with its fetch time so staleness can be judged. */
@@ -154,7 +156,7 @@ async function fetchChallenge(companyId: string): Promise<Challenge> {
   if (!BILL_API_CONFIGURED) throw new Error('not_configured');
   let lastCode: BillApiError = 'network';
   for (const base of WORKER_ENDPOINTS) {
-    let data: { ok: boolean; session?: string; captchaImage?: string; error?: string };
+    let data: { ok: boolean; session?: string; captchaImage?: string; captchaLength?: number; error?: string };
     try {
       data = await postJson(base, '/challenge', { company: companyId });
     } catch (err) {
@@ -169,6 +171,12 @@ async function fetchChallenge(companyId: string): Promise<Challenge> {
       return {
         session: data.session,
         captchaImage: data.captchaImage,
+        captchaLength:
+          Number.isInteger(data.captchaLength) &&
+          (data.captchaLength as number) >= 3 &&
+          (data.captchaLength as number) <= 8
+            ? data.captchaLength
+            : undefined,
         fetchedAt: Date.now(),
       };
     }

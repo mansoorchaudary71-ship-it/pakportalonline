@@ -29,7 +29,7 @@
  * retry can fetch a bill while PITC itself is down; then the visitor gets
  * the honest "official portal did not respond" error and tries again later.
  * The CAPTCHA is never solved or bypassed: the Worker only proxies PITC's
- * own captcha image to the visitor, who reads the 6 characters and types
+ * own captcha image to the visitor, who reads the characters (PITC length varies; 4-6 accepted) and types
  * them in. The captcha still stands — it is just presented on our site.
  * The only upstream ever contacted is bill.pitc.com.pk (official portal).
  * No billhelp.pk endpoint is ever called.
@@ -283,7 +283,7 @@ async function handleBillCheck(request: Request, env: Env): Promise<Response> {
     return json({ ok: false, error: 'invalid_ref' }, 400);
   }
   const captchaClean = captcha.trim().toUpperCase();
-  if (!/^[A-Z0-9]{6}$/.test(captchaClean)) {
+  if (!/^[A-Z0-9]{4,6}$/.test(captchaClean)) {
     return json({ ok: false, error: 'captcha' }, 400);
   }
   if (!env.SESSION_SECRET) {
