@@ -10,7 +10,7 @@
  * own card grid locally (PortalPage) instead.
  */
 
-import { useMemo, useState, type ReactElement } from "react";
+import { useEffect, useMemo, useState, type ReactElement } from "react";
 import { Search, X } from "lucide-react";
 import { toHref } from "../../router/router";
 import {
@@ -36,6 +36,11 @@ const PORTAL_SHORT: Record<string, string> = {
 
 export function HubSearch(): ReactElement {
   const [query, setQuery] = useState("");
+  const [debouncedQuery, setDebouncedQuery] = useState("");
+  useEffect(() => {
+    const t = window.setTimeout(() => setDebouncedQuery(query), 200);
+    return () => window.clearTimeout(t);
+  }, [query]);
   const [tab, setTab] = useState<HubCategory | "all">("all");
   const [index, setIndex] = useState<IndexState>({ status: "idle" });
 
@@ -49,7 +54,7 @@ export function HubSearch(): ReactElement {
 
   const results = useMemo(() => {
     if (index.status !== "ready") return [];
-    const q = query.trim().toLowerCase();
+    const q = debouncedQuery.trim().toLowerCase();
     if (q.length < 2) return [];
     const tokens = q.split(/\s+/);
     return index.entries
@@ -60,13 +65,13 @@ export function HubSearch(): ReactElement {
         return tokens.every((tok) => hay.includes(tok));
       })
       .slice(0, 8);
-  }, [index, query, tab]);
+  }, [index, debouncedQuery, tab]);
 
   const q = query.trim();
   const showHint = q.length === 0;
   const showTooShort = q.length === 1;
   const showEmpty =
-    q.length >= 2 && index.status === "ready" && results.length === 0;
+    q.length >= 2 && debouncedQuery === query && index.status === "ready" && results.length === 0;
 
   return (
     <div className="space-y-3">

@@ -10,7 +10,7 @@
  * homepage HubSearch covers the all-portal global search.
  */
 
-import { useMemo, useState, type ReactElement } from "react";
+import { useEffect, useMemo, useState, type ReactElement } from "react";
 import {
   BadgeCheck,
   Briefcase,
@@ -261,6 +261,11 @@ export function PortalPage(): ReactElement {
   const data = route?.hubData;
   const [tab, setTab] = useState<HubCategory | "all">("all");
   const [query, setQuery] = useState("");
+  const [debouncedQuery, setDebouncedQuery] = useState("");
+  useEffect(() => {
+    const t = window.setTimeout(() => setDebouncedQuery(query), 200);
+    return () => window.clearTimeout(t);
+  }, [query]);
 
   if (!data || data.kind !== "portal") {
     return (
@@ -276,14 +281,14 @@ export function PortalPage(): ReactElement {
   const { portal, cards } = data;
 
   const visible = useMemo(() => {
-    const q = query.trim().toLowerCase();
+    const q = debouncedQuery.trim().toLowerCase();
     return cards.filter((c) => {
       if (tab !== "all" && c.category !== tab) return false;
       if (!q) return true;
       const hay = `${c.name} ${c.shortName} ${c.dept} ${c.blurb} ${c.keywords}`.toLowerCase();
       return q.split(/\s+/).every((tok) => hay.includes(tok));
     });
-  }, [cards, tab, query]);
+  }, [cards, tab, debouncedQuery]);
 
   const tabCounts = useMemo(() => {
     const counts = new Map<string, number>();

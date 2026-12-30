@@ -1230,6 +1230,33 @@ export function BillCheckerView({
 
           </section>
 
+          {/* Bill result skeleton: real async only (stage checking),
+              reserved space so the result does not jump the layout.
+              No amounts or bill data are shown until the real bill
+              arrives — never optimistic/fake bill data. */}
+          {stage === "checking" && !activeBill && (
+            <section
+              aria-busy="true"
+              aria-label="Fetching your bill"
+              className="bg-surface rounded-2xl border border-slate-200/80 dark:border-line shadow-sm p-6 sm:p-8 space-y-5"
+            >
+              <p className="text-sm font-medium text-ink-2" role="status">
+                Fetching your bill from the official portal…
+              </p>
+              <div className="animate-pulse space-y-4" aria-hidden="true">
+                <div className="h-6 w-2/5 rounded-lg bg-surface-3" />
+                <div className="grid grid-cols-2 gap-4">
+                  <div className="h-16 rounded-2xl bg-surface-3" />
+                  <div className="h-16 rounded-2xl bg-surface-3" />
+                  <div className="h-16 rounded-2xl bg-surface-3" />
+                  <div className="h-16 rounded-2xl bg-surface-3" />
+                </div>
+                <div className="h-4 w-3/5 rounded bg-surface-3" />
+                <div className="h-4 w-2/5 rounded bg-surface-3" />
+              </div>
+            </section>
+          )}
+
           {/* Real Bill Result Sheet */}
           {activeBill && billProvider && (
             <section

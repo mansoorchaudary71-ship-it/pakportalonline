@@ -1624,7 +1624,10 @@ export function HomeView({
                 src={publicAsset(portal.emblem)}
                 alt=""
                 aria-hidden="true"
+                width={150}
+                height={150}
                 loading="lazy"
+                decoding="async"
                 className="portal-4c-wm"
               />
               <span className="portal-4c-body relative z-[2] flex flex-1 flex-col">
@@ -1633,7 +1636,10 @@ export function HomeView({
                     <img
                       src={publicAsset(portal.emblem)}
                       alt={`${portal.title} government emblem`}
+                      width={28}
+                      height={28}
                       loading="lazy"
+                      decoding="async"
                       className="h-full w-full object-contain"
                     />
                   </span>

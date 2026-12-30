@@ -9,6 +9,7 @@
  */
 
 import {
+  useEffect,
   useMemo,
   useRef,
   useState,
@@ -28,6 +29,11 @@ type IndexState =
 
 export function HeroSearch(): ReactElement {
   const [query, setQuery] = useState("");
+  const [debouncedQuery, setDebouncedQuery] = useState("");
+  useEffect(() => {
+    const t = window.setTimeout(() => setDebouncedQuery(query), 200);
+    return () => window.clearTimeout(t);
+  }, [query]);
   const [open, setOpen] = useState(false);
   const [highlight, setHighlight] = useState(0);
   const [index, setIndex] = useState<IndexState>({ status: "idle" });
@@ -49,8 +55,8 @@ export function HeroSearch(): ReactElement {
 
   const results = useMemo(() => {
     if (index.status !== "ready") return [];
-    return index.search(index.entries, query, 8);
-  }, [index, query]);
+    return index.search(index.entries, debouncedQuery, 8);
+  }, [index, debouncedQuery]);
 
   const q = query.trim();
   const showDropdown = open && q.length >= 2;
@@ -156,6 +162,10 @@ export function HeroSearch(): ReactElement {
           ) : index.status === "error" ? (
             <p className="px-4 py-3 text-sm text-red-700" role="alert">
               Search could not be loaded. Please reload the page and try again.
+            </p>
+          ) : debouncedQuery !== query ? (
+            <p className="px-4 py-3 text-sm text-[#526176]" role="status">
+              Searching…
             </p>
           ) : results.length === 0 ? (
             <p className="px-4 py-3 text-sm text-[#526176]" role="status">
